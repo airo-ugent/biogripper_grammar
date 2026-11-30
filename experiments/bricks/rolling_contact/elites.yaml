@@ -1,0 +1,269 @@
+family: rolling_contact
+group: segments
+restricted: false
+evals: 2000
+invalid: 302
+n_elites: 4
+coverage: 0.0625
+qd_score: 3.4039
+best_fitness: 0.9657
+seed: 6001
+processes: 16
+wall_s: 273.4
+ms_per_eval: 136.7
+ms_per_eval_single: 2037.4
+cost_ref_g: 103.692
+bench_version: 9
+descriptors:
+  d1:
+    name: tip_stiffness_n_per_mm
+    range:
+    - 3.0e-05
+    - 3.0
+    scale: log
+  d2:
+    name: curl_deg
+    range:
+    - 0.0
+    - 360.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  force: 0.5
+  conformity: 0.3
+  cost: 0.2
+calibration_elites:
+- cell:
+  - 2
+  - 7
+  fitness: 0.965666
+  d1: 0.000902
+  d2: 346.323858
+  eval: 1613
+  params:
+    pitch_mm: 23.195
+    cam_d_mm: 15.696
+    cam_ratio: 0.75
+    range_deg: 90.0
+    band_t_mm: 0.8
+    band_w_mm: 10.402
+    width_mm: 12.0
+    band_material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.000902
+    curl_deg: 346.323858
+    enclosing_force_n: 31.963833
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.999229
+    segments_in_contact: 6.0
+    print_g: 17.681021
+    cost_ref_g: 103.69231
+    cost_norm: 0.170514
+    replicates: 8
+    fitness_sd: 0.000141
+    curl_sd_deg: 8.0e-06
+    enclosing_force_sd_n: 0.581949
+    conformity_sd: 0.000471
+    ms: 2237.1
+- cell:
+  - 2
+  - 5
+  fitness: 0.960289
+  d1: 0.001175
+  d2: 269.59041
+  eval: 1996
+  params:
+    pitch_mm: 19.727
+    cam_d_mm: 20.0
+    cam_ratio: 0.756
+    range_deg: 56.116
+    band_t_mm: 1.561
+    band_w_mm: 11.796
+    width_mm: 12.273
+    band_material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.001175
+    curl_deg: 269.59041
+    enclosing_force_n: 32.654041
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 1.0
+    segments_in_contact: 6.0
+    print_g: 20.588794
+    cost_ref_g: 103.69231
+    cost_norm: 0.198557
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 1.0e-06
+    enclosing_force_sd_n: 0.008536
+    conformity_sd: 0.0
+    ms: 2215.8
+- cell:
+  - 2
+  - 6
+  fitness: 0.964319
+  d1: 0.001074
+  d2: 297.716396
+  eval: 1889
+  params:
+    pitch_mm: 20.855
+    cam_d_mm: 18.55
+    cam_ratio: 0.832
+    range_deg: 67.527
+    band_t_mm: 0.8
+    band_w_mm: 7.803
+    width_mm: 12.0
+    band_material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.001074
+    curl_deg: 297.716396
+    enclosing_force_n: 31.577818
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 1.0
+    segments_in_contact: 6.0
+    print_g: 18.499252
+    cost_ref_g: 103.69231
+    cost_norm: 0.178405
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 1.1e-05
+    enclosing_force_sd_n: 0.133855
+    conformity_sd: 0.0
+    ms: 2296.7
+elites:
+- cell:
+  - 2
+  - 7
+  fitness: 0.965666
+  d1: 0.000902
+  d2: 346.323858
+  eval: 1613
+  params:
+    pitch_mm: 23.195
+    cam_d_mm: 15.696
+    cam_ratio: 0.75
+    range_deg: 90.0
+    band_t_mm: 0.8
+    band_w_mm: 10.402
+    width_mm: 12.0
+    band_material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.000902
+    curl_deg: 346.323858
+    enclosing_force_n: 31.963833
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.999229
+    segments_in_contact: 6.0
+    print_g: 17.681021
+    cost_ref_g: 103.69231
+    cost_norm: 0.170514
+    replicates: 8
+    fitness_sd: 0.000141
+    curl_sd_deg: 8.0e-06
+    enclosing_force_sd_n: 0.581949
+    conformity_sd: 0.000471
+    ms: 2237.1
+- cell:
+  - 2
+  - 6
+  fitness: 0.964319
+  d1: 0.001074
+  d2: 297.716396
+  eval: 1889
+  params:
+    pitch_mm: 20.855
+    cam_d_mm: 18.55
+    cam_ratio: 0.832
+    range_deg: 67.527
+    band_t_mm: 0.8
+    band_w_mm: 7.803
+    width_mm: 12.0
+    band_material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.001074
+    curl_deg: 297.716396
+    enclosing_force_n: 31.577818
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 1.0
+    segments_in_contact: 6.0
+    print_g: 18.499252
+    cost_ref_g: 103.69231
+    cost_norm: 0.178405
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 1.1e-05
+    enclosing_force_sd_n: 0.133855
+    conformity_sd: 0.0
+    ms: 2296.7
+- cell:
+  - 2
+  - 5
+  fitness: 0.960289
+  d1: 0.001175
+  d2: 269.59041
+  eval: 1996
+  params:
+    pitch_mm: 19.727
+    cam_d_mm: 20.0
+    cam_ratio: 0.756
+    range_deg: 56.116
+    band_t_mm: 1.561
+    band_w_mm: 11.796
+    width_mm: 12.273
+    band_material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.001175
+    curl_deg: 269.59041
+    enclosing_force_n: 32.654041
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 1.0
+    segments_in_contact: 6.0
+    print_g: 20.588794
+    cost_ref_g: 103.69231
+    cost_norm: 0.198557
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 1.0e-06
+    enclosing_force_sd_n: 0.008536
+    conformity_sd: 0.0
+    ms: 2215.8
+- cell:
+  - 2
+  - 4
+  fitness: 0.513589
+  d1: 0.001018
+  d2: 210.051794
+  eval: 1579
+  params:
+    pitch_mm: 21.553
+    cam_d_mm: 20.0
+    cam_ratio: 0.889
+    range_deg: 33.652
+    band_t_mm: 1.039
+    band_w_mm: 9.439
+    width_mm: 12.0
+    band_material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.001018
+    curl_deg: 210.051794
+    enclosing_force_n: 12.755293
+    force_ref_n: 31.2
+    force_norm: 0.408823
+    conformity: 0.5
+    segments_in_contact: 3.0
+    print_g: 21.165055
+    cost_ref_g: 103.69231
+    cost_norm: 0.204114
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1868.9

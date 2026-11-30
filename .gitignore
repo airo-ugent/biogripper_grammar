@@ -1,0 +1,30 @@
+__pycache__/
+.venv/
+*.pyc
+.superpowers/
+*.stl
+*.step
+*.3mf
+*.gcode
+*.mp4
+build/
+experiments/**/raw/
+assets/restricted/out/
+.env
+state/*.log
+.DS_Store
+state/scout-cache/
+state/prints/
+state/suite/
+# incoming reference assets are tracked even when binary (Nijs handover of 2026-10-07;
+# Menagerie arms of 2026-10-14)
+!assets/nijs/**
+# Menagerie arm and host-gripper models, vendored 2026-10-14
+!assets/arms/**
+.claude/worktrees/
+
+# fetched full texts next to the scout hit lists stay on disk only (batch 1 precedent)
+experiments/scout/batch-*/hits/*/
+
+# local render outputs (biogripper render, 2026-10-15)
+scratchpad/

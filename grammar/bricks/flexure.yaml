@@ -1,0 +1,22 @@
+# 2026-10-20 (cad-engineer): batch-3 merges blk_print_in_place_notched_tarsal_chain and blk_insect_tarsus_pad_finger_chain
+# are sources for the open `monolithic` variant (one part for a run of segments needs a compiler change); no change,
+# docs/decisions/2026-10-20-batch-03-merge-variants.md
+name: flexure
+family: segment
+restricted: false
+status: available
+sources: [blk_mammalian_digit_condylar_hinge_joint, blk_monolithic_three_joint_tpu_finger, blk_monolithic_tpu_tendon_finger, blk_monolithic_tpu_tendon_finger_one_servo, blk_printed_tpu_monolithic_flexure_finger, blk_servo_drawn_wire_monolithic_tpu_gripper, blk_tendon_fingers_that_encircle_a_limb, blk_tpu_pin_push_fit_finger_mount, blk_insect_tarsus_pad_finger_chain, blk_print_in_place_notched_tarsal_chain, blk_ladybird_resilin_wing_fold_hinge]   # level-1 card ids (2026-10-05); ladybird hinge 2026-11-14 (bio-source audit)
+biology: "arthropod hinge: a thin compliant band (resilin, arthrodial membrane) between stiff plates, as in ladybird hind-wing fold lines and the notched insect tarsus; the mammalian condylar card is not a living hinge"   # 2026-11-14, bio-source audit, docs/decisions/2026-11-14-retire-waterbomb-miura.md
+ports: {mech_in: pin2, mech_out: pin2, tendon: passthrough}
+params:
+  pitch_mm:     {min: 10.0, max: 16.0, default: 10.0}   # min 4 -> 10 on 2026-10-20 (two blocks of 2 x PIN_EDGE = 3.6 mm for the pin holes plus the 2 mm shortest hinge; hinge_len_mm coupled to the shortest pitch in rules.derive), docs/decisions/2026-10-20-parameter-ranges.md
+  hinge_mm:     {min: 0.4, max: 1.2,  default: 0.8}
+  hinge_len_mm: {min: 2.0, max: 8.0,  default: 2.5}   # default 5 -> 2.5 on 2026-10-14 (at the 10 mm default pitch the blocks keep 3.75 mm for the 2 mm pin holes), docs/decisions/2026-10-14-task-12-templates.md
+  width_mm:     {min: 6.0, max: 25.0, default: 16.0}
+  material:     {enum: [tpu95a, petg, pla], default: tpu95a}
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: hinge_in_plane
+cad: biogripper.compiler.cad.flexure:FlexureCAD
+mjcf: {joint: hinge, axis: y, compliance: distributed}

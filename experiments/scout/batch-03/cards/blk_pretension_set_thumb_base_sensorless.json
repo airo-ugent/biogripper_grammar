@@ -1,0 +1,92 @@
+{
+  "id": "blk_pretension_set_thumb_base_sensorless",
+  "name": "Pretension-set thumb base, sensorless angle",
+  "organism": "Homo sapiens (thumb base: carpometacarpal saddle joint and its thenar and deep rotator muscle group)",
+  "structure": "The thumb base is driven through a tensegrity-like arrangement of nonlinear stiffness elements in an antagonistic architecture, chosen because that is what reproduces the wide workspace and force of the human thumb CMC. There is no position sensor at the joint; the cable displacements are measured at the motors and the link angle is reconstructed from them.",
+  "function": "Lets one thumb root both oppose widely and press hard, with its mechanical stiffness tuned by how the cables are pre-tensioned, so a delicate pinch and a forceful scrape share the same hardware. Reconstructing the angle from cable travel keeps the finger itself small and light.",
+  "mechanism": "Pre-tension in the nonlinear elements sets joint stiffness directly, the same co-contraction effect a person uses, while the tension distribution preserves the commanded torques and approximates the stiffness matrix. Control is cascaded, an inner tendon-force loop inside an outer impedance loop, and because the mechanical compliance is known and deliberate, the controller's impedance gain can be raised through the structure's own flexibility to improve steady-state impedance. An iterative estimator runs in real time to recover the link-side angle from tendon elongation, exploiting the mechanical joint flexibility instead of fighting it.",
+  "bio_scale_mm": [
+    20.0,
+    70.0
+  ],
+  "print_scale_mm": [
+    30.0,
+    70.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "tendon",
+    "servo",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "thumb-base module envelope",
+      "min": 30,
+      "max": 70,
+      "unit": "mm",
+      "note": "my proposal for a printed two-axis thumb root on a cobot gripper"
+    },
+    {
+      "name": "pretension travel per cable",
+      "min": 1,
+      "max": 5,
+      "unit": "mm",
+      "note": "my proposal; the source varies pre-tension as the stiffness knob but gives no travel or force figure"
+    },
+    {
+      "name": "antagonistic cables at the root",
+      "min": 4,
+      "max": 6,
+      "unit": "count",
+      "note": "my proposal for two axes plus opposition under an antagonistic architecture; source gives no count"
+    },
+    {
+      "name": "angle estimator accuracy need",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "left open: the estimator's tolerance is set by the cable compliance law, which the fetched abstract does not quantify"
+    },
+    {
+      "name": "nonlinear element stiffness exponent",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "left open: 'nonlinear stiffness elements' is stated without a curve; a printed TPU cam or graded strut is my suggested realisation, not the source's"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/iros.2011.6094542",
+      "arxiv": null,
+      "title": "Impedance control of a non-linearly coupled tendon driven thumb",
+      "year": 2011,
+      "resolved": true
+    },
+    {
+      "doi": "10.70675/7262831cz7e47z4363zb0e4ze575b63d6101",
+      "arxiv": null,
+      "title": "Modeling and control of an antagonistically actuated tendon driven anthropomorphic hand",
+      "year": 2013,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "stiffen",
+    "grasp",
+    "conform"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: morphology is already held by blk_thumb_saddle_cmc_opposition_joint, blk_coaxial_direct_driven_thumb_cmc, blk_three_spring_wide_range_thumb_saddle, blk_two_axis_printed_thumb_saddle_substitute and blk_saddle_thumb_with_cable_crossed. Two things those cards do not have: (a) stiffness set by pre-tension through a deliberately NONLINEAR transmission, stated for a thumb rather than a finger; (b) joint angle reconstructed from motor-side cable travel with no link-side sensor, which is how a printed thumb root could report its pose without an encoder in the wet/dusty tip (same 'collocated sensing' problem named by Lee 1994). The 2013 record is Chalon's thesis on the DLR Hand Arm System (19 DOF, each driven by two flexible antagonistic tendons, nonlinear tendon stiffness adjusted like human co-contraction); its DOI 10.70675/7262831cz7e47z4363zb0e4ze575b63d6101 is copied from the fetched HAL page because the hit record had doi null. DOUBT: DLR's hand uses metal springs and engineered transmission elements, and nothing here says any part was printed, so this card's realisation in TPU is my proposal; confidence 0.6 is generous. Several parameters left null rather than invented.",
+  "provenance": {
+    "query": "antagonistic stiffness control tendon-driven joint",
+    "seed": "j024",
+    "source": "openalex",
+    "worker": "j024",
+    "batch": 3
+  }
+}

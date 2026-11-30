@@ -1,0 +1,198 @@
+{
+ "source_3mf": "Final prototype/Hub/Stl/Bedieningshandvat.3mf",
+ "contents": "PETG plate: control handle halves",
+ "bambu_studio_version": "02.05.00.66",
+ "settings": {
+  "printer_model": "Bambu Lab P1S",
+  "printer_variant": "0.4",
+  "nozzle_diameter": [
+   "0.4"
+  ],
+  "printer_settings_id": "Bambu Lab P1S 0.4 nozzle",
+  "print_settings_id": "0.20mm Standard @BBL X1C",
+  "filament_settings_id": [
+   "Generic PETG"
+  ],
+  "filament_type": [
+   "PETG"
+  ],
+  "filament_vendor": [
+   "Generic"
+  ],
+  "filament_density": [
+   "1.27"
+  ],
+  "layer_height": "0.2",
+  "initial_layer_print_height": "0.2",
+  "wall_loops": "2",
+  "sparse_infill_density": "15%",
+  "sparse_infill_pattern": "grid",
+  "top_shell_layers": "5",
+  "bottom_shell_layers": "3",
+  "top_surface_pattern": "monotonicline",
+  "bottom_surface_pattern": "monotonic",
+  "enable_support": "1",
+  "support_type": "tree(auto)",
+  "support_style": "default",
+  "support_threshold_angle": "30",
+  "support_on_build_plate_only": "1",
+  "support_interface_top_layers": "2",
+  "support_top_z_distance": "0.2",
+  "nozzle_temperature": [
+   "255"
+  ],
+  "nozzle_temperature_initial_layer": [
+   "255"
+  ],
+  "hot_plate_temp": [
+   "70"
+  ],
+  "textured_plate_temp": [
+   "70"
+  ],
+  "cool_plate_temp": [
+   "0"
+  ],
+  "eng_plate_temp": [
+   "70"
+  ],
+  "curr_bed_type": "Textured PEI Plate",
+  "outer_wall_speed": [
+   "200",
+   "350"
+  ],
+  "inner_wall_speed": [
+   "300",
+   "400"
+  ],
+  "sparse_infill_speed": [
+   "270",
+   "370"
+  ],
+  "internal_solid_infill_speed": [
+   "250",
+   "350"
+  ],
+  "top_surface_speed": [
+   "200",
+   "300"
+  ],
+  "initial_layer_speed": [
+   "50",
+   "50"
+  ],
+  "travel_speed": [
+   "500",
+   "500"
+  ],
+  "filament_retraction_length": [
+   "nil"
+  ],
+  "filament_retraction_speed": [
+   "nil"
+  ],
+  "filament_max_volumetric_speed": [
+   "12"
+  ],
+  "filament_flow_ratio": [
+   "0.95"
+  ],
+  "pressure_advance": [
+   "0.02"
+  ],
+  "enable_pressure_advance": [
+   "0"
+  ],
+  "brim_type": "auto_brim",
+  "brim_width": "5",
+  "brim_object_gap": "0.1",
+  "ironing_type": "no ironing",
+  "seam_position": "aligned",
+  "wall_generator": "classic",
+  "detect_thin_wall": "0",
+  "elefant_foot_compensation": "0.15",
+  "xy_contour_compensation": "0",
+  "xy_hole_compensation": "0",
+  "fan_min_speed": [
+   "40"
+  ],
+  "fan_max_speed": [
+   "90"
+  ],
+  "overhang_fan_speed": [
+   "90"
+  ],
+  "overhang_fan_threshold": [
+   "10%"
+  ],
+  "slow_down_layer_time": [
+   "12"
+  ],
+  "slow_down_min_speed": [
+   "20"
+  ],
+  "close_fan_the_first_x_layers": [
+   "3"
+  ],
+  "line_width": "0.42",
+  "outer_wall_line_width": "0.42",
+  "inner_wall_line_width": "0.45",
+  "sparse_infill_line_width": "0.45",
+  "initial_layer_line_width": "0.5",
+  "infill_wall_overlap": "15%",
+  "bridge_flow": "1",
+  "bridge_speed": [
+   "50",
+   "50"
+  ],
+  "gap_infill_speed": [
+   "250",
+   "250"
+  ],
+  "reduce_infill_retraction": "1",
+  "minimum_sparse_infill_area": "15",
+  "infill_direction": "45",
+  "infill_combination": "0",
+  "z_hop": [
+   "0.4",
+   "0.4"
+  ],
+  "z_hop_types": [
+   "Auto Lift",
+   "Auto Lift"
+  ],
+  "retraction_length": [
+   "0.8",
+   "0.8"
+  ],
+  "retraction_speed": [
+   "30",
+   "30"
+  ],
+  "wipe": [
+   "1",
+   "1"
+  ],
+  "retract_when_changing_layer": [
+   "1",
+   "1"
+  ],
+  "filament_wipe": [
+   "nil"
+  ],
+  "nozzle_type": [
+   "stainless_steel",
+   "stainless_steel"
+  ],
+  "nozzle_volume_type": [
+   "Standard"
+  ],
+  "filament_soluble": [
+   "0"
+  ],
+  "filament_is_support": [
+   "0"
+  ]
+ },
+ "per_object_overrides": {}
+}

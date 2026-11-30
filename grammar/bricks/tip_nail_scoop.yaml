@@ -1,0 +1,79 @@
+# 2026-10-16: pin_holes(p) query for the joint links, docs/decisions/2026-10-16-chain-joint-links.md (no geometry change)
+# Stub from the promotion of blk_nail_backed_slanted_peeling_lip (plan Task 16); the cad-engineer implements it.
+# 2026-10-21: sections the template cannot build (height under nail + two skins, no tang) are failing check() messages, not exceptions; no geometry or range change, docs/decisions/2026-10-21-nail-scoop-unbuildable.md
+name: tip_nail_scoop
+family: tip
+restricted: false
+status: template
+sources:
+- blk_nail_backed_slanted_peeling_lip
+- blk_human_fingertip_scoop_under_wedge
+- blk_one_way_compliant_fingertip_edge
+- blk_primate_fingernail_leading_edge
+- blk_primate_fingernail_scooping_edge
+- blk_duck_lingual_nail_hard_backed_soft_tip
+- blk_fingernail_backed_soft_fingertip_pad
+- blk_replaceable_nail_lip_for_thin_card_scoop
+- blk_sheet_insert_edge_with_flattening
+- blk_soft_tpu_fingertip_with_embedded_nail
+- blk_tilted_finger_asymmetric_scoop
+- blk_printed_rigid_tip_nail_prying_flat
+biology: Nail-backed slanted peeling lip (Primates (nail-backed fingertip pinch),
+  including Homo sapiens)
+ports:
+  mech_in: pin2
+params:
+  length_mm:
+    min: 12.0
+    max: 30.0
+    default: 18.0
+  nail_width_mm:
+    min: 6.0
+    max: 25.0
+    default: 16.0
+  protrusion_mm:
+    min: 0.5
+    max: 6.0
+    default: 2.0
+  edge_mm:
+    min: 0.8
+    max: 2.0
+    default: 0.8
+  wedge_deg:
+    min: 10
+    max: 45
+    default: 25
+  pad_mm:
+    min: 1.5
+    max: 4.5
+    default: 3.0
+  yield_deg:
+    min: 0
+    max: 30
+    default: 0
+  material:
+    enum:
+    - petg
+    - pla
+    default: petg
+printability:
+  material: nail petg or pla, pad tpu95a; two-material print on the H2D (two separate parts on one plate, nail on the hard nozzle, pad on the TPU nozzle)
+  orientation: edge_flat   # both parts with the side profile on the bed (+Y up), so the wedge and the edge are traced by perimeters; biogripper/critics/dfm.py ORIENT_UP
+  min_feature_mm: 0.8
+  min_wall_mm:
+    petg: 0.8
+    pla: 0.8
+    tpu95a: 0.8
+  max_overhang_deg: 50
+  joining: press_fit   # nail tang in a closed TPU slot (fit class fit_mm, 0 until Task 18); replaceable, no printed bond (docs/decisions/2026-10-14-tip-nail-scoop-template.md)
+  notes: 'wedge flat on the bed so the edge is built from perimeters; one-way hinge
+    is a tpu95a flexure against a hard stop; fallback a press-fit nail tab (Zhou 2024);
+    coupon: pick flat cloth and sponge off the table. Template 2026-10-14: the press-fit
+    nail tab is the build route (separate soft and hard parts); the hinge is two TPU side
+    webs on the nail mid-plane, the stop the nail tail under a pocket roof in the pad;
+    the nail blends into the pad over a 45 degree ramp (edge_to_pad_step 0). Combination
+    limits reported by check(): length_mm - protrusion_mm under 7 mm holds under 3 mm of
+    tang; yield_deg > 0 needs about 11 to 12.5 mm of pad; pad_mm 1.5 caps the stop near
+    14 deg. Coupon: hardware/calibration/coupons.yaml'
+cad: biogripper.compiler.cad.tips:TipNailScoopCAD
+mjcf: {geom: box, nail: mesh, joint: hinge, axis: y, one_way: yield_deg}   # pad box, convex wedge mesh for the nail; the hinge only when yield_deg > 0 (build_mjcf)

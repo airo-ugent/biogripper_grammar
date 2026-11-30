@@ -1,0 +1,87 @@
+# Material mapping for `biogripper slice` (plan Task 13). Each material entry is the
+# environment handed to ~/tools/bambu-agent/scripts/slice.sh (the upper-case keys), plus the
+# project overrides that the system profiles lack (`overrides:`, applied through a profile
+# overlay, see README.md). Profile names were checked on 2026-10-14 against
+# resources/profiles/BBL/{machine,process,filament}/ of Bambu Studio 02.08.02.61.
+# EXTRUDER: 1 = left nozzle, 2 = right nozzle. Since 2026-10-15 the AMS is off the printer:
+# both nozzles run from external spools (TPU 95A right, PLA left); PETG waits for the AMS.
+
+machine:
+  PRINTER: "Bambu Lab H2D 0.4 nozzle"
+  # From the flattened machine profile (printable_area, printable_height,
+  # extruder_printable_area, extruder_printable_height), read 2026-10-14. Validator 4 (Task 9)
+  # uses build_volume_mm; a part on one nozzle must fit that nozzle's area.
+  build_volume_mm: [350, 320, 325]
+  nozzle_area_mm:
+    left: {x: [0, 325], y: [0, 320], z_max: 320}
+    right: {x: [25, 350], y: [0, 320], z_max: 325}
+
+tpu95a:
+  PRINTER: "Bambu Lab H2D 0.4 nozzle"
+  PROCESS: "0.20mm Standard @BBL H2D"
+  FILAMENT: "Generic TPU @BBL H2D"
+  EXTRUDER: 2
+  BED: "Textured PEI Plate"
+  feed: external
+  density_g_cm3: 1.21
+  # 2026-10-15 (request 6, Raman and Sven): the AMS is removed; TPU 95A sits on the right
+  # nozzle from an external spool and PLA on the left. Generic TPU on the left nozzle failed
+  # in the slicer with code -68 (docs/decisions/2026-10-14-qwen-serving.md).
+  overrides:
+    # Nijs P5 finger plate (assets/nijs/p5/print-settings/p5-finger-plate-tpu.json, Generic
+    # TPU on the P1S): 240 C, 3.2 mm3/s, retraction 0.4 mm (at most 0.8 mm for TPU 95A).
+    filament:
+      nozzle_temperature: "240"
+      nozzle_temperature_initial_layer: "240"
+      filament_max_volumetric_speed: "3.2"
+      filament_retraction_length: "0.4"
+    process:
+      outer_wall_speed: "20"
+      layer_height: "0.15"
+      wall_loops: "3"
+      sparse_infill_density: "8%"
+      sparse_infill_pattern: gyroid
+      top_shell_layers: "5"
+      bottom_shell_layers: "3"
+      enable_support: "1"
+      support_type: "tree(auto)"
+      support_threshold_angle: "30"
+      support_on_build_plate_only: "1"
+
+petg:
+  PRINTER: "Bambu Lab H2D 0.4 nozzle"
+  PROCESS: "0.20mm Standard @BBL H2D"
+  FILAMENT: "Generic PETG @BBL H2D"
+  EXTRUDER: 2
+  BED: "Textured PEI Plate"
+  feed: AMS
+  density_g_cm3: 1.27
+  overrides:
+    # Nijs P5 handle (p5-handle-petg.json): system temperatures, 2 walls, 15 % infill as the
+    # H2D default; tree supports on the build plate only.
+    process:
+      top_shell_layers: "5"
+      bottom_shell_layers: "3"
+      enable_support: "1"
+      support_type: "tree(auto)"
+      support_threshold_angle: "30"
+      support_on_build_plate_only: "1"
+
+pla:
+  PRINTER: "Bambu Lab H2D 0.4 nozzle"
+  PROCESS: "0.20mm Standard @BBL H2D"
+  FILAMENT: "Generic PLA @BBL H2D"
+  EXTRUDER: 1
+  BED: "Textured PEI Plate"
+  feed: external
+  density_g_cm3: 1.24
+  # 2026-10-15: left nozzle, external spool, while the AMS is off the printer.
+  overrides:
+    # Nijs P5 hub (p5-hub-pla.json, PolyTerra PLA on the P1S; Generic PLA here).
+    process:
+      top_shell_layers: "5"
+      bottom_shell_layers: "3"
+      enable_support: "1"
+      support_type: "tree(auto)"
+      support_threshold_angle: "30"
+      support_on_build_plate_only: "1"

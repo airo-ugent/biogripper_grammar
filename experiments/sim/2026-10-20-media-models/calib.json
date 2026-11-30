@@ -1,0 +1,26 @@
+{
+ "fixture/default": {
+  "design_id": "a460bbd39fbb",
+  "g_star": 0.546875,
+  "force_at_g_star_n": 10.020969909214335,
+  "reaches_10n": true
+ },
+ "fixture/deep_gap": {
+  "design_id": "a460bbd39fbb",
+  "g_star": 0.546875,
+  "force_at_g_star_n": 10.02090917793589,
+  "reaches_10n": true
+ },
+ "control/default": {
+  "design_id": "ee87183ac012",
+  "g_star": 0.140625,
+  "force_at_g_star_n": 10.435945094343454,
+  "reaches_10n": true
+ },
+ "control/deep_gap": {
+  "design_id": "ee87183ac012",
+  "g_star": 0.1875,
+  "force_at_g_star_n": 11.902319797748442,
+  "reaches_10n": true
+ }
+}

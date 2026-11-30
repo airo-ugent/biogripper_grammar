@@ -1,0 +1,88 @@
+{
+  "id": "blk_ferromagnetic_printed_hair_bristles",
+  "name": "Ferromagnetic printed hair bristles",
+  "organism": "none - FDM-printed hair/bristle array rooted in a soft resin substrate (interactive object skin)",
+  "structure": "Upright hair-like bristles printed straight off an FDM nozzle, either in a general plastic such as PLA or in conductive and iron-filled functional filaments, then planted into a soft resin body that carries their roots.",
+  "function": "Gives a printed surface a compliant hairy skin with two extra senses: the conductive hairs report being touched, and the iron-filled hairs are pulled and swept by an external magnet array - the authors show brushes drawn along by magnet arrays.",
+  "mechanism": "Every hair is a slender cantilever, so a light lateral load bends it at the root instead of transmitting force into the body; the iron loading makes each bristle magnetically permeable, so a field gradient behind the pad tugs individual hairs and the whole array with them. Because the roots are set in soft resin rather than in a rigid print, the bending zone sits in a compliant medium that does not delaminate along the layer boundary.",
+  "bio_scale_mm": [
+    5.0,
+    50.0
+  ],
+  "print_scale_mm": [
+    25.0,
+    60.0
+  ],
+  "fdm_evidence": [
+    "Hair/bristle structures printed on an FDM printer in conductive and magnetic iron-filled filament (PLA named as the usual hair material, base polymer of the functional filaments not stated), Kamata 2023"
+  ],
+  "other_print_evidence": [
+    "Printed hair planted into a soft resin body (the resin used for resin crafts), Kamata 2023"
+  ],
+  "actuation": [
+    "other",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "hair_length_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "Not in the abstract; abstract-only source, so span it as a swept parameter."
+    },
+    {
+      "name": "hair_diameter_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "Not in the abstract; printed bendability implies a few extrusion widths at most."
+    },
+    {
+      "name": "root_embed_depth_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "PROPOSED. The paper's trick is a rooted bristle - the hair is planted in soft resin - so embed depth is the parameter that turns a brittle print into a flexible one."
+    },
+    {
+      "name": "magnet_array_pitch_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "Not in the abstract. Would set the wavelength the bristles can be made to follow."
+    },
+    {
+      "name": "filament_type",
+      "min": null,
+      "max": null,
+      "unit": "enum: PLA | iron-filled_conductive | iron-filled_magnetic",
+      "note": "The three printables the abstract distinguishes; conductivity doubles as touch sensing."
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1145/3586182.3615823",
+      "arxiv": null,
+      "title": "Conductive,Ferromagnetic and Bendable 3D Printed Hair for Designing Interactive Objects",
+      "year": 2023,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "brush",
+    "clean",
+    "capture"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: pad_bristle (all bristle-array sources), and the soft-resin root echoes blk_thin_wall_pla_bristle_beats_soft_resin from the opposite direction - the library prints bristles in PLA/TPU, this one prints the bristle in a functional filament and puts the compliance in a resin substrate. What it adds: FDM evidence that an iron-filled filament bristle is printable AND bendable, and a way to actuate a brush patch without a linkage (magnet array behind the pad), plus an in-bristle contact signal from the conductive filament - relevant to knowing when a brush is loaded. Weaknesses: abstract only (no full text was available for this hit), so no printability numbers, no bristle dimensions, no measured force, and no cleaning or brushing measurement at all - the demonstrations are touch detection and a magnet-drawn brush. Base polymer of the iron filaments is not named, so fdm_evidence says 'filament' without a grade. bio_scale_mm is a stand-in for hair-scale features, not an organism report; print_scale_mm is my proposal for a fingertip-sized patch. 'other' = magnetic actuation; 'capture' because the same hairs that report a touch also trap fibres against a surface - the source does not test that.",
+  "provenance": {
+    "query": "printed brush bristles fused deposition",
+    "seed": "w010",
+    "source": "openalex",
+    "worker": "w010",
+    "batch": 4
+  }
+}

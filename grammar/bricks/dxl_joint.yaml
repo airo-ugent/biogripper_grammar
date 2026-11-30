@@ -1,0 +1,21 @@
+name: dxl_joint
+family: segment
+restricted: false
+status: pending_drawing   # template | available | printed_ok | unavailable | pending_drawing
+sources: [blk_human_metacarpophalangeal_knuckle_joint, blk_joint_level_direct_drive_servo_finger, blk_muscle_tendon_series_elastic_joint, blk_abducting_finger_root_hinge, blk_cable_duct_inside_printed_finger_link, blk_enclosed_daisy_chain_cable_conduit_link, blk_joint_level_servo_finger_module_d_claw, blk_per_joint_direct_drive_printed_phalanx, blk_servo_current_stiffness_probe_finger, blk_symmetric_load_servo_joint_link, blk_xm430_jaw_servo_with_tpu_95a_fin_ray]   # level-1 card ids (2026-10-05)
+biology: intersegmental muscle (abstracted); decision D7 2026-10-14
+ports: {mech_in: pin2, mech_out: pin2, cable_in: dxl3, cable_out: dxl3}
+params:
+  servo:     {enum: [xl330_m288, xc330_m288, xm430_w350], default: xl330_m288}
+  pitch_mm:  {min: 34, max: 55, default: 35}   # min 20 -> 34 on 2026-10-14 (XL330 housing and fork, axial horn; XM430 needs 43); max 50 -> 55 on 2026-10-14 (XM430 with the offset horn needs 53.5), docs/decisions/2026-10-14-dxl-bricks.md
+  range_deg: {min: 30, max: 180, default: 90}
+  horn:      {enum: [axial, offset], default: axial}
+  material:  {enum: [petg, pla], default: petg}
+printability:
+  min_wall_mm: {petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: flat   # brick-level fallback; part_orientations: housing +Z (0.021), fork -X (0.024), crank and link +Y, 2026-10-14-per-part-orientations.md
+cad: biogripper.compiler.cad.dxl:DxlJointCAD
+mjcf: {joint: hinge, axis: y, actuator: position}
+# Robotis datasheets, check at the servo inventory (Task 26 Step 0 narrows the servo enum)
+mass_servo_g: {xl330_m288: 18, xc330_m288: 23, xm430_w350: 82}

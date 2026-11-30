@@ -1,0 +1,96 @@
+{
+  "id": "blk_filefish_hooked_spine_friction_ratchet",
+  "name": "Filefish hooked spine friction ratchet",
+  "organism": "Filefish (Monacanthidae), hook-thorned dermal spine scales on the skin",
+  "structure": "The skin is carpeted with scale spines whose tips are bent into thorn-like hooks, all laid in one direction over the body; the printed copies are two-dimensional arrays of hook-shaped spines embedded in a polymer background, in one version on a PLA@Fe3O4 substrate with a compliant layer beneath the hooks.",
+  "function": "One-way grip: the oriented barbs stop anything sliding backwards over the fish while letting it slip forwards, aiding prey capture, defence, and the directional locomotion of surfaces built from the geometry.",
+  "mechanism": "This is anisotropic friction used as a ratchet: a counter-surface rides over the lying hooks with little resistance one way and catches on every barb the other way, and a printed surface with that topography was shown to move and oscillate only along its catch direction. Engagement is switchable by backing stiffness - with Fe3O4 nanoparticles in the support layer, near-infrared or infra-red light heats it, the layer stiffens or softens, and hook catch versus release is tuned continuously, described in the source as fastening and unfastening like Velcro strips. Catch direction can also be set at print time by hook or raster alignment, which an FDM build does directly.",
+  "bio_scale_mm": [
+    10.0,
+    60.0
+  ],
+  "print_scale_mm": [
+    20.0,
+    45.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Hook-thorned filefish-skin mimic with interface anisotropy, 3D printing (process not named in the review) plus an epoxy resin-hydrogel soft-hard composite interface, Ji et al. as cited in Hossain 2026",
+    "Hook-shaped spine microstructures in a Fe3O4-nanoparticle polymer background on a PLA@Fe3O4 substrate, 3D printing with transfer replication, stiffness switched by NIR/IR light, Ji et al. as cited in Hossain 2026",
+    "PLA nanofibre sheets covered with hooked spines grown in a flexible PDMS layer, electrospinning (not a filament printer), Ji et al. as cited in Hossain 2026"
+  ],
+  "actuation": [
+    "passive",
+    "other"
+  ],
+  "parameters": [
+    {
+      "name": "spine_height_mm",
+      "min": 0.5,
+      "max": 3.0,
+      "unit": "mm",
+      "note": "proposed; the review gives no spine dimensions for the printed copies"
+    },
+    {
+      "name": "spine_pitch_mm",
+      "min": 1.0,
+      "max": 4.0,
+      "unit": "mm",
+      "note": "proposed; must stay below the counter-surface feature size so hooks catch rather than bridge"
+    },
+    {
+      "name": "hook_bend_deg",
+      "min": 60,
+      "max": 150,
+      "unit": "deg",
+      "note": "proposed barb curvature; the modelled geometry is a hook-tipped spine pointing backwards"
+    },
+    {
+      "name": "hook_alignment_to_travel_deg",
+      "min": 0,
+      "max": 180,
+      "unit": "deg",
+      "note": "proposed print knob: set the catch direction by raster or hook alignment during an FDM build"
+    },
+    {
+      "name": "backing_stiffness_ratio",
+      "min": 1,
+      "max": 100,
+      "unit": "ratio",
+      "note": "the source's control variable: changing the support-layer stiffness switches anisotropic friction on and off"
+    },
+    {
+      "name": "photothermal_filler_pct",
+      "min": null,
+      "max": null,
+      "unit": "% w/w",
+      "note": "Fe3O4 loading is not quantified in the review text I read; a dual-extrusion stiff/soft gradient is the FDM substitute"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.24874/ti.2109.01.26.03",
+      "arxiv": null,
+      "title": "3D Printed Biomimetic Interfaces with Anisotropic Friction and Functional Surface Design",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "lock",
+    "adhere",
+    "grasp",
+    "brush"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "MEASURED VALUES: the review text I read reports none for the filefish hooks - no friction coefficient, no catch force, no hook size. The only numbers nearby belong to other mechanisms (a layered hydrogel coating on PEEK with a coefficient of friction about 0.01 under a 5 N load) and are not this brick's target. What survives is qualitative but useful: interface anisotropy from a printed hook-thorned topography drives directional motion and oscillation on contact, and support-layer stiffness (Fe3O4, NIR/IR on/off) tunes fastening and unfastening. OVERLAP: pad_scales (snake ventral scale anisotropic friction) and pad_tread (layer-ridge directional friction face); this card differs because the asperities are hooked barbs that catch a looped or foamed counter-surface rather than ridges on a flat pad, and it also overlaps pad_microspine. FDM VERDICT: PLA appears here only as an electrospun nanofibre sheet and as a substrate, and the printing process is not named, so there is no FDM evidence. Scales: bio unit taken as a field of hooked scales on the flank, since the source figures a skin patch; printed brick is a 20-45 mm pad.",
+  "provenance": {
+    "query": "bioinspired microhook 3D printing",
+    "seed": "h015",
+    "source": "openalex",
+    "worker": "h015",
+    "batch": 4
+  }
+}

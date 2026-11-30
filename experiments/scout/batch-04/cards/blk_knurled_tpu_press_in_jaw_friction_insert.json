@@ -1,0 +1,109 @@
+{
+  "id": "blk_knurled_tpu_press_in_jaw_friction_insert",
+  "name": "Knurled TPU press-in jaw friction insert",
+  "organism": "none - soft replaceable insert seated in the contact face of a rigid FFF-printed robot gripper jaw",
+  "structure": "Two or three soft printed strips press-fit into pockets in the hard jaw face, each strip either plain-smooth or knurled, and thin enough that the whole insert adds only 0.35 g to a 10.15 g jaw. The jaw and pockets are shaped so a worn insert pops out and a new one drops in without re-printing the jaw.",
+  "function": "Stops a smooth steel object (a 273 g DC motor) from sliding out during an accelerated cobot trajectory, without raising the gripping force and without any suction; the fix was validated on an ABB YuMi whose two-jaw payload budget was 12 g per jaw.",
+  "mechanism": "The elastomer conforms to the steel so true contact area grows, and the knurl ridges bite into and interlock with the counterface, so the shear-friction coefficient rises from 0.15-0.21 for plain PLA to 0.69-0.79 for knurled TPU 30D. Pull-out force then follows F_f = 2*F_GR*mu over the two jaws, roughly quadrupling the hold at a fixed grip force.",
+  "bio_scale_mm": [
+    12.0,
+    25.0
+  ],
+  "print_scale_mm": [
+    12.0,
+    30.0
+  ],
+  "fdm_evidence": [
+    "knurled and smooth friction inserts, TPU 30D and TPE 88 filament on an Original Prusa i3 MK3S with a Flexion extruder (0.4 mm nozzle, 0.2 mm layer, 100% infill), Suder 2021",
+    "topology-optimised gripper jaws, PLA (Prusament) filament on the same FFF machine, Suder 2021"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw",
+    "pneumatic"
+  ],
+  "parameters": [
+    {
+      "name": "layer_height_mm",
+      "min": 0.2,
+      "max": 0.2,
+      "unit": "mm",
+      "note": "Suder 2021 Table 1, used for both inserts and jaws"
+    },
+    {
+      "name": "nozzle_diameter_mm",
+      "min": 0.4,
+      "max": 0.4,
+      "unit": "mm",
+      "note": "Suder 2021 Table 1"
+    },
+    {
+      "name": "perimeter_count",
+      "min": 2,
+      "max": 2,
+      "unit": "count",
+      "note": "Suder 2021 Table 1; 2 perimeters at 100% infill"
+    },
+    {
+      "name": "infill_pct",
+      "min": 100,
+      "max": 100,
+      "unit": "%",
+      "note": "soft inserts printed solid so the knurl does not collapse under grip load"
+    },
+    {
+      "name": "face_durometer",
+      "min": 30,
+      "max": 88,
+      "unit": "Shore (D for FiberFlex TPU 30D, A for TPE 88)",
+      "note": "the two tested soft filaments; the harder TPU 30D face beat TPE 88 on every grip force"
+    },
+    {
+      "name": "knurl_relief_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "not reported (insert shapes appear only in figures); our template proposal is to span the library pad_tread relief band so the ridge survives 50 N grip"
+    },
+    {
+      "name": "grip_force_N",
+      "min": 15,
+      "max": 50,
+      "unit": "N per jaw",
+      "note": "0.3/0.6/0.8 MPa on a Festo HGPT parallel gripper; measured pull-out friction force 21.48, 48.10 and 78.56 N (+/-0.45-0.54) for knurled TPU 30D"
+    },
+    {
+      "name": "insert_mass_addition_g",
+      "min": 0.35,
+      "max": 0.35,
+      "unit": "g",
+      "note": "jaw 10.15 g plain PLA to 10.5 g with inserts, against a 12 g per-jaw payload limit"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.17973/mmsj.2021_12_2021127",
+      "arxiv": null,
+      "title": "ANALYSIS OF INCREASING THE FRICTION FORCE OF THE ROBOT JAWS BY ADDING 3D PRINTED FLEXIBLE INSERTS",
+      "year": 2021,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "adhere",
+    "lock"
+  ],
+  "confidence": 0.9,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps pad_tread (blk_knurled_tpu_friction_insert_face, whose biology line already describes FFF knurled inserts in a PLA jaw, and blk_printed_soft_friction_jaw_insert) and pad_plain (blk_printed_tpu_pad_over_pla_jaw): the mechanism is restated, and what this card adds is the measured numbers. Full shear-friction table (Suder 2021 Table 4): knurled TPU 30D 0.72/0.69/0.79, smooth TPU 30D 0.61/0.46/0.60, knurled TPE 88 0.51/0.35/0.31, smooth TPE 88 0.39/0.34/0.25, original PLA jaws 0.21/0.17/0.15 at 15/35/50 N grip. Friction force rise: knurled TPU +235.63/+310.62/+411.46%, smooth TPU +187.09/+175.40/+293.49%, knurled TPE +140.34/+108.47/+104.69%, smooth TPE +82.28/+100.79/+64.71%. Pull speed 10 mm/s, sensor 495 N at 0.11 N accuracy, 2 h robot warm-up; no slip in 500 YuMi work cycles. Knurl beats smooth on the same filament, so geometry is worth about 0.1-0.2 mu on its own. Doubt: mu falls with grip force for TPE but not TPU, so the ordering is counterface-specific (steel motor cover here). bio_scale_mm is inferred, not reported: the paper gives insert shapes only as figures, so 12-25 mm is read off the HGPT-16 jaw face that grips a 273 g motor body; print_scale_mm 12-30 mm makes the brick a swap-in fingertip-face plate rather than a whole jaw.",
+  "provenance": {
+    "query": "printed TPU surface friction",
+    "seed": "rg031b",
+    "source": "s2",
+    "worker": "rg031b",
+    "batch": 4
+  }
+}

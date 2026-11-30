@@ -1,0 +1,15 @@
+id,name,seed,worker,reference,reason
+blk_hook_pile_locks_honeycomb_to_fabric,Hook pile locks honeycomb to fabric,h007,h007,10.3390/act13090624,unresolved or title mismatch
+blk_knurled_tpu_press_in_jaw_friction_insert,Knurled TPU press-in jaw friction insert,rg031b,rg031b,,duplicate of blk_knurled_tpu_friction_insert
+blk_insect_tarsal_chain_tendon_finger,Insect tarsal chain tendon finger,c023,c023,,duplicate of blk_tarsal_chain_tendon_offset_closing_law
+blk_recoverable_pla_tpu_hook_laminate,Recoverable PLA/TPU hook laminate,h008,h008,,duplicate of blk_recoverable_pla_tpu_printed_hooks
+blk_chameleon_tongue_swallowing_jamming,Chameleon tongue swallowing jamming shell,c009,c009,,duplicate of blk_chameleon_tongue_swallowing_jamming_2
+blk_cat_tongue_conical_papillae_band,Cat tongue conical papillae band,w015,w015,,duplicate of blk_cat_tongue_filiform_papillae_rake
+blk_ferromagnetic_printed_hair_bristles,Ferromagnetic printed hair bristles,w010,w010,,duplicate of blk_ferromagnetic_fdm_hair_brush_array
+blk_filefish_hooked_spine_friction_ratchet,Filefish hooked spine friction ratchet,h015,h015,,duplicate of blk_filefish_hooked_dermal_spine_friction
+blk_thermally_recoverable_pla_tpu_double,Thermally recoverable PLA/TPU double hooks,h017,h017,,duplicate of blk_recoverable_pla_tpu_printed_hooks
+blk_mantis_shrimp_spring_latch_bistable_grip,Mantis shrimp spring-latch bistable grip,c023,c023,,duplicate of blk_mantis_shrimp_spring_latch_bistable_claw
+blk_filefish_hooked_spine_friction_skin,Filefish hooked spine friction skin,c012,c012,,duplicate of blk_filefish_hooked_dermal_spine_friction
+blk_buckling_rib_adhesive_suspension,Buckling-rib adhesive suspension,c011,c011,,duplicate of existing card blk_buckling_rib_adhesive_suspension (grammar/blocks)
+blk_cat_tongue_filiform_papillae_array,Cat tongue filiform papillae array,c010,c010,,duplicate of existing card blk_cat_tongue_filiform_papillae_array (grammar/blocks)
+blk_stink_bug_counter_hook_wing_coupling,Stink bug counter-hook wing coupling,h017,h017,,duplicate of existing card blk_stink_bug_counter_hook_wing_coupling (grammar/blocks)

@@ -1,0 +1,20 @@
+# 2026-10-20 (cad-engineer): batch-3 merge blk_fish_scale_shingle_micro_papillae_tread is a source (bonded shear, not
+# friction); no change, docs/decisions/2026-10-20-batch-03-merge-variants.md
+# 2026-10-16: pin_holes(p) query for the joint links, docs/decisions/2026-10-16-chain-joint-links.md (no geometry change)
+name: pad_scales
+family: tip
+restricted: false
+status: available
+sources: [blk_snake_scale, blk_fish_scale_shingle_micro_papillae_tread, blk_ball_python_ventral_scale_fibril_tread, blk_overlapping_scale_shingle_fdm_skin]   # level-1 card ids (2026-10-05)
+biology: snake ventral scales (anisotropic friction)
+ports: {mech_in: pin2}
+params:
+  length_mm:      {min: 8.0,  max: 30.0, default: 18.0}
+  scale_pitch_mm: {min: 1.0,  max: 4.0,  default: 2.0}
+  material:       {enum: [tpu95a, petg, pla], default: tpu95a}
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: flat   # dorsal face on the bed, contact face (+Z) up: scales, pocket and arch print without bridging
+cad: biogripper.compiler.cad.tips:PadScalesCAD
+mjcf: {geom: box}

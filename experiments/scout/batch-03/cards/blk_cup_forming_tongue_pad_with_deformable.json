@@ -1,0 +1,130 @@
+{
+  "id": "blk_cup_forming_tongue_pad_with_deformable",
+  "name": "Cup-forming tongue pad with deformable lips",
+  "organism": "Chamaeleo calyptratus (veiled chameleon); Plethodontidae (lungless salamanders) as the convergent case",
+  "structure": "The tongue tip is large and, through muscle action during impact, curls into a cup whose soft lips fold around the prey and embed it; the pad surface self-adjusts to the roughness of the prey cuticle. The same wide flexible pad-shape appears independently in plethodontid salamanders.",
+  "function": "It multiplies the wetted contact area so a thin mucus film can carry the whole retraction load, and it adds plain form-capture around a bulging or irregular target. This is the geometry half of chameleon capture, the half a gripper tip can print exactly.",
+  "mechanism": "Because the viscous holding force scales with wetted area to the fourth power, engulfing the prey is worth far more than making the pad softer - the source notes a cup with highly deformable lips drastically increases the contact area by embedding the prey. High-speed imaging of a 150 mm specimen catching a 0.5 g cricket shows the deployed tongue then acting as a tension-only cable while the loaded tip swings like a pendulum, so the grip sees alternating normal and shear load. Interlocking of surface roughness and a rubber-suction-pad mechanism are proposals by others that the authors set aside as unnecessary.",
+  "bio_scale_mm": [
+    4.0,
+    14.0
+  ],
+  "print_scale_mm": [
+    30.0,
+    60.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw",
+    "tendon"
+  ],
+  "parameters": [
+    {
+      "name": "cup inner diameter",
+      "min": 30,
+      "max": 60,
+      "unit": "mm",
+      "note": "printed fingertip cup, scaled up from the 4-14 mm wetted patch of a 50-200 mm snout-vent chameleon"
+    },
+    {
+      "name": "lip wall thickness",
+      "min": 1,
+      "max": 4,
+      "unit": "mm",
+      "note": "my proposal; the biological film (50 um) is 12-80 times below an FDM wall, so the lip must act as a flexible membrane, not a rim"
+    },
+    {
+      "name": "prey embedment depth",
+      "min": 8,
+      "max": 20,
+      "unit": "mm",
+      "note": "about a third to a half of the cup diameter, so the film stays near its initial thickness through the pull"
+    },
+    {
+      "name": "wetted contact area",
+      "min": 12,
+      "max": 144,
+      "unit": "mm2",
+      "note": "Sigma = (2.6 +/- 0.4)e-3 L_SVL^1.8 in MKS, the source's own allometric fit"
+    },
+    {
+      "name": "contact-area exponent of holding force",
+      "min": 4,
+      "max": 4,
+      "unit": "dimensionless",
+      "note": "carryable mass scales as Sigma^4, so doubling the engulfed area multiplies the load by 16"
+    },
+    {
+      "name": "impact speed at cupping",
+      "min": 3.6,
+      "max": 5.8,
+      "unit": "m/s",
+      "note": "3.65 m/s peak for Chamaeleo jacksonii measured by radar and confirmed on 1000 fps video; 5.8 m/s at 35 cm strike cited for C. oustaleti"
+    },
+    {
+      "name": "launch acceleration",
+      "min": 300,
+      "max": 1500,
+      "unit": "m/s2",
+      "note": "cited range across specimen sizes; sets the impact energy a compliant lip must absorb to seat the film"
+    },
+    {
+      "name": "throw distance as body length",
+      "min": 1,
+      "max": 2,
+      "unit": "body lengths",
+      "note": "the source's one to two body lengths, the reach argument for a shooting or long-reach cleaning brick"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1038/nphys3795",
+      "arxiv": null,
+      "title": "Dynamics of prey prehension by chameleons through viscous adhesion",
+      "year": 2016,
+      "resolved": true
+    },
+    {
+      "doi": null,
+      "arxiv": "1411.6126",
+      "title": "Is viscous adhesion strong enough to allow prey capture by chameleons",
+      "year": 2014,
+      "resolved": false
+    },
+    {
+      "doi": "10.1109/embc.2012.6345996",
+      "arxiv": null,
+      "title": "A Data Efficient Method for Characterization of Chameleon Tongue Motion Using Doppler Radar",
+      "year": 2012,
+      "resolved": false
+    },
+    {
+      "doi": "10.1109/lra.2020.3005128",
+      "arxiv": null,
+      "title": "A Chameleon Tongue Inspired Shooting Manipulator With Vision-Based Localization and Preying",
+      "year": 2020,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "capture",
+    "conform",
+    "grasp",
+    "adhere",
+    "wrap",
+    "reach"
+  ],
+  "confidence": 0.68,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Companion to the viscous-adhesion card: this one is pure geometry (a soft concave cup with rolled lips that engulfs a bump or a bundled cloth) and prints directly in TPU, hence the higher confidence. Overlap: blk_snail_foot_transitional_adhesion_pad (bricks.json:3914), blk_proleg_suction_cup_grip_array (:3386), blk_octopus_sucker_doming_adhesion_pad (:3002) and pad_plain tips; the difference is that no vacuum is claimed here. The chameleon projection side already exists in the library (blk_concentric_sliding_spring_tongue_sheaths :1238, blk_spiral_fibre_accelerator_muscle_sleeve :4005, blk_dwarf_chameleon_oversized_tongue :1622, blk_cone_taper_release_latch :1251, and the parked blk_accelerator_muscle_elastic_pre_charge_strike :4688), so this card deliberately does not re-card the catapult. Chen 2020 is a robotic analogue with viscoelastic polyisobutylene gel at the tip (52 cm throw at 5.7 m/s, capturing a 0.20 g leaf, a 6.19 g slice of dried tofu and a 0.91 g balloon inside a tube) but its abstract states no printing process, so I record it as a reference only, NOT as print evidence. FDM evidence empty for the same reason. bio_scale_mm repeats the wetted-patch equivalent diameter derived from the source fit.",
+  "provenance": {
+    "query": "chameleon tongue prey capture adhesion",
+    "seed": "b028",
+    "source": "s2",
+    "worker": "b028",
+    "batch": 3
+  }
+}

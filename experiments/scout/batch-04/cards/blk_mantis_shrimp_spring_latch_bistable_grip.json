@@ -1,0 +1,105 @@
+{
+  "id": "blk_mantis_shrimp_spring_latch_bistable_grip",
+  "name": "Mantis shrimp spring-latch bistable grip",
+  "organism": "zebra mantis shrimp (Stomatopoda; the source names only the common name), raptorial appendage / dactyl club latch",
+  "structure": "In the animal the raptorial appendage folds a heavy club against its propodus while cuticular spring elements in the joint are loaded slowly and held by a latch. The engineered copy is a multimode bistable actuator, a spring held by a latch that snaps past a centre line, driving underactuated fingers with modular swap-in fingertips.",
+  "function": "In the animal the latch lets a slow muscle charge a very fast, high-force strike for stunning prey. In the gripper the same bistable element cuts the open-to-closed transition to a fraction of a second and lets the fingers trigger on contact with the environment instead of on a commanded position.",
+  "mechanism": "Two stable states are separated by an energy barrier; loading the spring past the snap-through point releases the stored elastic energy and the state flips, so speed and force come from the spring, not from the actuator, and power is only needed to reset it. The paper's device runs three modes, fully active, active bistable and passive bistable, so it can either be driven through the barrier or be tripped by the object itself.",
+  "bio_scale_mm": [
+    5.0,
+    40.0
+  ],
+  "print_scale_mm": [
+    60.0,
+    120.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "other"
+  ],
+  "parameters": [
+    {
+      "name": "state-transition energy",
+      "min": 0.412,
+      "max": 0.412,
+      "unit": "mJ",
+      "note": "measured in bistable mode, minimum energy reported for the transition"
+    },
+    {
+      "name": "open-to-closed switch time",
+      "min": 0.116,
+      "max": 0.116,
+      "unit": "s",
+      "note": "shortest reported transition time"
+    },
+    {
+      "name": "maximum gripping force",
+      "min": 68.4,
+      "max": 68.4,
+      "unit": "N",
+      "note": "measured, at the reported gripping distance"
+    },
+    {
+      "name": "gripping distance",
+      "min": 120,
+      "max": 120,
+      "unit": "mm",
+      "note": "the open-state span at which the 68.4 N was measured; sets the print size floor"
+    },
+    {
+      "name": "grasping modes",
+      "min": 3,
+      "max": 3,
+      "unit": "count",
+      "note": "fully active, active bistable, passive bistable"
+    },
+    {
+      "name": "triggering force adjustment",
+      "min": null,
+      "max": null,
+      "unit": "N",
+      "note": "the paper's stated gap in prior bistable grippers is active adjustability of the trigger force; it gives no range"
+    },
+    {
+      "name": "fingertip module interchange",
+      "min": null,
+      "max": null,
+      "unit": "count",
+      "note": "modular fingertips, count not reported"
+    },
+    {
+      "name": "latch snap-through angle",
+      "min": null,
+      "max": null,
+      "unit": "deg",
+      "note": "proposed template dial for a printed PETG/TPU latch; not reported"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/tmech.2025.3612897",
+      "arxiv": null,
+      "title": "BMA Gripper: Bistable Multimode Adaptive Gripper Enabled by a Spring-Latch Mechanism",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "lock",
+    "capture"
+  ],
+  "confidence": 0.45,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: same mechanism family as tip_bistable (Venus flytrap snap, blk_prestressed_ribbon_snap_pinch_cloth_cusp), but a different organism and a latch-triggered bistable joint rather than a snapping shell; it contributes measured numbers the flytrap brick lacks, snap energy 0.412 mJ, switch time 0.116 s and holding force 68.4 N at 120 mm. Only the abstract was available (no oa_url, no text file), so no print evidence at all can be claimed and the spring is most likely metal, not printed; that is why confidence is 0.45 - a printed PETG/TPU latch reproduces the bistability but probably not 68 N. The description of the stomatopod appendage is my own background knowledge, not the abstract's, which only says 'inspired by the zebra mantis shrimp'; 'zebra mantis shrimp' is commonly applied to Odontodactylus scyllarus but the source does not give a scientific name, so I did not. bio_scale_mm [5, 40] is my estimate for a raptorial appendage and its club, not a reported figure; print_scale_mm 60-120 mm follows the device's own 120 mm gripping distance.",
+  "provenance": {
+    "query": "mantis inspired gripper",
+    "seed": "c023",
+    "source": "openalex",
+    "worker": "c023",
+    "batch": 4
+  }
+}

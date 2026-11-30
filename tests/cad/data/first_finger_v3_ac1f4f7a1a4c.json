@@ -1,0 +1,561 @@
+{
+ "grammar_version": "0.1",
+ "mount": {
+  "type": "iso50",
+  "params": {}
+ },
+ "hub": {
+  "type": "palm",
+  "params": {
+   "finger_count": 3,
+   "spacing_mm": 40,
+   "angle_deg": 0,
+   "diameter_mm": 74
+  }
+ },
+ "wrist": null,
+ "fingers": [
+  {
+   "root": {
+    "type": "finger_root",
+    "params": {
+     "material": "pla"
+    }
+   },
+   "taper": {
+    "type": "taper",
+    "params": {
+     "kind": "sequence",
+     "ratio": 1.0
+    }
+   },
+   "segments": [
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 13.6,
+      "height_mm": 24.5,
+      "width_mm": 20.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 12.3,
+      "height_mm": 22.0,
+      "width_mm": 18.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 11.5,
+      "height_mm": 19.6,
+      "width_mm": 17.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 10,
+      "height_mm": 17.1,
+      "width_mm": 15.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 9,
+      "height_mm": 14.7,
+      "width_mm": 14.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 7,
+      "height_mm": 11.2,
+      "width_mm": 12.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 6,
+      "height_mm": 9.4,
+      "width_mm": 11.2,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.5,
+      "height_mm": 8.1,
+      "width_mm": 10.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5,
+      "height_mm": 8.0,
+      "width_mm": 9.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.0,
+      "height_mm": 8.0,
+      "width_mm": 8.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.0,
+      "height_mm": 8.0,
+      "width_mm": 7.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    }
+   ],
+   "locks": [
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 0
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 1
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 2
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 3
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 4
+    }
+   ],
+   "tip": {
+    "type": "pad_plain",
+    "params": {}
+   },
+   "tendons": [
+    {
+     "actuator": {
+      "type": "spool",
+      "params": {
+       "spool_radius_mm": 11.5,
+       "servo": "ax12a"
+      }
+     },
+     "anchor_segment": 10,
+     "route": {
+      "type": "route",
+      "params": {
+       "channel_mm": 1.5,
+       "offset_mm": 3
+      }
+     }
+    }
+   ],
+   "antagonist": {
+    "type": "return_strip",
+    "params": {
+     "thickness_mm": 3.5,
+     "pretension_n": 15,
+     "rest_curl_deg": 0
+    }
+   }
+  },
+  {
+   "root": {
+    "type": "finger_root",
+    "params": {
+     "material": "pla"
+    }
+   },
+   "taper": {
+    "type": "taper",
+    "params": {
+     "kind": "sequence",
+     "ratio": 1.0
+    }
+   },
+   "segments": [
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 13.6,
+      "height_mm": 24.5,
+      "width_mm": 20.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 12.3,
+      "height_mm": 22.0,
+      "width_mm": 18.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 11.5,
+      "height_mm": 19.6,
+      "width_mm": 17.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 10,
+      "height_mm": 17.1,
+      "width_mm": 15.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 9,
+      "height_mm": 14.7,
+      "width_mm": 14.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 7,
+      "height_mm": 11.2,
+      "width_mm": 12.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 6,
+      "height_mm": 9.4,
+      "width_mm": 11.2,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.5,
+      "height_mm": 8.1,
+      "width_mm": 10.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5,
+      "height_mm": 8.0,
+      "width_mm": 9.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.0,
+      "height_mm": 8.0,
+      "width_mm": 8.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.0,
+      "height_mm": 8.0,
+      "width_mm": 7.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    }
+   ],
+   "locks": [
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 0
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 1
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 2
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 3
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 4
+    }
+   ],
+   "tip": {
+    "type": "pad_plain",
+    "params": {}
+   },
+   "tendons": [
+    {
+     "actuator": {
+      "type": "spool",
+      "params": {
+       "spool_radius_mm": 11.5,
+       "servo": "ax12a"
+      }
+     },
+     "anchor_segment": 10,
+     "route": {
+      "type": "route",
+      "params": {
+       "channel_mm": 1.5,
+       "offset_mm": 3
+      }
+     }
+    }
+   ],
+   "antagonist": {
+    "type": "return_strip",
+    "params": {
+     "thickness_mm": 3.5,
+     "pretension_n": 15,
+     "rest_curl_deg": 0
+    }
+   }
+  },
+  {
+   "root": {
+    "type": "finger_root",
+    "params": {
+     "material": "pla"
+    }
+   },
+   "taper": {
+    "type": "taper",
+    "params": {
+     "kind": "sequence",
+     "ratio": 1.0
+    }
+   },
+   "segments": [
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 13.6,
+      "height_mm": 24.5,
+      "width_mm": 20.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 12.3,
+      "height_mm": 22.0,
+      "width_mm": 18.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 11.5,
+      "height_mm": 19.6,
+      "width_mm": 17.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 10,
+      "height_mm": 17.1,
+      "width_mm": 15.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 9,
+      "height_mm": 14.7,
+      "width_mm": 14.0,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 7,
+      "height_mm": 11.2,
+      "width_mm": 12.5,
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 6,
+      "height_mm": 9.4,
+      "width_mm": 11.2,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.5,
+      "height_mm": 8.1,
+      "width_mm": 10.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5,
+      "height_mm": 8.0,
+      "width_mm": 9.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.0,
+      "height_mm": 8.0,
+      "width_mm": 8.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    },
+    {
+     "type": "vertebra",
+     "params": {
+      "pitch_mm": 5.0,
+      "height_mm": 8.0,
+      "width_mm": 7.0,
+      "joint": "round",
+      "chain": "one_piece"
+     }
+    }
+   ],
+   "locks": [
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 0
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 1
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 2
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 3
+    },
+    {
+     "type": "intervertebral",
+     "params": {},
+     "after": 4
+    }
+   ],
+   "tip": {
+    "type": "pad_plain",
+    "params": {}
+   },
+   "tendons": [
+    {
+     "actuator": {
+      "type": "spool",
+      "params": {
+       "spool_radius_mm": 11.5,
+       "servo": "ax12a"
+      }
+     },
+     "anchor_segment": 10,
+     "route": {
+      "type": "route",
+      "params": {
+       "channel_mm": 1.5,
+       "offset_mm": 3
+      }
+     }
+    }
+   ],
+   "antagonist": {
+    "type": "return_strip",
+    "params": {
+     "thickness_mm": 3.5,
+     "pretension_n": 15,
+     "rest_curl_deg": 0
+    }
+   }
+  }
+ ],
+ "provenance": {
+  "agent": "human",
+  "round": 0,
+  "parent": "cfd08e0de7ef"
+ }
+}

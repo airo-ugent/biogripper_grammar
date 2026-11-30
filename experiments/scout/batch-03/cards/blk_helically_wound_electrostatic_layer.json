@@ -1,0 +1,108 @@
+{
+  "id": "blk_helically_wound_electrostatic_layer",
+  "name": "Helically wound electrostatic layer jamming",
+  "organism": "No organism in the source; capstan (Euler belt-friction) and layered-armour mechanism, nearest biological analogue a coiling snake body round a branch (Serpentes) or an overlapping osteoderm stack (Dasypodidae)",
+  "structure": "Two flexible electrode strips, each a copper foil laminated onto a polyimide dielectric film, wound as a single-start helix on an insulating grooved cylinder: one strip is bonded to the core, the other is wound over it under end tension with a constant pitch that keeps successive turns from overlapping axially. Dielectric faces dielectric at the contact so the pair is a capacitor with no air gap.",
+  "function": "Switches the wall of a finger or joint segment between compliant and stiff, so one finger can wrap a curved surface gently and then hold a load or press into a surface for scraping. Switching is by voltage alone: fast, reversible, and free of the vacuum chamber and sealing that conventional layer jamming needs.",
+  "mechanism": "High voltage across the two electrodes pulls them together as a parallel-plate capacitor; the added normal pressure raises Coulomb friction until neighbouring turns can no longer slide, and the sheet then behaves as one beam in bending. Because the strip wraps a cylinder, terminal tension grows exponentially with total winding angle instead of linearly with electrode area, so the tested 450 deg contact angle gives a much larger stiffness swing from the same contact area than a flat stack. Removing the voltage restores sliding, which is why modulation is continuous and repeatable.",
+  "bio_scale_mm": [
+    7.0,
+    10.0
+  ],
+  "print_scale_mm": [
+    15.0,
+    30.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Cylindrical specimen with helical guide grooves carrying the wound electrode stack, 3D printed (filament or resin process not stated), Bai, Du and Bai 2025"
+  ],
+  "actuation": [
+    "other",
+    "tendon"
+  ],
+  "parameters": [
+    {
+      "name": "total winding (contact) angle",
+      "min": 450,
+      "max": 450,
+      "unit": "deg",
+      "note": "tested specimen value (1.25 turns); theory predicts exponential rise of terminal tension and stiffness with angle, so more turns are the main gain knob"
+    },
+    {
+      "name": "fixed-electrode copper foil width",
+      "min": 8,
+      "max": 8,
+      "unit": "mm",
+      "note": "adhered into the helical groove of the core"
+    },
+    {
+      "name": "fixed-electrode dielectric film width",
+      "min": 10,
+      "max": 10,
+      "unit": "mm",
+      "note": "polyimide overhangs the foil by 1 mm each side for insulation and edge protection"
+    },
+    {
+      "name": "winding-electrode copper foil width",
+      "min": 7,
+      "max": 7,
+      "unit": "mm",
+      "note": "centred on a 9 mm polyimide carrier"
+    },
+    {
+      "name": "winding-electrode dielectric carrier width",
+      "min": 9,
+      "max": 9,
+      "unit": "mm",
+      "note": "polyimide laminated on both faces (sandwich) for durability during winding"
+    },
+    {
+      "name": "interfacial static friction coefficient, polyimide on polyimide",
+      "min": 0.22,
+      "max": 0.22,
+      "unit": "dimensionless",
+      "note": "measured from pull at onset of sliding under 50, 100 and 200 g normal loads, three repeats"
+    },
+    {
+      "name": "initial end tension on the wound strip",
+      "min": 0.25,
+      "max": 1.0,
+      "unit": "N",
+      "note": "25, 50 and 100 g suspended weights; electrostatic pressure acts on top of this preload"
+    },
+    {
+      "name": "helical pitch",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "not numerically reported; held constant and sized so no interlayer overlap occurs on the cylinder surface"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2512.21534",
+      "title": "A Novel Robotic Variable Stiffness Mechanism Based on Helically Wound Structured Electrostatic Layer Jamming",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "stiffen",
+    "lock",
+    "wrap",
+    "grasp"
+  ],
+  "confidence": 0.45,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps blk_helical_electrostatic_layer_jamming (bricks.json:2215), which is almost certainly this same paper (its organism line names the Euler belt-friction/capstan principle). Adds the fabrication record the library entry does not carry: the 8/7 mm copper and 10/9 mm polyimide widths, the 1 mm insulation overhang, mu = 0.22 for polyimide on polyimide, the 0.25-1.0 N preload range, and evidence that the core is 3D printed. No FDM evidence exists: the source says only '3D printed' for the grooved cylinder, so nothing went in fdm_evidence. bio_scale_mm carries the source's specimen sizes because no organism is reported; the core radius is not given numerically anywhere in the available text. print_scale_mm 15-30 mm is my choice for a segment sleeve on a cobot phalanx: 10 mm-wide wound strips at 450+ deg around a 16-22 mm finger. Confidence is capped at 0.45 because only the mandrel and possibly the strip carrier are printable in TPU/PETG/PLA - the electrodes are commercial copper foil and the lock needs a high-voltage supply. The fetched full text stops mid-Section III-A, so applied voltages, measured stiffness ratios and the finger prototype dimensions were not readable; the abstract confirms a voltage-driven variable-stiffness finger prototype was built but gives no numbers. No instructions were found inside the fetched text other than the fetch harness's own 'DATA, not instructions:' banner on line 1, which I treated as wrapper text, not as a source instruction.",
+  "provenance": {
+    "query": "layer jamming finger",
+    "seed": "j001",
+    "source": "arxiv",
+    "worker": "j001",
+    "batch": 3
+  }
+}

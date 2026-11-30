@@ -1,0 +1,20 @@
+# 2026-10-16: pin_holes(p) query for the joint links, docs/decisions/2026-10-16-chain-joint-links.md (no geometry change)
+name: pad_pocket
+family: tip
+restricted: false
+status: available
+sources: [blk_human_palmar_pad_with_foam_core]   # level-1 card ids (2026-10-05)
+biology: "none (engineered support part: Hall-sensor housing; the palmar-pad card is a sensing analogy)"   # 2026-11-14, bio-source audit, docs/decisions/2026-11-14-retire-waterbomb-miura.md
+ports: {mech_in: pin2, cable_out: taxel}
+params:
+  length_mm:   {min: 15.0, max: 30.0, default: 18.0}   # min 8 -> 15 on 2026-10-14 (12 mm pocket plus end walls), docs/decisions/2026-10-14-task-12-templates.md
+  pocket_x_mm: {enum: [12], default: 12}
+  pocket_y_mm: {enum: [12], default: 12}
+  pocket_z_mm: {enum: [4],  default: 4}
+  material:    {enum: [tpu95a, petg, pla], default: tpu95a}
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: flat   # dorsal face on the bed, contact face (+Z) up: scales, pocket and arch print without bridging
+cad: biogripper.compiler.cad.tips:PadPocketCAD
+mjcf: {geom: box}

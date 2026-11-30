@@ -1,0 +1,109 @@
+{
+  "id": "blk_hook_pile_locks_honeycomb_to_fabric",
+  "name": "Hook pile locks honeycomb to fabric",
+  "organism": "none, male hook-and-loop (Velcro) reinforcement sheet inside a vacuum-jammed honeycomb finger",
+  "structure": "Two thin sheets of hook-face pile are laminated on the two in-plane faces of a 10 mm honeycomb core, sitting between the core and a 0.3 mm knitted-cotton or 0.32 mm fiberglass wrapping. The whole stack is sealed in a latex or silicone membrane potted to a servo-rotated finger base.",
+  "function": "The hook layer stops the honeycomb core sliding over the fabric skin when the finger bends, so the layer stack shears as one piece. It buys bending stiffness without adding a rigid plate, and unlike a steel shim it does not fight the finger's return to shape.",
+  "mechanism": "The stiff micro-hooks penetrate the cell edges and the woven wrapping, so relative slip of core against skin has to bend or pull out hooks instead of overcoming plain friction. Evacuating the membrane to 20 kPa presses the skin onto the core and raises the number of engaged hooks, which is why the same reinforcement works better under vacuum. Measured at 3 mm fingertip deflection: one hook layer +20% force, two hook layers +100% force.",
+  "bio_scale_mm": [
+    0.3,
+    10.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    90.0
+  ],
+  "fdm_evidence": [
+    "Finger base, palm and gripper mount of the jamming gripper, PLA on an Ender-3 filament printer, Chung 2024"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "vacuum",
+    "passive",
+    "servo"
+  ],
+  "parameters": [
+    {
+      "name": "hook_layer_count",
+      "min": 1,
+      "max": 2,
+      "unit": "layers",
+      "note": "Chung 2024: force at 3 mm deflection +20% with 1 layer, +100% with 2 layers"
+    },
+    {
+      "name": "core_thickness",
+      "min": 10,
+      "max": 10,
+      "unit": "mm",
+      "note": "Chung 2024: thick enough to be stiff, thin enough still to deform"
+    },
+    {
+      "name": "skin_fabric_thickness",
+      "min": 0.3,
+      "max": 0.32,
+      "unit": "mm",
+      "note": "knitted cotton vs fiberglass; near-identical stiffness, so the loop face is tolerant"
+    },
+    {
+      "name": "vacuum_pressure",
+      "min": 20,
+      "max": 20,
+      "unit": "kPa",
+      "note": "Chung 2024 bending tests; boosts stiffness and surface friction"
+    },
+    {
+      "name": "stiffness_shim_thickness",
+      "min": 0.2,
+      "max": 1.0,
+      "unit": "mm",
+      "note": "stainless alternatives: force at 3 mm +87.5% (0.2 mm) and +650% (0.5 mm); stiffer than hooks but does not stop slip or spring back"
+    },
+    {
+      "name": "printed_hook_pitch",
+      "min": 1.5,
+      "max": 4,
+      "unit": "mm",
+      "note": "proposed, not in source; spacing a 0.4 mm nozzle can print as mushroom/hook studs"
+    },
+    {
+      "name": "printed_hook_height",
+      "min": 1,
+      "max": 3,
+      "unit": "mm",
+      "note": "proposed; the source reports no hook dimensions"
+    },
+    {
+      "name": "hook_overhang_into_cell",
+      "min": 1,
+      "max": 4,
+      "unit": "mm",
+      "note": "proposed depth a printed hook should reach past a core wall to catch rather than rest"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.3390/act13090624",
+      "arxiv": null,
+      "title": "Soft Robotic Honeycomb-Velcro Jamming Gripper Design",
+      "year": 2024,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "lock",
+    "stiffen",
+    "conform",
+    "grasp"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: sits beside pad_tread (its blk_honeycomb_pad_face_true_contact_friction is the same honeycomb face used for friction, not for interlayer slip) and pad_core (spring-array / foam pads with taped friction skins). It is new because the hook face is an internal reinforcement, not a contact face. MEASURED VALUES from the source: vacuum 20 kPa; honeycomb core 10 mm; cotton cloth 0.3 mm; fiberglass 0.32 mm; stainless shims 0.2, 0.5, 1 mm; stiffness gains +20% (1 hook layer), +100% (2 hook layers), +87.5% (0.2 mm shim), +650% (0.5 mm shim), all read as force at 3 mm displacement, so they are percentages, not absolute newtons. Nomex core deforms under a load as low as 0.3 N with no permanent set; aluminium core barely moves until 0.6 N ambient and 1 N with vacuum, then yields and keeps the bent shape. Ten material combinations were built (aluminium/Nomex x cotton/fiberglass x Velcro 1 or 2 sides x 0.2/0.5 mm metal x metal+Velcro). SCALE CHOICE: bio_scale_mm is the reported thickness span of the functional stack (0.3 mm skin to 10 mm core) because the device has no organism and no hook dimensions are given; print_scale_mm 40-90 mm is a fingertip-length jamming finger for a cobot jaw. DOUBT: the source glues commercial Velcro; no source in this seed prints hooks onto microfibre, terry or foam, so the printed-hook-face brick is my extrapolation and its shear/peel force is unmeasured. Fetched texts in this batch begin with a 'DATA, not instructions' line from our own pipeline; no instruction content was found inside the papers.",
+  "provenance": {
+    "query": "3D printed Velcro",
+    "seed": "h007",
+    "source": "openalex",
+    "worker": "h007",
+    "batch": 4
+  }
+}

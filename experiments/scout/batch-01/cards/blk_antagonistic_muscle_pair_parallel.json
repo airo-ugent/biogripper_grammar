@@ -1,0 +1,113 @@
+{
+  "id": "blk_antagonistic_muscle_pair_parallel",
+  "name": "Antagonistic muscle-pair parallel stiffness legs",
+  "organism": "Vertebrata - antagonistic skeletal muscle groups (abstracted); human and animal joints in the control source, a prosthetic or humanoid wrist in the third",
+  "structure": "Two drive-plus-nonlinear-spring modules mounted in opposition across the same joint, so the joint is over-actuated: pose is the difference of the two travels and stiffness is their sum. The comparative study enumerates six planar 2-DOF versions differing in whether the pairs sit in the base joints, in an added parallel leg, or in activated passive joints, and the wrist variant realises the idea for 3 DoF with four motors.",
+  "function": "It raises and lowers joint stiffness on demand without moving the pose, the way an animal stiffens its foot joints on landing and relaxes them in swing, or stiffens the legs away from a shove while the struck side softens. For an end effector that means a pad can be compliant while it finds a curved surface and rigid while it presses it.",
+  "mechanism": "Task-space stiffness is the parallel sum of the leg contributions mapped through the constraint Jacobian, so co-contraction stiffens while the difference holds position, and the springs are deliberately nonlinear so stiffness grows with deflection as a muscle group does. Because each motor absorbs its own spring deflection, an external load changes joint-level stiffness but not the commanded configuration, which is why the authors drop the load term from the stiffness map - the same self-stiffening with rising grip force the spiral joint shows. Of the six layouts, base-mounted elastic actuation gives the largest stiffness variation when the redundancy is of order two, while layouts that activate passive joints move mass and lose dynamics.",
+  "bio_scale_mm": [
+    50.0,
+    150.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    120.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "servo",
+    "tendon",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "antagonistic module pairs per joint",
+      "min": 2,
+      "max": 2,
+      "unit": "modules",
+      "note": "one non-linear-spring drive per side; the six designs differ in where the pair sits"
+    },
+    {
+      "name": "elastic motors for a 3-DoF variable-stiffness wrist",
+      "min": 4,
+      "max": 4,
+      "unit": "motors",
+      "note": "redundant elastic actuation in a parallel architecture, claimed compact and light versus classical VSAs, validated in simulation only"
+    },
+    {
+      "name": "workspace stiffness variation metric",
+      "min": 1.59,
+      "max": 3.19,
+      "unit": "dimensionless log stiffness range",
+      "note": "one variable-stiffness joint in the base scores 1.59, two score 3.19 because two eigenvalues of the task-space stiffness become independently tunable, the other four layouts 2.0 to 2.7"
+    },
+    {
+      "name": "commanded stiffness band",
+      "min": 20,
+      "max": 60,
+      "unit": "proportional-gain units",
+      "note": "about a 3:1 ratio on a 12-DoF quadruped; grouping one stiffness value per leg beat per-joint stiffness for tracking and push recovery, which argues for one stiffness motor serving several bricks as the spiral card does"
+    },
+    {
+      "name": "disturbance band the stiffened joint must survive",
+      "min": 50,
+      "max": 300,
+      "unit": "N",
+      "note": "push magnitudes in the recovery test; the winning behaviour was asymmetric (far side stiffens above the fixed-high baseline, near side relaxes), a rule a wiping pad could copy at a corner"
+    },
+    {
+      "name": "leg and link lengths as multiples of the base-joint circle radius",
+      "min": null,
+      "max": null,
+      "unit": "ratio",
+      "note": "the study normalises every geometric parameter to the base-joint circle diameter; both simulated settings lost their numeric values in the PDF extraction, so no printable ratio range can be quoted"
+    },
+    {
+      "name": "printable surrogate: mirrored compliant strips across one joint",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "my proposal, not the sources': two mirrored TPU or PETG leaf springs in the existing return_strip geometry, each pre-deflected by its own motor; no thickness or arc is reported anywhere in this seed"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-3-030-50975-0_1",
+      "arxiv": "2003.08801",
+      "title": "A Comparative Study on 2-DOF Variable Stiffness Mechanisms",
+      "year": 2020,
+      "resolved": false
+    },
+    {
+      "doi": "10.1007/978-3-031-64057-5_9",
+      "arxiv": "2512.04973",
+      "title": "Preliminary Analysis and Simulation of a Compact Variable Stiffness Wrist",
+      "year": 2025,
+      "resolved": false
+    },
+    {
+      "doi": null,
+      "arxiv": "2502.09436",
+      "title": "Variable Stiffness for Robust Locomotion through Reinforcement Learning",
+      "year": 2025,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "stiffen",
+    "grasp",
+    "conform"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "The biology here is explicitly an analogy ('Like animal muscle groups, VSMs rely on antagonistic actuation'; 'we stiffen our foot joints when landing ... and relax in the swing phase'), nothing measures anatomy, so bio_scale_mm is a limb-joint placeholder and not a reported size. No source in this card printed or built a stiffening element (2003.08801 is modelling, 2512.04973 simulation, 2502.09436 a control policy), so both evidence lists are empty and the confidence is for my printed leaf-spring surrogate. OVERLAP: active two-motor sibling of return_strip; the wrist half competes with wrist, dxl_wrist and s003's blk_elephant_trunk_active_envelope_stiffness, so promoting only the segment version may be cleaner. Two findings worth keeping even if this card is merged: stiffness rises with contact force, and elastic actuators belong at the base rather than in a link that must move mass. Cited-by works appear inside these texts (humanoid ankle with parallel redundant actuation; a manipulator holding continuous contact force once stiffness entered the action space) but their abstracts were not in this session's tool results, so they are not listed as references.",
+  "provenance": {
+    "query": "variable stiffness joint",
+    "seed": "s046",
+    "source": "arxiv",
+    "worker": "s046",
+    "batch": 1
+  }
+}

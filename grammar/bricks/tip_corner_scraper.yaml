@@ -1,0 +1,71 @@
+# 2026-10-26 (cad-engineer): new engineered brick, prereg question 19 decided yes by the silence rule
+# (docs/decisions/2026-10-23-prereg-decisions-by-silence.md, row 19), a solid symmetric wedge.
+# docs/decisions/2026-10-26-tip-corner-scraper.md
+# 2026-11-14 (cad-engineer, on Raman's decision docs/decisions/2026-11-14-bio-audit-actions.md):
+# redrawn as a catfish-tooth lip, `form: tooth`: the lip (crown) hangs on a thin neck on the
+# dorsal side behind a keyhole, bends freely toward the dorsal side and closes a slit onto a stop
+# toward the flexion side. Sources: the three biological cards first, the two batch-4 engineering
+# cards kept as design hints for the corner seating, which stays engineered.
+# docs/decisions/2026-11-14-tip-corner-scraper-catfish-lip.md
+# Old designs: a design without `form` builds the solid wedge of 2026-10-26 byte for byte (every
+# design, coupon and archive entry before 2026-11-14 has no `form`). The enum offers only `tooth`,
+# so the sampler, the mutations, the per-brick genome and the workers' library summary get only
+# the lip; the validator fails a team or worker design that leaves `form` out and warns on any
+# other (validate.LEGACY_ABSENT).
+# 2026-11-17 (cad-engineer, on the orchestrator's dispatch after
+# docs/decisions/2026-11-16-scraper-lip-tilt-wall-contact.md): a second value of the `form` enum,
+# `tooth_prebent` (a ninth parameter would break the eight-parameter limit): the same keyhole,
+# neck and slit, with the crown drawn turned dorsally about the neck by `prebend_deg` (7.0 deg at
+# the defaults), so the 5 N press that closes the slit leaves the wedge outline (+10 deg tilt on
+# the stop: 1.21 mm body gap instead of 0.45). TPU 95A only (check() fails PETG, whose neck never
+# reaches its stop). The nose stands 0.1 to 0.35 mm past length_mm as drawn (the bounding-box
+# exception of this form). `form: tooth` and designs without `form` build as before, byte for byte.
+# docs/decisions/2026-11-17-scraper-lip-prebend.md
+name: tip_corner_scraper
+family: tip
+restricted: false
+status: template
+sources:
+- blk_catfish_soft_dentin_bending_scraper
+- blk_soft_epithelial_socket_per_scraper_tooth
+- blk_fused_parrotfish_beak_scraping_edge
+- blk_compliant_bowl_rim_inside_corner_wedge
+- blk_conformal_inside_corner_wedge_tip
+biology: 'suckermouth catfish flexible scraping teeth (Loricariidae): a one-way bending zone (a
+  thin neck) behind a stiff edge; the stop, the wedge outline and the corner seating are engineered'
+ports:
+  mech_in: pin2
+params:
+  length_mm:     {min: 12.0, max: 30.0, default: 18.0}   # whole tip, proximal face to edge
+  lip_width_mm:  {min: 8.0,  max: 25.0, default: 16.0}   # the edge and the whole tip across Y (the segment's width_mm is not used)
+  lip_mm:        {min: 0.8,  max: 3.0,  default: 1.2}    # land thickness t at the edge
+  wedge_deg:     {min: 20,   max: 60,   default: 40}     # included angle of the lip flanks
+  lip_radius_mm: {min: 0.4,  max: 1.5,  default: 0.6}    # nose fillet; capped at the full round of lip_mm (warning)
+  material:      {enum: [tpu95a, petg], default: tpu95a} # tpu95a: the neck bends (about 37 N mm/rad at the defaults); petg: a rigid scraper whose neck yields after about 6 deg
+  form:          {enum: [tooth, tooth_prebent]}          # tooth: the catfish-tooth lip (2026-11-14); tooth_prebent: the same lip drawn with the crown turned dorsally by its stop angle, so the pressed pose on the stop is the wedge outline (2026-11-17, tpu95a only). Absent: the solid wedge of the designs before 2026-11-14 (not offered)
+  neck_mm:       {min: 0.8,  max: 2.0,  default: 1.2}    # tooth: neck thickness from the keyhole to the dorsal face (2 to 5 lines); ignored by the wedge
+printability:
+  material: one part, tpu95a (TPU nozzle alone) or petg
+  orientation: edge_flat   # side profile on the bed (+Y up): flanks, nose, neck, keyhole and slit traced by perimeters; biogripper/critics/dfm.py ORIENT_UP
+  min_feature_mm: 0.8
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  notes: 'Outline as the 2026-10-26 wedge: land lip_mm at the edge with lip_radius_mm fillets,
+    flanks at wedge_deg / 2 back to where they meet the line 2.0 mm off the corner walls, a
+    shoulder at 35 deg to the full section, a 4.4 mm block with the pin2 hole and the blind
+    tendon channel. form tooth: a 1.6 mm keyhole right behind the lip (moved proximally until
+    the stop closes within 10 deg) keeps neck_mm to the dorsal face, a 0.6 mm slit runs from it
+    to the flexion face; all in the profile, so the neck is a wall of perimeters, nothing
+    overhangs, and the slit is a gap between perimeters (inspect that it printed open over the
+    whole width). A press along the axis puts the crown on its stop (7.8 deg at the defaults).
+    form tooth_prebent: the crown (everything distal of the body slit face and the neck mid-line)
+    drawn turned dorsally by prebend_deg in the same profile plane, so nothing new overhangs; the
+    slit is the same 0.6 mm wide as drawn and closes at its body-side top corner on the stop.
+    check() fails a body within 1.0 mm of a wall with the edge seated, unbent and, for the tooth,
+    on the stop (tooth_prebent: pressed, the wedge outline, and as drawn); a neck that does not
+    fit or is under 0.8 mm; an edge that does not seat on the stop (tooth_prebent: as drawn);
+    tooth_prebent in petg. Corner-fit: the bare nose seats in a corner fillet of radius lip_radius_mm, lip_mm / R
+    under 0.8 (card 218). Coupon: hardware/calibration/coupons.yaml coupons.tip_corner_scraper
+    (S4 corner and S2 rim wipes against pad_plain, neck bend and stop).'
+cad: biogripper.compiler.cad.tips:TipCornerScraperCAD
+mjcf: {geom: mesh, lip: mesh}   # two convex meshes of profile() over lip_width_mm, the lip and the body behind it (build_mjcf corner_tip; sim-engineer 2026-10-26, docs/decisions/2026-10-26-tip-corner-scraper-bench.md)

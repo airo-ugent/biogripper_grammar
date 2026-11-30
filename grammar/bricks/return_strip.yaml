@@ -1,0 +1,19 @@
+# 2026-10-16: yoke ends on the root and tip pins, length_mm from the pin span (compiler), docs/decisions/2026-10-16-chain-joint-links.md (geometry change, no parameter range change)
+name: return_strip
+family: antagonist
+restricted: false
+status: available
+sources: [blk_graded_restoring_stiffness_along_the, blk_graded_return_stiffness_closes_knuckle, blk_printed_tpu_hinge_finger_return, blk_single_servo_spring_return_tendon_finger]   # level-1 card ids (2026-10-05)
+biology: extensor ligaments
+ports: {mech_in: pin2, mech_out: pin2}
+params:
+  thickness_mm:  {min: 2.0, max: 5.0, default: 3.5}
+  pretension_n:  {min: 0,   max: 30,  default: 15}
+  rest_curl_deg: {min: 0,   max: 45,  default: 20}
+  material:      {enum: [tpu95a, petg, pla], default: tpu95a}
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: flat
+cad: biogripper.compiler.cad.tendon:ReturnStripCAD
+mjcf: {tendon: spatial, stiffness: true}

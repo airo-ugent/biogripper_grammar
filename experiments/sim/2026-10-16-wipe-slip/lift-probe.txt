@@ -1,0 +1,79 @@
+$ scripts/wipe_slip_lift_probe.py --design tests/fixtures/vertebral_3finger.json --pad flex --priority 0
+design a460bbd39fbb, pad flex, priority 0, g 0.5469, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 0.00 N on the pad, lowest tip point 6.6 mm over the table, innermost 3.1 mm from the pad axis, curl 27 deg over 11 joints
+  f1: 1.76 N on the pad, lowest tip point 3.9 mm over the table, innermost 6.4 mm from the pad axis, curl -0 deg over 11 joints
+  f2: 1.61 N on the pad, lowest tip point 3.9 mm over the table, innermost 5.0 mm from the pad axis, curl 1 deg over 11 joints
+  pad shift after lift and hold 99.3 mm, held False; first axial finger-on-pad normal at step 0 of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design tests/fixtures/vertebral_3finger.json --pad box --priority 0
+design a460bbd39fbb, pad box, priority 0, g 0.5469, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 0.00 N on the pad, lowest tip point 113.0 mm over the table, innermost 11.9 mm from the pad axis, curl 207 deg over 11 joints
+  f1: 0.00 N on the pad, lowest tip point 81.7 mm over the table, innermost 16.0 mm from the pad axis, curl 163 deg over 11 joints
+  f2: 0.00 N on the pad, lowest tip point 55.9 mm over the table, innermost 18.0 mm from the pad axis, curl 127 deg over 11 joints
+  pad shift after lift and hold 99.7 mm, held False; first axial finger-on-pad normal at step None of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design tests/fixtures/vertebral_3finger.json --pad flex --priority 0 --g 0.04
+design a460bbd39fbb, pad flex, priority 0, g 0.0400, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 0.16 N on the pad, lowest tip point 2.1 mm over the table, innermost 10.7 mm from the pad axis, curl 2 deg over 11 joints
+  f1: 0.18 N on the pad, lowest tip point 2.1 mm over the table, innermost 13.3 mm from the pad axis, curl -1 deg over 11 joints
+  f2: 0.17 N on the pad, lowest tip point 2.1 mm over the table, innermost 13.3 mm from the pad axis, curl -1 deg over 11 joints
+  pad shift after lift and hold 1.5 mm, held True; first axial finger-on-pad normal at step None of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design tests/fixtures/vertebral_3finger.json --pad flex --priority 0 --g 0.10
+design a460bbd39fbb, pad flex, priority 0, g 0.1000, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 0.44 N on the pad, lowest tip point 2.4 mm over the table, innermost 9.6 mm from the pad axis, curl -3 deg over 11 joints
+  f1: 0.51 N on the pad, lowest tip point 2.2 mm over the table, innermost 10.8 mm from the pad axis, curl -5 deg over 11 joints
+  f2: 0.59 N on the pad, lowest tip point 2.2 mm over the table, innermost 10.6 mm from the pad axis, curl -5 deg over 11 joints
+  pad shift after lift and hold 2.9 mm, held True; first axial finger-on-pad normal at step 0 of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design tests/fixtures/vertebral_3finger.json --pad flex --priority 0 --g 0.15
+design a460bbd39fbb, pad flex, priority 0, g 0.1500, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 1.14 N on the pad, lowest tip point 3.6 mm over the table, innermost 4.5 mm from the pad axis, curl -7 deg over 11 joints
+  f1: 0.76 N on the pad, lowest tip point 2.7 mm over the table, innermost 8.7 mm from the pad axis, curl -9 deg over 11 joints
+  f2: 0.82 N on the pad, lowest tip point 2.8 mm over the table, innermost 8.5 mm from the pad axis, curl -10 deg over 11 joints
+  pad shift after lift and hold 126.4 mm, held False; first axial finger-on-pad normal at step 0 of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design tests/fixtures/vertebral_3finger.json --pad box --priority 0 --g 0.04
+design a460bbd39fbb, pad box, priority 0, g 0.0400, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 0.15 N on the pad, lowest tip point 2.1 mm over the table, innermost 10.4 mm from the pad axis, curl 2 deg over 11 joints
+  f1: 0.19 N on the pad, lowest tip point 2.1 mm over the table, innermost 13.0 mm from the pad axis, curl -1 deg over 11 joints
+  f2: 0.18 N on the pad, lowest tip point 2.1 mm over the table, innermost 12.9 mm from the pad axis, curl -1 deg over 11 joints
+  pad shift after lift and hold 1.7 mm, held True; first axial finger-on-pad normal at step None of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design experiments/sim/2026-10-16-wipe-slip/control_rq85_pinch.json --pad flex --priority 0
+design ee87183ac012, pad flex, priority 0, g 0.1406, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 7.64 N on the pad, lowest tip point 4.1 mm over the table, innermost 6.7 mm from the pad axis, curl -5 deg over 1 joints
+  f1: 7.85 N on the pad, lowest tip point 4.1 mm over the table, innermost 6.7 mm from the pad axis, curl -5 deg over 1 joints
+  pad shift after lift and hold 105.8 mm, held False; first axial finger-on-pad normal at step 0 of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design experiments/sim/2026-10-16-wipe-slip/control_rq85_pinch.json --pad box --priority 0
+design ee87183ac012, pad box, priority 0, g 0.1406, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 7.33 N on the pad, lowest tip point 3.8 mm over the table, innermost 8.9 mm from the pad axis, curl -5 deg over 1 joints
+  f1: 7.34 N on the pad, lowest tip point 3.9 mm over the table, innermost 8.9 mm from the pad axis, curl -5 deg over 1 joints
+  pad shift after lift and hold 115.8 mm, held False; first axial finger-on-pad normal at step 858 of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design tests/fixtures/vertebral_3finger.json --pad flex --priority 1
+design a460bbd39fbb, pad flex, priority 1, g 0.5469, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 2.45 N on the pad, lowest tip point 4.0 mm over the table, innermost 6.5 mm from the pad axis, curl -12 deg over 11 joints
+  f1: 2.32 N on the pad, lowest tip point 3.7 mm over the table, innermost 6.9 mm from the pad axis, curl -14 deg over 11 joints
+  f2: 2.53 N on the pad, lowest tip point 3.7 mm over the table, innermost 6.9 mm from the pad axis, curl -14 deg over 11 joints
+  pad shift after lift and hold 0.7 mm, held True; first axial finger-on-pad normal at step None of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design tests/fixtures/vertebral_3finger.json --pad box --priority 1
+design a460bbd39fbb, pad box, priority 1, g 0.5469, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 0.00 N on the pad, lowest tip point 117.7 mm over the table, innermost 139.6 mm from the pad axis, curl 192 deg over 11 joints
+  f1: 0.00 N on the pad, lowest tip point 30.9 mm over the table, innermost 129.1 mm from the pad axis, curl 81 deg over 11 joints
+  f2: 0.00 N on the pad, lowest tip point 25.1 mm over the table, innermost 101.4 mm from the pad axis, curl 74 deg over 11 joints
+  pad shift after lift and hold 1131.3 mm, held False; first axial finger-on-pad normal at step None of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design experiments/sim/2026-10-16-wipe-slip/control_rq85_pinch.json --pad flex --priority 1
+design ee87183ac012, pad flex, priority 1, g 0.1406, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 8.39 N on the pad, lowest tip point 4.0 mm over the table, innermost 7.4 mm from the pad axis, curl -5 deg over 1 joints
+  f1: 8.39 N on the pad, lowest tip point 4.0 mm over the table, innermost 7.3 mm from the pad axis, curl -5 deg over 1 joints
+  pad shift after lift and hold 0.1 mm, held True; first axial finger-on-pad normal at step None of the lift (0 to 999) and hold (1000 to 1999)
+
+$ scripts/wipe_slip_lift_probe.py --design experiments/sim/2026-10-16-wipe-slip/control_rq85_pinch.json --pad box --priority 1
+design ee87183ac012, pad box, priority 1, g 0.1406, tip gap 0.4 x 5 mm; f0_tip_geom solref [0.02, 1.0] solimp [0.9, 0.95, 0.001]
+  f0: 7.70 N on the pad, lowest tip point 4.0 mm over the table, innermost 11.4 mm from the pad axis, curl -5 deg over 1 joints
+  f1: 7.70 N on the pad, lowest tip point 4.1 mm over the table, innermost 11.3 mm from the pad axis, curl -5 deg over 1 joints
+  pad shift after lift and hold 0.2 mm, held True; first axial finger-on-pad normal at step None of the lift (0 to 999) and hold (1000 to 1999)

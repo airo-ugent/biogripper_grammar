@@ -1,0 +1,12 @@
+# Composite score weights (spec section 6.3, plan Task 20; read by biogripper/critics/task.py).
+# Status: NOT FROZEN. These are the spec's initial proposal; they freeze with the tag prereg-v1
+# (G1). After the tag they change only through an amendment file written by the
+# experiment-registrar.
+status: proposal, not frozen (freezes at prereg-v1)
+source: docs/specs/2026-10-03-biogripper-grammar-design.md section 6.3
+weights:
+  success: 0.50   # mean success rate over pairs (each pair: mean over its poses)
+  quality: 0.15   # coverage (surfaces) or hold margin / 30 N (instruments, media)
+  damage: 0.15    # enters as 1 - mean min(1, peak force / force limit of the pair)
+  cost: 0.10      # enters as 1 - cost term (print time / 4 h, grams / 100 g, inserts / 12, support fraction / 0.2)
+  effort: 0.10    # enters as 1 - min(1, effort / 10); effort = time mean of sum |actuator force| / max force

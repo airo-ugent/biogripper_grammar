@@ -1,0 +1,62 @@
+{
+ "fixture": {
+  "design_id": "a460bbd39fbb",
+  "d_max_mm": 141.9,
+  "bands_mm": {
+   "5": {
+    "min_r_mm": 16.0,
+    "min_abs_x_mm": 5.0
+   },
+   "10": {
+    "min_r_mm": 16.0,
+    "min_abs_x_mm": 5.0
+   },
+   "20": {
+    "min_r_mm": 16.0,
+    "min_abs_x_mm": 5.0
+   },
+   "40": {
+    "min_r_mm": 15.3,
+    "min_abs_x_mm": 2.8
+   },
+   "60": {
+    "min_r_mm": 12.6,
+    "min_abs_x_mm": 0.3
+   },
+   "100": {
+    "min_r_mm": 7.7,
+    "min_abs_x_mm": 0.2
+   }
+  }
+ },
+ "control": {
+  "design_id": "ee87183ac012",
+  "d_max_mm": 170.8,
+  "bands_mm": {
+   "5": {
+    "min_r_mm": 40.6,
+    "min_abs_x_mm": 40.6
+   },
+   "10": {
+    "min_r_mm": 40.6,
+    "min_abs_x_mm": 40.6
+   },
+   "20": {
+    "min_r_mm": 40.6,
+    "min_abs_x_mm": 40.6
+   },
+   "40": {
+    "min_r_mm": 32.6,
+    "min_abs_x_mm": 32.6
+   },
+   "60": {
+    "min_r_mm": 32.6,
+    "min_abs_x_mm": 32.6
+   },
+   "100": {
+    "min_r_mm": 0.0,
+    "min_abs_x_mm": 0.0
+   }
+  }
+ }
+}

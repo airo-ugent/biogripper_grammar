@@ -1,0 +1,262 @@
+{
+  "bricks": [
+    {
+      "name": "dg2f_tip",
+      "family": "mount",
+      "status": "pending_drawing",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "dxl_joint",
+      "family": "segment",
+      "status": "pending_drawing",
+      "biology": "intersegmental muscle (abstracted); decision D7 2026-10-14",
+      "sources": []
+    },
+    {
+      "name": "dxl_wrist",
+      "family": "wrist",
+      "status": "pending_drawing",
+      "biology": "seahorse tail base, vertebrate wrist; decision D7 2026-10-14",
+      "sources": []
+    },
+    {
+      "name": "fin_ray",
+      "family": "segment",
+      "status": "available",
+      "biology": "fish fin ray (lepidotrichia)",
+      "sources": [
+        "blk_fin_ray"
+      ]
+    },
+    {
+      "name": "finger_root",
+      "family": "root",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "flexure",
+      "family": "segment",
+      "status": "available",
+      "biology": "none (compliant-mechanism hinge)",
+      "sources": []
+    },
+    {
+      "name": "host_jaw",
+      "family": "actuator",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "intervertebral",
+      "family": "lock",
+      "status": "available",
+      "biology": "brittle-star half-round boss and recess (Nijs 2026, fig. 46C)",
+      "sources": [
+        "blk_brittle_star_lock"
+      ]
+    },
+    {
+      "name": "iso50",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "jamming_string",
+      "family": "segment",
+      "status": "available",
+      "biology": "beaded-string jamming joint (arXiv 2502.04190)",
+      "sources": [
+        "blk_beaded_string"
+      ]
+    },
+    {
+      "name": "log_spiral",
+      "family": "segment",
+      "status": "available",
+      "biology": "octopus arm and elephant trunk (SpiRobs, arXiv 2303.09861)",
+      "sources": [
+        "blk_log_spiral"
+      ]
+    },
+    {
+      "name": "pad_bristle",
+      "family": "tip",
+      "status": "template",
+      "biology": "insect grooming setae and combs",
+      "sources": []
+    },
+    {
+      "name": "pad_plain",
+      "family": "tip",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "pad_pocket",
+      "family": "tip",
+      "status": "available",
+      "biology": "none (Hall taxel pocket with Halberd header)",
+      "sources": []
+    },
+    {
+      "name": "pad_scales",
+      "family": "tip",
+      "status": "available",
+      "biology": "snake ventral scales (anisotropic friction)",
+      "sources": [
+        "blk_snake_scale"
+      ]
+    },
+    {
+      "name": "palm",
+      "family": "hub",
+      "status": "available",
+      "biology": "brittle-star central disc",
+      "sources": [
+        "blk_brittle_star_disc"
+      ]
+    },
+    {
+      "name": "ratchet",
+      "family": "lock",
+      "status": "available",
+      "biology": "avian digital tendon-locking mechanism",
+      "sources": [
+        "blk_bird_tendon_lock"
+      ]
+    },
+    {
+      "name": "return_strip",
+      "family": "antagonist",
+      "status": "available",
+      "biology": "extensor ligaments",
+      "sources": []
+    },
+    {
+      "name": "rm49",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "route",
+      "family": "tendon",
+      "status": "available",
+      "biology": "intersegmental muscle bands",
+      "sources": []
+    },
+    {
+      "name": "rq85_finger",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "spool",
+      "family": "actuator",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "taper",
+      "family": "chain",
+      "status": "available",
+      "biology": "brittle-star and seahorse tapers, SpiRobs",
+      "sources": [
+        "blk_log_spiral"
+      ]
+    },
+    {
+      "name": "tip_bistable",
+      "family": "tip",
+      "status": "available",
+      "biology": "Venus flytrap bistable leaf",
+      "sources": [
+        "blk_venus_flytrap"
+      ]
+    },
+    {
+      "name": "vertebra",
+      "family": "segment",
+      "status": "available",
+      "biology": "brittle-star arm ossicle (Nijs 2026, pp. 30-31, 60-64)",
+      "sources": [
+        "blk_brittle_star_ossicle"
+      ]
+    },
+    {
+      "name": "wrist",
+      "family": "wrist",
+      "status": "available",
+      "biology": "seahorse tail base",
+      "sources": []
+    }
+  ],
+  "cards": [
+    {
+      "id": "blk_brittle_star_ossicle",
+      "name": "Brittle-star arm ossicle",
+      "organism": "Ophiuroidea (brittle stars)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_brittle_star_lock",
+      "name": "Brittle-star intervertebral boss-and-recess lock",
+      "organism": "Ophiuroidea (brittle stars)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_brittle_star_disc",
+      "name": "Brittle-star central disc",
+      "organism": "Ophiuroidea (brittle stars)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_fin_ray",
+      "name": "Fish fin ray (lepidotrichia)",
+      "organism": "Actinopterygii (ray-finned fishes)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_log_spiral",
+      "name": "Logarithmic-spiral tapered appendage",
+      "organism": "Octopoda arms and Elephantidae trunks",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_beaded_string",
+      "name": "Beaded-string jamming joint",
+      "organism": "vertebrate spine (abstracted)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_bird_tendon_lock",
+      "name": "Avian digital tendon-locking mechanism",
+      "organism": "Aves (perching birds)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_snake_scale",
+      "name": "Snake ventral scales (anisotropic friction)",
+      "organism": "Serpentes (snakes)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_venus_flytrap",
+      "name": "Venus flytrap bistable leaf",
+      "organism": "Dionaea muscipula",
+      "status": "promoted"
+    }
+  ]
+}

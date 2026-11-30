@@ -1,0 +1,106 @@
+{
+  "id": "blk_cat_tongue_filiform_papillae_array",
+  "name": "Cat tongue filiform papillae array",
+  "organism": "Felis catus (domestic cat), tongue filiform papillae (dense reversed micro-barbs of the dorsal surface)",
+  "structure": "A high-density field of small, curved, backward-pointing keratinised papillae, each moderately deformable, covering the tongue dorsum; the copy is a filiform-microstructure (FTFM) pattern of arc-shaped or cross-shaped cells formed onto soft robotic fingertips.",
+  "function": "Gives the cat a secure, high-friction grip on meat and a rasp-like hold during grooming and feeding, while staying soft enough not to damage the surface it drags across.",
+  "mechanism": "Each barb is a compliant cantilever that loads easily in the drag direction and stands stiff against the reverse direction, so many small contacts add up to strongly anisotropic friction. More effective contact points raise local deformation and conformity on smooth objects, and the arc layout distributes stress more evenly and stores 20-25% more elastic strain energy than the cross layout, so the field grips harder without a higher normal force.",
+  "bio_scale_mm": [
+    10.0,
+    30.0
+  ],
+  "print_scale_mm": [
+    8.0,
+    30.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "FTFM-enhanced soft robotic fingertips fabricated, manufacturing process unstated, Wang 2025"
+  ],
+  "actuation": [
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "array_layout",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "arc-shaped vs cross-shaped strategies (Wang 2025); arc stored 20-25% more elastic strain energy in Abaqus FE"
+    },
+    {
+      "name": "patch_length_mm",
+      "min": 8,
+      "max": 30,
+      "unit": "mm",
+      "note": "proposed fingertip patch, following the library's pad_bristle span"
+    },
+    {
+      "name": "papilla_height_mm",
+      "min": 2,
+      "max": 8,
+      "unit": "mm",
+      "note": "not reported in the abstract; taken from pad_bristle's bristle_h_mm 2-8 precedent"
+    },
+    {
+      "name": "papilla_diameter_mm",
+      "min": 0.6,
+      "max": 1.2,
+      "unit": "mm",
+      "note": "not reported in the abstract; taken from pad_bristle's bristle_d_mm precedent, at the FDM nozzle floor"
+    },
+    {
+      "name": "pitch_mm",
+      "min": 1,
+      "max": 4,
+      "unit": "mm",
+      "note": "'high density' only, no pitch given (Wang 2025)"
+    },
+    {
+      "name": "rake_angle_deg",
+      "min": 20,
+      "max": 60,
+      "unit": "deg",
+      "note": "proposed backward lean for the 'barbed' morphology (Wang 2025); no angle reported"
+    },
+    {
+      "name": "grasp_force_gain_pct",
+      "min": 20,
+      "max": 35,
+      "unit": "%",
+      "note": "increase over a smooth-surfaced soft hand, larger as object roughness decreased (Wang 2025)"
+    },
+    {
+      "name": "strain_energy_gain_pct",
+      "min": 20,
+      "max": 25,
+      "unit": "%",
+      "note": "arc vs cross arrangement, finite element result (Wang 2025)"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1177/21695172251401339",
+      "arxiv": null,
+      "title": "Feline Tongue-Inspired Filiform Microstructure Improving Grasp Performance of Soft Robotic Hands",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "conform",
+    "brush"
+  ],
+  "confidence": 0.55,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Measured values reported (Wang 2025): the arc layout stores 20-25% more elastic strain energy than the cross layout in Abaqus finite-element simulation; grasping force improved 20-35% over a conventional smooth-surfaced soft robotic hand under dry contact, with the gain growing as object surface roughness decreased. No absolute papilla dimensions, pitch, or friction coefficient in the abstract. bio_scale_mm [10, 30] is a derived estimate for the filiform field on the cat tongue dorsum - the source reports no mm; print_scale_mm [8, 30] is the pad_bristle patch span. Off-class warning: this is a mammalian mechanism, not insect/plant/reptile/mollusc as seed c010's class asks; it is carded because it arrived in this seed's hits and is the only entry with quantified microstructure gains. Overlap: restates pad_bristle (whose sources already include blk_cat_tongue_cavo_papillae_comb); what this reference adds is the arc-versus-cross layout parameter plus the 20-25%/20-35% numbers, and a filiform rather than cavo papilla geometry. FDM doubt driving confidence 0.55: 0.6-1.2 mm barbs are at the edge of what a 0.4 mm nozzle holds in TPU (pad_bristle precedent), the process is unstated in the source, and the arc-vs-cross advantage is simulated, not measured on a print.",
+  "provenance": {
+    "query": "chameleon tongue inspired gripper",
+    "seed": "c010",
+    "source": "s2",
+    "worker": "c010",
+    "batch": 4
+  }
+}

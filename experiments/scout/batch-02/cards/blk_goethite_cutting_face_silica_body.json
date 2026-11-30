@@ -1,0 +1,92 @@
+{
+  "id": "blk_goethite_cutting_face_silica_body",
+  "name": "Goethite cutting face, silica body",
+  "organism": "Patelloida alticostata and Scutellastra laticostata (limpets, Patellogastropoda); Patella vulgata for the composite",
+  "structure": "Major lateral limpet tooth: iron is the first element to infiltrate the tooth, arriving as goethite confined to the posterior cutting surface of the cusp, while silica mineralises the rest of the tooth. The first mineral influx starts at the junction zone, the region that separates the cusp from the tooth base, and the same sequence appears in both species studied.",
+  "function": "It gives a grazing animal a thin hard edge for rasping microalgae off rock, backed by a body that is strong where it bends. The resulting chitin-goethite composite is described as the biomaterial with the highest known tensile strength.",
+  "mechanism": "Two different minerals, not one graded one, do two jobs: the wear face is a hard oxide and the body is a silicified fibre composite, so the design separates wear resistance from tensile strength by placement. Hardening begins at an internal station on the load path (the junction zone) rather than at the tip, so the strongest part of the tooth is anchored before the edge is loaded. A printed brick copies this as a dual-nozzle tooth: hard mineral-filled filament on the leading face only, a strong continuous-fibre or high-infill body behind it, with the transition at the section change.",
+  "bio_scale_mm": [
+    0.02,
+    0.3
+  ],
+  "print_scale_mm": [
+    10.0,
+    35.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "distinct minerals per tooth",
+      "min": 2,
+      "max": 2,
+      "unit": "phases",
+      "note": "goethite on the posterior cutting surface plus silica in the rest of the tooth (Liddiard 2004 abstract)"
+    },
+    {
+      "name": "hard-face coverage of the cusp",
+      "min": 0.1,
+      "max": 0.35,
+      "unit": "fraction of surface",
+      "note": "derived from 'posterior cutting surface' only; the abstract gives no area"
+    },
+    {
+      "name": "mineral onset station along the cusp",
+      "min": 0.4,
+      "max": 0.75,
+      "unit": "fraction from tip",
+      "note": "the source names the junction zone between cusp and base as the first site of iron influx but gives no fraction; range is my geometric reading"
+    },
+    {
+      "name": "printed hard wear band thickness",
+      "min": 0.8,
+      "max": 2.5,
+      "unit": "mm",
+      "note": "design proposal for a hard skin on a fibre-filled body"
+    },
+    {
+      "name": "tensile class of the biological composite",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "Rumney 2022 call it the highest known tensile strength of any biomaterial but the abstract I read gives no value, so I record none"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1071/mr03012",
+      "arxiv": null,
+      "title": "Mineralisation sequence and pattern in major lateral radula teeth of two limpets [title field empty in the hit record; wording is mine, DOI copied verbatim]",
+      "year": 2004,
+      "resolved": false
+    },
+    {
+      "doi": "10.1038/s41467-022-31139-0",
+      "arxiv": null,
+      "title": "Biomimetic generation of the strongest known biomaterial found in limpet tooth",
+      "year": 2022,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "scrape",
+    "wipe",
+    "clean",
+    "stiffen"
+  ],
+  "confidence": 0.55,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: direct overlap with blk_graded_goethite_tooth_leading_edge and blk_limpet_radular_rasp_band; it differs by arguing for two separate materials placed on different faces rather than one graded field, and by adding the junction-zone onset station, which is a print-order constraint (harden the root before the edge) that neither existing card states. Reference caution: the Liddiard 2004 hit record has an empty title field, so the title string above is mine and only the DOI 10.1071/mr03012 is copied; the year and authors are as given. No FDM print: Rumney 2022's biomimetic route is electrospun chitin mineralised with conditioned media from cultured radula cells, which is a fabricated mat, not a print of this mechanism, so both evidence lists stay empty and I record it here. Doubt: neither abstract I read gives a tooth size, so bio_scale_mm is borrowed from the chiton cusps in the same hit set (McCoey 2019 scale bars) and should be treated as low confidence. print_scale_mm chosen as a toothed fingertip insert.",
+  "provenance": {
+    "query": "chiton radula teeth mineralised",
+    "seed": "z012",
+    "source": "openalex",
+    "worker": "z012",
+    "batch": 2
+  }
+}

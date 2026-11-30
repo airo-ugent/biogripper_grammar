@@ -1,0 +1,91 @@
+{
+  "id": "blk_asymmetric_paired_notch_flexure_hinge",
+  "name": "Asymmetric paired-notch flexure hinge",
+  "organism": "none - engineered monolithic flexure hinge (compliant-mechanism brick, no organism in the read source)",
+  "structure": "One printed body carrying two thin notch hinges that are offset from each other instead of being mirror-symmetric, so a short segment between them links an axial path to a lateral one. Nothing is assembled: the notches are the only compliant material and the rest stays rigid.",
+  "function": "In the source it converts an axial ultrasonic vibration into a transverse excursion of a cutting blade, which lowers the force needed to cut soft tissue. As a brick it is an axial-to-lateral converter: a push-pull stroke along the arm becomes a short sideways scraping or wiping stroke at the pad, and the same hinge can act as a frictionless joint in a printed finger.",
+  "mechanism": "Each notch contributes an axial, transverse and rotational compliance; placing them asymmetrically couples the axial and transverse directions, so an end load applied along the axis also rotates and displaces the free end sideways. The source found the rotational compliance to dominate the whole stiffness matrix, so the notch geometry - not the bulk segment - sets the stroke, and it derived empirical compliance equations per design by FEM over the thickness/length/spacing ratios. Only the abstract is available here, so the stroke ratio is a mechanical argument, not a measured number.",
+  "bio_scale_mm": [
+    25.0,
+    80.0
+  ],
+  "print_scale_mm": [
+    25.0,
+    80.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "other",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "notch_thickness_mm",
+      "min": 0.8,
+      "max": 3.0,
+      "unit": "mm",
+      "note": "PROPOSED print sweep, not a source value: the abstract names thickness as one of three iterated ratios but gives no numbers; 0.8 mm is near one PETG/PLA wall, 3 mm keeps a TPU 95A notch alive"
+    },
+    {
+      "name": "notch_length_mm",
+      "min": 3.0,
+      "max": 15.0,
+      "unit": "mm",
+      "note": "PROPOSED: abstract names length as an iterated parameter without values"
+    },
+    {
+      "name": "hinge_spacing_mm",
+      "min": 2.0,
+      "max": 15.0,
+      "unit": "mm",
+      "note": "PROPOSED: the distance between hinges that the source iterated; see the companion card for why spacing is piecewise"
+    },
+    {
+      "name": "asymmetry_offset_mm",
+      "min": 0.0,
+      "max": 6.0,
+      "unit": "mm",
+      "note": "PROPOSED: offset of the two notches that creates the axial-to-transverse coupling; 0 gives a symmetric hinge (no lateral stroke)"
+    },
+    {
+      "name": "notch_count",
+      "min": 2,
+      "max": 4,
+      "unit": null,
+      "note": "abstract says several flexural hinge designs were evaluated; it names no count"
+    },
+    {
+      "name": "transverse_to_axial_stroke_ratio",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "the figure of merit to target in a template; no value in the available text"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1115/msec2017-2850",
+      "arxiv": null,
+      "title": "Asymmetric Flexure Hinge for Compliant Vibrational Tissue Cutting",
+      "year": 2017,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "scrape",
+    "wipe",
+    "clean"
+  ],
+  "confidence": 0.7,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: this is the mechanism of the registry brick `flexure` (bricks.json: family segment, biology 'none (compliant-mechanism hinge)', no source card) and would be its first source card, but with abstract-level evidence only. bio_scale_mm repeats print_scale_mm because no organism is involved; 25-80 mm is a finger or wrist segment that carries the hinge pair on a cobot end effector, chosen from the gripper scale, not from any printed version (no source here printed one). Evidence gap: the single source is an FEM conference paper on ultrasonic tissue cutting, so the axial-to-lateral coupling has never been shown in TPU/PETG/PLA. Actuation is recorded as 'other' because the source drives it with axial ultrasonic vibration (mechanical, but not a tendon or servo); a cleaning brick would realistically use the host arm's oscillation or the host jaw, i.e. 'passive'/'host_jaw'. No embedded instructions were encountered: this seed supplied no full text and no fetched page.",
+  "provenance": {
+    "query": "monolithic compliant gripper flexure hinge",
+    "seed": "s196",
+    "source": "crossref",
+    "worker": "s196",
+    "batch": 1
+  }
+}

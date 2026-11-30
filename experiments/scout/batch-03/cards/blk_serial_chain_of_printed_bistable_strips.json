@@ -1,0 +1,109 @@
+{
+  "id": "blk_serial_chain_of_printed_bistable_strips",
+  "name": "Serial chain of printed bistable strips",
+  "organism": "none (chain of bistable units forming a reconfigurable segment link or short wrist)",
+  "structure": "The same printed bistable element repeated end to end, so each unit contributes its own snap and the chain travels further than one unit can; in the source the chain is the carrier that holds and displaces the tuned mass. The abstract reports the chain as how the desired displacement for that payload is reached, with the stroke customised by optimising the geometric configuration of the bistable units.",
+  "function": "It gives a structure that can be stepped between several rest positions and held at any of them with no power, no sensor and no controller, which is why the authors use it for passive vibration reduction. As a brick it is a finger link or short wrist that changes its own posture between a few discrete shapes on a single trigger, for instance a straight scraping reach and a curled wiping pose.",
+  "mechanism": "Each unit snaps through its own barrier, so the chain's force-displacement curve is a row of peaks and plateaus: a pull only has to cross one barrier at a time, and the positions in between are stable, which gives discrete geometry without pins, detents or brackets. Stacking units multiplies stroke at the cost of a longer and softer element, so the design trade is chain length and per-unit geometry against the load the chain must carry. Because the behaviour is set by geometry rather than by control, the same chain re-scaled reads out a different stroke - 'mechanically programmable' in the source's terms.",
+  "bio_scale_mm": [
+    80.0,
+    150.0
+  ],
+  "print_scale_mm": [
+    80.0,
+    150.0
+  ],
+  "fdm_evidence": [
+    "Chain of bistable mechanisms, each 3D-printed by fused filament fabrication, used as the tunable-displacement carrier for a tuned mass damper payload, filament not stated in the abstract, Zolfagharian 2025"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "tendon",
+    "servo",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "number of bistable units in series",
+      "min": 2,
+      "max": 6,
+      "unit": "count",
+      "note": "my proposal; the abstract says 'a chain of bistable mechanisms' without a count"
+    },
+    {
+      "name": "total chain stroke",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "the customised quantity and the reason the chain is used; no value in the abstract"
+    },
+    {
+      "name": "stroke per unit",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "set by each unit's geometric configuration; not reported"
+    },
+    {
+      "name": "chain free length",
+      "min": 80,
+      "max": 150,
+      "unit": "mm",
+      "note": "my proposal for a cobot finger or wrist link at the top of the printable size range"
+    },
+    {
+      "name": "number of discrete rest positions",
+      "min": 2,
+      "max": 6,
+      "unit": "count",
+      "note": "my proposal: one more stable pose per unit snapped, modulo which units are engaged"
+    },
+    {
+      "name": "payload carried by the chain",
+      "min": null,
+      "max": null,
+      "unit": "g",
+      "note": "the source carries a tuned mass; magnitude not in the abstract"
+    },
+    {
+      "name": "material",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "FFF process named, filament not stated"
+    },
+    {
+      "name": "inter-unit joint, printed-in or assembled",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "the abstract does not say; a printed-in joint avoids the tolerance problem the library flags for small FDM bistables"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1002/adem.202402233",
+      "arxiv": null,
+      "title": "Bistable Mechanisms 3D Printing for Mechanically Programmable Vibration Control",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "lock",
+    "stiffen",
+    "reach",
+    "conform"
+  ],
+  "confidence": 0.55,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Same single abstract as the companion card, so the chain paragraph rests on one sentence of it ('a chain of bistable mechanisms is introduced to achieve the desired displacement for carrying the TMD payload'); the unit and chain counts and the printable size are my proposals and the load path through the chain is unverified. Overlap: closest brick is blk_series_bistable_arches_with_negative, which also stacks bistables in series but for stiffness cancellation rather than for discrete shape and stroke, so this is a merge candidate unless the curator wants the reconfigurable-geometry reading kept separate; also overlaps blk_sector_angle_tuned_buckling_cascade (a cascade of snapping steps), blk_repeatable_stacked_continuum_module_chain and blk_pretensioned_tension_only_spine_chain on stacked segment chains, blk_pre_stressed_hair_clip_snap_strip on a pre-stressed snap, and tip_bistable / blk_venus_flytrap_bistable_snapping_lobe on multi-state snapping. The uncited hits listed on the companion card apply here too, and the same caveats hold: no tendon- or servo-triggered printed build in the source (its own use is passive), no named filament, no instruction-shaped content in any fetched text. No organism, so bio_scale_mm carries the proposed device scale.",
+  "provenance": {
+    "query": "prestressed bistable strip 3D printing",
+    "seed": "j033",
+    "source": "crossref",
+    "worker": "j033",
+    "batch": 3
+  }
+}

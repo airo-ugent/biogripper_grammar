@@ -1,0 +1,32 @@
+# 2026-10-20: added as a template by the cad-engineer on the orchestrator's dispatch (palm spool
+# bay, option b), docs/decisions/2026-10-20-palm-fit.md section 3. Status `template`: it enters
+# the library only through a brick-curator promotion entry and Francis's and Remko's Task 26
+# decision; derive does not draw it and the MJCF builder does not model it yet.
+# 2026-11-04 (cad-engineer): takes tpu_strip tendons as well (prereg item 28 (a)): a strip input is a
+# slot through the yoke and a dowel groove on its -Z face, the strip's end a widened tab pinned by a
+# 2 x 6 mm dowel; one tendon kind per coupler (validator); no parameter or range change,
+# docs/decisions/2026-11-04-coupler-strip-tendons.md
+name: coupler
+family: actuator
+restricted: false
+status: template
+sources: [blk_brittle_star_disc, blk_whiffletree_tendon_differential, blk_carpal_tunnel_shared_flexor_tendon, blk_shared_servo_adjacent_finger_pair]   # P5 coupler (Nijs thesis pp. 64 to 65, under the brittle-star disc card); floating yoke from the whiffletree card
+biology: shared flexor drive (brittle-star central disc; human carpal flexor synergy)
+# tendon_in once per input (channel_ports: tendon_in_0 .. tendon_in_<inputs - 1>), tendon_out
+# once, to the spool on the servo in the palm's bay
+ports: {tendon_in: tendon, tendon_out: tendon, cable_out: dxl3}
+params:
+  inputs:          {enum: [2, 3], default: 3}               # the compiler sets it to the coupled tendons
+  pitch_radius_mm: {min: 4.0, max: 10.0, default: 6.0}      # tendon hole circle on the yoke
+  thickness_mm:    {min: 3.0, max: 6.0, default: 4.0}
+  hole_mm:         {min: 1.0, max: 2.0, default: 1.2}       # nylon_0_7 inputs and the output cord to the spool
+  spool_radius_mm: {min: 7.0, max: 15.0, default: 10.0}     # as spool.yaml (XL330 counterbores need 7.0)
+  servo:           {enum: [xl330_m288, xm430_w350], default: xl330_m288}
+  material:        {enum: [petg, pla], default: petg}       # P5 coupler PETG
+mass_servo_g: {xl330_m288: 18.0, xm430_w350: 82.0}          # hardware/servos.yaml mass_g; one servo per design
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: flat            # part_orientations: yoke flat, spool axis_vertical
+cad: biogripper.compiler.cad.actuator:CouplerCAD
+mjcf: {actuator: position}     # sim-engineer: one servo, the pull shared by the inputs (not modelled yet)

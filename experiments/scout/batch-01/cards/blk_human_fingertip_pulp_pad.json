@@ -1,0 +1,106 @@
+{
+  "id": "blk_human_fingertip_pulp_pad",
+  "name": "Human fingertip pulp pad",
+  "organism": "Homo sapiens (human fingertip pulp)",
+  "structure": "Under the fingertip skin the pulp is a soft, lobulated fat compartment stitched to both the skin and the bone of the distal phalanx by fibrous septa, so it is trapped between a deformable outer surface and a rigid core. The bone and its sensory apparatus sit only a few millimetres below the contact surface and tilt together with the pad.",
+  "function": "The pulp conforms the finger to objects and surface asperities at gentle normal force and spreads contact stress so the skin survives repeated grip and wipe strokes. It also converts a normal push into shear strain inside the pad, which is what the skin receptors actually report.",
+  "mechanism": "Because the layer is nearly incompressible and far softer than the substrate beneath it, a load applied off-centre makes the local surface indent and rotate toward the true contact normal instead of the tool axis. Reading that tilt, or the shear field that produces it, recovers contact position and surface normal even when the approach angle is badly misaligned. The septa stop the lobules sliding sideways, so the pad stays thin and stable rather than squelching out from under the load.",
+  "bio_scale_mm": [
+    10.0,
+    18.0
+  ],
+  "print_scale_mm": [
+    15.0,
+    25.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "pad_thickness",
+      "min": 2,
+      "max": 6,
+      "unit": "mm",
+      "note": "proposed; sets tilt compliance of the core, no source states pad dimensions"
+    },
+    {
+      "name": "pad_footprint_diameter",
+      "min": 12,
+      "max": 25,
+      "unit": "mm",
+      "note": "proposed; fingertip pad for a cobot parallel jaw"
+    },
+    {
+      "name": "sensing_core_standoff_below_surface",
+      "min": 1,
+      "max": 4,
+      "unit": "mm",
+      "note": "proposed; rigid core potted inside the soft layer, as in the polyurethane-embedded MARG module (Cheret 2024)"
+    },
+    {
+      "name": "elastomer_hardness",
+      "min": 30,
+      "max": 95,
+      "unit": "Shore A",
+      "note": "source only says flexible polyurethane, durometer unstated"
+    },
+    {
+      "name": "max_usable_tilt_from_surface_normal",
+      "min": 0,
+      "max": 30,
+      "unit": "deg",
+      "note": "source reports it works when approach angle is not aligned with surface normals, no angle given"
+    },
+    {
+      "name": "probe_spacing",
+      "min": 20,
+      "max": 20,
+      "unit": "mm",
+      "note": "source probes the surface at 2 cm spacing in X-Y"
+    },
+    {
+      "name": "contact_localisation_error",
+      "min": 1,
+      "max": 5,
+      "unit": "mm",
+      "note": "tactile reconstruction about 1 mm avg (Cheret 2024); GelTip 5 mm avg, under 1 mm best"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2402.18511",
+      "title": "Leveraging Compliant Tactile Perception for Haptic Blind Surface Reconstruction",
+      "year": 2024,
+      "resolved": true
+    },
+    {
+      "doi": "10.1109/iros45743.2020",
+      "arxiv": "2008.05404",
+      "title": "GelTip: A Finger-shaped Optical Tactile Sensor for Robotic Manipulation",
+      "year": 2020,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "conform",
+    "wipe",
+    "grasp",
+    "clean"
+  ],
+  "confidence": 0.85,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: a compliant upgrade of the library's pad_plain and pad_pocket tips; no existing brick makes the pad itself the sensing compliance element. Bio content (pulp lobules, septa, normal-to-shear conversion) is my own general knowledge, none of these hits studies fingertip tissue; the sources give only the engineered analog, a compliant body with magnetic, inertial and barometric sensors potted in flexible polyurethane whose deformation gives contact position and surface normal, about 1 mm reconstruction error, working at misaligned approach angles. Print scale chosen for a fingertip pad on a cobot parallel jaw because the source states no module dimensions. Both evidence lists are empty on purpose: the only FDM artefacts in Cheret 2024 are the five PLA test surfaces being probed (80 x 80 mm to 200 x 160 mm), not a printed pad. GelTip was abstract-only here, so its build process is not recorded as print evidence.",
+  "provenance": {
+    "query": "compliant end effector surface",
+    "seed": "s156",
+    "source": "arxiv",
+    "worker": "s156",
+    "batch": 1
+  }
+}

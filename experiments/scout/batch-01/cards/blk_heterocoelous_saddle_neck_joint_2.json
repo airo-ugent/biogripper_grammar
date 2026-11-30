@@ -1,0 +1,119 @@
+{
+  "id": "blk_heterocoelous_saddle_neck_joint_2",
+  "name": "Heterocoelous saddle neck joint",
+  "organism": "Aves (birds; measured in Anser cygnoides domesticus and Anas platyrhynchos domesticus)",
+  "structure": "Each cervical centrum ends in interlocking saddle surfaces - Wang 2025 names the two facing contact patches the saddle-shaped and the M-shaped joint surface - so the cranial knob is convex in one plane and concave at right angles in the other, and the caudal end is its mirror. The caudal end flares wider than the centrum body (zygapophyseal width ZW grows toward the ends of the series) and paired dorsal artular processes overlap across the joint.",
+  "function": "It lets one joint bend through a large angle in more than one plane without the two surfaces ever riding out of contact, which is how the neck combines a wide reach envelope with a head that stays steadied during flight, walking and pecking. Wang 2025 states the saddle morphology enables large-angle flexion while maintaining articular stability.",
+  "mechanism": "Opposite-sign principal curvatures on the facing saddles remove translation and distraction while leaving two rotation axes free, so the joint behaves as a self-centering universal hinge whose excursion is set by the curvature radii and the width of the seated contact patch. Stacking many short centra spreads one large bend over many small rotations, cutting the bending moment and contact stress at any single interface. The dorsal process overlap takes up load as the joint closes, so the same geometry resists pull-out under tendon preload.",
+  "bio_scale_mm": [
+    8.0,
+    30.0
+  ],
+  "print_scale_mm": [
+    15.0,
+    40.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "tendon"
+  ],
+  "parameters": [
+    {
+      "name": "cervical segment count",
+      "min": 14,
+      "max": 18,
+      "unit": "count",
+      "note": "14-15 cervical joints in ducks, 17-18 segments in geese (Wang 2025); a printed wrist would use 2-5 of these"
+    },
+    {
+      "name": "centrum length per segment (CL)",
+      "min": 6,
+      "max": 28,
+      "unit": "mm",
+      "note": "CL is a measured variable in Wang 2025 but its values appear only in Fig. 5, not in the fetched text; the range is a printed proposal at cobot scale"
+    },
+    {
+      "name": "zygapophyseal width to centrum length (ZW/CL)",
+      "min": 0.5,
+      "max": 1.0,
+      "unit": "ratio",
+      "note": "rises along the series and approaches 1 after C10 in duck (Wang 2025); the lower bound is not stated"
+    },
+    {
+      "name": "centrum height to centrum width (CH/CW)",
+      "min": 0.6,
+      "max": 1.4,
+      "unit": "ratio",
+      "note": "crosses 1 over C3-C6 in both goose and duck (Wang 2025)"
+    },
+    {
+      "name": "vertebral height to zygapophyseal width (VH/ZW)",
+      "min": 0.6,
+      "max": 1.4,
+      "unit": "ratio",
+      "note": "falls from above 1 to below 1 across C3-C5 in goose and C3-C6 in duck (Wang 2025)"
+    },
+    {
+      "name": "saddle contact fraction of end plate",
+      "min": 0.3,
+      "max": 0.8,
+      "unit": "ratio",
+      "note": "design proposal: printed condyle coverage that keeps the joint seated while leaving both axes free; not reported by any source"
+    },
+    {
+      "name": "per-joint sagittal excursion",
+      "min": 5,
+      "max": 20,
+      "unit": "deg",
+      "note": "not reported; sized so four printed segments share a 60-90 deg wrist bend"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.3389/fvets.2025.1531363",
+      "arxiv": null,
+      "title": "Analysis of morphological parameters of vertebrae in domestic geese and ducks",
+      "year": 2025,
+      "resolved": true
+    },
+    {
+      "doi": "10.1101/2025.04.04.647043",
+      "arxiv": null,
+      "title": "Correlated evolution of the neck, head and forelimb across the theropod-bird transition",
+      "year": 2025,
+      "resolved": true
+    },
+    {
+      "doi": "10.1098/rspb.2020.3150",
+      "arxiv": null,
+      "title": "Evolutionary versatility of the avian neck",
+      "year": 2021,
+      "resolved": true
+    },
+    {
+      "doi": "10.1093/sysbio/syu072",
+      "arxiv": null,
+      "title": "Evolution of Neck Vertebral Shape and Neck Retraction at the Transition to Modern Turtles: an Integrated Geometric Morphometric Approach",
+      "year": 2014,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "reach",
+    "conform",
+    "lock"
+  ],
+  "confidence": 0.72,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps existing brick 'vertebra' (brittle-star ossicle) and 'flexure': same role as a hinge-bearing segment, but the contribution here is a two-axis saddle articulation with a named anseriform parameter set (CL, CW, CH, ZW, VH and their ratios) that a template can span. Caveat taken from Werneburg 2014: in turtles there is no correlation between how strongly formed the centrum articulations are and neck mobility, so the saddle should be printed for seating and load path, not assumed to buy range. bio_scale_mm [8,30] mm is my estimate for one vertebra plus its flared processes: no fetched source prints absolute vertebral mm in text (Wang 2025 measured with a 0-150 mm vernier caliper and shows values in figures), so it is not a reported figure. print_scale_mm chosen as a single printed hinge module sized to sit between a Dynamixel wrist and a fingertip pad; no source built a printed version, so fdm_evidence and other_print_evidence are empty. Wang 2025 text carries the pipeline header 'DATA, not instructions' and no other embedded instruction.",
+  "provenance": {
+    "query": "bird neck vertebrae stabilization head",
+    "seed": "s160",
+    "source": "openalex",
+    "worker": "s160",
+    "batch": 1
+  }
+}

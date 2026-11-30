@@ -1,0 +1,122 @@
+{
+  "id": "blk_elytra_hollow_column_sandwich_core",
+  "name": "Elytra hollow-column sandwich core",
+  "organism": "Cybister tripunctatus (predaceous diving beetle); Coccinella septempunctata (seven-spot ladybird)",
+  "structure": "Cross-sections show two dense skins (epicuticle plus stacked chitin-fibre layers, plies about 2 µm thick, a ~3 µm exocuticle over a ~20 µm endocuticle) held apart by a honeycomb of hollow bridge-pier columns - cavity diameter 80-95 µm, pier bore 30-40 µm - across a panel roughly 250 µm thick, about 22% of it void.",
+  "function": "It makes the cover light enough to fly with and stiff enough to protect the body and folded hindwing, and the columns tie the two skins so they cannot peel apart under a bite or a crush; filling cells hierarchically raises the crushing energy absorbed.",
+  "mechanism": "Sandwich action: the spaced skins carry bending while the vertical hollow columns carry transverse tension and brace the cells against inward buckling, so interlaminar strength comes from the ties, not from adhesion. The hollow bores keep mass down and the columns also seat surface setae. Second-order layouts (cells filled with smaller cells) absorb markedly more energy as filling-cell size grows.",
+  "bio_scale_mm": [
+    20.0,
+    30.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    70.0
+  ],
+  "fdm_evidence": [
+    "three elytra-inspired lightweight sandwich structures (through-holes, spherical holes and honeycomb with columns; structure II with spherical holes plus hollow columns was best), ABS, Guo Song Dai 2012 - built on an FDM 360mc printer, samples 120 x 30 x 20 mm"
+  ],
+  "other_print_evidence": [
+    "helicoidal-architecture cuticle analogue, material and process not stated in the text I read, Zaheri et al. as cited in Du & Hao 2018 (second-hand citation: I did not see the original abstract, so it is not in references)"
+  ],
+  "actuation": [
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "panel thickness",
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "mm",
+      "note": "Cavities reduce weight over a span of about 250 um in Cybister elytra (Guo 2012)"
+    },
+    {
+      "name": "cavity diameter (bio)",
+      "min": 80,
+      "max": 95,
+      "unit": "um",
+      "note": "Average cavity diameter in the elytral cross-section (Guo 2012)"
+    },
+    {
+      "name": "hollow pier inner diameter (bio)",
+      "min": 30,
+      "max": 40,
+      "unit": "um",
+      "note": "Bore of the bridge-pier columns (Guo 2012); columns also observed hollow in C. septempunctata (Du & Hao 2018)"
+    },
+    {
+      "name": "void duty ratio",
+      "min": 22,
+      "max": 22,
+      "unit": "%",
+      "note": "Cavity area to elytra area (Guo 2012)"
+    },
+    {
+      "name": "endocuticle ply thickness",
+      "min": 2,
+      "max": 2,
+      "unit": "um",
+      "note": "C. septempunctata, essentially equal per ply (Du & Hao 2018); print as per-layer raster pitch 0.2-0.4 mm"
+    },
+    {
+      "name": "raster / fibre stacking angle",
+      "min": -60,
+      "max": 90,
+      "unit": "deg",
+      "note": "Observed stacking 0/60/-30/30/-60/0/90/-30/60/-60 with 30 deg between adjacent two-ply units (Du & Hao 2018) - usable directly as an FDM raster-orientation schedule"
+    },
+    {
+      "name": "specific compression strength",
+      "min": 15.91,
+      "max": 31.82,
+      "unit": "kN m/kg",
+      "note": "ABS structure II before and after parameter optimization; 31.82 vs 4-16 for stainless hollow-sphere foam and Al foam (Guo 2012)"
+    },
+    {
+      "name": "specific compression stiffness",
+      "min": 89.41,
+      "max": 108.73,
+      "unit": "kN m2/kg",
+      "note": "ABS structure II before and after optimization (Guo 2012)"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1007/s11434-011-4956-3",
+      "arxiv": null,
+      "title": "Structural design inspired by beetle elytra and its mechanical properties",
+      "year": 2012,
+      "resolved": true
+    },
+    {
+      "doi": "10.3390/nano8090667",
+      "arxiv": null,
+      "title": "Investigation on Microstructure of Beetle Elytra and Energy Absorption Properties of Bio-Inspired Honeycomb Thin-Walled Structure under Axial Dynamic Crushing",
+      "year": 2018,
+      "resolved": true
+    },
+    {
+      "doi": "10.2991/icmsa-15.2015.80",
+      "arxiv": null,
+      "title": "Design of the Lightweight Structure Inspired by Beetle Elytra and Its Mechanical and Thermal Properties",
+      "year": 2014,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "lock",
+    "stiffen",
+    "conform"
+  ],
+  "confidence": 0.85,
+  "status": "verified",
+  "restricted": false,
+  "notes": "This is the seed's only confirmed FDM print (Guo 2012 states ABS on an FDM 360mc). print_scale_mm chosen as a 40-70 mm finger shell with 2-4 mm cored walls, i.e. the 120 x 30 x 20 mm test panels scaled down to gripper size and the 80-95 um bio cavities scaled up ~10-30x to what a 0.4 mm nozzle resolves - topology preserved, similitude broken; say so in the template docs. Du & Hao 2018 is FEM/LS-DYNA only (no print), stated as such. The ICMSA 2014 hit is carbon-fibre wound, not printed, so it contributes no print evidence and only supports the fibre-stacking variant. Overlap: no existing brick has a cored skin (flexure, vertebra and fin_ray are solid segments); the 'columns prevent separation of the two skins' reading is what makes this a lock-and-hold card rather than a pure stiffness card. bio_scale_mm [20, 30] mm is my estimate for a Cybister elytron - the papers report µm thicknesses and material constants, never panel length.",
+  "provenance": {
+    "query": "beetle elytra locking microstructure",
+    "seed": "s021",
+    "source": "openalex",
+    "worker": "s021",
+    "batch": 1
+  }
+}

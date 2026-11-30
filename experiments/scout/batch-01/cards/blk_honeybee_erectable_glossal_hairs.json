@@ -1,0 +1,105 @@
+{
+  "id": "blk_honeybee_erectable_glossal_hairs",
+  "name": "Honeybee erectable glossal hairs",
+  "organism": "Apis mellifera ligustica (Italian honeybee)",
+  "structure": "The glossa is a blade carried on a sheath, pushed out through and pulled back inside a temporary tube formed by the surrounding mouthparts, and it bears actively erectable hairs along its surface. The animal controls the erection angle of those hairs during the feeding cycle.",
+  "function": "Raising the hairs on the pulling stroke enlarges the glossal surface and the nectar-trapping volume, so more liquid is carried into the mouth per lap. Lowering them on the pushing stroke cuts the energy needed to drive the tongue through the fluid.",
+  "mechanism": "Erection angle switches the effective surface area and the apparent wettability of the same array: at higher angles the contact angle falls and the measured area grows, so liquid spreads into the hairs and is held between them. The array therefore behaves as a directional, switchable surface - low-drag and dry going in, wet and high-volume coming out - with the fluid load itself helping to raise the hairs on the return stroke.",
+  "bio_scale_mm": [
+    2.0,
+    4.0
+  ],
+  "print_scale_mm": [
+    12.0,
+    35.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "hydraulic"
+  ],
+  "parameters": [
+    {
+      "name": "erection_angle_deg",
+      "min": 20,
+      "max": 90,
+      "unit": "deg",
+      "note": "source varies erection angle and measures its effect but reports no angle values in the abstract; sweep is proposed"
+    },
+    {
+      "name": "sugar_mass_concentration_percent",
+      "min": 25,
+      "max": 55,
+      "unit": "% m/m",
+      "note": "test concentrations used in the source (25-45% wettability series, plus 35/45/55% points)"
+    },
+    {
+      "name": "hair_length_mm",
+      "min": 0.5,
+      "max": 2.5,
+      "unit": "mm",
+      "note": "proposed print sweep, not from source"
+    },
+    {
+      "name": "hair_pitch_mm",
+      "min": 0.6,
+      "max": 2.0,
+      "unit": "mm",
+      "note": "proposed; sets the capillary gap that holds liquid when erect"
+    },
+    {
+      "name": "sealing_gap_mm",
+      "min": 0.2,
+      "max": 1.2,
+      "unit": "mm",
+      "note": "proposed preload of the gap the blade slides through, the printed analogue of the temporary food tube"
+    },
+    {
+      "name": "protraction_stroke_mm",
+      "min": 8,
+      "max": 25,
+      "unit": "mm",
+      "note": "proposed, borrowed from the bat lapping stroke scale; the source gives no stroke length"
+    },
+    {
+      "name": "contact_angle_deg",
+      "min": null,
+      "max": null,
+      "unit": "deg",
+      "note": "direction of effect only: falls as erection angle rises; no numeric values in the text I read"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1093/jisesa/iev143",
+      "arxiv": null,
+      "title": "Switchable Wettability of the Honeybee's Tongue Surface Regulated by Erectable Glossal Hairs",
+      "year": 2015,
+      "resolved": true
+    },
+    {
+      "doi": "10.1126/sciadv.1500525",
+      "arxiv": null,
+      "title": "Nectar uptake in bats using a pumping-tongue mechanism",
+      "year": 2015,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "wipe",
+    "brush",
+    "capture"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Abstract only; no full text retrieved, and no print evidence of any kind. Overlaps the bat brush card functionally (erectile hair mop) - Tschapka 2015 is cited here because it records the same hair erection being actively driven in the mammalian tongue, i.e. convergence, and because the honeybee abstract itself names the lapping brush-tongue animals generally. Its distinct engineering value is the switch rather than the mop: one bristle array that is deliberately low-drag on one half of the stroke and liquid-holding on the other, which is what a wiping brick needs if it must pick up and release cleaning fluid without a separate pump. The sealing gap parameter is the second novel bit (a blade that slides through a compliant throat, the insect's temporary tube) and is a candidate for the debris-capture class as a self-cleaning pass-through. bio_scale_mm 2-4 mm is my estimate of a worker honeybee glossa; the source reports no length. print_scale_mm is a 5-10x fingertip blade. Doubt: switchable wettability in the insect depends on micro-texture and surface chemistry, so a plain TPU print reproduces the area-change effect but probably not the contact-angle hysteresis.",
+  "provenance": {
+    "query": "bat tongue hairs nectar feeding",
+    "seed": "s088",
+    "source": "openalex",
+    "worker": "s088",
+    "batch": 1
+  }
+}

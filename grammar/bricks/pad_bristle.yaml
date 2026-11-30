@@ -1,0 +1,37 @@
+# 2026-10-21 (cad-engineer): batch-4 merges. `rake_deg` 0 to 40 (default 0; blk_backward_raked_bristle_friction_diode,
+# blk_raked_fdm_bristle_legs_vibration_drive): bristles lean with their tips proximal, each layer the bristle_d_mm
+# circle shifted along the lean; 40 keeps the overhang 10 deg inside the brick's 50; rules: bristle force about 1/L^3
+# in bristle_h_mm (blk_length_tuned_flat_bristle_field), the coupon records layer height and speed
+# (blk_layer_height_tuned_tpu_95a_bristle); the drop-and-hairline and drawn routes are toolpaths, not parameters.
+# docs/decisions/2026-10-21-pad_bristle-rake.md
+# 2026-10-20 (cad-engineer): batch-3 merges (6: string-drawn and bridged bristle routes, raster-steered TPU
+# cantilevers, the gap-sized and softer-bristle rules) are sources, print-route and composition rules; no parameter or
+# geometry change, docs/decisions/2026-10-20-batch-03-merge-variants.md
+# 2026-10-16: pin_holes(p) query for the joint links, docs/decisions/2026-10-16-chain-joint-links.md (no geometry change)
+name: pad_bristle
+family: tip
+restricted: false
+status: template   # template | available | printed_ok | unavailable | pending_drawing
+sources: [blk_cat_tongue_cavo_papillae_comb, blk_long_span_bridged_brush_tuft, blk_tapered_rooted_hair_bristle_array, blk_bristle_layout_switches_translation_to, blk_thin_wall_pla_bristle_beats_soft_resin, blk_bridged_bristle_tuft_freed_by_cutting, blk_drag_strung_single_root_bristle_field, blk_gap_sized_conical_bristle_interference, blk_raster_steered_printed_tpu_bristle, blk_softer_bristles_clean_better_while, blk_string_drawn_fdm_bristle_field, blk_anchor_drop_printed_hairline_pile, blk_backward_raked_bristle_friction_diode, blk_layer_height_tuned_tpu_95a_bristle, blk_length_tuned_flat_bristle_field, blk_raked_fdm_bristle_legs_vibration_drive, blk_z_lift_drawn_upright_printed_hair]   # blk_insect_grooming_comb once that card exists
+biology: insect grooming setae and combs
+ports: {mech_in: pin2}
+params:
+  length_mm:        {min: 8.0, max: 30.0, default: 16.0}
+  bristle_pitch_mm: {min: 1.0, max: 3.0,  default: 2.0}
+  bristle_h_mm:     {min: 2,   max: 8,    default: 5}
+  bristle_d_mm:     {min: 0.6, max: 1.2,  default: 0.8}
+  material:         {enum: [tpu95a], default: tpu95a}
+  rake_deg:         {min: 0,   max: 40,   default: 0}   # tips lean proximally from the face normal; 2026-10-21
+printability:
+  min_wall_mm: {tpu95a: 0.8}
+  max_overhang_deg: 50
+  orientation: bristles_up
+  notes: 'rake_deg is the bristle overhang from vertical (bristles up), at most 40 against the
+    50 limit; every layer is the bristle_d_mm circle, so the section across the lean is
+    bristle_d_mm cos rake_deg and the slenderness check uses bristle_h_mm / (bristle_d_mm cos^2
+    rake_deg); roots shift distally so the tips stay over the pad, rake reduced to fit where no row
+    does. Tuft force goes as about 1/L^3: a 1.5 mm change of bristle_h_mm turns a field from soft to
+    hard (rank 7). The bristle coupon records layer height and print speed (as-printed TPU 95A read
+    60.9 to 74.6 Shore A over settings, rank 13)'
+cad: biogripper.compiler.cad.tips:PadBristleCAD
+mjcf: {geom: box}

@@ -1,0 +1,75 @@
+{
+  "scene": "scene3_cloth_hold_genesis_cpu_n10_dryrun",
+  "date": "2026-10-14T15:23:45+0200",
+  "machine": {
+    "host": "mammoet",
+    "cpu": "x86_64",
+    "ncpu": 64,
+    "python": "3.12.3"
+  },
+  "params": {
+    "joint_stiffness_nm_per_rad": {
+      "value": 0.04,
+      "source": "default (plan Task 14: vertebra tpu95a 40 N mm/rad)"
+    },
+    "joint_damping_nms_per_rad": {
+      "value": 0.002,
+      "source": "default (plan Task 14: vertebra tpu95a 2.0 N mm s/rad)"
+    },
+    "tendon_friction": {
+      "value": 0.0,
+      "source": "spike: off in both engines so that scene 1 compares the tendon model only"
+    },
+    "pad_friction": {
+      "value": 0.6,
+      "source": "default (plan Task 14: pad_plain 0.6)"
+    },
+    "finger_grip_friction": {
+      "value": 1.0,
+      "source": "spike: rigid finger on microfibre, not calibrated"
+    },
+    "pad_young_pa": {
+      "value": 200000.0,
+      "source": "spike: folded microfibre, not measured (wiping coupon, Task 18); 5 N compresses the 5 mm pad by about 0.3 mm"
+    },
+    "pad_poisson": {
+      "value": 0.2,
+      "source": "spike"
+    },
+    "pad_mass_kg": {
+      "value": 0.002,
+      "source": "spike: 20 x 20 x 5 mm folded microfibre"
+    },
+    "cloth_mass_kg": {
+      "value": 0.012,
+      "source": "spike: 300 g/m2 microfibre, 20 x 20 cm"
+    },
+    "joint_armature_kgm2": {
+      "value": 2e-06,
+      "source": "spike: regularisation for 1 kHz with mg-scale tip segments"
+    }
+  },
+  "engine": "genesis",
+  "genesis_version": "1.4.4",
+  "backend": "cpu",
+  "n_envs": 10,
+  "cloth_model": "PBD",
+  "steps": 20,
+  "full_episode": false,
+  "build_s": 4.898381860926747,
+  "wall_s": 5.498467584140599,
+  "wall_s_per_env": 0.5498467584140598,
+  "us_per_step": 274923.37920702994,
+  "rss_after_build_gb": 1.763136,
+  "rss_peak_gb": 1.778972,
+  "held_env0": false,
+  "held_frac": 0.0,
+  "nodes_between_fingers_env0": 0,
+  "cloth_zmax_end_m_env0": 0.0010000000474974513,
+  "penetration_table_max_mm": 0.0,
+  "penetration_finger_max_mm": 0.0,
+  "particle_radius_mm": 1.0,
+  "nan": false,
+  "pad_side_m": 0.02,
+  "pad_th_m": 0.005
+}

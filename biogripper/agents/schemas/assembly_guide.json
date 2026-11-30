@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "properties": {
+    "sections": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "sections"
+  ]
+}

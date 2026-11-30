@@ -1,0 +1,87 @@
+{
+  "id": "blk_cable_constricted_enveloping_pocket",
+  "name": "Cable-constricted enveloping pocket",
+  "organism": "None in source (drawstring gripper; scout's named analog is an encircling constrictor loop)",
+  "structure": "A ring of printed TPU pockets around an open volume, each with a steel wire integrated in it, so pulling the wires closes the pockets together into a pouch around the object. The authors stress few components and low mass against rigid or vacuum grippers.",
+  "function": "It harvests fruit without bruising it and without size-specific tooling: on tomatoes inside its effective size range the reported immediate damage rate is 0% and the five-day bruising rate under 9%, with one cuff covering a range of diameters.",
+  "mechanism": "Constriction rather than pinching: cable tension shrinks the pocket circumference so the wall bears over a broad area and pressure is distributed uniformly instead of concentrating at two jaw points. A servo pulls the cable and its own motor feedback bounds the force, so grip strength is tunable and adjustable per object. That uniform wall pressure is what lets one geometry suit soft rounded bodies of different size.",
+  "bio_scale_mm": [
+    40.0,
+    70.0
+  ],
+  "print_scale_mm": [
+    45.0,
+    90.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "ANGEL gripper pockets printed in TPU with integrated steel wires, cable-driven and servo-actuated; print process not stated in the abstract, Patel et al. 2025"
+  ],
+  "actuation": [
+    "servo",
+    "tendon"
+  ],
+  "parameters": [
+    {
+      "name": "enveloped object diameter",
+      "min": 40,
+      "max": 70,
+      "unit": "mm",
+      "note": "my estimate for a tomato, only to size the cuff; the source speaks of an effective size range without numbers"
+    },
+    {
+      "name": "pocket wall thickness",
+      "min": 2,
+      "max": 4,
+      "unit": "mm",
+      "note": "proposed by me; the wall is structure, guide and contact face at once, so it sets the squeeze compliance"
+    },
+    {
+      "name": "pocket count around the envelope",
+      "min": null,
+      "max": null,
+      "unit": "count",
+      "note": "abstract claims few components without a count; sweep 3 to 6"
+    },
+    {
+      "name": "immediate damage rate",
+      "min": 0,
+      "max": 0,
+      "unit": "%",
+      "note": "reported outcome on tomatoes inside the effective size range"
+    },
+    {
+      "name": "delayed bruising at 5 days",
+      "min": null,
+      "max": 9,
+      "unit": "%",
+      "note": "under 9%, the pressure-uniformity claim in one number"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2510.18127",
+      "title": "ANGEL: A Novel Gripper for Versatile and Light-touch Fruit Harvesting",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap",
+    "conform",
+    "capture"
+  ],
+  "confidence": 0.75,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: blk_spiral_constricting_collar, blk_constrictor_loop_against_high_friction and blk_snake_constriction_coil_loops all constrict around an object, but by pneumatic or tendon-driven coil; here the printed pocket is simultaneously wall, cable guide and contact face, and a servo bounds the squeeze by motor feedback. Not the same as brick pad_pocket, which is a sensing pocket. Same geometry could hold a wiping pad or instrument round a curved surface without point loading. arXiv preprint of 2025, abstract only; TPU is named without a process, so it stays out of fdm_evidence even though filament extrusion is the likely route, and the wire anchor in the print is unstressed.",
+  "provenance": {
+    "query": "robot gripper cleaning wiping servo 3D printed",
+    "seed": "v028",
+    "source": "s2",
+    "worker": "v028",
+    "batch": 2
+  }
+}

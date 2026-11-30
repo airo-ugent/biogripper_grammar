@@ -1,0 +1,94 @@
+{
+  "id": "blk_spring_array_thin_sheet_tpu_fingertip",
+  "name": "Spring-array thin-sheet TPU fingertip pad",
+  "organism": "None - engineered TPU pad; the source's only comparator is a cast-urethane finger pad, not an organism",
+  "structure": "A finger pad built as an ensemble of individual TPU sheets about 0.4 mm thin, arranged so that in cross-section the pad reads as an array of springs, carried on the 30 mm wide PLA distal link by push-fit pins. A variant printed adapter holds a strip of self-adhesive 6 mm foam tape instead.",
+  "function": "It gives a hard 90A-95A TPU print a soft, grippy contact face, so the pad conforms onto the object while the material itself keeps enough friction to hold YCB objects under grasp perturbations.",
+  "mechanism": "Compliance comes from geometry rather than a soft filament: the thin webs cantilever and spread apart under load, dropping the effective normal stiffness far below the bulk TPU while keeping the contact face thin and high-friction. Sheet thickness, sheet spacing and how many springs the array packs set the stiffness, and the same hard spool prints both the pad and the joints. The foam-tape adapter is the softer fallback where more grip is needed, and the authors concede cast urethane is still grippier than their printed pad.",
+  "bio_scale_mm": [
+    0.4,
+    0.4
+  ],
+  "print_scale_mm": [
+    15.0,
+    30.0
+  ],
+  "fdm_evidence": [
+    "TPU finger pads (4 per gripper) as arrays of 0.4 mm thin sheets, Amazon Basics TPU estimated Shore 90A-95A, Prusa i3 MK3S, Zhou & Spiers 2023",
+    "TPU finger-pad adapter carrying self-adhesive 6 mm foam tape, TPU plus adhesive foam, Prusa i3 MK3S, Zhou & Spiers 2023"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "sheet_thickness",
+      "min": 0.4,
+      "max": 0.8,
+      "unit": "mm",
+      "note": "0.4 mm as printed, one extrusion width on a 0.4 mm nozzle; thicker sheets stiffen the array"
+    },
+    {
+      "name": "pad_width",
+      "min": 30,
+      "max": 30,
+      "unit": "mm",
+      "note": "matched to the PLA finger link the pad mounts on; the pad footprint itself is not stated"
+    },
+    {
+      "name": "sheet_spacing",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "not stated; the gap that sets how far the springs can spread"
+    },
+    {
+      "name": "springs_per_array",
+      "min": null,
+      "max": null,
+      "unit": "count",
+      "note": "not stated; the array count is the main stiffness knob a template would sweep"
+    },
+    {
+      "name": "backing_foam_thickness",
+      "min": 6,
+      "max": 6,
+      "unit": "mm",
+      "note": "adhesive foam tape alternative that improved grasping in the source"
+    },
+    {
+      "name": "tpu_hardness",
+      "min": 90,
+      "max": 95,
+      "unit": "Shore A (authors' estimate)",
+      "note": "manufacturer gives no rating; 85A TPU is available but needs a direct-drive extruder"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2305.17029",
+      "title": "InstaGrasp: An Entirely 3D Printed Adaptive Gripper with TPU Soft Elements and Minimal Assembly Time",
+      "year": 2023,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "conform",
+    "grasp",
+    "wipe"
+  ],
+  "confidence": 0.8,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps brick family `pad_plain` (sources blk_heel_pad_compartmented_lattice, blk_mammalian_fingertip_digital_pulp) and the primate/human pad cluster (blk_primate_fingertip_rubber_contact_pad, blk_human_fingertip_dual_stiffness_pad); the new content is a filament route to a compliant pad whose softness is structural (0.4 mm spring array) instead of a soft cast, plus the printed TPU 6 mm foam-tape adapter. bio_scale_mm carries the 0.4 mm sheet because no organism is involved; print_scale_mm is my proposal, a 15 x 30 mm pad on the source's 30 mm link width, since the paper gives no pad footprint. Doubt: the durability rig deliberately excluded the pads (earlier pad iterations were chosen only for how firmly they tripped the switches), so array fatigue, spacing and any force number are untested and unreported; for wiping a held cloth I would expect the foam-tape variant to win.",
+  "provenance": {
+    "query": "TPU flexure",
+    "seed": "t002",
+    "source": "arxiv",
+    "worker": "t002",
+    "batch": 2
+  }
+}

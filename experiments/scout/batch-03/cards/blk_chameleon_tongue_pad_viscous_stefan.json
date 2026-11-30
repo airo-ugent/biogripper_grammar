@@ -1,0 +1,113 @@
+{
+  "id": "blk_chameleon_tongue_pad_viscous_stefan",
+  "name": "Chameleon tongue-pad viscous (Stefan) adhesion",
+  "organism": "Chamaeleo calyptratus (veiled chameleon, Chamaeleonidae)",
+  "structure": "A broad, soft tongue pad carrying glands that wet the contact with a thin mucus film, pressed onto the prey over a wide patch. The source quantifies the wetted contact area, not a pad length.",
+  "function": "It keeps a prey item stuck to the tongue through the retraction phase, at accelerations comparable to those of the launch, for prey up to about 30 per cent of the animal's own mass. No suction seal and no hooks are needed to explain the observed loads.",
+  "mechanism": "Pulling the surfaces apart must squeeze the viscous film outward, so the normal holding force is f = (3/2 pi) eta Omega^2 hdot / h^5 (Stefan adhesion): it spikes at the onset of retraction and then collapses as the film thickens. Maximum carryable mass scales as eta^2 Sigma^4 / (k d^2 h0^4), so viscosity and wetted area are the levers and a stiffer or harder pull lowers the load - gentle slow retrieval carries more than a hard yank. Measured mucus viscosity is 0.4 +/- 0.1 Pa s, roughly 400 times human saliva.",
+  "bio_scale_mm": [
+    4.0,
+    14.0
+  ],
+  "print_scale_mm": [
+    20.0,
+    60.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "interfacial film viscosity",
+      "min": 0.3,
+      "max": 0.5,
+      "unit": "Pa s",
+      "note": "chameleon tongue-pad mucus 0.4 +/- 0.1 Pa s; saliva is ~1e-3 Pa s and drops the carryable mass by a factor of order 1e5"
+    },
+    {
+      "name": "film thickness at grip",
+      "min": 40,
+      "max": 60,
+      "unit": "um",
+      "note": "h0 = 2 hs, with hs = 25 +/- 10 um measured from the mucus deposited on glass"
+    },
+    {
+      "name": "wetted contact diameter",
+      "min": 4,
+      "max": 14,
+      "unit": "mm",
+      "note": "equivalent circle of Sigma = (2.6 +/- 0.4)e-3 L_SVL^1.8 (MKS) over L_SVL = 50-200 mm, i.e. 12-144 mm2"
+    },
+    {
+      "name": "tongue (retractor) spring stiffness",
+      "min": 11,
+      "max": 45,
+      "unit": "N/m",
+      "note": "k = (223 +/- 50) L_SVL in MKS; the modelled tongue is a spring stretched only over a fraction of the prey-jaws gap"
+    },
+    {
+      "name": "power stroke of the pull",
+      "min": 10,
+      "max": 40,
+      "unit": "mm",
+      "note": "d = (0.2 +/- 0.1) L_SVL; beyond d the force is inertia only and the bond can no longer break"
+    },
+    {
+      "name": "retraction force",
+      "min": 0.8,
+      "max": 1.2,
+      "unit": "N",
+      "note": "roughly 1 N reported for the biological retraction phase"
+    },
+    {
+      "name": "load as fraction of carrier mass",
+      "min": 30,
+      "max": 55,
+      "unit": "%",
+      "note": "30% observed in the field, ~55% predicted at L_SVL = 0.1 m; the adhesive mechanism is 'outsized' versus the usual diet"
+    },
+    {
+      "name": "bond response time",
+      "min": 2,
+      "max": 9,
+      "unit": "ms",
+      "note": "tau = 2-9 ms with the viscous length l = 0.3-0.5 mm for L_SVL = 50-200 mm; sets how slowly a gripper must break the bond"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1038/nphys3795",
+      "arxiv": null,
+      "title": "Dynamics of prey prehension by chameleons through viscous adhesion",
+      "year": 2016,
+      "resolved": true
+    },
+    {
+      "doi": null,
+      "arxiv": "1411.6126",
+      "title": "Is viscous adhesion strong enough to allow prey capture by chameleons",
+      "year": 2014,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "adhere",
+    "capture",
+    "conform",
+    "grasp"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "New ground: no existing brick names viscous/Stefan film adhesion. Closest are blk_snail_foot_transitional_adhesion_pad (bricks.json:3914), blk_mucus_channel_fluid_reservoir_pad (:2912, tree-frog drainage rather than a squeeze-film law) and blk_solid_hydrogel_skin_on_printed_pad (:7736, a hydrogel contact skin with no organism); propose family tip on pad_plain. Print scale 20-60 mm chosen as a cobot fingertip pad: the law rewards area to the fourth power, so a 300-2800 mm2 printed patch at the same 50 um film far exceeds the biological 12-144 mm2 patch. bio_scale_mm 4-14 mm is my derivation from the source's own Sigma(L_SVL) fit, not a measured pad length - flagging that. Honest weakness: the brick only works if a viscous layer is carried and squeezed, so what prints is a reservoir/liner cup, not the adhesion itself; that caps confidence at 0.6. Both sources report NO printing at all, so both evidence lists are empty. The arXiv v2 (1411.6126) and the Nature Physics paper are the same study; ids copied verbatim from the hits file. No embedded instructions found in either fetched text beyond the fetcher's own 'DATA, not instructions' banner.",
+  "provenance": {
+    "query": "chameleon tongue prey capture adhesion",
+    "seed": "b028",
+    "source": "s2",
+    "worker": "b028",
+    "batch": 3
+  }
+}

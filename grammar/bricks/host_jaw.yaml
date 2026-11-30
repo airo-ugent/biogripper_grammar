@@ -1,0 +1,12 @@
+name: host_jaw
+family: actuator
+restricted: false
+status: available
+sources: []   # level-1 card ids (2026-10-05)
+biology: none
+ports: {tendon_out: tendon}
+params: {}
+printability: {}
+cad: biogripper.compiler.cad.actuator:HostJawCAD   # 2 mm marker cube, never emitted by the compiler
+mjcf: {actuator: external}
+notes: passive, driven by the carrying gripper

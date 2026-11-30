@@ -1,0 +1,19 @@
+# 2026-10-16: pin_holes(p) query for the joint links, docs/decisions/2026-10-16-chain-joint-links.md (no geometry change)
+name: finger_root
+family: root
+restricted: false
+status: available
+sources: [blk_thumb_saddle_cmc_opposition_joint, blk_rotatable_thumb_with_swap_in_base, blk_swappable_printed_thumb_angle_insert]   # level-1 card ids (2026-10-05)
+biology: "none (engineered support part: fixed mount; `angle_deg` is a fixed splay, not the thumb's saddle joint)"   # 2026-11-14, bio-source audit, docs/decisions/2026-11-14-retire-waterbomb-miura.md
+ports: {mech_in: m3insert, mech_out: pin2}
+params:
+  base_h_mm: {min: 10, max: 30, default: 20}
+  base_w_mm: {min: 18, max: 25, default: 18}   # min 10 -> 18 on 2026-10-14 (two M3 screws 10 mm apart with low-head counterbores), docs/decisions/2026-10-14-task-12-templates.md
+  angle_deg: {min: -15, max: 15, default: 0}
+  material:  {enum: [tpu95a, petg, pla], default: petg}
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: proximal_down   # +X up: the palm-side (proximal) face on the bed, screw bores vertical
+cad: biogripper.compiler.cad.hub:FingerRootCAD
+mjcf: {body: fixed}

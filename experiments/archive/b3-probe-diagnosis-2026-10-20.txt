@@ -1,0 +1,147 @@
+# Reproduction of the 2026-10-19 survey: 42 of 42 designs matched by design_id; largest |raw displacement difference| 0 mm, largest |g* difference| 0
+
+# Contact test: 30 mm cylinder on a box, weight + 5 N down (contact_test)
+| cylinder contact | mass kg | penetration at weight, mm | at weight + 5 N, mm | k, N/mm | contact friction (box 1.0, cylinder 0.5) |
+|---|---|---|---|---|---|
+| default | 0.02 | 0.1089 | 1.3316 | 4.09 | 1 |
+| default | 0.088 | 0.1088 | 0.5178 | 12.2 | 1 |
+| default | 0.19 | 0.1088 | 0.3474 | 21 | 1 |
+| priority | 0.02 | 0.0001 | 0.0027 | 1.95e+03 | 0.5 |
+| priority | 0.088 | 0.0001 | 0.0007 | 8.58e+03 | 0.5 |
+| priority | 0.19 | 0.0001 | 0.0004 | 1.84e+04 | 0.5 |
+| solmix | 0.02 | 0.0001 | 0.0027 | 1.9e+03 | 1 |
+| solmix | 0.088 | 0.0001 | 0.0007 | 8.29e+03 | 1 |
+| solmix | 0.19 | 0.0001 | 0.0004 | 1.8e+04 | 1 |
+
+# Variants: 42 designs each (probe key -> counts)
+| variant | held at rest | 0 / 1 / 2 axes lost | b3 of the grasps kept on both axes, min / median / max (N/mm) | bins 0-4 | largest raw displacement, mm |
+|---|---|---|---|---|---|
+| step@50 | 3 | 0 / 1 / 41 | none | 0 42 0 0 0 | 3.284e+04 |
+| step@100 | 3 | 0 / 1 / 41 | none | 42 0 0 0 0 | 3.284e+04 |
+| step+priority@50 | 3 | 0 / 2 / 40 | none | 0 42 0 0 0 | 3.229e+04 |
+| step+solmix@50 | 3 | 0 / 2 / 40 | none | 0 42 0 0 0 | 3.375e+04 |
+| step+88g@50 | 3 | 0 / 2 / 40 | none | 0 42 0 0 0 | 8290 |
+| step+190g@50 | 2 | 1 / 1 / 40 | 0.219 / 0.219 / 0.219 | 0 42 0 0 0 | 3366 |
+| step+ramp@50 | 3 | 1 / 0 / 41 | 0.259 / 0.259 / 0.259 | 0 42 0 0 0 | 4.347e+04 |
+| step+fresh_axes@50 | 3 | 0 / 1 / 41 | none | 0 42 0 0 0 | 3.01e+04 |
+| step+contact@50 | 3 | 1 / 1 / 40 | 11.3 / 11.3 / 11.3 | 0 41 0 0 1 | 2.967e+04 |
+| step+g1@50 | 3 | 1 / 0 / 41 | 3.92 / 3.92 / 3.92 | 0 41 0 0 1 | 3.284e+04 |
+| held_ramp@50 | 3 | 1 / 1 / 40 | 329 / 329 / 329 | 0 41 0 0 1 | 4088 |
+| held_ramp@100 | 3 | 1 / 1 / 40 | 329 / 329 / 329 | 41 0 0 0 1 | 4088 |
+| held_ramp-contact@50 | 3 | 0 / 1 / 41 | none | 0 42 0 0 0 | 6158 |
+| held_ramp-solmix@50 | 3 | 1 / 1 / 40 | 14.2 / 14.2 / 14.2 | 0 41 0 0 1 | 4177 |
+| held_ramp+priority@50 | 3 | 1 / 1 / 40 | 329 / 329 / 329 | 0 41 0 0 1 | 5401 |
+| held_ramp-ramp@50 | 3 | 1 / 1 / 40 | 329 / 329 / 329 | 0 41 0 0 1 | 6103 |
+| held_ramp@20g@50 | 3 | 1 / 1 / 40 | 308 / 308 / 308 | 0 41 0 0 1 | 2.115e+04 |
+| held_ramp+gravcomp@50 | 4 | 1 / 2 / 39 | 338 / 338 / 338 | 0 41 0 0 1 | 5088 |
+| held_ramp@2N@50 | 3 | 3 / 0 / 39 | 0.547 / 62.8 / 200 | 39 0 1 0 2 | 7.304 |
+| held_ramp@1N@50 | 3 | 3 / 0 / 39 | 0.292 / 64.4 / 100 | 39 1 0 0 2 | 6.838 |
+| held_ramp@g1@50 | 3 | 3 / 0 / 39 | 32.6 / 71.4 / 372 | 0 39 0 0 3 | 0.2853 |
+| held_ramp+deep@50 | 5 | 4 / 0 / 38 | 2.26 / 224 / 500 | 0 38 0 1 3 | 4088 |
+| held_ramp+gap@50 | 2 | 1 / 0 / 41 | 328 / 328 / 328 | 0 41 0 0 1 | 4506 |
+| held_ramp+deep+gap@50 | 6 | 5 / 0 / 37 | 6.5 / 65.3 / 299 | 0 37 0 0 5 | 4506 |
+
+# Before and after (all: 42 designs; cap 100 re-capped from the raw displacements)
+| probe | cap mm | held at rest | both axes kept | one axis lost | both lost or no grasp | bins 0 / 1 / 2 / 3 / 4 | b3 of the kept grasps, N/mm |
+|---|---|---|---|---|---|---|---|
+| step | 50 | 3 | 0 | 1 | 41 | 0 / 42 / 0 / 0 / 0 | [] |
+| step | 100 | 3 | 0 | 1 | 41 | 42 / 0 / 0 / 0 / 0 | [] |
+| held_ramp | 50 | 3 | 1 | 1 | 40 | 0 / 41 / 0 / 0 / 1 | [329.113] |
+| held_ramp | 100 | 3 | 1 | 1 | 40 | 41 / 0 / 0 / 0 / 1 | [329.113] |
+| held_ramp+deep+gap | 50 | 6 | 5 | 0 | 37 | 0 / 37 / 0 / 0 / 5 | [6.499, 62.124, 65.301, 101.359, 298.734] |
+| held_ramp+deep+gap | 100 | 6 | 5 | 0 | 37 | 37 / 0 / 0 / 0 / 5 | [6.499, 62.124, 65.301, 101.359, 298.734] |
+
+# Before and after (blind: 40 blind designs; cap 100 re-capped from the raw displacements)
+| probe | cap mm | held at rest | both axes kept | one axis lost | both lost or no grasp | bins 0 / 1 / 2 / 3 / 4 | b3 of the kept grasps, N/mm |
+|---|---|---|---|---|---|---|---|
+| step | 50 | 1 | 0 | 0 | 40 | 0 / 40 / 0 / 0 / 0 | [] |
+| step | 100 | 1 | 0 | 0 | 40 | 40 / 0 / 0 / 0 / 0 | [] |
+| held_ramp | 50 | 1 | 0 | 1 | 39 | 0 / 40 / 0 / 0 / 0 | [] |
+| held_ramp | 100 | 1 | 0 | 1 | 39 | 40 / 0 / 0 / 0 / 0 | [] |
+| held_ramp+deep+gap | 50 | 4 | 4 | 0 | 36 | 0 / 36 / 0 / 0 / 4 | [6.499, 62.124, 65.301, 101.359] |
+| held_ramp+deep+gap | 100 | 4 | 4 | 0 | 36 | 36 / 0 / 0 / 0 / 4 | [6.499, 62.124, 65.301, 101.359] |
+
+# Placement variants: designs that reach 10 N on the fixed cylinder with that placement (all 42 / blind 40)
+| placement | reach 10 N | blind reach 10 N | held at rest (held_ramp) | kept on both axes at 5 N |
+|---|---|---|---|---|
+| default (engage 40 mm, tool axis) | 6 | 4 | 3 | 1 |
+| held_ramp+deep | 10 | 8 | 5 | 4 |
+| held_ramp+gap | 6 | 4 | 2 | 1 |
+| held_ramp+deep+gap | 15 | 13 | 6 | 5 |
+
+# Fixture and control: step push trace (ms, x mm, gripper-cylinder normal N)
+fixture a460bbd39fbb [[5, 1.08, 10.28], [10, 4.86, 11.47], [20, 20.12, 12.13], [50, 120.53, 0.0], [100, 720.32, 0.0], [500, 27522.0, 0.0]]
+control ee87183ac012 [[5, 0.05, 16.5], [10, 0.15, 16.56], [20, 0.39, 16.31], [50, 0.9, 15.68], [100, 1.06, 16.26], [500, 1.77, 16.19]]
+
+# Ramp traces, x axis, held_ramp at g* (force N, x mm, tilt deg, contact N), designs held at rest
+fixture a460bbd39fbb com breakaway (first 0.5 N step with |x| > 1 mm): 2.5 [[0.5, 0.0, 0.0, 10.24], [1.0, 0.01, 0.02, 10.23], [1.5, 0.08, 0.11, 10.23], [2.0, 0.18, 0.24, 10.23], [2.5, 2.06, 2.16, 12.63], [3.0, 12.52, 12.04, 5.67], [3.5, 38.02, 30.8, 6.86], [4.0, 98.25, 59.09, 0.0], [4.5, 258.8, 96.58, 0.0], [5.0, 547.19, 124.66, 0.0]]
+fixture a460bbd39fbb contact breakaway (first 0.5 N step with |x| > 1 mm): 4.0 [[0.5, 0.0, 0.0, 10.24], [1.0, 0.0, 0.01, 10.24], [1.5, 0.0, 0.01, 10.24], [2.0, 0.01, 0.02, 10.24], [2.5, 0.01, 0.03, 10.24], [3.0, 0.01, 0.04, 10.24], [3.5, 0.02, 0.05, 10.24], [4.0, 2.83, 0.51, 11.24], [4.5, 6.83, 4.06, 9.12], [5.0, 6.19, 11.42, 18.16]]
+control ee87183ac012 com breakaway (first 0.5 N step with |x| > 1 mm): None [[0.5, 0.0, 0.04, 16.49], [1.0, 0.0, 0.08, 16.49], [1.5, 0.01, 0.08, 16.49], [2.0, 0.01, 0.04, 16.49], [2.5, 0.01, 0.02, 16.48], [3.0, 0.02, 0.07, 16.48], [3.5, 0.02, 0.09, 16.49], [4.0, 0.33, 0.77, 16.04], [4.5, 0.34, 0.78, 16.54], [5.0, 0.34, 0.8, 16.54]]
+control ee87183ac012 contact breakaway (first 0.5 N step with |x| > 1 mm): None [[0.5, 0.0, 0.05, 16.49], [1.0, 0.0, 0.08, 16.49], [1.5, 0.01, 0.09, 16.49], [2.0, 0.01, 0.07, 16.49], [2.5, 0.01, 0.03, 16.49], [3.0, 0.01, 0.02, 16.49], [3.5, 0.01, 0.05, 16.49], [4.0, 0.02, 0.05, 16.49], [4.5, 0.02, 0.05, 16.49], [5.0, 0.02, 0.05, 16.49]]
+blind1001_10 c68a5789aeee com breakaway (first 0.5 N step with |x| > 1 mm): 0.5 [[0.5, 1.95, 2.38, 1.41], [1.0, 9.93, 13.07, 7.29], [1.5, 9.93, 13.67, 8.36], [2.0, 9.93, 13.77, 8.66], [2.5, 10.54, 14.41, 4.23], [3.0, 16.86, 25.76, 4.01], [3.5, 52.18, 58.89, 0.0], [4.0, 180.43, 101.42, 0.0], [4.5, 422.47, 143.96, 0.0], [5.0, 792.5, 173.5, 0.0]]
+blind1001_10 c68a5789aeee contact breakaway (first 0.5 N step with |x| > 1 mm): 1.0 [[0.5, 0.6, 0.73, 8.12], [1.0, 1.47, 1.61, 8.73], [1.5, 3.08, 3.31, 7.89], [2.0, 6.13, 6.81, 7.58], [2.5, 7.94, 8.83, 7.99], [3.0, 7.98, 8.91, 8.63], [3.5, 8.17, 8.93, 8.85], [4.0, 8.51, 8.91, 8.79], [4.5, 9.13, 9.02, 8.86], [5.0, 9.71, 9.1, 8.72]]
+
+# Per design
+| label | design_id | b1 | fingers | mount | locks | g* | F at g* N | grip cause | per-finger N at g=1 | joint limits active | actuator frac | rest tips (r mm, depth below top mm) | step@50 raw x, y mm | rest drift step mm | held_ramp@50 grasp, b3 | deep+gap: g*, grasp, b3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| fixture | a460bbd39fbb | 2 | 3 | iso50 | 15 | 0.547 | 10.02 | reaches 10 N | [6.22, 6.21, 6.2] | [4, 4, 4]/[11, 11, 11] | [1.0, 1.0, 1.0] | [[20, 38], [20, 38], [20, 38]] | [27522.0, 31315.9] | 0.0 | held, 0.1 | 0.547, held, 0.1 |
+| control | ee87183ac012 | 0 | 2 | rq85_finger | 0 | 0.141 | 10.44 | reaches 10 N | [49.33, 41.57] | [0, 0]/[1, 1] | [1.0] | [[49, 40], [49, 40]] | [1.8, 19134.6] | 1.1 | held, 329 | 0.188, held, 299 |
+| blind1001_0 | 05dc1210b01e | 2 | 3 | iso50 | 5 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [0, 3, 0]/[5, 5, 6] | [1.0, 1.0, 1.0] | [[31, -26], [21, -1], [68, -29]] | [28465.8, 31192.2] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_1 | 9b2edea4fdac | 2 | 3 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [5, 5, 3]/[5, 6, 4] | [1.0, 1.0, 1.0] | [[89, -46], [74, -5], [79, -46]] | [28786.4, 31187.5] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_2 | 76dc31856a3e | 0 | 2 | rq85_finger | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [0, 0]/[8, 5] | [1.0, 1.0, 1.0] | [[63, 4], [62, -91]] | [28258.5, 31180.0] | 439.9 | none, 0.1 | 1, none, 0.1 |
+| blind1001_3 | 79e365219a3f | 1 | 2 | iso50 | 0 | 1 | 0.39 | every finger touches, actuators at their limit | [31.97, 0.2] | [0, 0]/[4, 4] | [1.0, 1.0] | [[32, 37], [71, 28]] | [28968.6, 28230.7] | 461.3 | none, 0.1 | 0.516, none, 0.1 |
+| blind1001_4 | 5b147058d9ed | 0 | 2 | rq85_finger | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [5, 0]/[5, 9] | [1.0, 1.0] | [[74, -5], [30, 2]] | [28094.4, 31179.1] | 439.9 | none, 0.1 | 0.672, none, 0.1 |
+| blind1001_5 | 4145fe89ff15 | 0 | 2 | rq85_finger | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [0, 4]/[9, 4] | [1.0, 1.0] | [[26, 8], [73, -45]] | [28226.9, 31179.8] | 439.9 | none, 0.1 | 1, none, 0.1 |
+| blind1001_6 | 96df677b50f3 | 0 | 2 | rq85_finger | 0 | 1 | 0.03 | 1 of 2 fingers miss the cylinder | [25.16, 0.02] | [0, 0]/[9, 6] | [1.0, 1.0] | [[94, 34], [78, -9]] | [29051.0, 30374.2] | 327.5 | none, 0.1 | 0.109, none, 0.1 |
+| blind1001_7 | 5d5171bece01 | 0 | 2 | rq85_finger | 3 | 1 | 0.36 | every finger touches, actuators at their limit | [37.94, 0.18] | [0, 0]/[6, 6] | [1.0, 1.0] | [[73, 37], [80, 37]] | [27106.7, 30349.0] | 343.9 | none, 0.1 | 0.438, held, 65.3 |
+| blind1001_8 | 1d55efbd230c | 0 | 2 | rq85_finger | 0 | 1 | 0.00 | 1 of 2 fingers miss the cylinder | [0.0, 35.2] | [0, 0]/[6, 10] | [1.0, 1.0, 1.0] | [[22, -30], [86, 39]] | [27558.7, 32558.8] | 256.8 | none, 0.1 | 0.422, held, 6.5 |
+| blind1001_9 | 40ad865ec4aa | 2 | 3 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [0, 1, 0]/[5, 5, 7] | [1.0, 1.0, 1.0] | [[55, -39], [8, -19], [2, -1]] | [28282.9, 30880.9] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_10 | c68a5789aeee | 0 | 2 | rq85_finger | 0 | 0.0625 | 10.82 | reaches 10 N | [6.05, 7.71] | [3, 2]/[3, 5] | [1.0] | [[46, 9], [59, 39]] | [28379.1, 31153.9] | 1.3 | held, 0.166 | 0.672, none, 0.1 |
+| blind1001_11 | d931cda33c29 | 0 | 2 | rq85_finger | 0 | 1 | 0.00 | 1 of 2 fingers miss the cylinder | [0.0, 11.68] | [1, 6]/[4, 6] | [1.0] | [[51, -60], [26, 0]] | [29040.8, 28686.8] | 353.8 | none, 0.1 | 0.625, held, 101 |
+| blind1001_12 | 5f50075dc0eb | 5 | 3 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.04, 0.0, 0.0] | [8, 0, 0]/[9, 3, 3] | [1.0, 1.0, 1.0] | [[3, 0], [0, -63], [34, -55]] | [28527.4, 31186.9] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_13 | 3ddebaf1ea57 | 4 | 2 | iso50 | 0 | 1 | 5.26 | every finger touches, actuators at their limit | [3.74, 2.63] | [0, 0]/[5, 6] | [1.0, 1.0] | [[34, 0], [46, 2]] | [28755.2, 30586.2] | 417.9 | none, 0.1 | 1, none, 0.1 |
+| blind1001_14 | 9d8013765e66 | 2 | 3 | iso50 | 0 | 1 | 0.00 | 1 of 3 fingers miss the cylinder | [0.0, 2.5, 7.01] | [0, 0, 0]/[4, 5, 4] | [0.67, 1.0, 0.0] | [[38, -20], [63, 11], [49, -2]] | [28765.0, 32844.0] | 405.1 | none, 0.1 | 1, none, 0.1 |
+| blind1001_15 | 0c085773c044 | 1 | 2 | iso50 | 0 | 1 | 0.00 | 1 of 2 fingers miss the cylinder | [0.0, 85.37] | [0, 1]/[5, 5] | [1.0, 0.0] | [[83, 25], [75, 30]] | [28953.3, 31082.7] | 757.4 | none, 0.1 | 1, none, 0.1 |
+| blind1001_16 | 5dc6b21e16e9 | 2 | 3 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [0, 5, 6]/[6, 8, 7] | [1.0, 1.0, 1.0] | [[44, -10], [30, -1], [75, -14]] | [28613.6, 31187.7] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_17 | e550bd09f42e | 2 | 3 | iso50 | 4 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [0, 0, 0]/[9, 4, 5] | [1.0, 1.0, 0.0] | [[54, -21], [61, -31], [31, 1]] | [28602.2, 31192.0] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_18 | 4bfa13b53fe4 | 0 | 2 | rq85_finger | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [5, 4]/[5, 9] | [1.0, 1.0] | [[57, 6], [72, 18]] | [28241.0, 31185.6] | 439.9 | none, 0.1 | 0.109, none, 0.1 |
+| blind1001_19 | 67d87556857e | 2 | 3 | iso50 | 0 | 1 | 0.00 | 2 of 3 fingers miss the cylinder | [0.0, 52.49, 0.0] | [0, 6, 0]/[4, 6, 6] | [1.0, 1.0, 1.0] | [[76, -19], [67, 30], [55, 36]] | [29005.8, 28920.5] | 497.7 | none, 0.1 | 0.953, none, 0.1 |
+| blind1001_20 | 6dfd39c1244e | 5 | 3 | iso50 | 0 | 1 | 0.00 | 2 of 3 fingers miss the cylinder | [0.0, 0.07, 0.0] | [0, 0, 0]/[5, 8, 6] | [1.0, 1.0, 1.0] | [[16, -4], [36, 6], [34, -33]] | [27347.1, 30787.2] | 231.5 | none, 0.1 | 1, none, 0.1 |
+| blind1001_21 | 099d098070b6 | 4 | 2 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [0, 0]/[3, 4] | [1.0, 1.0] | [[65, 19], [65, 40]] | [28592.8, 31185.3] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_22 | 2193c48bc9e2 | 5 | 3 | iso50 | 3 | 1 | 0.00 | 2 of 3 fingers miss the cylinder | [0.32, 0.0, 0.0] | [8, 0, 0]/[8, 6, 5] | [1.0, 1.0, 1.0] | [[40, 18], [104, -12], [48, 5]] | [27665.1, 30666.6] | 453.5 | none, 0.1 | 1, none, 0.1 |
+| blind1001_23 | a3f9252127b6 | 2 | 3 | iso50 | 6 | 1 | 0.00 | 2 of 3 fingers miss the cylinder | [0.0, 3.11, 0.0] | [0, 0, 0]/[8, 9, 5] | [1.0, 1.0, 1.0] | [[78, 30], [55, 31], [18, -1]] | [28822.1, 32204.6] | 411.6 | none, 0.1 | 0.75, none, 0.1 |
+| blind1001_24 | f581268fdf5b | 5 | 3 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [0, 4, 0]/[8, 8, 9] | [1.0, 0.0, 1.0] | [[60, 16], [62, 35], [23, -6]] | [29145.6, 30555.8] | 386.8 | none, 0.1 | 1, none, 0.1 |
+| blind1001_25 | 377c05e128d1 | 1 | 2 | iso50 | 2 | 1 | 0.00 | 1 of 2 fingers miss the cylinder | [0.0, 1.21] | [5, 3]/[7, 4] | [1.0, 1.0] | [[22, -15], [22, 1]] | [28617.8, 31192.7] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_26 | 66e6ef86791c | 1 | 2 | iso50 | 0 | 1 | 0.00 | 1 of 2 fingers miss the cylinder | [0.0, 7.56] | [2, 0]/[4, 8] | [1.0, 1.0] | [[14, -6], [7, 62]] | [27588.9, 29724.4] | 377.9 | none, 0.1 | 1, none, 0.1 |
+| blind1001_27 | ae20d3d4d76f | 2 | 3 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [0, 7, 3]/[5, 7, 8] | [1.0, 1.0, 1.0] | [[16, -44], [0, -21], [44, -2]] | [28438.6, 30460.1] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_28 | 257042c05cb6 | 1 | 2 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [2, 0]/[8, 5] | [1.0, 1.0] | [[99, 31], [67, -23]] | [28628.9, 31187.4] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_29 | 1e46f123ce4d | 0 | 2 | rq85_finger | 5 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [10, 1]/[10, 7] | [1.0, 1.0] | [[18, 7], [26, -23]] | [28123.9, 31184.7] | 439.9 | none, 0.1 | 1, none, 0.1 |
+| blind1001_30 | 049f59d63e5b | 4 | 2 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [0, 0]/[4, 6] | [1.0, 1.0] | [[30, -46], [36, -4]] | [28341.1, 31188.2] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_31 | ec72356ea38e | 5 | 3 | iso50 | 0 | 1 | 0.00 | 2 of 3 fingers miss the cylinder | [0.0, 0.06, 0.0] | [5, 4, 0]/[5, 4, 4] | [1.0, 1.0, 1.0] | [[59, 32], [50, 35], [61, 24]] | [28726.5, 29703.4] | 437.7 | none, 0.1 | 1, none, 0.1 |
+| blind1001_32 | bbd9a9bc0606 | 5 | 3 | iso50 | 4 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [0, 0, 6]/[5, 8, 8] | [1.0, 1.0, 0.83] | [[43, -13], [63, 35], [37, 10]] | [28465.7, 30867.4] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_33 | f42be94675d9 | 0 | 2 | rq85_finger | 0 | 0.344 | 10.09 | reaches 10 N | [34.4, 10.81] | [0, 4]/[5, 7] | [1.0, 1.0] | [[56, 40], [62, 27]] | [28030.5, 30734.2] | 403.5 | none, 0.1 | 0.516, held, 62.1 |
+| blind1001_34 | 80f91bfff74b | 0 | 2 | rq85_finger | 0 | 1 | 0.00 | 1 of 2 fingers miss the cylinder | [3.72, 0.0] | [0, 3]/[5, 4] | [1.0, 1.0, 1.0] | [[45, 8], [35, -26]] | [28226.3, 31191.4] | 472.3 | none, 0.1 | 1, none, 0.1 |
+| blind1001_35 | 92c689f2eee6 | 0 | 2 | rq85_finger | 0 | 0.703 | 10.39 | reaches 10 N | [95.97, 12.98] | [3, 0]/[4, 5] | [1.0, 1.0, 1.0] | [[53, 38], [61, 31]] | [28388.7, 31185.6] | 439.9 | none, 0.1 | 0.453, none, 0.1 |
+| blind1001_36 | ddc16619f6bc | 2 | 3 | iso50 | 0 | 1 | 0.00 | 2 of 3 fingers miss the cylinder | [0.0, 7.24, 0.0] | [5, 0, 0]/[6, 6, 5] | [1.0, 1.0, 1.0] | [[48, -47], [68, -6], [45, -19]] | [27998.9, 30950.0] | 249.1 | none, 0.1 | 1, none, 0.1 |
+| blind1001_37 | 7b9b9fe40266 | 0 | 2 | rq85_finger | 0 | 0.688 | 10.03 | reaches 10 N | [7.92, 6.05] | [3, 0]/[7, 5] | [1.0, 1.0, 1.0] | [[20, 10], [76, 9]] | [28378.8, 30769.3] | 432.3 | none, 0.1 | 1, none, 0.1 |
+| blind1001_38 | 0044fb595709 | 2 | 3 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0, 0.0] | [3, 0, 0]/[4, 7, 9] | [1.0, 1.0, 1.0] | [[1, -48], [40, -44], [15, 0]] | [28719.5, 30681.6] | 440.0 | none, 0.1 | 1, none, 0.1 |
+| blind1001_39 | 2a61a34e42a3 | 4 | 2 | iso50 | 0 | 1 | 0.00 | no finger touches the cylinder | [0.0, 0.0] | [2, 5]/[8, 6] | [1.0, 1.0] | [[40, 44], [101, 2]] | [28530.8, 31188.3] | 440.0 | none, 0.1 | 0.281, none, 0.1 |
+
+# Grip-target causes (designs that do not reach 10 N)
+| no finger touches the cylinder | 19 |
+| 1 of 2 fingers miss the cylinder | 7 |
+| reaches 10 N | 6 |
+| 2 of 3 fingers miss the cylinder | 6 |
+| every finger touches, actuators at their limit | 3 |
+| 1 of 3 fingers miss the cylinder | 1 |
+blind: [('no finger touches the cylinder', 19), ('1 of 2 fingers miss the cylinder', 7), ('2 of 3 fingers miss the cylinder', 6), ('reaches 10 N', 4), ('every finger touches, actuators at their limit', 3), ('1 of 3 fingers miss the cylinder', 1)]
+blind with g* = 1.0: 36 of 40
+blind held at rest (step, held_ramp): 1 1
+blind held at rest, by reaches_10n: Counter({(False, 'none'): 36, (True, 'none'): 3, (True, 'held'): 1})
+blind grip at g=1 (N) for g* = 1.0: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.03, 0.36, 0.39, 5.26]
+blind g* = 1.0, fingertips at rest: 89, {'above the top': 48, 'beside (r > 25 mm)': 36, 'at the cylinder': 5}, median radius 48 mm
+no-contact designs, fingertips at g = 1: 48, {'above the top': 43, 'beside (r > 25 mm)': 5}
+blind g* = 1.0 with every grip actuator at >= 99% of its maximum at g = 1: 31 of 36; below: [('blind1001_14', [0.67, 1.0, 0.0]), ('blind1001_15', [1.0, 0.0]), ('blind1001_17', [1.0, 1.0, 0.0]), ('blind1001_24', [1.0, 0.0, 1.0]), ('blind1001_32', [1.0, 1.0, 0.83])]
+blind g* = 1.0 with locks: 8; with a finger joint at its limit at g = 1: 24
+blind 'none' under held_ramp: 39, rest drift mm [9, 12, 26, 334, 347, 364, 430, 433, 434, 434, 435, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 440, 450, 465, 491, 601, 710, 723, 723, 728, 1466, 2076]
+blind reaching 10 N with deep+gap placement: 13 of 40

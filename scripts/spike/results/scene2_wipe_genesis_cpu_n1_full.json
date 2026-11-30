@@ -1,0 +1,77 @@
+{
+  "scene": "stage",
+  "date": "2026-10-14T16:11:53+0200",
+  "machine": {
+    "host": "mammoet",
+    "cpu": "x86_64",
+    "ncpu": 64,
+    "python": "3.12.3"
+  },
+  "params": {
+    "joint_stiffness_nm_per_rad": {
+      "value": 0.04,
+      "source": "default (plan Task 14: vertebra tpu95a 40 N mm/rad)"
+    },
+    "joint_damping_nms_per_rad": {
+      "value": 0.002,
+      "source": "default (plan Task 14: vertebra tpu95a 2.0 N mm s/rad)"
+    },
+    "tendon_friction": {
+      "value": 0.0,
+      "source": "spike: off in both engines so that scene 1 compares the tendon model only"
+    },
+    "pad_friction": {
+      "value": 0.6,
+      "source": "default (plan Task 14: pad_plain 0.6)"
+    },
+    "finger_grip_friction": {
+      "value": 1.0,
+      "source": "spike: rigid finger on microfibre, not calibrated"
+    },
+    "pad_young_pa": {
+      "value": 200000.0,
+      "source": "spike: folded microfibre, not measured (wiping coupon, Task 18); 5 N compresses the 5 mm pad by about 0.3 mm"
+    },
+    "pad_poisson": {
+      "value": 0.2,
+      "source": "spike"
+    },
+    "pad_mass_kg": {
+      "value": 0.002,
+      "source": "spike: 20 x 20 x 5 mm folded microfibre"
+    },
+    "cloth_mass_kg": {
+      "value": 0.012,
+      "source": "spike: 300 g/m2 microfibre, 20 x 20 cm"
+    },
+    "joint_armature_kgm2": {
+      "value": 2e-06,
+      "source": "spike: regularisation for 1 kHz with mg-scale tip segments"
+    }
+  },
+  "engine": "genesis",
+  "genesis_version": "1.4.4",
+  "backend": "cpu",
+  "n_envs": 1,
+  "steps": 14101,
+  "full_episode": true,
+  "build_s": 5.034008688991889,
+  "wall_s": 3432.838851636043,
+  "wall_s_per_env": 3432.838851636043,
+  "us_per_step": 243446.48263499347,
+  "rss_after_build_gb": 1.582052,
+  "rss_peak_gb": 1.695512,
+  "pad_n_vertices": 112,
+  "pad_n_elements": 284,
+  "force_rmse_n_per_env_mean": 0.10563091483719314,
+  "force_rmse_n_env0": 0.10563091483719314,
+  "force_rmse_pct_env0": 2.112618296743863,
+  "time_in_contact_pct_env0": 100.0,
+  "coverage_2cm_env0": 1.0,
+  "coverage_2mm_env0": 0.9754545454545455,
+  "pad_slip_max_mm_env0": 5.886645092124034,
+  "pad_slip_max_mm_all": 5.886645092124034,
+  "nan": false,
+  "pad_side_m": 0.02,
+  "pad_th_m": 0.005
+}

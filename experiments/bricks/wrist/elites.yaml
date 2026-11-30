@@ -1,0 +1,304 @@
+family: wrist
+group: wrists
+restricted: false
+evals: 2000
+invalid: 174
+n_elites: 5
+coverage: 0.0781
+qd_score: 4.2973
+best_fitness: 0.902
+seed: 6001
+processes: 16
+wall_s: 73.3
+ms_per_eval: 36.7
+ms_per_eval_single: 495.4
+cost_ref_g: 76.365
+bench_version: 8
+descriptors:
+  d1:
+    name: lateral_compliance_mm_per_n
+    range:
+    - 0.1
+    - 1000.0
+    scale: log
+  d2:
+    name: max_bend_deg
+    range:
+    - 0.0
+    - 180.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  margin: 0.7
+  cost: 0.3
+calibration_elites:
+- cell:
+  - 7
+  - 1
+  fitness: 0.902036
+  d1: 403.472669
+  d2: 39.728351
+  eval: 215
+  params:
+    segments: 2
+    family: vertebra
+    pitch_mm: 4.0
+    servo: xc330_m288
+  metrics:
+    lateral_compliance_mm_per_n: 403.472669
+    max_bend_deg: 39.728351
+    load_margin: 1.0
+    torque_needed_nm:
+    - -0.908979
+    - -0.876447
+    moment_needed_nm: 0.908979
+    moment_available_nm: 1.202357
+    capacity_ratio: 0.755997
+    drive_servo: xc330_m288
+    drum_radius_mm: 7.0
+    stall_torque_nm: 0.93
+    supply_v: 5.0
+    tendon_pull_n: 132.857143
+    tendon_arm_mm: 9.05
+    tilt_under_load_deg: 39.728351
+    print_g: 24.936771
+    cost_ref_g: 76.364873
+    cost_norm: 0.326548
+    ms: 447.0
+- cell:
+  - 7
+  - 4
+  fitness: 0.884718
+  d1: 760.084603
+  d2: 90.094562
+  eval: 764
+  params:
+    segments: 3
+    family: vertebra
+    pitch_mm: 9.644
+    servo: xm430_w350
+  metrics:
+    lateral_compliance_mm_per_n: 760.084603
+    max_bend_deg: 90.094562
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.079628
+    - -1.000918
+    - -0.922355
+    moment_needed_nm: 1.079628
+    moment_available_nm: 3.226522
+    capacity_ratio: 0.33461
+    drive_servo: xm430_w350
+    drum_radius_mm: 11.5
+    stall_torque_nm: 4.1
+    supply_v: 12.0
+    tendon_pull_n: 356.521739
+    tendon_arm_mm: 9.05
+    tilt_under_load_deg: 90.094562
+    print_g: 29.344858
+    cost_ref_g: 76.364873
+    cost_norm: 0.384272
+    ms: 489.7
+- cell:
+  - 7
+  - 2
+  fitness: 0.900017
+  d1: 416.729781
+  d2: 45.007085
+  eval: 1734
+  params:
+    segments: 2
+    family: vertebra
+    pitch_mm: 5.209
+    servo: xm430_w350
+  metrics:
+    lateral_compliance_mm_per_n: 416.729781
+    max_bend_deg: 45.007085
+    load_margin: 1.0
+    torque_needed_nm:
+    - -0.928656
+    - -0.886277
+    moment_needed_nm: 0.928656
+    moment_available_nm: 3.226522
+    capacity_ratio: 0.28782
+    drive_servo: xm430_w350
+    drum_radius_mm: 11.5
+    stall_torque_nm: 4.1
+    supply_v: 12.0
+    tendon_pull_n: 356.521739
+    tendon_arm_mm: 9.05
+    tilt_under_load_deg: 45.007085
+    print_g: 25.450691
+    cost_ref_g: 76.364873
+    cost_norm: 0.333277
+    ms: 565.9
+elites:
+- cell:
+  - 7
+  - 1
+  fitness: 0.902036
+  d1: 403.472669
+  d2: 39.728351
+  eval: 215
+  params:
+    segments: 2
+    family: vertebra
+    pitch_mm: 4.0
+    servo: xc330_m288
+  metrics:
+    lateral_compliance_mm_per_n: 403.472669
+    max_bend_deg: 39.728351
+    load_margin: 1.0
+    torque_needed_nm:
+    - -0.908979
+    - -0.876447
+    moment_needed_nm: 0.908979
+    moment_available_nm: 1.202357
+    capacity_ratio: 0.755997
+    drive_servo: xc330_m288
+    drum_radius_mm: 7.0
+    stall_torque_nm: 0.93
+    supply_v: 5.0
+    tendon_pull_n: 132.857143
+    tendon_arm_mm: 9.05
+    tilt_under_load_deg: 39.728351
+    print_g: 24.936771
+    cost_ref_g: 76.364873
+    cost_norm: 0.326548
+    ms: 447.0
+- cell:
+  - 7
+  - 2
+  fitness: 0.900017
+  d1: 416.729781
+  d2: 45.007085
+  eval: 1734
+  params:
+    segments: 2
+    family: vertebra
+    pitch_mm: 5.209
+    servo: xm430_w350
+  metrics:
+    lateral_compliance_mm_per_n: 416.729781
+    max_bend_deg: 45.007085
+    load_margin: 1.0
+    torque_needed_nm:
+    - -0.928656
+    - -0.886277
+    moment_needed_nm: 0.928656
+    moment_available_nm: 3.226522
+    capacity_ratio: 0.28782
+    drive_servo: xm430_w350
+    drum_radius_mm: 11.5
+    stall_torque_nm: 4.1
+    supply_v: 12.0
+    tendon_pull_n: 356.521739
+    tendon_arm_mm: 9.05
+    tilt_under_load_deg: 45.007085
+    print_g: 25.450691
+    cost_ref_g: 76.364873
+    cost_norm: 0.333277
+    ms: 565.9
+- cell:
+  - 7
+  - 3
+  fitness: 0.890786
+  d1: 681.609694
+  d2: 67.596989
+  eval: 1757
+  params:
+    segments: 3
+    family: vertebra
+    pitch_mm: 6.382
+    servo: xm430_w350
+  metrics:
+    lateral_compliance_mm_per_n: 681.609694
+    max_bend_deg: 67.596989
+    load_margin: 1.0
+    torque_needed_nm:
+    - -0.999762
+    - -0.947757
+    - -0.895816
+    moment_needed_nm: 0.999762
+    moment_available_nm: 3.226522
+    capacity_ratio: 0.309857
+    drive_servo: xm430_w350
+    drum_radius_mm: 11.5
+    stall_torque_nm: 4.1
+    supply_v: 12.0
+    tendon_pull_n: 356.521739
+    tendon_arm_mm: 9.05
+    tilt_under_load_deg: 67.596989
+    print_g: 27.800296
+    cost_ref_g: 76.364873
+    cost_norm: 0.364046
+    ms: 426.9
+- cell:
+  - 7
+  - 4
+  fitness: 0.884718
+  d1: 760.084603
+  d2: 90.094562
+  eval: 764
+  params:
+    segments: 3
+    family: vertebra
+    pitch_mm: 9.644
+    servo: xm430_w350
+  metrics:
+    lateral_compliance_mm_per_n: 760.084603
+    max_bend_deg: 90.094562
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.079628
+    - -1.000918
+    - -0.922355
+    moment_needed_nm: 1.079628
+    moment_available_nm: 3.226522
+    capacity_ratio: 0.33461
+    drive_servo: xm430_w350
+    drum_radius_mm: 11.5
+    stall_torque_nm: 4.1
+    supply_v: 12.0
+    tendon_pull_n: 356.521739
+    tendon_arm_mm: 9.05
+    tilt_under_load_deg: 90.094562
+    print_g: 29.344858
+    cost_ref_g: 76.364873
+    cost_norm: 0.384272
+    ms: 489.7
+- cell:
+  - 7
+  - 0
+  fitness: 0.719759
+  d1: 403.472669
+  d2: 0.0
+  eval: 232
+  params:
+    segments: 2
+    family: vertebra
+    pitch_mm: 4.0
+    servo: xl330_m288
+  metrics:
+    lateral_compliance_mm_per_n: 403.472669
+    max_bend_deg: 0.0
+    load_margin: 0.739605
+    torque_needed_nm:
+    - -0.908979
+    - -0.876447
+    moment_needed_nm: 0.908979
+    moment_available_nm: 0.672286
+    capacity_ratio: 1.352072
+    drive_servo: xl330_m288
+    drum_radius_mm: 7.0
+    stall_torque_nm: 0.52
+    supply_v: 5.0
+    tendon_pull_n: 74.285714
+    tendon_arm_mm: 9.05
+    tilt_under_load_deg: -39.664131
+    print_g: 24.936771
+    cost_ref_g: 76.364873
+    cost_norm: 0.326548
+    ms: 460.5

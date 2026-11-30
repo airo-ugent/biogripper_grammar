@@ -1,0 +1,1765 @@
+{
+ "note": "tip_nail_scoop parts before the hinge shift (commit ed94c72): the 20 elites of experiments/bricks/tip_nail_scoop/elites.yaml (seed 6001, 2026-10-20 10:44; calibration elites among them) in the bench_parts (coupon) and validator contexts, and the four coupons.yaml variants. All valid. docs/decisions/2026-10-20-nail-scoop-hinge-shift.md",
+ "cases": {
+  "e1_2@bench_parts": {
+   "params": {
+    "length_mm": 12.0,
+    "nail_width_mm": 6.006,
+    "protrusion_mm": 4.978,
+    "edge_mm": 1.509,
+    "wedge_deg": 10,
+    "pad_mm": 2.431,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -6.0,
+      -8.0,
+      -5.0,
+      1.022,
+      8.0,
+      5.0
+     ],
+     "volume": 989.238216546
+    },
+    "nail": {
+     "bbox": [
+      -2.0,
+      -3.003,
+      -0.14,
+      6.0,
+      3.003,
+      2.569
+     ],
+     "volume": 105.637594602
+    }
+   }
+  },
+  "e1_2@validator": {
+   "params": {
+    "length_mm": 12.0,
+    "nail_width_mm": 6.006,
+    "protrusion_mm": 4.978,
+    "edge_mm": 1.509,
+    "wedge_deg": 10,
+    "pad_mm": 2.431,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -6.0,
+      -9.0,
+      -10.0,
+      1.022,
+      9.0,
+      10.0
+     ],
+     "volume": 2383.705940409
+    },
+    "nail": {
+     "bbox": [
+      -2.0,
+      -3.003,
+      4.86,
+      6.0,
+      3.003,
+      7.569
+     ],
+     "volume": 105.637594602
+    }
+   }
+  },
+  "e0_2@bench_parts": {
+   "params": {
+    "length_mm": 12.0,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 4.936,
+    "edge_mm": 1.941,
+    "wedge_deg": 11,
+    "pad_mm": 1.607,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -6.0,
+      -8.0,
+      -5.0,
+      1.064,
+      8.0,
+      5.0
+     ],
+     "volume": 997.007841044
+    },
+    "nail": {
+     "bbox": [
+      -2.0,
+      -3.0,
+      0.252,
+      6.0,
+      3.0,
+      3.393
+     ],
+     "volume": 128.543526651
+    }
+   }
+  },
+  "e0_2@validator": {
+   "params": {
+    "length_mm": 12.0,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 4.936,
+    "edge_mm": 1.941,
+    "wedge_deg": 11,
+    "pad_mm": 1.607,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -6.0,
+      -9.0,
+      -10.0,
+      1.064,
+      9.0,
+      10.0
+     ],
+     "volume": 2401.078697521
+    },
+    "nail": {
+     "bbox": [
+      -2.0,
+      -3.0,
+      5.252,
+      6.0,
+      3.0,
+      8.393
+     ],
+     "volume": 128.543526651
+    }
+   }
+  },
+  "e0_1@bench_parts": {
+   "params": {
+    "length_mm": 12.109,
+    "nail_width_mm": 6.317,
+    "protrusion_mm": 4.65,
+    "edge_mm": 1.372,
+    "wedge_deg": 11,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -6.0545,
+      -8.0,
+      -5.0,
+      1.4045,
+      8.0,
+      5.0
+     ],
+     "volume": 1063.439362348
+    },
+    "nail": {
+     "bbox": [
+      -2.0545,
+      -3.1585,
+      0.928,
+      6.0545,
+      3.1585,
+      3.5
+     ],
+     "volume": 108.350883958
+    }
+   }
+  },
+  "e0_1@validator": {
+   "params": {
+    "length_mm": 12.109,
+    "nail_width_mm": 6.317,
+    "protrusion_mm": 4.65,
+    "edge_mm": 1.372,
+    "wedge_deg": 11,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -6.0545,
+      -9.0,
+      -10.0,
+      1.4045,
+      9.0,
+      10.0
+     ],
+     "volume": 2546.721077703
+    },
+    "nail": {
+     "bbox": [
+      -2.0545,
+      -3.1585,
+      5.928,
+      6.0545,
+      3.1585,
+      8.5
+     ],
+     "volume": 108.350883958
+    }
+   }
+  },
+  "e0_0@bench_parts": {
+   "params": {
+    "length_mm": 14.139,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 5.008,
+    "edge_mm": 1.985,
+    "wedge_deg": 11,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -7.0695,
+      -8.0,
+      -5.0,
+      2.0615,
+      8.0,
+      5.0
+     ],
+     "volume": 1289.105446064
+    },
+    "nail": {
+     "bbox": [
+      -3.0695,
+      -3.0,
+      0.315,
+      7.0695,
+      3.0,
+      3.5
+     ],
+     "volume": 171.531816651
+    }
+   }
+  },
+  "e0_0@validator": {
+   "params": {
+    "length_mm": 14.139,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 5.008,
+    "edge_mm": 1.985,
+    "wedge_deg": 11,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -7.0695,
+      -9.0,
+      -10.0,
+      2.0615,
+      9.0,
+      10.0
+     ],
+     "volume": 3106.787161419
+    },
+    "nail": {
+     "bbox": [
+      -3.0695,
+      -3.0,
+      5.315,
+      7.0695,
+      3.0,
+      8.5
+     ],
+     "volume": 171.531816651
+    }
+   }
+  },
+  "e1_1@bench_parts": {
+   "params": {
+    "length_mm": 15.227,
+    "nail_width_mm": 8.63,
+    "protrusion_mm": 4.947,
+    "edge_mm": 2.0,
+    "wedge_deg": 10,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -7.6135,
+      -8.0,
+      -5.0,
+      2.6665,
+      8.0,
+      5.0
+     ],
+     "volume": 1397.570376064
+    },
+    "nail": {
+     "bbox": [
+      -3.6135,
+      -4.315,
+      0.3,
+      7.6135,
+      4.315,
+      3.5
+     ],
+     "volume": 274.805755286
+    }
+   }
+  },
+  "e1_1@validator": {
+   "params": {
+    "length_mm": 15.227,
+    "nail_width_mm": 8.63,
+    "protrusion_mm": 4.947,
+    "edge_mm": 2.0,
+    "wedge_deg": 10,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -7.6135,
+      -9.0,
+      -10.0,
+      2.6665,
+      9.0,
+      10.0
+     ],
+     "volume": 3445.052091419
+    },
+    "nail": {
+     "bbox": [
+      -3.6135,
+      -4.315,
+      5.3,
+      7.6135,
+      4.315,
+      8.5
+     ],
+     "volume": 274.805755286
+    }
+   }
+  },
+  "e0_3@bench_parts": {
+   "params": {
+    "length_mm": 14.006,
+    "nail_width_mm": 6.123,
+    "protrusion_mm": 5.163,
+    "edge_mm": 2.0,
+    "wedge_deg": 10,
+    "pad_mm": 1.684,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -7.003,
+      -8.0,
+      -5.0,
+      1.84,
+      8.0,
+      5.0
+     ],
+     "volume": 1241.514922689
+    },
+    "nail": {
+     "bbox": [
+      -3.003,
+      -3.0615,
+      0.116,
+      7.003,
+      3.0615,
+      3.316
+     ],
+     "volume": 171.051375421
+    }
+   }
+  },
+  "e0_3@validator": {
+   "params": {
+    "length_mm": 14.006,
+    "nail_width_mm": 6.123,
+    "protrusion_mm": 5.163,
+    "edge_mm": 2.0,
+    "wedge_deg": 10,
+    "pad_mm": 1.684,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -7.003,
+      -9.0,
+      -10.0,
+      1.84,
+      9.0,
+      10.0
+     ],
+     "volume": 3001.012621972
+    },
+    "nail": {
+     "bbox": [
+      -3.003,
+      -3.0615,
+      5.116,
+      7.003,
+      3.0615,
+      8.316
+     ],
+     "volume": 171.051375421
+    }
+   }
+  },
+  "e1_0@bench_parts": {
+   "params": {
+    "length_mm": 18.466,
+    "nail_width_mm": 8.69,
+    "protrusion_mm": 4.544,
+    "edge_mm": 2.0,
+    "wedge_deg": 19,
+    "pad_mm": 1.969,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -9.233,
+      -8.0,
+      -5.0,
+      4.689,
+      8.0,
+      5.0
+     ],
+     "volume": 1864.829710809
+    },
+    "nail": {
+     "bbox": [
+      -5.233,
+      -4.345,
+      -0.169,
+      9.233,
+      4.345,
+      3.031
+     ],
+     "volume": 384.099461381
+    }
+   }
+  },
+  "e1_0@validator": {
+   "params": {
+    "length_mm": 18.466,
+    "nail_width_mm": 8.69,
+    "protrusion_mm": 4.544,
+    "edge_mm": 2.0,
+    "wedge_deg": 19,
+    "pad_mm": 1.969,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -9.233,
+      -9.0,
+      -10.0,
+      4.689,
+      9.0,
+      10.0
+     ],
+     "volume": 4639.089155007
+    },
+    "nail": {
+     "bbox": [
+      -5.233,
+      -4.345,
+      4.831,
+      9.233,
+      4.345,
+      8.031
+     ],
+     "volume": 384.099461381
+    }
+   }
+  },
+  "e2_1@bench_parts": {
+   "params": {
+    "length_mm": 24.004,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 4.428,
+    "edge_mm": 1.514,
+    "wedge_deg": 45,
+    "pad_mm": 1.584,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -12.002,
+      -8.0,
+      -5.0,
+      7.574,
+      8.0,
+      5.0
+     ],
+     "volume": 2802.653543785
+    },
+    "nail": {
+     "bbox": [
+      -8.002,
+      -3.0,
+      0.702,
+      12.002,
+      3.0,
+      3.416
+     ],
+     "volume": 321.425136
+    }
+   }
+  },
+  "e2_1@validator": {
+   "params": {
+    "length_mm": 24.004,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 4.428,
+    "edge_mm": 1.514,
+    "wedge_deg": 45,
+    "pad_mm": 1.584,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -12.002,
+      -9.0,
+      -10.0,
+      7.574,
+      9.0,
+      10.0
+     ],
+     "volume": 6709.077043105
+    },
+    "nail": {
+     "bbox": [
+      -8.002,
+      -3.0,
+      5.702,
+      12.002,
+      3.0,
+      8.416
+     ],
+     "volume": 321.425136
+    }
+   }
+  },
+  "e4_1@bench_parts": {
+   "params": {
+    "length_mm": 30.0,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 4.436,
+    "edge_mm": 1.071,
+    "wedge_deg": 16,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -15.0,
+      -8.0,
+      -5.0,
+      10.564,
+      8.0,
+      5.0
+     ],
+     "volume": 3722.607792064
+    },
+    "nail": {
+     "bbox": [
+      -11.0,
+      -3.0,
+      1.229,
+      15.0,
+      3.0,
+      3.5
+     ],
+     "volume": 339.210369603
+    }
+   }
+  },
+  "e4_1@validator": {
+   "params": {
+    "length_mm": 30.0,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 4.436,
+    "edge_mm": 1.071,
+    "wedge_deg": 16,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -15.0,
+      -9.0,
+      -10.0,
+      10.564,
+      9.0,
+      10.0
+     ],
+     "volume": 8826.889507419
+    },
+    "nail": {
+     "bbox": [
+      -11.0,
+      -3.0,
+      6.229,
+      15.0,
+      3.0,
+      8.5
+     ],
+     "volume": 339.210369603
+    }
+   }
+  },
+  "e3_1@bench_parts": {
+   "params": {
+    "length_mm": 28.972,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 4.88,
+    "edge_mm": 1.06,
+    "wedge_deg": 18,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -14.486,
+      -8.0,
+      -5.0,
+      9.606,
+      8.0,
+      5.0
+     ],
+     "volume": 3508.471336064
+    },
+    "nail": {
+     "bbox": [
+      -10.486,
+      -3.0,
+      1.24,
+      14.486,
+      3.0,
+      3.5
+     ],
+     "volume": 325.324727119
+    }
+   }
+  },
+  "e3_1@validator": {
+   "params": {
+    "length_mm": 28.972,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 4.88,
+    "edge_mm": 1.06,
+    "wedge_deg": 18,
+    "pad_mm": 1.5,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -14.486,
+      -9.0,
+      -10.0,
+      9.606,
+      9.0,
+      10.0
+     ],
+     "volume": 8318.353051419
+    },
+    "nail": {
+     "bbox": [
+      -10.486,
+      -3.0,
+      6.24,
+      14.486,
+      3.0,
+      8.5
+     ],
+     "volume": 325.324727119
+    }
+   }
+  },
+  "e1_3@bench_parts": {
+   "params": {
+    "length_mm": 17.207,
+    "nail_width_mm": 6.768,
+    "protrusion_mm": 5.339,
+    "edge_mm": 2.0,
+    "wedge_deg": 19,
+    "pad_mm": 1.719,
+    "yield_deg": 3,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -8.6035,
+      -8.0,
+      -5.0,
+      3.2645,
+      8.0,
+      5.0
+     ],
+     "volume": 1462.070225875
+    },
+    "nail": {
+     "bbox": [
+      -4.323873866,
+      -3.384,
+      0.081,
+      8.6035,
+      3.384,
+      3.281
+     ],
+     "volume": 265.823788796
+    }
+   }
+  },
+  "e1_3@validator": {
+   "params": {
+    "length_mm": 17.207,
+    "nail_width_mm": 6.768,
+    "protrusion_mm": 5.339,
+    "edge_mm": 2.0,
+    "wedge_deg": 19,
+    "pad_mm": 1.719,
+    "yield_deg": 3,
+    "material": "petg",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -8.6035,
+      -9.0,
+      -10.0,
+      3.2645,
+      9.0,
+      10.0
+     ],
+     "volume": 3424.716877548
+    },
+    "nail": {
+     "bbox": [
+      -4.323873866,
+      -3.384,
+      5.081,
+      8.6035,
+      3.384,
+      8.281
+     ],
+     "volume": 265.823788796
+    }
+   }
+  },
+  "e5_1@bench_parts": {
+   "params": {
+    "length_mm": 28.347,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 2.53,
+    "edge_mm": 1.407,
+    "wedge_deg": 14,
+    "pad_mm": 1.642,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -14.1735,
+      -8.0,
+      -5.0,
+      11.6435,
+      8.0,
+      5.0
+     ],
+     "volume": 3712.099389609
+    },
+    "nail": {
+     "bbox": [
+      -10.1735,
+      -3.0,
+      0.751,
+      14.1735,
+      3.0,
+      3.358
+     ],
+     "volume": 363.509200367
+    }
+   }
+  },
+  "e5_1@validator": {
+   "params": {
+    "length_mm": 28.347,
+    "nail_width_mm": 6.0,
+    "protrusion_mm": 2.53,
+    "edge_mm": 1.407,
+    "wedge_deg": 14,
+    "pad_mm": 1.642,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -14.1735,
+      -9.0,
+      -10.0,
+      11.6435,
+      9.0,
+      10.0
+     ],
+     "volume": 8866.536360907
+    },
+    "nail": {
+     "bbox": [
+      -10.1735,
+      -3.0,
+      5.751,
+      14.1735,
+      3.0,
+      8.358
+     ],
+     "volume": 363.509200367
+    }
+   }
+  },
+  "e2_0@bench_parts": {
+   "params": {
+    "length_mm": 23.02,
+    "nail_width_mm": 20.287,
+    "protrusion_mm": 1.554,
+    "edge_mm": 1.006,
+    "wedge_deg": 10,
+    "pad_mm": 3.291,
+    "yield_deg": 9,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -11.51,
+      -11.3435,
+      -5.0,
+      9.956,
+      11.3435,
+      5.0
+     ],
+     "volume": 3571.086063479
+    },
+    "nail": {
+     "bbox": [
+      -7.174387763,
+      -10.1435,
+      -0.497,
+      11.51,
+      10.1435,
+      1.709
+     ],
+     "volume": 753.346313187
+    }
+   }
+  },
+  "e2_0@validator": {
+   "params": {
+    "length_mm": 23.02,
+    "nail_width_mm": 20.287,
+    "protrusion_mm": 1.554,
+    "edge_mm": 1.006,
+    "wedge_deg": 10,
+    "pad_mm": 3.291,
+    "yield_deg": 9,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -11.51,
+      -11.3435,
+      -10.0,
+      9.956,
+      11.3435,
+      10.0
+     ],
+     "volume": 7840.3022509
+    },
+    "nail": {
+     "bbox": [
+      -7.174387763,
+      -10.1435,
+      4.503,
+      11.51,
+      10.1435,
+      6.709
+     ],
+     "volume": 753.346313187
+    }
+   }
+  },
+  "e3_0@bench_parts": {
+   "params": {
+    "length_mm": 22.976,
+    "nail_width_mm": 15.697,
+    "protrusion_mm": 1.331,
+    "edge_mm": 0.859,
+    "wedge_deg": 10,
+    "pad_mm": 2.601,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -11.488,
+      -9.0485,
+      -5.0,
+      10.157,
+      9.0485,
+      5.0
+     ],
+     "volume": 3223.318339489
+    },
+    "nail": {
+     "bbox": [
+      -7.488,
+      -7.8485,
+      0.34,
+      11.488,
+      7.8485,
+      2.399
+     ],
+     "volume": 549.210734328
+    }
+   }
+  },
+  "e3_0@validator": {
+   "params": {
+    "length_mm": 22.976,
+    "nail_width_mm": 15.697,
+    "protrusion_mm": 1.331,
+    "edge_mm": 0.859,
+    "wedge_deg": 10,
+    "pad_mm": 2.601,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -11.488,
+      -9.0485,
+      -10.0,
+      10.157,
+      9.0485,
+      10.0
+     ],
+     "volume": 7140.413989489
+    },
+    "nail": {
+     "bbox": [
+      -7.488,
+      -7.8485,
+      5.34,
+      11.488,
+      7.8485,
+      7.399
+     ],
+     "volume": 549.210734328
+    }
+   }
+  },
+  "e4_0@bench_parts": {
+   "params": {
+    "length_mm": 24.318,
+    "nail_width_mm": 16.123,
+    "protrusion_mm": 0.888,
+    "edge_mm": 0.812,
+    "wedge_deg": 12,
+    "pad_mm": 2.511,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -12.159,
+      -9.2615,
+      -5.0,
+      11.271,
+      9.2615,
+      5.0
+     ],
+     "volume": 3587.630049468
+    },
+    "nail": {
+     "bbox": [
+      -8.159,
+      -8.0615,
+      0.477,
+      12.159,
+      8.0615,
+      2.489
+     ],
+     "volume": 604.491292464
+    }
+   }
+  },
+  "e4_0@validator": {
+   "params": {
+    "length_mm": 24.318,
+    "nail_width_mm": 16.123,
+    "protrusion_mm": 0.888,
+    "edge_mm": 0.812,
+    "wedge_deg": 12,
+    "pad_mm": 2.511,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -12.159,
+      -9.2615,
+      -10.0,
+      11.271,
+      9.2615,
+      10.0
+     ],
+     "volume": 7927.568949468
+    },
+    "nail": {
+     "bbox": [
+      -8.159,
+      -8.0615,
+      5.477,
+      12.159,
+      8.0615,
+      7.489
+     ],
+     "volume": 604.491292464
+    }
+   }
+  },
+  "e6_1@bench_parts": {
+   "params": {
+    "length_mm": 30.0,
+    "nail_width_mm": 17.689,
+    "protrusion_mm": 0.961,
+    "edge_mm": 1.156,
+    "wedge_deg": 10,
+    "pad_mm": 2.697,
+    "yield_deg": 7,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -15.0,
+      -10.0445,
+      -5.0,
+      14.039,
+      10.0445,
+      5.0
+     ],
+     "volume": 4374.702894429
+    },
+    "nail": {
+     "bbox": [
+      -10.678799459,
+      -8.8445,
+      -0.053,
+      15.0,
+      8.8445,
+      2.303
+     ],
+     "volume": 997.941361257
+    }
+   }
+  },
+  "e6_1@validator": {
+   "params": {
+    "length_mm": 30.0,
+    "nail_width_mm": 17.689,
+    "protrusion_mm": 0.961,
+    "edge_mm": 1.156,
+    "wedge_deg": 10,
+    "pad_mm": 2.697,
+    "yield_deg": 7,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -15.0,
+      -10.0445,
+      -10.0,
+      14.039,
+      10.0445,
+      10.0
+     ],
+     "volume": 9735.449924633
+    },
+    "nail": {
+     "bbox": [
+      -10.678799459,
+      -8.8445,
+      4.947,
+      15.0,
+      8.8445,
+      7.303
+     ],
+     "volume": 997.941361257
+    }
+   }
+  },
+  "e6_0@bench_parts": {
+   "params": {
+    "length_mm": 26.39,
+    "nail_width_mm": 20.46,
+    "protrusion_mm": 1.046,
+    "edge_mm": 1.024,
+    "wedge_deg": 13,
+    "pad_mm": 2.999,
+    "yield_deg": 11,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -13.195,
+      -11.43,
+      -5.0,
+      12.149,
+      11.43,
+      5.0
+     ],
+     "volume": 4316.181790377
+    },
+    "nail": {
+     "bbox": [
+      -8.837938847,
+      -10.23,
+      -0.223,
+      13.195,
+      10.23,
+      2.001
+     ],
+     "volume": 938.757860264
+    }
+   }
+  },
+  "e6_0@validator": {
+   "params": {
+    "length_mm": 26.39,
+    "nail_width_mm": 20.46,
+    "protrusion_mm": 1.046,
+    "edge_mm": 1.024,
+    "wedge_deg": 13,
+    "pad_mm": 2.999,
+    "yield_deg": 11,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -13.195,
+      -11.43,
+      -10.0,
+      12.149,
+      11.43,
+      10.0
+     ],
+     "volume": 9405.308885164
+    },
+    "nail": {
+     "bbox": [
+      -8.837938847,
+      -10.23,
+      4.777,
+      13.195,
+      10.23,
+      7.001
+     ],
+     "volume": 938.757860264
+    }
+   }
+  },
+  "e5_0@bench_parts": {
+   "params": {
+    "length_mm": 25.645,
+    "nail_width_mm": 20.189,
+    "protrusion_mm": 1.605,
+    "edge_mm": 0.989,
+    "wedge_deg": 14,
+    "pad_mm": 2.675,
+    "yield_deg": 11,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -12.8225,
+      -11.2945,
+      -5.0,
+      11.2175,
+      11.2945,
+      5.0
+     ],
+     "volume": 4061.963081838
+    },
+    "nail": {
+     "bbox": [
+      -8.468778004,
+      -10.0945,
+      0.136,
+      12.8225,
+      10.0945,
+      2.325
+     ],
+     "volume": 882.639767339
+    }
+   }
+  },
+  "e5_0@validator": {
+   "params": {
+    "length_mm": 25.645,
+    "nail_width_mm": 20.189,
+    "protrusion_mm": 1.605,
+    "edge_mm": 0.989,
+    "wedge_deg": 14,
+    "pad_mm": 2.675,
+    "yield_deg": 11,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -12.8225,
+      -11.2945,
+      -10.0,
+      11.2175,
+      11.2945,
+      10.0
+     ],
+     "volume": 8775.678101191
+    },
+    "nail": {
+     "bbox": [
+      -8.468778004,
+      -10.0945,
+      5.136,
+      12.8225,
+      10.0945,
+      7.325
+     ],
+     "volume": 882.639767339
+    }
+   }
+  },
+  "e7_1@bench_parts": {
+   "params": {
+    "length_mm": 29.563,
+    "nail_width_mm": 20.269,
+    "protrusion_mm": 0.941,
+    "edge_mm": 1.037,
+    "wedge_deg": 13,
+    "pad_mm": 2.875,
+    "yield_deg": 12,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -14.7815,
+      -11.3345,
+      -5.0,
+      13.8405,
+      11.3345,
+      5.0
+     ],
+     "volume": 4875.421505633
+    },
+    "nail": {
+     "bbox": [
+      -10.414507972,
+      -10.1345,
+      -0.112,
+      14.7815,
+      10.1345,
+      2.125
+     ],
+     "volume": 1079.218997198
+    }
+   }
+  },
+  "e7_1@validator": {
+   "params": {
+    "length_mm": 29.563,
+    "nail_width_mm": 20.269,
+    "protrusion_mm": 0.941,
+    "edge_mm": 1.037,
+    "wedge_deg": 13,
+    "pad_mm": 2.875,
+    "yield_deg": 12,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -14.7815,
+      -11.3345,
+      -10.0,
+      13.8405,
+      11.3345,
+      10.0
+     ],
+     "volume": 10615.249009175
+    },
+    "nail": {
+     "bbox": [
+      -10.414507972,
+      -10.1345,
+      4.888,
+      14.7815,
+      10.1345,
+      7.125
+     ],
+     "volume": 1079.218997198
+    }
+   }
+  },
+  "e7_0@bench_parts": {
+   "params": {
+    "length_mm": 26.992,
+    "nail_width_mm": 23.653,
+    "protrusion_mm": 0.5,
+    "edge_mm": 0.849,
+    "wedge_deg": 12,
+    "pad_mm": 2.919,
+    "yield_deg": 6,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -13.496,
+      -13.0265,
+      -5.0,
+      12.996,
+      13.0265,
+      5.0
+     ],
+     "volume": 5247.730628846
+    },
+    "nail": {
+     "bbox": [
+      -9.205344903,
+      -11.8265,
+      0.032,
+      13.496,
+      11.8265,
+      2.081
+     ],
+     "volume": 1020.100009128
+    }
+   }
+  },
+  "e7_0@validator": {
+   "params": {
+    "length_mm": 26.992,
+    "nail_width_mm": 23.653,
+    "protrusion_mm": 0.5,
+    "edge_mm": 0.849,
+    "wedge_deg": 12,
+    "pad_mm": 2.919,
+    "yield_deg": 6,
+    "material": "pla",
+    "width_mm": 18.0,
+    "height_mm": 20.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -13.496,
+      -13.0265,
+      -10.0,
+      12.996,
+      13.0265,
+      10.0
+     ],
+     "volume": 11587.068153351
+    },
+    "nail": {
+     "bbox": [
+      -9.205344903,
+      -11.8265,
+      5.032,
+      13.496,
+      11.8265,
+      7.081
+     ],
+     "volume": 1020.100009128
+    }
+   }
+  },
+  "nail_rigid_petg@bench_parts": {
+   "params": {
+    "length_mm": 18.0,
+    "nail_width_mm": 16.0,
+    "protrusion_mm": 2.0,
+    "edge_mm": 0.8,
+    "wedge_deg": 25,
+    "pad_mm": 3.0,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -9.0,
+      -9.2,
+      -5.0,
+      7.0,
+      9.2,
+      5.0
+     ],
+     "volume": 2414.014911454
+    },
+    "nail": {
+     "bbox": [
+      -5.0,
+      -8.0,
+      0.0,
+      9.0,
+      8.0,
+      2.0
+     ],
+     "volume": 423.295280276
+    }
+   }
+  },
+  "nail_rigid_pla@bench_parts": {
+   "params": {
+    "length_mm": 18.0,
+    "nail_width_mm": 16.0,
+    "protrusion_mm": 2.0,
+    "edge_mm": 0.8,
+    "wedge_deg": 25,
+    "pad_mm": 3.0,
+    "yield_deg": 0,
+    "material": "pla",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -9.0,
+      -9.2,
+      -5.0,
+      7.0,
+      9.2,
+      5.0
+     ],
+     "volume": 2414.014911454
+    },
+    "nail": {
+     "bbox": [
+      -5.0,
+      -8.0,
+      0.0,
+      9.0,
+      8.0,
+      2.0
+     ],
+     "volume": 423.295280276
+    }
+   }
+  },
+  "nail_wide_wedge_petg@bench_parts": {
+   "params": {
+    "length_mm": 18.0,
+    "nail_width_mm": 16.0,
+    "protrusion_mm": 6.0,
+    "edge_mm": 0.8,
+    "wedge_deg": 45,
+    "pad_mm": 3.0,
+    "yield_deg": 0,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": false,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -9.0,
+      -9.2,
+      -5.0,
+      3.0,
+      9.2,
+      5.0
+     ],
+     "volume": 1806.014911454
+    },
+    "nail": {
+     "bbox": [
+      -5.0,
+      -8.0,
+      0.0,
+      9.0,
+      8.0,
+      2.0
+     ],
+     "volume": 436.48
+    }
+   }
+  },
+  "nail_yield20_petg@bench_parts": {
+   "params": {
+    "length_mm": 18.0,
+    "nail_width_mm": 16.0,
+    "protrusion_mm": 2.0,
+    "edge_mm": 0.8,
+    "wedge_deg": 25,
+    "pad_mm": 3.0,
+    "yield_deg": 20,
+    "material": "petg",
+    "width_mm": 16.0,
+    "height_mm": 10.0,
+    "channel_mm": 1.5
+   },
+   "hinge": true,
+   "parts": {
+    "pad": {
+     "bbox": [
+      -9.0,
+      -9.2,
+      -5.0,
+      7.0,
+      9.2,
+      5.0
+     ],
+     "volume": 2108.301213104
+    },
+    "nail": {
+     "bbox": [
+      -4.638901994,
+      -8.0,
+      0.0,
+      9.0,
+      8.0,
+      2.0
+     ],
+     "volume": 411.740144094
+    }
+   }
+  }
+ }
+}

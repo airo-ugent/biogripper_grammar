@@ -1,0 +1,49 @@
+# 2026-10-20 (cad-engineer): lamella and auxetic_rib redrawn as bending cores (no end blocks; zigzag
+# ribs), no parameter change; docs/decisions/2026-10-20-tip-template-fixes.md
+# 2026-10-20 (cad-engineer): split from pad_plain on the brick-curator's instruction in
+# docs/decisions/2026-10-20-promotions-batch-03.md ("split it rather than exceed eight parameters");
+# the printed-core variants of three batches (lamella, auxetic_rib from batch 2; buckling_post from
+# batch 3) with their cards; the lattice and infill variants stay on pad_plain as `infill_pct`.
+# Template PadCoreCAD. Status `template` until a coupon; the curator decides membership.
+# docs/decisions/2026-10-20-pad_plain-split.md
+name: pad_core
+family: tip
+restricted: false
+status: template
+sources:
+- blk_spring_array_tpu_fingertip_pad
+- blk_spring_lamella_tpu_fingertip_pad
+- blk_spring_array_thin_sheet_tpu_pad
+- blk_printed_tpu_pad_over_pla_jaw
+- blk_auxetic_rib_conforming_contact_liner
+- blk_tpu_auxetic_rib_conformal_liner
+- blk_buckling_gated_printed_tpu_post_array
+- blk_dermis_to_bone_tethered_piston_columns
+- blk_septal_strain_stiffening_heel_fat_pad
+- blk_elephant_digital_cushion_compartment
+- blk_bonded_tpu_skin_on_rigid_brick
+- blk_fff_tpu_cellular_lamella_fatigue_array
+- blk_tpu_re_entrant_auxetic_lattice_backing
+biology: digital pulp and heel-pad septa (walls anchored on both faces; mammalian fingertip
+  and plantar pads)
+ports:
+  mech_in: pin2
+params:
+  length_mm: {min: 8.0, max: 30.0, default: 18.0}
+  core:      {enum: [lamella, auxetic_rib, buckling_post], default: lamella}
+  cell_mm:   {min: 2.0, max: 6.0, default: 3.0}   # sheet, rib or post pitch along the pad
+  wall_mm:   {min: 0.8, max: 1.6, default: 0.8}   # sheet, rib or post thickness (two lines; the source's 0.4 mm sheets are under the floor)
+  skin_mm:   {min: 0.8, max: 2.0, default: 1.2}   # solid contact skin over the core
+  material:  {enum: [tpu95a], default: tpu95a}
+printability:
+  material: tpu95a
+  orientation: edge_flat   # on its side (Y up): the profile stacks in layers, no bridge over the cells
+  min_feature_mm: 0.8
+  min_wall_mm:
+    tpu95a: 0.8
+  max_overhang_deg: 45
+  notes: cells open at both side faces; no tendon channel; coupon must give the force-travel
+    curve per core against pad_plain on the bowl and the pipe (conformity) and on the tile
+    (pressure cap for buckling_post)
+cad: biogripper.compiler.cad.tips:PadCoreCAD
+mjcf: {geom: box}

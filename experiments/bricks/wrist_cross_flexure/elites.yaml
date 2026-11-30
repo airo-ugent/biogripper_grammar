@@ -1,0 +1,598 @@
+family: wrist_cross_flexure
+group: wrists
+restricted: false
+evals: 2000
+invalid: 274
+n_elites: 15
+coverage: 0.2344
+qd_score: 8.8359
+best_fitness: 0.9504
+seed: 6001
+processes: 16
+wall_s: 68.6
+ms_per_eval: 34.3
+ms_per_eval_single: 447.0
+cost_ref_g: 103.764
+bench_version: 8
+descriptors:
+  d1:
+    name: lateral_compliance_mm_per_n
+    range:
+    - 0.1
+    - 1000.0
+    scale: log
+  d2:
+    name: max_bend_deg
+    range:
+    - 0.0
+    - 180.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  margin: 0.7
+  cost: 0.3
+calibration_elites:
+- cell:
+  - 2
+  - 0
+  fitness: 0.95042
+  d1: 1.526921
+  d2: 1.00939
+  eval: 810
+  params:
+    axes: 1
+    blade_len_mm: 10.0
+    blade_t_mm: 2.5
+    blade_w_mm: 4.0
+    taper: 0.903
+    outer_d_mm: 52.0
+    range_deg: 35
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.526921
+    max_bend_deg: 1.00939
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.067386
+    moment_needed_nm: 1.067386
+    moment_available_nm: 7.084285
+    tilt_stiffness_nm_per_rad: 11.597132
+    tilt_stop_deg: 35.0
+    kind: passive
+    print_g: 17.148883
+    cost_ref_g: 103.764048
+    cost_norm: 0.165268
+    ms: 455.6
+- cell:
+  - 4
+  - 2
+  fitness: 0.740043
+  d1: 19.533105
+  d2: 45.000011
+  eval: 1020
+  params:
+    axes: 1
+    blade_len_mm: 20.402
+    blade_t_mm: 1.904
+    blade_w_mm: 4.419
+    taper: 0.573
+    outer_d_mm: 52.0
+    range_deg: 45
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 19.533105
+    max_bend_deg: 45.000011
+    load_margin: 0.702372
+    torque_needed_nm:
+    - -1.128883
+    moment_needed_nm: 1.128883
+    moment_available_nm: 0.792896
+    tilt_stiffness_nm_per_rad: 1.009546
+    tilt_stop_deg: 45.0
+    kind: passive
+    print_g: 17.853292
+    cost_ref_g: 103.764048
+    cost_norm: 0.172057
+    ms: 302.7
+- cell:
+  - 4
+  - 0
+  fitness: 0.949594
+  d1: 10.346519
+  d2: 18.511823
+  eval: 769
+  params:
+    axes: 1
+    blade_len_mm: 15.273
+    blade_t_mm: 2.073
+    blade_w_mm: 4.0
+    taper: 0.61
+    outer_d_mm: 52.0
+    range_deg: 45
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 10.346519
+    max_bend_deg: 18.511823
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.098517
+    moment_needed_nm: 1.098517
+    moment_available_nm: 1.420579
+    tilt_stiffness_nm_per_rad: 1.808738
+    tilt_stop_deg: 45.0
+    kind: passive
+    print_g: 17.434394
+    cost_ref_g: 103.764048
+    cost_norm: 0.16802
+    ms: 393.8
+elites:
+- cell:
+  - 2
+  - 0
+  fitness: 0.95042
+  d1: 1.526921
+  d2: 1.00939
+  eval: 810
+  params:
+    axes: 1
+    blade_len_mm: 10.0
+    blade_t_mm: 2.5
+    blade_w_mm: 4.0
+    taper: 0.903
+    outer_d_mm: 52.0
+    range_deg: 35
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.526921
+    max_bend_deg: 1.00939
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.067386
+    moment_needed_nm: 1.067386
+    moment_available_nm: 7.084285
+    tilt_stiffness_nm_per_rad: 11.597132
+    tilt_stop_deg: 35.0
+    kind: passive
+    print_g: 17.148883
+    cost_ref_g: 103.764048
+    cost_norm: 0.165268
+    ms: 455.6
+- cell:
+  - 3
+  - 0
+  fitness: 0.950397
+  d1: 3.376883
+  d2: 20.310146
+  eval: 1317
+  params:
+    axes: 1
+    blade_len_mm: 10.0
+    blade_t_mm: 2.232
+    blade_w_mm: 4.0
+    taper: 0.737
+    outer_d_mm: 52.0
+    range_deg: 33
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 3.376883
+    max_bend_deg: 20.310146
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.067386
+    moment_needed_nm: 1.067386
+    moment_available_nm: 3.020248
+    tilt_stiffness_nm_per_rad: 5.243862
+    tilt_stop_deg: 33.0
+    kind: passive
+    print_g: 17.156862
+    cost_ref_g: 103.764048
+    cost_norm: 0.165345
+    ms: 401.4
+- cell:
+  - 3
+  - 1
+  fitness: 0.950073
+  d1: 8.802459
+  d2: 28.321311
+  eval: 957
+  params:
+    axes: 1
+    blade_len_mm: 11.833
+    blade_t_mm: 2.321
+    blade_w_mm: 4.958
+    taper: 0.447
+    outer_d_mm: 52.0
+    range_deg: 39
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 8.802459
+    max_bend_deg: 28.321311
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.078197
+    moment_needed_nm: 1.078197
+    moment_available_nm: 1.396125
+    tilt_stiffness_nm_per_rad: 2.051079
+    tilt_stop_deg: 39.0
+    kind: passive
+    print_g: 17.268602
+    cost_ref_g: 103.764048
+    cost_norm: 0.166422
+    ms: 355.1
+- cell:
+  - 4
+  - 1
+  fitness: 0.949997
+  d1: 11.600003
+  d2: 25.05133
+  eval: 1830
+  params:
+    axes: 1
+    blade_len_mm: 13.575
+    blade_t_mm: 1.634
+    blade_w_mm: 4.0
+    taper: 0.752
+    outer_d_mm: 52.0
+    range_deg: 42
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 11.600003
+    max_bend_deg: 25.05133
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.088482
+    moment_needed_nm: 1.088482
+    moment_available_nm: 1.161934
+    tilt_stiffness_nm_per_rad: 1.585093
+    tilt_stop_deg: 42.0
+    kind: passive
+    print_g: 17.295033
+    cost_ref_g: 103.764048
+    cost_norm: 0.166677
+    ms: 298.5
+- cell:
+  - 4
+  - 0
+  fitness: 0.949594
+  d1: 10.346519
+  d2: 18.511823
+  eval: 769
+  params:
+    axes: 1
+    blade_len_mm: 15.273
+    blade_t_mm: 2.073
+    blade_w_mm: 4.0
+    taper: 0.61
+    outer_d_mm: 52.0
+    range_deg: 45
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 10.346519
+    max_bend_deg: 18.511823
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.098517
+    moment_needed_nm: 1.098517
+    moment_available_nm: 1.420579
+    tilt_stiffness_nm_per_rad: 1.808738
+    tilt_stop_deg: 45.0
+    kind: passive
+    print_g: 17.434394
+    cost_ref_g: 103.764048
+    cost_norm: 0.16802
+    ms: 393.8
+- cell:
+  - 4
+  - 2
+  fitness: 0.740043
+  d1: 19.533105
+  d2: 45.000011
+  eval: 1020
+  params:
+    axes: 1
+    blade_len_mm: 20.402
+    blade_t_mm: 1.904
+    blade_w_mm: 4.419
+    taper: 0.573
+    outer_d_mm: 52.0
+    range_deg: 45
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 19.533105
+    max_bend_deg: 45.000011
+    load_margin: 0.702372
+    torque_needed_nm:
+    - -1.128883
+    moment_needed_nm: 1.128883
+    moment_available_nm: 0.792896
+    tilt_stiffness_nm_per_rad: 1.009546
+    tilt_stop_deg: 45.0
+    kind: passive
+    print_g: 17.853292
+    cost_ref_g: 103.764048
+    cost_norm: 0.172057
+    ms: 302.7
+- cell:
+  - 5
+  - 2
+  fitness: 0.604391
+  d1: 31.647319
+  d2: 45.000182
+  eval: 1018
+  params:
+    axes: 2
+    blade_len_mm: 38.564
+    blade_t_mm: 2.5
+    blade_w_mm: 4.884
+    taper: 0.555
+    outer_d_mm: 61.64
+    range_deg: 45
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 31.647319
+    max_bend_deg: 45.000182
+    load_margin: 0.596576
+    torque_needed_nm:
+    - -1.639735
+    - 0.0
+    moment_needed_nm: 1.639735
+    moment_available_nm: 0.978226
+    tilt_stiffness_nm_per_rad: 1.245516
+    tilt_stop_deg: 45.0
+    kind: passive
+    print_g: 39.157825
+    cost_ref_g: 103.764048
+    cost_norm: 0.377374
+    ms: 497.9
+- cell:
+  - 5
+  - 1
+  fitness: 0.595699
+  d1: 31.882637
+  d2: 44.000219
+  eval: 1768
+  params:
+    axes: 2
+    blade_len_mm: 40.0
+    blade_t_mm: 2.5
+    blade_w_mm: 8.052
+    taper: 0.452
+    outer_d_mm: 60.707
+    range_deg: 44
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 31.882637
+    max_bend_deg: 44.000219
+    load_margin: 0.584872
+    torque_needed_nm:
+    - -1.656688
+    - 0.0
+    moment_needed_nm: 1.656688
+    moment_available_nm: 0.96895
+    tilt_stiffness_nm_per_rad: 1.261744
+    tilt_stop_deg: 44.0
+    kind: passive
+    print_g: 39.330528
+    cost_ref_g: 103.764048
+    cost_norm: 0.379038
+    ms: 460.3
+- cell:
+  - 5
+  - 0
+  fitness: 0.382824
+  d1: 33.830488
+  d2: 22.001507
+  eval: 1280
+  params:
+    axes: 1
+    blade_len_mm: 40.0
+    blade_t_mm: 1.741
+    blade_w_mm: 4.0
+    taper: 1.0
+    outer_d_mm: 57.764
+    range_deg: 22
+    material: petg
+  metrics:
+    lateral_compliance_mm_per_n: 33.830488
+    max_bend_deg: 22.001507
+    load_margin: 0.216445
+    torque_needed_nm:
+    - -1.248207
+    moment_needed_nm: 1.248207
+    moment_available_nm: 0.270169
+    tilt_stiffness_nm_per_rad: 0.703615
+    tilt_stop_deg: 22.0
+    kind: passive
+    print_g: 23.757899
+    cost_ref_g: 103.764048
+    cost_norm: 0.228961
+    ms: 380.0
+- cell:
+  - 6
+  - 2
+  fitness: 0.344539
+  d1: 102.945665
+  d2: 45.001191
+  eval: 1997
+  params:
+    axes: 1
+    blade_len_mm: 40.0
+    blade_t_mm: 2.019
+    blade_w_mm: 4.0
+    taper: 0.496
+    outer_d_mm: 52.0
+    range_deg: 45
+    material: petg
+  metrics:
+    lateral_compliance_mm_per_n: 102.945665
+    max_bend_deg: 45.001191
+    load_margin: 0.145758
+    torque_needed_nm:
+    - -1.245927
+    moment_needed_nm: 1.245927
+    moment_available_nm: 0.181604
+    tilt_stiffness_nm_per_rad: 0.231225
+    tilt_stop_deg: 45.0
+    kind: passive
+    print_g: 19.885357
+    cost_ref_g: 103.764048
+    cost_norm: 0.19164
+    ms: 336.6
+- cell:
+  - 6
+  - 1
+  fitness: 0.334688
+  d1: 103.991686
+  d2: 44.000899
+  eval: 883
+  params:
+    axes: 2
+    blade_len_mm: 37.458
+    blade_t_mm: 2.094
+    blade_w_mm: 5.163
+    taper: 0.507
+    outer_d_mm: 52.0
+    range_deg: 44
+    material: petg
+  metrics:
+    lateral_compliance_mm_per_n: 103.991686
+    max_bend_deg: 44.000899
+    load_margin: 0.177511
+    torque_needed_nm:
+    - -1.614073
+    - 0.0
+    moment_needed_nm: 1.614073
+    moment_available_nm: 0.286515
+    tilt_stiffness_nm_per_rad: 0.373093
+    tilt_stop_deg: 44.0
+    kind: passive
+    print_g: 30.98033
+    cost_ref_g: 103.764048
+    cost_norm: 0.298565
+    ms: 555.5
+- cell:
+  - 6
+  - 0
+  fitness: 0.281691
+  d1: 107.016441
+  d2: 22.00182
+  eval: 347
+  params:
+    axes: 1
+    blade_len_mm: 40.0
+    blade_t_mm: 1.186
+    blade_w_mm: 4.0
+    taper: 1.0
+    outer_d_mm: 56.637
+    range_deg: 22
+    material: petg
+  metrics:
+    lateral_compliance_mm_per_n: 107.016441
+    max_bend_deg: 22.00182
+    load_margin: 0.068449
+    torque_needed_nm:
+    - -1.247743
+    moment_needed_nm: 1.247743
+    moment_available_nm: 0.085407
+    tilt_stiffness_nm_per_rad: 0.22243
+    tilt_stop_deg: 22.0
+    kind: passive
+    print_g: 22.905315
+    cost_ref_g: 103.764048
+    cost_norm: 0.220744
+    ms: 419.3
+- cell:
+  - 7
+  - 2
+  fitness: 0.274795
+  d1: 318.624081
+  d2: 45.001556
+  eval: 1798
+  params:
+    axes: 1
+    blade_len_mm: 19.067
+    blade_t_mm: 2.468
+    blade_w_mm: 7.449
+    taper: 0.796
+    outer_d_mm: 52.0
+    range_deg: 45
+    material: tpu95a
+  metrics:
+    lateral_compliance_mm_per_n: 318.624081
+    max_bend_deg: 45.001556
+    load_margin: 0.042785
+    torque_needed_nm:
+    - -1.12089
+    moment_needed_nm: 1.12089
+    moment_available_nm: 0.047957
+    tilt_stiffness_nm_per_rad: 0.06106
+    tilt_stop_deg: 45.0
+    kind: passive
+    print_g: 19.076874
+    cost_ref_g: 103.764048
+    cost_norm: 0.183849
+    ms: 322.8
+- cell:
+  - 7
+  - 1
+  fitness: 0.270786
+  d1: 333.777888
+  d2: 42.00163
+  eval: 1698
+  params:
+    axes: 1
+    blade_len_mm: 21.622
+    blade_t_mm: 2.5
+    blade_w_mm: 7.154
+    taper: 0.835
+    outer_d_mm: 52.037
+    range_deg: 42
+    material: tpu95a
+  metrics:
+    lateral_compliance_mm_per_n: 333.777888
+    max_bend_deg: 42.00163
+    load_margin: 0.038592
+    torque_needed_nm:
+    - -1.136038
+    moment_needed_nm: 1.136038
+    moment_available_nm: 0.043842
+    tilt_stiffness_nm_per_rad: 0.059808
+    tilt_stop_deg: 42.0
+    kind: passive
+    print_g: 19.448348
+    cost_ref_g: 103.764048
+    cost_norm: 0.187429
+    ms: 388.3
+- cell:
+  - 7
+  - 0
+  fitness: 0.255967
+  d1: 350.411604
+  d2: 21.002154
+  eval: 1398
+  params:
+    axes: 1
+    blade_len_mm: 17.985
+    blade_t_mm: 2.018
+    blade_w_mm: 9.098
+    taper: 0.886
+    outer_d_mm: 52.0
+    range_deg: 21
+    material: tpu95a
+  metrics:
+    lateral_compliance_mm_per_n: 350.411604
+    max_bend_deg: 21.002154
+    load_margin: 0.018059
+    torque_needed_nm:
+    - -1.114484
+    moment_needed_nm: 1.114484
+    moment_available_nm: 0.020127
+    tilt_stiffness_nm_per_rad: 0.054914
+    tilt_stop_deg: 21.0
+    kind: passive
+    print_g: 19.602565
+    cost_ref_g: 103.764048
+    cost_norm: 0.188915
+    ms: 429.7

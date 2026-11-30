@@ -1,0 +1,104 @@
+{
+  "id": "blk_servo_current_object_stiffness",
+  "name": "Servo-current object stiffness estimation",
+  "organism": "None reported (Dynamixel current and encoder channels; the biological analogue, human digital compliance perception, is not cited by the source)",
+  "structure": "A parallel-jaw gripper with two 3D-printed PLA fingers, driven by two Dynamixel XM540-W150-R smart servos on a Staubli TX40 arm, where the servos' own current and encoder readings are the only sensing, plus a calibrated encoder-to-distance kinematic model of the jaw.",
+  "function": "It ramps current while squeezing and reports the object's linear stiffness with no force-torque or tactile sensor, separating a kitchen sponge at 1.33 N/mm from an apple at about 53.68 N/mm across six household objects, each tested five times.",
+  "mechanism": "Motor current becomes torque through an experimentally identified friction-compensation model, then becomes true linear contact force through the mechanism's Jacobian, while encoder position becomes object compression through the calibrated kinematic model, and the slope of the two is the geometry-independent stiffness. A compliance correction removes the deflection of the flexible printed PLA fingers, which otherwise reads finger bending as object squashing and biases the estimate soft. Rigid objects compress by almost nothing at the measurement floor, so the same channel also distinguishes a hard surface from a soft one.",
+  "bio_scale_mm": [
+    40.0,
+    70.0
+  ],
+  "print_scale_mm": [
+    30.0,
+    60.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "parallel-jaw gripper fingers in 3D-printed PLA (the abstract names PLA but not the process), Muratkanov 2026"
+  ],
+  "actuation": [
+    "servo"
+  ],
+  "parameters": [
+    {
+      "name": "object_stiffness_range",
+      "min": 1.33,
+      "max": 53.68,
+      "unit": "N/mm",
+      "note": "kitchen sponge to apple; sets what a cleaning gripper must resolve"
+    },
+    {
+      "name": "measurement_floor",
+      "min": 0,
+      "max": null,
+      "unit": "mm",
+      "note": "rigid objects show near-zero compression at the floor, which bounds the smallest resolvable compliance"
+    },
+    {
+      "name": "servos",
+      "min": 2,
+      "max": 2,
+      "unit": "-",
+      "note": "one smart servo per jaw, current plus encoder feedback"
+    },
+    {
+      "name": "trials_per_object",
+      "min": 5,
+      "max": 5,
+      "unit": "-",
+      "note": "repeated current-ramp squeezes per object"
+    },
+    {
+      "name": "objects_tested",
+      "min": 6,
+      "max": 6,
+      "unit": "-",
+      "note": "soft to rigid household objects"
+    },
+    {
+      "name": "finger_material_compliance",
+      "min": null,
+      "max": null,
+      "unit": "N/mm",
+      "note": "the PLA finger deflection that the correction subtracts is not given numerically; a TPU or PETG finger needs its own identified value"
+    },
+    {
+      "name": "friction_compensation",
+      "min": null,
+      "max": null,
+      "unit": "A",
+      "note": "experimentally identified current-to-torque offset per servo"
+    },
+    {
+      "name": "jacobian_mapping",
+      "min": null,
+      "max": null,
+      "unit": "-",
+      "note": "torque-to-force conversion required for physical validity of the contact force"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/icca69928.2026.11617996",
+      "arxiv": null,
+      "title": "Design and Experimental Evaluation of a Robotic Gripper for Object Stiffness Estimation Via Motor Torque Analysis",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp"
+  ],
+  "confidence": 0.7,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Not a shape brick: it is a calibration and finger-stiffness budget for the dxl_joint / dxl_wrist mounts, and it is the most XL-320-relevant hit in the seed because it runs entirely on Dynamixel bus feedback. Overlaps blk_self_sensing_monolithic_flexure_finger_joint and blk_joint_cartridge_with_band_and_encoder, which get sensing from the structure or from added electronics; this adds sensorless stiffness from current and encoder alone. It also constrains the compliant bricks: a soft TPU finger is itself a spring in the measurement path, so any brick intended for force-proportional control needs a published or identified compliance, and the reported 500 g and PLA-finger compliance correction give the order of magnitude. Scale arrays are my estimates, not source values, and bio_scale_mm equals a plausible printed fingertip beam because no organism is involved. Abstract only, no full text in this batch.",
+  "provenance": {
+    "query": "XL-320 servo gripper printed fingers",
+    "seed": "v022",
+    "source": "s2",
+    "worker": "v022",
+    "batch": 2
+  }
+}

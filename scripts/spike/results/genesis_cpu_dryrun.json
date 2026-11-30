@@ -1,0 +1,148 @@
+{
+  "scene": "genesis_cpu_dryrun",
+  "date": "2026-10-14T15:24:38+0200",
+  "machine": {
+    "host": "mammoet",
+    "cpu": "x86_64",
+    "ncpu": 64,
+    "python": "3.12.3"
+  },
+  "params": {
+    "joint_stiffness_nm_per_rad": {
+      "value": 0.04,
+      "source": "default (plan Task 14: vertebra tpu95a 40 N mm/rad)"
+    },
+    "joint_damping_nms_per_rad": {
+      "value": 0.002,
+      "source": "default (plan Task 14: vertebra tpu95a 2.0 N mm s/rad)"
+    },
+    "tendon_friction": {
+      "value": 0.0,
+      "source": "spike: off in both engines so that scene 1 compares the tendon model only"
+    },
+    "pad_friction": {
+      "value": 0.6,
+      "source": "default (plan Task 14: pad_plain 0.6)"
+    },
+    "finger_grip_friction": {
+      "value": 1.0,
+      "source": "spike: rigid finger on microfibre, not calibrated"
+    },
+    "pad_young_pa": {
+      "value": 200000.0,
+      "source": "spike: folded microfibre, not measured (wiping coupon, Task 18); 5 N compresses the 5 mm pad by about 0.3 mm"
+    },
+    "pad_poisson": {
+      "value": 0.2,
+      "source": "spike"
+    },
+    "pad_mass_kg": {
+      "value": 0.002,
+      "source": "spike: 20 x 20 x 5 mm folded microfibre"
+    },
+    "cloth_mass_kg": {
+      "value": 0.012,
+      "source": "spike: 300 g/m2 microfibre, 20 x 20 cm"
+    },
+    "joint_armature_kgm2": {
+      "value": 2e-06,
+      "source": "spike: regularisation for 1 kHz with mg-scale tip segments"
+    }
+  },
+  "steps_per_run": 20,
+  "cuda_context_allowance_gb": 1.0,
+  "margin": 1.5,
+  "runs": {
+    "scene1_tendon_chain_n1": {
+      "ok": true,
+      "process_wall_s": 14.508822228992358,
+      "build_s": 4.161018240032718,
+      "rss_after_build_gb": 1.531908,
+      "s_per_step_all_envs": 0.08451825635274872,
+      "nan": false
+    },
+    "scene1_tendon_chain_n10": {
+      "ok": true,
+      "process_wall_s": 15.471632915083319,
+      "build_s": 4.502806208096445,
+      "rss_after_build_gb": 1.534824,
+      "s_per_step_all_envs": 0.09570974345551804,
+      "nan": false
+    },
+    "scene2_wipe_n1": {
+      "ok": true,
+      "process_wall_s": 21.07322808005847,
+      "build_s": 4.96523353504017,
+      "rss_after_build_gb": 1.579908,
+      "s_per_step_all_envs": 0.37746183114359155,
+      "nan": false
+    },
+    "scene2_wipe_n10": {
+      "ok": true,
+      "process_wall_s": 24.978902593953535,
+      "build_s": 5.301085669081658,
+      "rss_after_build_gb": 1.669084,
+      "s_per_step_all_envs": 0.553920493205078,
+      "nan": false
+    },
+    "scene3_cloth_hold_n1": {
+      "ok": true,
+      "process_wall_s": 15.206114047206938,
+      "build_s": 5.5266270220745355,
+      "rss_after_build_gb": 1.547176,
+      "s_per_step_all_envs": 0.045977063092868774,
+      "nan": false
+    },
+    "scene3_cloth_hold_n10": {
+      "ok": true,
+      "process_wall_s": 18.746104686055332,
+      "build_s": 4.898381860926747,
+      "rss_after_build_gb": 1.763136,
+      "s_per_step_all_envs": 0.2749233792070299,
+      "nan": false
+    },
+    "scene4_arm_wipe_n1": {
+      "ok": true,
+      "process_wall_s": 25.622587384888902,
+      "build_s": 5.444595745997503,
+      "rss_after_build_gb": 2.005236,
+      "s_per_step_all_envs": 0.5483865975053049,
+      "nan": false
+    },
+    "scene4_arm_wipe_n10": {
+      "ok": true,
+      "process_wall_s": 26.1932828722056,
+      "build_s": 5.633088788017631,
+      "rss_after_build_gb": 2.157452,
+      "s_per_step_all_envs": 0.5350902799051255,
+      "nan": false
+    }
+  },
+  "baseline_rss_gb": 1.258132,
+  "vram_estimate": {
+    "scene1_tendon_chain": {
+      "per_env_gb": 0.00032399999999999096,
+      "scene_at_1_env_gb": 0.273776,
+      "estimate_100_envs_gb": 1.3058519999999991,
+      "estimate_100_envs_with_margin_gb": 1.9587779999999988
+    },
+    "scene2_wipe": {
+      "per_env_gb": 0.009908444444444435,
+      "scene_at_1_env_gb": 0.32177600000000006,
+      "estimate_100_envs_gb": 2.302711999999999,
+      "estimate_100_envs_with_margin_gb": 3.4540679999999986
+    },
+    "scene3_cloth_hold": {
+      "per_env_gb": 0.023995555555555548,
+      "scene_at_1_env_gb": 0.2890440000000001,
+      "estimate_100_envs_gb": 3.6646039999999993,
+      "estimate_100_envs_with_margin_gb": 5.496905999999999
+    },
+    "scene4_arm_wipe": {
+      "per_env_gb": 0.016912888888888904,
+      "scene_at_1_env_gb": 0.747104,
+      "estimate_100_envs_gb": 3.4214800000000016,
+      "estimate_100_envs_with_margin_gb": 5.132220000000002
+    }
+  }
+}

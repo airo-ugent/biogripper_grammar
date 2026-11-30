@@ -1,0 +1,17 @@
+name: intervertebral
+family: lock
+restricted: false
+status: available
+sources: [blk_brittle_star_lock]   # level-1 card ids (2026-10-05)
+biology: brittle-star half-round boss and recess (Nijs 2026, fig. 46C)
+ports: {}
+params:
+  boss_r_mm:  {min: 3.0, max: 8.0, default: 5.0}
+  chamfer_mm: {min: 0.5, max: 2.0, default: 1.0}
+  engage_deg: {min: 5,   max: 20,  default: 12}
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: pin_axis_vertical
+cad: biogripper.compiler.cad.locks:IntervertebralCAD
+mjcf: {equality: angle_limit}

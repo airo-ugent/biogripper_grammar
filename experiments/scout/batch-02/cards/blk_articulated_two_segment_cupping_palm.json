@@ -1,0 +1,99 @@
+{
+  "id": "blk_articulated_two_segment_cupping_palm",
+  "name": "Articulated two-segment cupping palm",
+  "organism": "Homo sapiens (mobile metacarpal row and palmar arch)",
+  "structure": "Two rigid palm plates joined by a hinge pair mid-palm, so the distal plate that carries the finger roots tilts relative to the wrist-side plate; the biological counterpart is the compliant human metacarpal row and palmar arch.",
+  "function": "Cupping the palm converges the finger contacts on a small object and lets the hand open wide for a large one; recruiting the palm into a pinch also raised the measured thumb-index pinch force from 3.5 N to 5.6 N.",
+  "mechanism": "Servo rotation about two palm axes moves the finger bases out of a fixed plane, so contact normals realign toward the object instead of being set once by the rigid palm. The authors' ablation against a fixed-palm ISyHand (flat) shows the palm joints give a large early-training advantage in simulated in-hand cube reorientation and that the articulated palm significantly outperforms its own flat version.",
+  "bio_scale_mm": [
+    80.0,
+    90.0
+  ],
+  "print_scale_mm": [
+    90.0,
+    130.0
+  ],
+  "fdm_evidence": [
+    "ISyHand palm segments and body linkages, Fillamentum CPE HG100 filament (authors state the parts stay robust in Onyx, PCTG, PLA, PLA+ and flexible TPU), Richardson 2025"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "servo"
+  ],
+  "parameters": [
+    {
+      "name": "palm articulation DoF",
+      "min": 2,
+      "max": 2,
+      "unit": "DoF",
+      "note": "ISyHand uses two articulated palm joints (one XC330 servo each, by the DoF arithmetic)"
+    },
+    {
+      "name": "whole-hand length (printed reference build)",
+      "min": 255,
+      "max": 255,
+      "unit": "mm",
+      "note": "robot hand, stated as about 50% larger than an average adult male hand"
+    },
+    {
+      "name": "whole-hand width",
+      "min": 130,
+      "max": 130,
+      "unit": "mm",
+      "note": "governs the span the two palm plates must bridge"
+    },
+    {
+      "name": "whole-hand thickness",
+      "min": 38,
+      "max": 38,
+      "unit": "mm",
+      "note": "available depth for the palm hinge barrels"
+    },
+    {
+      "name": "pinch force with palm recruited",
+      "min": 5.6,
+      "max": 5.6,
+      "unit": "N",
+      "note": "thumb + index + middle finger + palm, mean of five trials"
+    },
+    {
+      "name": "pinch force without palm",
+      "min": 3.5,
+      "max": 3.5,
+      "unit": "N",
+      "note": "thumb and index flexion only; the 3.5 to 5.6 N step is the cheapest evidence for an articulating palm"
+    },
+    {
+      "name": "palm plate material",
+      "min": null,
+      "max": null,
+      "unit": "not numeric",
+      "note": "CPE HG100 printed; PLA, PLA+, PCTG, Onyx and flexible TPU all stated workable"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2509.26236",
+      "title": "ISyHand: A Dexterous Multi-finger Robot Hand with an Articulated Palm",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap",
+    "conform"
+  ],
+  "confidence": 0.8,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: same mechanism family as existing blk_articulated_primate_palm_carpus (zoology grounding, no printed build) and as the library brick palm (brittle-star central disc, family hub). This card adds what those lack: a filament-printed two-DoF palm in CPE/PLA/TPU, the palm-recruited pinch-force delta, and an RL ablation quantifying why an articulating hub beats a rigid one. For a cleaning gripper this is the brick that lets a finger group cup a concave surface instead of riding it. bio_scale_mm is derived, not stated: the source only says its hand is ~50% larger than an average adult male hand, so 130 mm / 1.5 = ~87 mm across the metacarpal row, rounded to 80-90 mm. print_scale_mm takes the palm module of the printed build (the palm plate span within the 130 mm hand width) as the upper bound and a scaled cobot-gripper palm as the lower bound. A printed version of this brick should hinge on printed barrels or a flexure rather than the paper's Dynamixel-per-axis layout if it is to be host_jaw driven.",
+  "provenance": {
+    "query": "ISyHand",
+    "seed": "v013",
+    "source": "arxiv",
+    "worker": "v013",
+    "batch": 2
+  }
+}

@@ -1,0 +1,23 @@
+# 2026-10-21 (cad-engineer): `servo` parameter (drive of the tendon pair: drum, mount pocket and bay from the servo envelope), docs/decisions/2026-10-21-wrist-servo.md
+# 2026-10-20 (cad-engineer): batch-3 merge blk_clock_spring_as_the_tendon_antagonist (`return` clock_spring) is an open
+# variant: a clock spring needs a rotation axis and this wrist is a continuum stack; no change, docs/decisions/2026-10-20-batch-03-merge-variants.md
+name: wrist
+family: wrist
+restricted: false
+status: available   # search entry decided at G1
+sources: [blk_spring_return_single_tendon_wrist, blk_clock_spring_as_the_tendon_antagonist]   # level-1 card ids (2026-10-05)
+biology: seahorse tail base
+ports: {mech_in: m3insert, mech_out: m3insert, tendon_in: tendon, tendon_out: tendon}
+params:
+  segments: {enum: [2, 3], default: 2}
+  family:   {enum: [vertebra], default: vertebra}
+  pitch_mm: {min: 4.0, max: 16.0, default: 10.0}
+  servo:    {enum: [xl330_m288, xc330_m288, xm430_w350], default: xl330_m288}   # 2026-10-21: the drive of the tendon pair (the dxl_joint models); drum on the horn at the smallest radius its screws allow (7.0, 7.0, 11.5 mm); under the D5 load the XL330 sags on every wrist, the XC330 and the XM430 hold; docs/decisions/2026-10-21-wrist-servo.md
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: wrist_axis_vertical   # +X up: the mount face (x = 0) on the bed; part_orientations: vertebra segments +Y, 2026-10-14-per-part-orientations.md
+cad: biogripper.compiler.cad.wrist:WristCAD
+mjcf: {joint: hinge, axis: y}
+# Robotis datasheets (hardware/servos.yaml), the drive servo of the tendon pair, 2026-10-21
+mass_servo_g: {xl330_m288: 18, xc330_m288: 23, xm430_w350: 82}

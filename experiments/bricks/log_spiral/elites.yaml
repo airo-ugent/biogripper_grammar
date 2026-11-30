@@ -1,0 +1,488 @@
+family: log_spiral
+group: segments
+restricted: false
+evals: 2000
+invalid: 688
+n_elites: 12
+coverage: 0.1875
+qd_score: 5.9059
+best_fitness: 0.6419
+seed: 6001
+processes: 16
+wall_s: 142.7
+ms_per_eval: 71.4
+ms_per_eval_single: 1112.8
+cost_ref_g: 48.555
+bench_version: 9
+descriptors:
+  d1:
+    name: tip_stiffness_n_per_mm
+    range:
+    - 3.0e-05
+    - 3.0
+    scale: log
+  d2:
+    name: curl_deg
+    range:
+    - 0.0
+    - 360.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  force: 0.5
+  conformity: 0.3
+  cost: 0.2
+calibration_elites:
+- cell:
+  - 2
+  - 4
+  fitness: 0.64189
+  d1: 0.001086
+  d2: 180.977732
+  eval: 1872
+  params:
+    pitch_mm: 11.783
+    ratio: 0.862
+    start_mm: 24.56
+    count: 5
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.001086
+    curl_deg: 180.977732
+    enclosing_force_n: 15.21863
+    force_ref_n: 31.2
+    force_norm: 0.487777
+    conformity: 0.833333
+    segments_in_contact: 5.0
+    print_g: 12.623909
+    cost_ref_g: 48.555321
+    cost_norm: 0.25999
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1277.2
+- cell:
+  - 4
+  - 2
+  fitness: 0.467423
+  d1: 0.010676
+  d2: 120.036005
+  eval: 1040
+  params:
+    pitch_mm: 6.026
+    ratio: 0.927
+    start_mm: 25.0
+    count: 9
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.010676
+    curl_deg: 120.036005
+    enclosing_force_n: 10.213743
+    force_ref_n: 31.2
+    force_norm: 0.327364
+    conformity: 0.5
+    segments_in_contact: 3.0
+    print_g: 11.230612
+    cost_ref_g: 48.555321
+    cost_norm: 0.231295
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1153.8
+- cell:
+  - 3
+  - 3
+  fitness: 0.63509
+  d1: 0.003479
+  d2: 173.080351
+  eval: 791
+  params:
+    pitch_mm: 10.795
+    ratio: 0.943
+    start_mm: 25.0
+    count: 9
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.003479
+    curl_deg: 173.080351
+    enclosing_force_n: 15.844582
+    force_ref_n: 31.2
+    force_norm: 0.507839
+    conformity: 0.833333
+    segments_in_contact: 5.0
+    print_g: 16.710225
+    cost_ref_g: 48.555321
+    cost_norm: 0.344148
+    replicates: 8
+    fitness_sd: 5.3e-05
+    curl_sd_deg: 1.3e-05
+    enclosing_force_sd_n: 0.003298
+    conformity_sd: 0.0
+    ms: 1229.2
+elites:
+- cell:
+  - 2
+  - 4
+  fitness: 0.64189
+  d1: 0.001086
+  d2: 180.977732
+  eval: 1872
+  params:
+    pitch_mm: 11.783
+    ratio: 0.862
+    start_mm: 24.56
+    count: 5
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.001086
+    curl_deg: 180.977732
+    enclosing_force_n: 15.21863
+    force_ref_n: 31.2
+    force_norm: 0.487777
+    conformity: 0.833333
+    segments_in_contact: 5.0
+    print_g: 12.623909
+    cost_ref_g: 48.555321
+    cost_norm: 0.25999
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1277.2
+- cell:
+  - 2
+  - 3
+  fitness: 0.639805
+  d1: 0.000723
+  d2: 173.598114
+  eval: 1042
+  params:
+    pitch_mm: 9.239
+    ratio: 0.8
+    start_mm: 25.0
+    count: 5
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.000723
+    curl_deg: 173.598114
+    enclosing_force_n: 14.302363
+    force_ref_n: 31.2
+    force_norm: 0.458409
+    conformity: 0.833333
+    segments_in_contact: 5.0
+    print_g: 9.565352
+    cost_ref_g: 48.555321
+    cost_norm: 0.196999
+    replicates: 8
+    fitness_sd: 3.0e-05
+    curl_sd_deg: 1.4e-05
+    enclosing_force_sd_n: 0.001895
+    conformity_sd: 0.0
+    ms: 1242.6
+- cell:
+  - 3
+  - 3
+  fitness: 0.63509
+  d1: 0.003479
+  d2: 173.080351
+  eval: 791
+  params:
+    pitch_mm: 10.795
+    ratio: 0.943
+    start_mm: 25.0
+    count: 9
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.003479
+    curl_deg: 173.080351
+    enclosing_force_n: 15.844582
+    force_ref_n: 31.2
+    force_norm: 0.507839
+    conformity: 0.833333
+    segments_in_contact: 5.0
+    print_g: 16.710225
+    cost_ref_g: 48.555321
+    cost_norm: 0.344148
+    replicates: 8
+    fitness_sd: 5.3e-05
+    curl_sd_deg: 1.3e-05
+    enclosing_force_sd_n: 0.003298
+    conformity_sd: 0.0
+    ms: 1229.2
+- cell:
+  - 1
+  - 4
+  fitness: 0.606101
+  d1: 0.000281
+  d2: 180.620659
+  eval: 1557
+  params:
+    pitch_mm: 10.164
+    ratio: 0.856
+    start_mm: 16.489
+    count: 7
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.000281
+    curl_deg: 180.620659
+    enclosing_force_n: 11.338023
+    force_ref_n: 31.2
+    force_norm: 0.363398
+    conformity: 0.833333
+    segments_in_contact: 5.0
+    print_g: 6.214678
+    cost_ref_g: 48.555321
+    cost_norm: 0.127992
+    replicates: 8
+    fitness_sd: 0.000243
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.015175
+    conformity_sd: 0.0
+    ms: 1272.8
+- cell:
+  - 1
+  - 3
+  fitness: 0.594745
+  d1: 0.000495
+  d2: 177.940698
+  eval: 1541
+  params:
+    pitch_mm: 10.107
+    ratio: 0.802
+    start_mm: 23.577
+    count: 5
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.000495
+    curl_deg: 177.940698
+    enclosing_force_n: 11.384952
+    force_ref_n: 31.2
+    force_norm: 0.364902
+    conformity: 0.833333
+    segments_in_contact: 5.0
+    print_g: 9.154061
+    cost_ref_g: 48.555321
+    cost_norm: 0.188528
+    replicates: 8
+    fitness_sd: 1.0e-05
+    curl_sd_deg: 5.0e-06
+    enclosing_force_sd_n: 0.000632
+    conformity_sd: 0.0
+    ms: 1244.2
+- cell:
+  - 3
+  - 2
+  fitness: 0.468411
+  d1: 0.008625
+  d2: 133.416017
+  eval: 400
+  params:
+    pitch_mm: 7.42
+    ratio: 0.95
+    start_mm: 25.0
+    count: 7
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.008625
+    curl_deg: 133.416017
+    enclosing_force_n: 11.282763
+    force_ref_n: 31.2
+    force_norm: 0.361627
+    conformity: 0.480833
+    segments_in_contact: 2.88
+    print_g: 13.753921
+    cost_ref_g: 48.555321
+    cost_norm: 0.283263
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1160.7
+- cell:
+  - 4
+  - 2
+  fitness: 0.467423
+  d1: 0.010676
+  d2: 120.036005
+  eval: 1040
+  params:
+    pitch_mm: 6.026
+    ratio: 0.927
+    start_mm: 25.0
+    count: 9
+    material: tpu95a
+  metrics:
+    tip_stiffness_n_per_mm: 0.010676
+    curl_deg: 120.036005
+    enclosing_force_n: 10.213743
+    force_ref_n: 31.2
+    force_norm: 0.327364
+    conformity: 0.5
+    segments_in_contact: 3.0
+    print_g: 11.230612
+    cost_ref_g: 48.555321
+    cost_norm: 0.231295
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1153.8
+- cell:
+  - 5
+  - 1
+  fitness: 0.440332
+  d1: 0.043695
+  d2: 61.469615
+  eval: 1489
+  params:
+    pitch_mm: 5.863
+    ratio: 0.95
+    start_mm: 11.186
+    count: 11
+    material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.043695
+    curl_deg: 61.469615
+    enclosing_force_n: 3.15763
+    force_ref_n: 31.2
+    force_norm: 0.101206
+    conformity: 0.666667
+    segments_in_contact: 4.0
+    print_g: 2.493486
+    cost_ref_g: 48.555321
+    cost_norm: 0.051354
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1119.4
+- cell:
+  - 4
+  - 1
+  fitness: 0.436806
+  d1: 0.035678
+  d2: 66.396421
+  eval: 851
+  params:
+    pitch_mm: 5.825
+    ratio: 0.95
+    start_mm: 10.598
+    count: 11
+    material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.035678
+    curl_deg: 66.396421
+    enclosing_force_n: 2.878778
+    force_ref_n: 31.2
+    force_norm: 0.092269
+    conformity: 0.666667
+    segments_in_contact: 4.0
+    print_g: 2.264728
+    cost_ref_g: 48.555321
+    cost_norm: 0.046642
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1112.4
+- cell:
+  - 5
+  - 0
+  fitness: 0.426776
+  d1: 0.090807
+  d2: 43.45257
+  eval: 423
+  params:
+    pitch_mm: 5.574
+    ratio: 0.95
+    start_mm: 13.09
+    count: 10
+    material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.090807
+    curl_deg: 43.45257
+    enclosing_force_n: 3.359535
+    force_ref_n: 31.2
+    force_norm: 0.107677
+    conformity: 0.6195
+    segments_in_contact: 3.72
+    print_g: 3.134962
+    cost_ref_g: 48.555321
+    cost_norm: 0.064565
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1069.9
+- cell:
+  - 6
+  - 0
+  fitness: 0.370829
+  d1: 0.171553
+  d2: 31.002894
+  eval: 335
+  params:
+    pitch_mm: 4.638
+    ratio: 0.95
+    start_mm: 14.018
+    count: 8
+    material: petg
+  metrics:
+    tip_stiffness_n_per_mm: 0.171553
+    curl_deg: 31.002894
+    enclosing_force_n: 2.559056
+    force_ref_n: 31.2
+    force_norm: 0.082021
+    conformity: 0.475
+    segments_in_contact: 2.85
+    print_g: 3.078894
+    cost_ref_g: 48.555321
+    cost_norm: 0.06341
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 1087.0
+- cell:
+  - 7
+  - 0
+  fitness: 0.177652
+  d1: 0.808343
+  d2: 10.254611
+  eval: 804
+  params:
+    pitch_mm: 4.959
+    ratio: 0.902
+    start_mm: 21.172
+    count: 5
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.808343
+    curl_deg: 10.254611
+    enclosing_force_n: 0.0
+    force_ref_n: 31.2
+    force_norm: 0.0
+    conformity: 0.0
+    segments_in_contact: 0.0
+    print_g: 5.425669
+    cost_ref_g: 48.555321
+    cost_norm: 0.111742
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 977.6

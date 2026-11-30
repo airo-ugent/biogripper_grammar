@@ -1,0 +1,13 @@
+{
+  "grammar_version": "0.1",
+  "mount": {"type": "rq85_finger", "params": {}},
+  "fingers": [
+    {"root": {"type": "finger_root", "params": {}}, "taper": {"type": "taper", "params": {}},
+     "segments": [{"type": "vertebra", "params": {"pitch_mm": 10, "height_mm": 17.1, "width_mm": 15.5}}],
+     "tip": {"type": "pad_plain", "params": {}}},
+    {"root": {"type": "finger_root", "params": {}}, "taper": {"type": "taper", "params": {}},
+     "segments": [{"type": "vertebra", "params": {"pitch_mm": 10, "height_mm": 17.1, "width_mm": 15.5}}],
+     "tip": {"type": "pad_plain", "params": {}}}
+  ],
+  "provenance": {"agent": "human"}
+}

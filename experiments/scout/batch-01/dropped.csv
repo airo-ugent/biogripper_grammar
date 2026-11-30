@@ -1,0 +1,18 @@
+id,name,seed,worker,reference,reason
+blk_antagonistic_muscle_pair_parallel,Antagonistic muscle-pair parallel stiffness legs,s046,s046,10.1007/978-3-030-50975-0_1,unresolved or title mismatch
+blk_biarticular_control_of_contact_force,Biarticular control of contact force direction,s168,s168,10.1088/1.,unresolved or title mismatch
+blk_concave_tipped_pillars_wet_liquid,"Concave-tipped pillars, wet liquid bridges",s056,s056,10.1021/acsnano.7b04994,unresolved or title mismatch
+blk_human_fingertip_pulp_pad,Human fingertip pulp pad,s156,s156,10.1109/iros45743.2020,unresolved or title mismatch
+blk_torus_linguae_lenticular_grinding_pad,Torus linguae lenticular grinding pad,s072,s072,10.46966/msjar.v5i2.181,unresolved or title mismatch
+blk_heterocoelous_saddle_neck_joint_2,Heterocoelous saddle neck joint,s160,s160,,duplicate of blk_heterocoelous_saddle_neck_joint
+blk_asymmetric_paired_notch_flexure_hinge,Asymmetric paired-notch flexure hinge,s196,s196,,duplicate of blk_densely_spaced_multi_notch_flexure_hinge
+blk_vertebral_endplate_conformed_contact,Vertebral endplate-conformed contact shell,s158,s158,,duplicate of blk_conformed_vertebral_endplate_contact_pad
+blk_manta_wing_oriented_ricochet_lobes,Manta wing-oriented ricochet lobes,s099,s099,,duplicate of blk_manta_spoiler_oriented_lobe_field
+blk_radial_expansion_burrow_anchor,Radial-expansion burrow anchor,s042,s042,,duplicate of blk_radial_expansion_burrow_anchor_2
+blk_fingertip_friction_ridge_grip_skin,Fingertip friction-ridge grip skin,s050,s050,,duplicate of blk_fingertip_friction_ridge_grip_skin_2
+blk_tongue_dorsum_random_micropapillae_skin,Tongue dorsum random micropapillae skin,s066,s066,,duplicate of blk_tongue_micropapillae_friction_carpet
+blk_honeybee_erectable_glossal_hairs,Honeybee erectable glossal hairs,s088,s088,,duplicate of blk_honeybee_erectable_glossal_hairs_2
+blk_antagonistic_tendon_co_contraction_2,Antagonistic tendon co-contraction stiffening,s157,s157,,duplicate of blk_antagonistic_tendon_co_contraction
+blk_elephant_trunk_digitate_tip_scoop,Elephant trunk digitate tip scoop,s188,s188,,duplicate of blk_elephant_trunk_tip_projections
+blk_keratin_nanofibril_reinforced_pad_skin,Keratin nanofibril reinforced pad skin,s055,s055,,duplicate of blk_keratin_fibril_reinforced_pad_skin
+blk_everting_hydrostat_enclosing_grasp,Everting hydrostat enclosing grasp,s028,s028,,duplicate of blk_inverting_everting_hydrostat_enclosing

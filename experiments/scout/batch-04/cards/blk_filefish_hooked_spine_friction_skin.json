@@ -1,0 +1,96 @@
+{
+  "id": "blk_filefish_hooked_spine_friction_skin",
+  "name": "Filefish hooked spine friction skin",
+  "organism": "Filefish (Monacanthidae), dermal hook-shaped spines set in the skin of the body flank",
+  "structure": "The skin carries an array of backward-curving hooked spines rooted in a polymer-like soft support layer, in the same family of microstructure as cleavers (Galium aparine) and burdock/burse fruit hooks. The spines are the hard engaging element and the supporting layer underneath them is the compliant element whose stiffness sets how they respond to load.",
+  "function": "Rough skin that resists being brushed one way and slides the other, so the fish presents a directional interface to whatever contacts it; in the engineered copies the same hook field is used as a fasten/unfasten interface comparable to a Velcro strip.",
+  "mechanism": "Under forward shear the hooks tilt with a compliant support and disengage, so friction is low; when the support is stiff the same hooks stay upright, catch the counterface and the interface locks, which is why varying support-layer stiffness dynamically controls the anisotropic friction without moving parts. In the demonstrated builds the matrix is loaded with Fe3O4 particles that heat under near-infrared light, so switching the light on and off changes the support stiffness and continuously tunes the friction ratio; the printed surface is then replicated by transfer onto the working substrate.",
+  "bio_scale_mm": [
+    10.0,
+    50.0
+  ],
+  "print_scale_mm": [
+    20.0,
+    45.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Hook-shaped spine microstructures embedded in a polymer background, made by 3D printing plus transfer replication with an unstated printer process, and PLA nanofiber sheets (electrospun) covered with hooked spines, both reported in the review Hossain 2026 (Ji et al.)"
+  ],
+  "actuation": [
+    "passive",
+    "host_jaw",
+    "other"
+  ],
+  "parameters": [
+    {
+      "name": "hook_height_mm",
+      "min": 0.5,
+      "max": 3,
+      "unit": "mm",
+      "note": "proposal for an FDM-expressible hook at gripper scale; sources work at micro scale and give no numbers in the text I read"
+    },
+    {
+      "name": "hook_pitch_mm",
+      "min": 1,
+      "max": 4,
+      "unit": "mm",
+      "note": "proposal"
+    },
+    {
+      "name": "hook_rake_deg",
+      "min": 30,
+      "max": 70,
+      "unit": "deg",
+      "note": "curvature/backward inclination of the spine; not quantified by the review"
+    },
+    {
+      "name": "support_layer_stiffness",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "the decisive variable: soft support lets hooks disengage (low friction), stiff support keeps them engaged (locked), Ji et al. in Hossain 2026"
+    },
+    {
+      "name": "magnetic_filler_loading",
+      "min": null,
+      "max": null,
+      "unit": "%",
+      "note": "Fe3O4 nanoparticles in the matrix give NIR/IR photothermal stiffening; loading not reported in the text I read"
+    },
+    {
+      "name": "nir_on_off",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "external stimulus used to switch the interface between fastened and unfastened; a printed brick would substitute a mechanical backing plate"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.24874/ti.2109.01.26.03",
+      "arxiv": null,
+      "title": "3D Printed Biomimetic Interfaces with Anisotropic Friction and Functional Surface Design",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "adhere",
+    "lock",
+    "capture",
+    "conform",
+    "wrap"
+  ],
+  "confidence": 0.4,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps pad_microspine (hinged spines in a soft pad) and the hook cassettes in that brick; what it adds is not a new geometry but a control law - the friction ratio is set by the stiffness of the layer the hooks are rooted in, so the same printed hook field can be free-sliding or locked depending on what you print or clamp behind it. Sources are secondary: everything here comes from one 2026 review (Hossain 2026), which names Ji et al. as the primary work but the extracted text gives no primary DOIs, no friction coefficients, no hook dimensions and no peel or shear force on fabric, so this card is geometrically thin and I have kept confidence low. It also did not print by FDM in anything I read (3D printing plus transfer replication with unstated process, and electrospun PLA nanofiber sheets), which is why fdm_evidence is empty. Reproducing a stiff/soft switch with TPU, PETG and PLA in 5-150 mm is plausible (hook field over a swap-in backing of two durometers) but the light-driven version is not an FDM capability, so the 'other' actuation entry is the review's own scheme, not a proposal. bio_scale_mm [10, 50] mm is my estimate for the hooked flank area of a filefish; print_scale_mm [20, 45] mm is a fingertip pad patch sized to hold many 1-4 mm hooks.",
+  "provenance": {
+    "query": "snake scale skin 3D printed",
+    "seed": "c012",
+    "source": "openalex",
+    "worker": "c012",
+    "batch": 4
+  }
+}

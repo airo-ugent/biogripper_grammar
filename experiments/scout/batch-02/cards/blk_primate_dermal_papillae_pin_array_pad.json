@@ -1,0 +1,109 @@
+{
+  "id": "blk_primate_dermal_papillae_pin_array_pad",
+  "name": "Primate dermal papillae pin-array pad",
+  "organism": "Primates, including Homo sapiens (glabrous fingertip skin: dermal papillae and Merkel cell complexes)",
+  "structure": "A hollow printed fingertip shell whose inner face carries an array of compliant pins, filled with silicone and closed by a transparent window, with a miniature camera and LEDs looking up at the pins from the base of the pad.",
+  "function": "Gives the pad a dense readout of contact shape and shear that the hand uses to classify objects and to predict, in one shot, whether a grasp will hold.",
+  "mechanism": "The skin and its internal pins deform around an object; pins near the contact tilt and shift, and the camera images the array against a fixed internal reference, turning deformation into a tactile image. Printing the pins on the inside of the skin as one unit allows pin layouts that other fabrication routes could not make. This version reduced the array from 127 pins on a 40 mm hemisphere to 30 pins in three rows of ten inside a rectangular pad matched to the printed distal phalanx, so the pad covers the contact area a dome would waste.",
+  "bio_scale_mm": [
+    10.0,
+    20.0
+  ],
+  "print_scale_mm": [
+    20.0,
+    40.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "TacTip skin with internal pin array printed as a single unit in two materials (Tango Black+ skin and pin bodies, Vero White base and pin tips), jetted resin, process not named as filament, James et al. 2019 (arXiv 1907.07535)",
+    "tip filler of RTV27905 silicone sealed with a clear acrylic window (cast or cut, not printed), James et al. 2019 (arXiv 1907.07535)",
+    "distal-phalanx shell adapted from the mostly ABS-printed Model O finger, printing process not stated, James et al. 2019 (arXiv 1907.07535)"
+  ],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "pin count",
+      "min": 30,
+      "max": 127,
+      "unit": "count",
+      "note": "30 in the phalanx-shaped pad, 127 in the earlier hemisphere"
+    },
+    {
+      "name": "pin rows",
+      "min": 3,
+      "max": 3,
+      "unit": "count",
+      "note": "three rows of ten in the rectangular pad"
+    },
+    {
+      "name": "pins per row",
+      "min": 10,
+      "max": 10,
+      "unit": "count",
+      "note": null,
+      "unit_note": null
+    },
+    {
+      "name": "pin diameter",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "given in the paper but the numeral is missing in the extracted text"
+    },
+    {
+      "name": "pin centre spacing",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "numeral missing in the extracted text; must stay wide enough for the camera to tell tips apart"
+    },
+    {
+      "name": "previous hemispherical tip diameter",
+      "min": 40,
+      "max": 40,
+      "unit": "mm",
+      "note": "the shape that was flattened into the rectangular pad"
+    },
+    {
+      "name": "LED count",
+      "min": 4,
+      "max": 6,
+      "unit": "count",
+      "note": "four in two strips along the pad's long axis here; six in a ring in the earlier tip"
+    },
+    {
+      "name": "lens field of view",
+      "min": null,
+      "max": null,
+      "unit": "deg",
+      "note": "non-distortion lens with wide field of view and short focal length, because the pad is shallow; no number given"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "1907.07535",
+      "title": "Tactile Model O: Fabrication and testing of a 3d-printed, three-fingered tactile robot hand",
+      "year": 2019,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "conform"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps blk_filiform_papillae_tactile_end_organ (verified) and blk_friction_ridge_tactile_vibration_skin (verified) on papillae/ridge arrays as tactile transducers, and blk_anisotropic_fingertip_shear_strain_field on shear readout; at brick level it also touches the pad_pocket family (Hall taxel pocket) and pad_plain (mammalian digital pulp). What it adds is a printed reference implementation with a scaling rule: when the papillae array moved from a free hemisphere into a phalanx-shaped pad it went 127 pins on a 40 mm dome to 30 pins in 3 rows of 10, and the shape change is justified by contact-area coverage - directly useful for a fingertip-pad template. No FDM evidence: the skin is a jetted rubber-like resin, so the confidence is low for a filament version. A 5-150 mm FDM route would need a TPU skin with stiffer PETG/PLA pins and a clear window; single-extruder multi-material is not available here, and light-tight sealing plus camera depth inside a shallow pad are the failure points. The source gives no biological dimension, so bio_scale_mm [10, 20] mm is my own estimate of a primate fingertip pad, and print_scale_mm follows the paper's printed tip (40 mm dome down to a pad that only slightly enlarges the printed distal phalanx). Pin diameter and spacing were blank in the fetched text.",
+  "provenance": {
+    "query": "underactuated gripper printed",
+    "seed": "k005",
+    "source": "arxiv",
+    "worker": "k005",
+    "batch": 2
+  }
+}

@@ -1,0 +1,63 @@
+seed,kind,detail,action
+s003,schema,"ValidationError: 'other_print_evidence' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+             ",escalate to Opus
+s005,schema,"ValidationError: 'restricted' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus
+s007,schema,"ValidationError: Additional properties are not allowed ('doi', 'title', 'year' were unexpected)
+
+Failed validating 'additionalProperties' in schema:
+    {'$schema': 'https://json-schema.org/draft/2020-12/schema',
+     'title': 'scout-worker',
+     'type': 'object',
+     'additionalProperties': False",escalate to Opus
+s014,schema,"ValidationError: Additional properties are not allowed ('' was unexpected)
+
+Failed validating 'additionalProperties' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minL",escalate to Opus
+s020,schema,"ValidationError: 'restricted' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus
+k022,schema,"ValidationError: 'restricted' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus
+h001,schema,"ValidationError: 'restricted' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus
+w008,schema,"ValidationError: 'references' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus

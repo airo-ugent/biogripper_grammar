@@ -1,0 +1,107 @@
+{
+  "id": "blk_printed_flat_tpu_belt_tendon",
+  "name": "Printed flat TPU belt tendon",
+  "organism": "none (printed tendon; the paper's lineage is the Yale OpenHand T42 string tendon, no organism)",
+  "structure": "A single closed loop of TPU printed as a flat ribbon 6 mm wide and 1.5 mm thick, its ends being push-fit pins into the printed servo pulley and the distal link. It bears on curved shoulders moulded into the rigid PLA links instead of on metal routing pins.",
+  "function": "It transmits servo pull to the finger joints, and being elastic it stretches rather than snapping under an unplanned collision, so a crash does not destroy the transmission.",
+  "mechanism": "The ribbon bends easily about its thin axis so it wraps round the link shoulders, while 1.5 mm of thickness keeps it from buckling in tension. Its wide soft face lowers contact pressure on the PLA, which is exactly what removes the need for low-friction routing pins and for tensioning: the printed loop length sets the pre-strain. Servo position drifted only slowly over 86,575 full finger curls, and the experiment ended because the servo's own gears jammed, not the tendon.",
+  "bio_scale_mm": [
+    1.5,
+    70.0
+  ],
+  "print_scale_mm": [
+    60.0,
+    160.0
+  ],
+  "fdm_evidence": [
+    "Flat TPU tendon 6 mm by 1.5 mm pulling a two-link PLA finger, TPU ~90A-95A plus PLA printed on an unmodified Prusa i3 MK3S, Zhou & Spiers 2023",
+    "Same printed TPU tendon and flexures after 86,575 full finger curls (about 55 h running) with all printed parts intact, TPU plus PLA, Zhou & Spiers 2023"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "tendon",
+    "servo"
+  ],
+  "parameters": [
+    {
+      "name": "tendon ribbon width",
+      "min": 6,
+      "max": 6,
+      "unit": "mm",
+      "note": "as printed; wide face is what avoids cutting into the rigid link"
+    },
+    {
+      "name": "tendon ribbon thickness",
+      "min": 1.5,
+      "max": 1.5,
+      "unit": "mm",
+      "note": "as printed; thin enough to bend over link shoulders"
+    },
+    {
+      "name": "tendon shore hardness",
+      "min": 90,
+      "max": 95,
+      "unit": "Shore A",
+      "note": "author estimate; 85A is quoted as a grippier alternative needing direct drive"
+    },
+    {
+      "name": "pulley and joint moment arm",
+      "min": 15,
+      "max": 15,
+      "unit": "mm",
+      "note": "servo pulley and both flexure joints, taken equal so servo degrees map to link degrees"
+    },
+    {
+      "name": "finger link width",
+      "min": 30,
+      "max": 30,
+      "unit": "mm",
+      "note": "rigid link the tendon runs along"
+    },
+    {
+      "name": "finger base spacing",
+      "min": 70,
+      "max": 70,
+      "unit": "mm",
+      "note": "wider than the T42 to stop the two tendons clashing"
+    },
+    {
+      "name": "cycles without tendon failure",
+      "min": 86575,
+      "max": 86575,
+      "unit": "full finger curls",
+      "note": "run stopped at servo gear failure; no visible stretching afterwards"
+    },
+    {
+      "name": "full curl time",
+      "min": 0.8,
+      "max": 2.3,
+      "unit": "s",
+      "note": "0.8 s to curl, 2.3 s per curl-and-release cycle at about 57 rpm"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/iros55552.2023.10341385",
+      "arxiv": "2305.17029",
+      "title": "InstaGrasp: An Entirely 3D Printed Adaptive Gripper with TPU Soft Elements and Minimal Assembly Time",
+      "year": 2023,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap"
+  ],
+  "confidence": 0.85,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: the library already holds the biology for tendon transmission (blk_route, blk_human_finger_underactuated_tendon_coupling, blk_annular_pulley_tendon_trochlea, blk_carpal_tunnel_tendon_guide); this card is the printed-element alternative - a belt needing no anchor, knot, sheath or tensioner - and it supplies the TPU 95A-class fatigue number that gap 5 of the brief asks for. Servos named per the brief: XL430-W250-T as built, XM430-W350 quoted at 4.1 N·m against 1.4 N·m, and an XM430-W250-T in the durability rig (the paper names the XM430 suffix inconsistently). bio_scale_mm is the reported ribbon thickness to the reported 70 mm base spacing because there is no organism; the loop length itself is never stated, so print_scale_mm 60-160 mm is my proposal for a two-30 mm-link finger with a 15 mm pulley. Residual risk the authors flag: the distal joint weakened and servo angle to link angle drifted, so a template must tolerate creep.",
+  "provenance": {
+    "query": "interchangeable printed fingers servo gripper modular",
+    "seed": "v029",
+    "source": "s2",
+    "worker": "v029",
+    "batch": 2
+  }
+}

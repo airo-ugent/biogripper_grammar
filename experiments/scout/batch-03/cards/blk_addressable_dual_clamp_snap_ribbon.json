@@ -1,0 +1,99 @@
+{
+  "id": "blk_addressable_dual_clamp_snap_ribbon",
+  "name": "Addressable dual-clamp snap ribbon",
+  "organism": "None in source (one creased PET strip driven from its two ends); no organism claimed for the selective-actuation experiment",
+  "structure": "The same creased ribbon, but read as two selectable zones: it is gripped at both extremities in independent rotatable clamps, with the fold dividing the span into a left and a right elastica, and small objects resting beneath the left, centre and right of the arc.",
+  "function": "Not applicable to an organism; it lets one elastic element with a pair of drives choose which of several objects gets struck, in sequence, without a separate actuator or latch per zone.",
+  "mechanism": "Because the fold breaks the symmetry, each half has its own snap branch, so boundary conditions do the addressing: holding the right clamp at a fixed angle while rotating the left snaps only the left part and throws the right-most object, reversing the motion removes the left-most object and leaves the centre one, and driving both clamps together supplies enough energy to clear the central obstacle. The held clamp acts as a rotation boundary, so the driven half loads to its own threshold while the other half merely follows. This is underactuated selection achieved by elastic coupling rather than by cable routing or a cam.",
+  "bio_scale_mm": [
+    100.0,
+    300.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    90.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "servo",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "ribbon span, clamp to clamp",
+      "min": 40,
+      "max": 90,
+      "unit": "mm",
+      "note": "proposed for a two-zone finger segment; shorter than the single-event version because both halves must snap inside one contact envelope"
+    },
+    {
+      "name": "clamps (drivable ends) per ribbon",
+      "min": 2,
+      "max": 2,
+      "unit": "count",
+      "note": "the experiment needs both ends held and at least one of them rotatable; a fixed-angle clamp is a boundary condition, not an actuator"
+    },
+    {
+      "name": "selectable snap zones per ribbon",
+      "min": 1,
+      "max": 2,
+      "unit": "count",
+      "note": "one fold gives two zones; source uses one crease and demonstrates three event types (left-only, right-only, both)"
+    },
+    {
+      "name": "crease position along the span",
+      "min": 0.4,
+      "max": 0.6,
+      "unit": "fraction of length",
+      "note": "source centres it (0.5); moving it apart from mid-span biases which half reaches threshold first - my proposal, not tested in the source"
+    },
+    {
+      "name": "crease (fold) angle",
+      "min": null,
+      "max": null,
+      "unit": "deg",
+      "note": "governs which half snaps and how large the jump is; values dropped in text extraction"
+    },
+    {
+      "name": "object stand-off under the arc",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "the strike reaches the objects placed under the ribbon; no clearance is legible, propose 5-25 mm for a printed coupon"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1103/physrevresearch.7.013330",
+      "arxiv": null,
+      "title": "Augmented snap-through instability of folded strips",
+      "year": 2025,
+      "resolved": true
+    },
+    {
+      "doi": null,
+      "arxiv": "2410.02402",
+      "title": "Augmented snap-through instability of folded strips",
+      "year": 2024,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "brush",
+    "clean",
+    "reach",
+    "lock"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "SPLIT FROM THE SAME PAPER as the crease-augmented snap ribbon card on purpose: that card is the energy-and-latch mechanism, this one is the addressing rule from its final experiment (one ribbon, two clamps, three selectable events), which is a different design claim for a gripper with one servo budget. OVERLAP: the library already reaches underactuated selection mechanically - blk_single_tendon_two_joint_underactuated, blk_coupling_cable_ties_two_distal_joints, blk_underactuated_tendon_finger_with_spring, blk_shared_servo_adjacent_finger_pair - so what this adds is selection by elastic boundary condition (which clamp is held) with no extra cable, sheath or cam, plus an asymmetric-hysteresis reason why the two directions are not interchangeable. NO PRINT EVIDENCE at all (PET film strips), so both evidence lists are empty. SCALES: bio_scale_mm is my estimate of the source's bench envelope, the printed span is my proposal. WEAKNESSES: the demonstration is a dynamics experiment on balls, not a grasp or wipe task, and it needs two independently held end rotations, which is awkward to package in a 5-150 mm brick; selective triggering will be very sensitive to printed raster anisotropy at the crease, so the addressability may not survive the transfer from film to FDM. Confidence 0.5 reflects geometry being printable (0.6-0.7) discounted by the untested control claim. No embedded instruction in either fetched text.",
+  "provenance": {
+    "query": "PETG bistable strip snap ribbon printed",
+    "seed": "j015",
+    "source": "s2",
+    "worker": "j015",
+    "batch": 3
+  }
+}

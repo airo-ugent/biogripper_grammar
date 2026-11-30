@@ -1,0 +1,200 @@
+family: tip_bistable
+group: tips
+restricted: false
+evals: 2000
+invalid: 195
+n_elites: 2
+coverage: 0.0312
+qd_score: 0.354
+best_fitness: 0.1786
+seed: 6001
+processes: 12
+wall_s: 6.8
+ms_per_eval: 3.4
+ms_per_eval_single: 1124.6
+cost_ref_g: 2.217
+descriptors:
+  d1:
+    name: patch_area_mm2
+    range:
+    - 0.0
+    - 256.0
+    scale: linear
+  d2:
+    name: lateral_to_normal_textured
+    range:
+    - 0.4
+    - 2.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  cells: 0.7
+  cost: 0.3
+calibration_elites:
+- cell:
+  - 1
+  - 1
+  fitness: 0.178647
+  d1: 43.428571
+  d2: 0.769543
+  eval: 15
+  params:
+    snap_n: 3
+    material: tpu95a
+  metrics:
+    loaded_fraction: 0.193878
+    on_stop_fraction: 1.0
+    cells_term: 0.0
+    stalled: false
+    stalled_plane: false
+    carriage_travel_textured_mm: 46.254394
+    carriage_travel_plane_mm: 46.564994
+    fitness_f010: 0.835075
+    fitness_f010_hold: 0.178647
+    fitness_f025: 0.178647
+    fitness_f025_hold: 0.178647
+    fitness_f050: 0.178647
+    fitness_f050_hold: 0.178647
+    fitness_hold: 0.178647
+    patch_area_mm2: 43.428571
+    lateral_to_normal_textured: 0.769543
+    lateral_to_normal_plane: 0.585189
+    frac_cells_above_half_mean: 0.937755
+    frac_cells_above_0_5n: 0.746939
+    normal_n: 5.022155
+    contact_time_fraction: 0.816667
+    contact_time_fraction_textured: 0.793333
+    patch_area_textured_mm2: 40.806723
+    contact_cells: 56
+    pitch_deg: 20.050969
+    pitch_deg_textured: 20.096236
+    print_g: 0.896893
+    cost_ref_g: 2.217232
+    cost_norm: 0.40451
+    ms: 497.8
+- cell:
+  - 1
+  - 2
+  fitness: 0.175385
+  d1: 32.0
+  d2: 0.844918
+  eval: 79
+  params:
+    snap_n: 6
+    material: tpu95a
+  metrics:
+    loaded_fraction: 0.142857
+    on_stop_fraction: 1.0
+    cells_term: 0.0
+    stalled: false
+    stalled_plane: false
+    carriage_travel_textured_mm: 45.966765
+    carriage_travel_plane_mm: 46.549875
+    fitness_f010: 0.875385
+    fitness_f010_hold: 0.175385
+    fitness_f025: 0.175385
+    fitness_f025_hold: 0.175385
+    fitness_f050: 0.175385
+    fitness_f050_hold: 0.175385
+    fitness_hold: 0.175385
+    patch_area_mm2: 32.0
+    lateral_to_normal_textured: 0.844918
+    lateral_to_normal_plane: 0.587971
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 0.762195
+    normal_n: 5.018314
+    contact_time_fraction: 0.82
+    contact_time_fraction_textured: 0.793333
+    patch_area_textured_mm2: 33.411765
+    contact_cells: 56
+    pitch_deg: 20.029387
+    pitch_deg_textured: 20.053142
+    print_g: 0.921002
+    cost_ref_g: 2.217232
+    cost_norm: 0.415384
+    ms: 418.0
+elites:
+- cell:
+  - 1
+  - 1
+  fitness: 0.178647
+  d1: 43.428571
+  d2: 0.769543
+  eval: 15
+  params:
+    snap_n: 3
+    material: tpu95a
+  metrics:
+    loaded_fraction: 0.193878
+    on_stop_fraction: 1.0
+    cells_term: 0.0
+    stalled: false
+    stalled_plane: false
+    carriage_travel_textured_mm: 46.254394
+    carriage_travel_plane_mm: 46.564994
+    fitness_f010: 0.835075
+    fitness_f010_hold: 0.178647
+    fitness_f025: 0.178647
+    fitness_f025_hold: 0.178647
+    fitness_f050: 0.178647
+    fitness_f050_hold: 0.178647
+    fitness_hold: 0.178647
+    patch_area_mm2: 43.428571
+    lateral_to_normal_textured: 0.769543
+    lateral_to_normal_plane: 0.585189
+    frac_cells_above_half_mean: 0.937755
+    frac_cells_above_0_5n: 0.746939
+    normal_n: 5.022155
+    contact_time_fraction: 0.816667
+    contact_time_fraction_textured: 0.793333
+    patch_area_textured_mm2: 40.806723
+    contact_cells: 56
+    pitch_deg: 20.050969
+    pitch_deg_textured: 20.096236
+    print_g: 0.896893
+    cost_ref_g: 2.217232
+    cost_norm: 0.40451
+    ms: 497.8
+- cell:
+  - 1
+  - 2
+  fitness: 0.175385
+  d1: 32.0
+  d2: 0.844918
+  eval: 79
+  params:
+    snap_n: 6
+    material: tpu95a
+  metrics:
+    loaded_fraction: 0.142857
+    on_stop_fraction: 1.0
+    cells_term: 0.0
+    stalled: false
+    stalled_plane: false
+    carriage_travel_textured_mm: 45.966765
+    carriage_travel_plane_mm: 46.549875
+    fitness_f010: 0.875385
+    fitness_f010_hold: 0.175385
+    fitness_f025: 0.175385
+    fitness_f025_hold: 0.175385
+    fitness_f050: 0.175385
+    fitness_f050_hold: 0.175385
+    fitness_hold: 0.175385
+    patch_area_mm2: 32.0
+    lateral_to_normal_textured: 0.844918
+    lateral_to_normal_plane: 0.587971
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 0.762195
+    normal_n: 5.018314
+    contact_time_fraction: 0.82
+    contact_time_fraction_textured: 0.793333
+    patch_area_textured_mm2: 33.411765
+    contact_cells: 56
+    pitch_deg: 20.029387
+    pitch_deg_textured: 20.053142
+    print_g: 0.921002
+    cost_ref_g: 2.217232
+    cost_norm: 0.415384
+    ms: 418.0

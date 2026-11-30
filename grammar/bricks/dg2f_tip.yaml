@@ -1,0 +1,15 @@
+name: dg2f_tip
+family: mount
+restricted: false
+status: pending_drawing   # template | available | printed_ok | unavailable | pending_drawing
+sources: []   # level-1 card ids (2026-10-05)
+biology: none
+ports: {mech_in: dg2f_tip, mech_out: m3insert}
+params: {}
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: flange_down
+cad: biogripper.compiler.cad.mounts:Dg2fTipCAD
+mjcf: {body: fixed}
+notes: TESOLLO DG-2F fingertip; parameters open until the drawing arrives

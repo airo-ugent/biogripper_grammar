@@ -1,0 +1,17 @@
+# 2026-10-19 (cad-engineer): a rule, not a part. `rule:` names the function the compiler, the
+# validator and the MJCF builder share; `cad: null` means no part is emitted, not that a
+# template is missing (docs/decisions/2026-10-19-taper-template.md).
+name: taper
+family: chain
+restricted: false
+status: available
+sources: [blk_log_spiral, blk_constant_absolute_width_distal_chain]   # level-1 card ids (2026-10-05)
+biology: brittle-star and seahorse tapers, SpiRobs
+ports: {}
+params:
+  kind:  {enum: [sequence, log_spiral], default: sequence}
+  ratio: {min: 0.80, max: 1.0, default: 0.9}
+printability: {}
+cad: null
+rule: biogripper.grammar.effective:segment_params
+mjcf: null

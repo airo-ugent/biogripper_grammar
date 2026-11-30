@@ -1,0 +1,102 @@
+{
+  "id": "blk_mirrored_graded_durometer_fibres",
+  "name": "Mirrored graded-durometer fibres",
+  "organism": "None reported (engineered within-fibre stiffness grading; the sources' comparator is the series compliance of a biological tendon-muscle unit)",
+  "structure": "Each fibre is one piece with two sections: a shorter compliant section (Shore A-30, 30 mm) and a longer stiff section (Shore A-85, 55 mm), printed monolithically with the end plates. Every second fibre in the hexagonal bundle is mirrored about the mid-plane, so the stiff sections of alternate fibres overlap in the middle of the bundle.",
+  "function": "Widens the stiffness range a single vacuum level can reach, so the bundle is soft where it should give and locks stiff where it should hold. It is also what lets the element stretch a long way before the stiff sections take up the load.",
+  "mechanism": "Unjammed, extension goes almost entirely into the compliant sections while the stiff sections merely slide past each other. Jammed, friction stops those stiff sections sliding, so they must stretch instead and the strain spreads along the whole bundle length. Dual-durometer fibres gave a 2.2x rise in mean peak force from atmospheric to full vacuum, against 1.28x for all-soft and 1.14x for all-stiff fibres at the same pressure - the mix, not the vacuum alone, buys the range.",
+  "bio_scale_mm": [
+    30.0,
+    85.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    90.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Dual-durometer fibres printed in one part by PolyJet (Stratasys Connex3 Objet500), the A-85 section produced by mixing Vero with Agilus30 rather than by a separate material, Liow 2023 and Brett 2021"
+  ],
+  "actuation": [
+    "vacuum",
+    "tendon",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "soft_section_length",
+      "min": 30,
+      "max": 30,
+      "unit": "mm",
+      "note": "Shore A-30 end of each fibre"
+    },
+    {
+      "name": "stiff_section_length",
+      "min": 55,
+      "max": 55,
+      "unit": "mm",
+      "note": "Shore A-85 middle of each fibre; 2:1 by length against the soft section"
+    },
+    {
+      "name": "fibre_durometer_pair",
+      "min": 30,
+      "max": 85,
+      "unit": "Shore A",
+      "note": "Agilus30 and a Vero/Agilus30 blend; PolyJet mixing is how the two levels were obtained"
+    },
+    {
+      "name": "fibre_count",
+      "min": 18,
+      "max": 18,
+      "unit": "count",
+      "note": "2021 unit"
+    },
+    {
+      "name": "mirror_pitch",
+      "min": 2,
+      "max": 2,
+      "unit": "fibre",
+      "note": "every second fibre mirrored so the stiff sections overlap centrally"
+    },
+    {
+      "name": "jam_stiffness_gain",
+      "min": 1.14,
+      "max": 2.15,
+      "unit": "ratio",
+      "note": "all-stiff single material 1.14x, all-soft 1.28x, graded 2.2x mean peak force at the same vacuum"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2308.01758",
+      "title": "A Compliant Robotic Leg Based on Fibre Jamming",
+      "year": 2023,
+      "resolved": true
+    },
+    {
+      "doi": null,
+      "arxiv": "2109.04681",
+      "title": "Jammkle: Fibre jamming 3D printed multi-material tendons and their application in a robotic ankle",
+      "year": 2021,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "stiffen",
+    "conform",
+    "lock",
+    "grasp"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Same family as my first card, split out because the grading rule is a separate design knob that also works without vacuum (a graded-stiffness printed tendon). Overlaps blk_structure_tuned_shore_hardness_of printed pads, which is the FDM route to two durometers in one print: here the FDM analogue of a two-durometer fibre is one rod whose wall thickness or infill density steps along its length, or a thin TPU sleeve over a PETG core, so a template can sweep soft:stiff length ratio and mirror pitch rather than material. bio_scale_mm [30, 85] is the reported section lengths of one fibre, not an organism measurement, which the sources do not give. print_scale_mm [40, 90] keeps the fibres shorter than a 120 mm unit so a graded fibre fits a finger phalanx, and the 30:55 split maps onto any fibre length by ratio. No FDM evidence anywhere in these two papers. Confidence 0.5: the step-change in stiffness along a 2 mm TPU rod is the part FDM does least well - a printed infill gradient is much weaker than a PolyJet material switch, and the section lengths here were tuned to a 220 % elongation elastomer.",
+  "provenance": {
+    "query": "fibre jamming",
+    "seed": "j008",
+    "source": "arxiv",
+    "worker": "j008",
+    "batch": 3
+  }
+}

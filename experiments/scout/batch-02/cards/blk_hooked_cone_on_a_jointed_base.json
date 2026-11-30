@@ -1,0 +1,119 @@
+{
+  "id": "blk_hooked_cone_on_a_jointed_base",
+  "name": "Hooked cone on a jointed base",
+  "organism": "Galium aparine (cleavers) fruit/diaspore",
+  "structure": "Each fruit hook is two-part: a short joint-like base articulating with the fruit wall, carrying a hooked hollow cone that grows from the outer pericarp layer and is essentially a modified single-cell trichome. The wall contains cellulose and lignin, and the hook rises from a circular collar of foundation cells that is wider under the stronger hooks.",
+  "function": "It snags fur and feathers so the diaspore is carried away (epizoochory), and it must survive being pulled in whatever direction the animal moves.",
+  "mechanism": "The joint-like base lets a loaded hook rotate into the pull direction, so the stiff cone is loaded near its own strong axis instead of being bent sideways; hooks with the base resist forces from different directions better than hooks tested with the base removed, an effect the authors note is absent both in many other plant hooks and in industrial hook-and-loop fasteners. The measured effective modulus of a jointed hook is 2.02 GPa against 23.20 GPa for the cone alone, roughly an 11:1 compliance contrast between the neck and the shaft it carries. Single-hook attachment force ranges 9.37-44.89 mN (mean 23.23, SD 8.13, n = 50) and increases with hook size, and an elastic Euler-Bernoulli beam model of a tapered curved cone reproduces the measured force-displacement curves, so a printed copy can be sized by that model.",
+  "bio_scale_mm": [
+    0.2,
+    2.0
+  ],
+  "print_scale_mm": [
+    10.0,
+    40.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "single-hook attachment force",
+      "min": 9.37,
+      "max": 44.89,
+      "unit": "mN",
+      "note": "force-tester range, mean 23.23 mN, SD 8.13 mN, n = 50; scales with hook size"
+    },
+    {
+      "name": "effective modulus, hook with jointed base",
+      "min": 2.02,
+      "max": 2.02,
+      "unit": "GPa",
+      "note": "model-derived, from the complex hook geometry"
+    },
+    {
+      "name": "effective modulus, cone without base",
+      "min": 23.2,
+      "max": 23.2,
+      "unit": "GPa",
+      "note": "removing the base raises the modulus about 11-fold and loses the omnidirectional performance"
+    },
+    {
+      "name": "neck-to-shaft modulus contrast for a print (proposed)",
+      "min": 10,
+      "max": 60,
+      "unit": "ratio",
+      "note": "proposed to match the natural 1:11.5 contrast with a TPU neck and a PETG/PLA or thermally stiffened cone"
+    },
+    {
+      "name": "base collar diameter relative to hook base (proposed)",
+      "min": 1.5,
+      "max": 3,
+      "unit": "ratio",
+      "note": "natural hooks emerge from a circular epidermal foundation that is larger where the hook is stronger; acts as a strain-relief flange"
+    },
+    {
+      "name": "joint free rotation (proposed)",
+      "min": 5,
+      "max": 25,
+      "unit": "deg",
+      "note": "proposed, no source angle: the rotation the joint must give for load re-alignment"
+    },
+    {
+      "name": "printed hook height (proposed)",
+      "min": 3,
+      "max": 8,
+      "unit": "mm",
+      "note": "proposed: a compliant-neck hook at fingertip scale"
+    },
+    {
+      "name": "hook pitch (proposed)",
+      "min": 4,
+      "max": 10,
+      "unit": "mm",
+      "note": "proposed: spaced so neighbouring jointed hooks do not shield each other"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.2495/dn020151",
+      "arxiv": null,
+      "title": "Natural Hook-and-loop Fasteners: Anatomy, Mechanical Properties, And Attachment Force Of The Jointed Hooks Of The Galium Aparine Fruit",
+      "year": 2002,
+      "resolved": false
+    },
+    {
+      "doi": "10.1098/rsif.2012.0913",
+      "arxiv": null,
+      "title": "Mechanics of plant fruit hooks",
+      "year": 2013,
+      "resolved": false
+    },
+    {
+      "doi": "10.1098/rspb.2010.2038",
+      "arxiv": null,
+      "title": "Always on the bright side: the climbing mechanism of Galium aparine",
+      "year": 2010,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "adhere",
+    "capture",
+    "lock"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: blk_hinged_microspine_array_in_soft_pad and blk_squirrel_claw_asperity_hook_lock already put a hinge at the root of a hook, but both are animal; this adds a plant hook where the joint was measured (with-base vs without-base tests) and shown to give multi-direction load resistance that industrial Velcro lacks - the reference value is the 2.02 vs 23.20 GPa pair, which no existing brick carries. Also overlaps blk_burdock_burr_hook_on_a_fibre_loop (same interlock geometry, different species). Scale choice: the 2002 paper reports forces, not dimensions, and I did not have its figures, so bio 0.2-2.0 mm is an INFERENCE (order of magnitude from the 100 um scale bar of the comparable leaf hooks in Bauer 2010 plus the 10-45 mN pull-off level) and is flagged as such. Print 10-40 mm is a hooked pad patch carrying several necked hooks. Main risk: reproducing the hinge needs either a two-material print or a thin-walled living hinge, and the natural hook's lignin gradient is not FDM-reproducible. The beam model in Chen 2013 is the sizing tool for the print.",
+  "provenance": {
+    "query": "Galium aparine hooks attachment",
+    "seed": "o005",
+    "source": "openalex",
+    "worker": "o005",
+    "batch": 2
+  }
+}

@@ -1,0 +1,23 @@
+# 2026-10-20 (cad-engineer): batch-3 merges blk_bolted_cable_guide_nodes_on_tendon (`guide` screwed_node) and
+# blk_neutral_line_tendon_precompression (routing rule) are open variants (segment geometry, compiler routing); the
+# antagonist cards are sources; no parameter change, docs/decisions/2026-10-20-batch-03-merge-variants.md
+# 2026-10-21 (cad-engineer): the tpu_strip tendon's width follows channel_mm (effective.strip_section_mm: 3.3 to 4.4 x 1.5 mm
+# over the 4 to 5 mm strip channels), so the strip passes the round channel; no parameter or range change,
+# docs/decisions/2026-10-21-strip-in-round-channel.md
+name: route
+family: tendon
+restricted: false
+status: available
+sources: [blk_spider_monkey_prehensile_tail_chain, blk_split_tendon_chiasma_with_shared_sheath, blk_annular_ligament_tendon_guides, blk_antagonist_tendon_termination_picks, blk_balanced_two_tendon_stiffness_control, blk_cable_wraps_over_phalangeal_pulley, blk_chevron_ventral_flexor_anchor_rail, blk_coupling_cable_ties_two_distal_joints, blk_flat_printed_tpu_strap_tendon, blk_guide_hole_monofilament_finger_tendon, blk_intertransversarii_oblique_flexion_roll, blk_monofilament_tendon_in_printed_canals, blk_printed_tpu_flat_belt_finger_tendon, blk_ventral_biased_caudal_muscle_gradient, blk_vertebra_crossing_span_of_caudal_tendons, blk_agonist_antagonist_tendon_graded_finger, blk_bolted_cable_guide_nodes_on_tendon, blk_functionally_graded_hard_soft_tendon, blk_neutral_line_tendon_precompression]   # level-1 card ids (2026-10-05)
+biology: intersegmental muscle bands
+ports: {tendon_in: tendon, tendon_out: tendon}
+params:
+  channel_mm: {min: 1.0, max: 5.0, default: 1.5}   # max 3 -> 5 on 2026-10-14 (the tendon validator needs 4 mm for a tpu_strip tendon), docs/decisions/2026-10-14-task-12-templates.md
+  offset_mm:  {min: 0,   max: 6,   default: 3}
+  tendon:     {enum: [tpu_strip, nylon_0_7], default: nylon_0_7}
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: flat
+cad: biogripper.compiler.cad.tendon:RouteCAD
+mjcf: {tendon: spatial}

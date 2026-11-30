@@ -1,0 +1,12 @@
+evals: 2000
+processes: 11
+seed: 6001
+tips_options:
+  min_contact_fraction: null
+  pitch_hold_off:
+    enabled: true
+    stop_margin_deg: 2.0
+  stall:
+    enabled: true
+    ratio_cap: 2.0
+    travel_fraction: 0.5

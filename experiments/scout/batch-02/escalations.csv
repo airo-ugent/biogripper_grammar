@@ -1,0 +1,18 @@
+seed,kind,detail,action
+v015,schema,"ValidationError: Additional properties are not allowed ('print_scale_mm_note_unused' was unexpected)
+
+Failed validating 'additionalProperties' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+        ",escalate to Opus
+c018,schema,"ValidationError: Additional properties are not allowed ('cards_note' was unexpected)
+
+Failed validating 'additionalProperties' in schema:
+    {'$schema': 'https://json-schema.org/draft/2020-12/schema',
+     'title': 'scout-worker',
+     'type': 'object',
+     'additionalProperties': False,
+     'req",escalate to Opus
+v015,escalated,"written by Opus (brick-curator) from hits/v015.json and the full text of arXiv 2610.18160; raw/v015.json replaced; 1 card (blk_xm430_jaw_servo_with_tpu_95a_fin_ray), notes carry escalated_to: opus",done
+c018,escalated,"written by Opus (brick-curator) from hits/c018.json (full text 01.txt and nine abstracts); raw/c018.json replaced; 1 card (blk_coilable_twin_galea_proboscis_with_wall), notes carry escalated_to: opus",done

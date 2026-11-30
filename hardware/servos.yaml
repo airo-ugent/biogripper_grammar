@@ -1,0 +1,107 @@
+# Dynamixel servo models named by the brick YAMLs (dxl_joint, dxl_wrist, spool).
+# Datasheet values, inventory pending: the lab's servo inventory was requested on 2026-10-14;
+# models the lab does not hold get `in_inventory: false` once the answer arrives.
+# Every value is copied from the ROBOTIS e-manual page in the trailing comment (read 2026-10-14).
+# Torque and speed are tabulated per supply voltage [V]; `supply_v` is the voltage the
+# simulation uses (the e-manual's recommended voltage) until the lab's supply is known.
+# The horn hole pattern is in the drawing PDF behind the download link (ROBOTIS download
+# centre, login wall); it is not transcribed here and the cad-engineer reads it from the drawing.
+status: datasheet values, inventory pending
+servos:
+  xl330_m288:
+    model: XL330-M288-T                                     # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/
+    in_inventory: null                                      # pending, request 2026-10-14
+    supply_v: 5.0                                           # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications (recommended)
+    input_v_range: [3.7, 6.0]                               # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications
+    stall_torque_nm: {3.7: 0.42, 5.0: 0.52, 6.0: 0.60}      # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications
+    stall_current_a: {3.7: 1.11, 5.0: 1.47, 6.0: 1.74}      # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications
+    no_load_speed_rpm: {3.7: 76, 5.0: 103, 6.0: 123}        # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications
+    mass_g: 18                                              # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications
+    body_mm: [20.0, 34.0, 26.0]                             # W x H x D, https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications
+    gear_ratio: 288.4                                       # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications
+    gear_material: engineering plastic                      # https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#specifications
+    position_p_gain_default: 400                            # control table address 84, https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#control-table
+    horn_drawing: https://www.robotis.com/service/download.php?no=1986   # XL330/XC330 drawing PDF, linked from https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+    cad:   # read by biogripper/compiler/cad/kit.py:servo (Task 12, cad-engineer, 2026-10-14) from the drawings linked on https://emanual.robotis.com/docs/en/dxl/x/ ; ESTIMATE values replace at the Task 26 Step 0 inventory
+      horn_bolt_circle_mm: 8.0   # 4 x M2 on the horn, plan Task 12; verify on the drawing (download.php?no=1986) and the inventory; https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+      horn_screw_d_mm: 2.0   # M2; https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+      horn_od_mm: 12.0   # ESTIMATE, measure at the inventory; https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+      horn_proud_mm: 3.0   # horn face over the case face, ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+      horn_from_top_mm: 10.0   # horn axis from the top end of H, ESTIMATE from the e-manual figure; https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+      case_screw_d_mm: 2.0   # M2 case screws, ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+      connector: "JST EH 3-pin"   # TTL, two connectors on the bottom end of H; https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+      cable_exit: "bottom end of H"   # both connectors; https://emanual.robotis.com/docs/en/dxl/x/xl330-m288/#drawings
+  xc330_m288:
+    model: XC330-M288-T                                     # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/
+    in_inventory: null                                      # pending, request 2026-10-14
+    supply_v: 5.0                                           # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications (recommended)
+    input_v_range: [3.7, 6.0]                               # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications
+    stall_torque_nm: {3.7: 0.69, 5.0: 0.93, 6.0: 1.10}      # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications
+    stall_current_a: {3.7: 1.34, 5.0: 1.80, 6.0: 2.15}      # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications
+    no_load_speed_rpm: {3.7: 59, 5.0: 81, 6.0: 97}          # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications
+    mass_g: 23                                              # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications
+    body_mm: [20.0, 34.0, 26.0]                             # W x H x D, https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications
+    gear_ratio: 288.35                                      # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications
+    gear_material: full metal gear, 2 bearings              # https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#specifications
+    position_p_gain_default: 1100                           # control table address 84, https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#control-table
+    horn_drawing: https://www.robotis.com/service/download.php?no=1986   # XC330 drawing PDF, linked from https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+    cad:   # read by biogripper/compiler/cad/kit.py:servo (Task 12, cad-engineer, 2026-10-14) from the drawings linked on https://emanual.robotis.com/docs/en/dxl/x/ ; ESTIMATE values replace at the Task 26 Step 0 inventory
+      horn_bolt_circle_mm: 8.0   # same case and horn as the XL330; verify on the drawing; https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+      horn_screw_d_mm: 2.0   # M2; https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+      horn_od_mm: 12.0   # ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+      horn_proud_mm: 3.0   # ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+      horn_from_top_mm: 10.0   # ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+      case_screw_d_mm: 2.0   # ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+      connector: "JST EH 3-pin"   # TTL; https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+      cable_exit: "bottom end of H"   # both connectors; https://emanual.robotis.com/docs/en/dxl/x/xc330-m288/#drawings
+  xm430_w350:
+    model: XM430-W350-T/R                                   # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/
+    in_inventory: null                                      # pending, request 2026-10-14
+    supply_v: 12.0                                          # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications (recommended)
+    input_v_range: [10.0, 14.8]                             # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    stall_torque_nm: {11.1: 3.8, 12.0: 4.1, 14.8: 4.8}      # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    stall_current_a: {11.1: 2.1, 12.0: 2.3, 14.8: 2.7}      # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    no_load_speed_rpm: {11.1: 43, 12.0: 46, 14.8: 57}       # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    mass_g: 82                                              # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    body_mm: [28.5, 46.5, 34.0]                             # W x H x D, https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    gear_ratio: 353.5                                       # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    gear_material: full metal gear                          # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    backlash_deg: 0.25                                      # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    radial_load_n: 40                                       # 10 mm from the horn, https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    axial_load_n: 20                                        # https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#specifications
+    position_p_gain_default: 800                            # control table address 84, https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#control-table
+    horn_drawing: https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings   # X-430 horn and idler drawings (download.php?no=157 for the idler reference)
+    cad:   # read by biogripper/compiler/cad/kit.py:servo (Task 12, cad-engineer, 2026-10-14) from the drawings linked on https://emanual.robotis.com/docs/en/dxl/x/ ; ESTIMATE values replace at the Task 26 Step 0 inventory
+      horn_bolt_circle_mm: 16.0   # 4 of the M2.5 horn holes, plan Task 12; verify on the X-430 horn drawing; https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings
+      horn_screw_d_mm: 2.5   # M2.5; https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings
+      horn_od_mm: 20.0   # ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings
+      horn_proud_mm: 3.0   # ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings
+      horn_from_top_mm: 11.25   # ESTIMATE from the e-manual figure; https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings
+      case_screw_d_mm: 2.5   # M2.5 with nuts in the case, ESTIMATE; https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings
+      connector: "Molex 3-pin"   # TTL (-T); the -R variant has a 4-pin RS-485 Molex; https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings
+      cable_exit: "bottom end of H"   # both connectors; https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings
+  ax12a:
+    # added 2026-11-03 (cad-engineer): the lab's bench servo (Raman, #general 2026-10-30, photos), docs/decisions/2026-11-03-vertebra-chain-integrity.md
+    model: AX-12A                                           # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/
+    in_inventory: true                                      # in use on the bench (Raman, 2026-10-30); e-manual https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/
+    supply_v: 12.0                                          # the e-manual recommends 11.1 V but tabulates stall torque and speed at 12 V only, https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    input_v_range: [9.0, 12.0]                              # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    stall_torque_nm: {12.0: 1.5}                            # at 12 V, 1.5 A; stable motion at 1/5 of stall or less, https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    stall_current_a: {12.0: 1.5}                            # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    no_load_speed_rpm: {12.0: 59}                           # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    mass_g: 54.6                                            # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    body_mm: [32.0, 50.0, 40.0]                             # W x H x D, https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    gear_ratio: 254                                         # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    gear_material: engineering plastic (full)               # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    stable_torque_fraction: 0.2                             # "stable motions ... with loads of 1/5 or less of the stall torque", https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications
+    horn_drawing: https://emanual.robotis.com/assets/images/dxl/ax/ax-12a_dimension.png   # linked from https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#drawings
+    cad:   # from the drawing https://emanual.robotis.com/assets/images/dxl/ax/ax-12a_dimension.png (read 2026-11-03); ESTIMATE values need Raman's calliper
+      horn_bolt_circle_mm: 16.0   # "4-M2 TAP DP4.0" on the 16 mm circle; calliper check 1 for Raman; https://emanual.robotis.com/assets/images/dxl/ax/ax-12a_dimension.png
+      horn_screw_d_mm: 2.0   # M2, tapped 4.0 mm deep in the horn; https://emanual.robotis.com/assets/images/dxl/ax/ax-12a_dimension.png
+      horn_od_mm: 22.0   # horn face diameter; https://emanual.robotis.com/assets/images/dxl/ax/ax-12a_dimension.png
+      horn_proud_mm: 3.0   # ESTIMATE from the side view's 3 mm step; https://emanual.robotis.com/assets/images/dxl/ax/ax-12a_dimension.png
+      horn_from_top_mm: 11.5   # horn axis from the top end of H; https://emanual.robotis.com/assets/images/dxl/ax/ax-12a_dimension.png
+      horn_centre_head_d_mm: 5.0   # ESTIMATE, centre horn screw head (not dimensioned on the drawing); calliper check 2 for Raman; https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#horn-and-bearing-replacement
+      case_screw_d_mm: 2.0   # ESTIMATE; https://emanual.robotis.com/assets/images/dxl/ax/ax-12a_dimension.png
+      connector: "Molex 3-pin"   # TTL multi-drop (the AX-12A uses the 3-pin Molex 22-03-5035), ESTIMATE; https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#connector-information
+      cable_exit: "bottom end of H"   # both connectors, ESTIMATE from the photos of 2026-10-30; https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#drawings

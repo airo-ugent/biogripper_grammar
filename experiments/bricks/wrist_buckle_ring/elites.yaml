@@ -1,0 +1,857 @@
+family: wrist_buckle_ring
+group: wrists
+restricted: false
+evals: 2000
+invalid: 85
+n_elites: 9
+coverage: 0.1406
+qd_score: 5.7061
+best_fitness: 0.8983
+seed: 6001
+processes: 16
+wall_s: 182.2
+ms_per_eval: 91.1
+ms_per_eval_single: 1266.9
+cost_ref_g: 73.4
+bench_version: 8
+descriptors:
+  d1:
+    name: lateral_compliance_mm_per_n
+    range:
+    - 0.1
+    - 1000.0
+    scale: log
+  d2:
+    name: max_bend_deg
+    range:
+    - 0.0
+    - 180.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  margin: 0.7
+  cost: 0.3
+calibration_elites:
+- cell:
+  - 2
+  - 0
+  fitness: 0.898288
+  d1: 1.043619
+  d2: 21.070694
+  eval: 635
+  params:
+    material: tpu95a
+    modules: 12
+    tilt_deg: 5
+    beam_w_mm: 0.8
+    height_mm: 20.0
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 1.043619
+    max_bend_deg: 21.070694
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.158787
+    - 0.0
+    moment_needed_nm: 1.158787
+    moment_available_nm: 1.207813
+    tilt_stiffness_nm_per_rad: 19.869321
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.186064
+    buckle_threshold_deg: 0.536539
+    tilt_stiffness_soft_nm_per_rad: 1.986932
+    buckled_under_load: true
+    bend_static_deg: 28.586282
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.02392
+    - 0.04784
+    - 0.07177
+    - 0.09569
+    - 0.11961
+    - 0.14353
+    - 0.16746
+    - 0.24188
+    - 0.2946
+    - 0.34732
+    - 0.40004
+    - 0.45276
+    - 0.50547
+    - 0.55819
+    tilt_curve_deg:
+    - 0.0
+    - 0.069
+    - 0.138
+    - 0.207
+    - 0.2759
+    - 0.3449
+    - 0.4139
+    - 0.4829
+    - 1.9446
+    - 3.4954
+    - 5.0168
+    - 6.537
+    - 8.0572
+    - 9.5774
+    - 11.0976
+    buckle_knee_nm: 0.192606
+    tilt_curve_stiff_nm_per_rad: 19.869321
+    tilt_curve_soft_nm_per_rad: 1.986919
+    print_g: 24.885541
+    cost_ref_g: 73.399704
+    cost_norm: 0.339041
+    ms: 1452.1
+- cell:
+  - 1
+  - 1
+  fitness: 0.896427
+  d1: 0.764222
+  d2: 22.870744
+  eval: 1941
+  params:
+    material: tpu95a
+    modules: 12
+    tilt_deg: 5
+    beam_w_mm: 0.934
+    height_mm: 20.0
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 0.764222
+    max_bend_deg: 22.870744
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.158787
+    - 0.0
+    moment_needed_nm: 1.158787
+    moment_available_nm: 1.687193
+    tilt_stiffness_nm_per_rad: 27.133487
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.296096
+    buckle_threshold_deg: 0.625244
+    tilt_stiffness_soft_nm_per_rad: 2.713349
+    buckled_under_load: true
+    bend_static_deg: 18.842051
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.03807
+    - 0.07614
+    - 0.11421
+    - 0.15228
+    - 0.19035
+    - 0.22842
+    - 0.26649
+    - 0.38492
+    - 0.46882
+    - 0.55271
+    - 0.63661
+    - 0.7205
+    - 0.80439
+    - 0.88829
+    tilt_curve_deg:
+    - 0.0
+    - 0.0804
+    - 0.1608
+    - 0.2412
+    - 0.3216
+    - 0.4019
+    - 0.4823
+    - 0.5627
+    - 2.3356
+    - 4.1374
+    - 5.9096
+    - 7.6811
+    - 9.4527
+    - 11.2242
+    - 12.9957
+    buckle_knee_nm: 0.30317
+    tilt_curve_stiff_nm_per_rad: 27.13348
+    tilt_curve_soft_nm_per_rad: 2.713344
+    print_g: 25.340671
+    cost_ref_g: 73.399704
+    cost_norm: 0.345242
+    ms: 1354.0
+- cell:
+  - 3
+  - 1
+  fitness: 0.858475
+  d1: 3.182506
+  d2: 26.150525
+  eval: 1745
+  params:
+    material: tpu95a
+    modules: 10
+    tilt_deg: 29
+    beam_w_mm: 1.6
+    height_mm: 20.0
+    outer_d_mm: 60.254
+  metrics:
+    lateral_compliance_mm_per_n: 3.182506
+    max_bend_deg: 26.150525
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.160895
+    - 0.0
+    moment_needed_nm: 1.160895
+    moment_available_nm: 1.199121
+    tilt_stiffness_nm_per_rad: 6.515621
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.953294
+    buckle_threshold_deg: 8.382885
+    tilt_stiffness_soft_nm_per_rad: 0.651562
+    buckled_under_load: true
+    bend_static_deg: 26.638501
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.12257
+    - 0.24513
+    - 0.3677
+    - 0.49027
+    - 0.61283
+    - 0.7354
+    - 0.85796
+    - 0.98279
+    - 1.01065
+    - 1.03851
+    - 1.06637
+    - 1.09423
+    - 1.1221
+    - 1.14996
+    tilt_curve_deg:
+    - 0.0
+    - 1.0781
+    - 2.1559
+    - 3.2337
+    - 4.3115
+    - 5.3893
+    - 6.4671
+    - 7.5449
+    - 9.9813
+    - 12.5783
+    - 15.0511
+    - 17.5046
+    - 19.9551
+    - 22.4051
+    - 24.8551
+    buckle_knee_nm: 0.963747
+    tilt_curve_stiff_nm_per_rad: 6.515293
+    tilt_curve_soft_nm_per_rad: 0.651321
+    print_g: 34.62629
+    cost_ref_g: 73.399704
+    cost_norm: 0.47175
+    ms: 1108.0
+elites:
+- cell:
+  - 2
+  - 0
+  fitness: 0.898288
+  d1: 1.043619
+  d2: 21.070694
+  eval: 635
+  params:
+    material: tpu95a
+    modules: 12
+    tilt_deg: 5
+    beam_w_mm: 0.8
+    height_mm: 20.0
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 1.043619
+    max_bend_deg: 21.070694
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.158787
+    - 0.0
+    moment_needed_nm: 1.158787
+    moment_available_nm: 1.207813
+    tilt_stiffness_nm_per_rad: 19.869321
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.186064
+    buckle_threshold_deg: 0.536539
+    tilt_stiffness_soft_nm_per_rad: 1.986932
+    buckled_under_load: true
+    bend_static_deg: 28.586282
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.02392
+    - 0.04784
+    - 0.07177
+    - 0.09569
+    - 0.11961
+    - 0.14353
+    - 0.16746
+    - 0.24188
+    - 0.2946
+    - 0.34732
+    - 0.40004
+    - 0.45276
+    - 0.50547
+    - 0.55819
+    tilt_curve_deg:
+    - 0.0
+    - 0.069
+    - 0.138
+    - 0.207
+    - 0.2759
+    - 0.3449
+    - 0.4139
+    - 0.4829
+    - 1.9446
+    - 3.4954
+    - 5.0168
+    - 6.537
+    - 8.0572
+    - 9.5774
+    - 11.0976
+    buckle_knee_nm: 0.192606
+    tilt_curve_stiff_nm_per_rad: 19.869321
+    tilt_curve_soft_nm_per_rad: 1.986919
+    print_g: 24.885541
+    cost_ref_g: 73.399704
+    cost_norm: 0.339041
+    ms: 1452.1
+- cell:
+  - 2
+  - 1
+  fitness: 0.898204
+  d1: 1.027482
+  d2: 22.833424
+  eval: 1121
+  params:
+    material: tpu95a
+    modules: 12
+    tilt_deg: 5
+    beam_w_mm: 0.806
+    height_mm: 20.0
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 1.027482
+    max_bend_deg: 22.833424
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.158787
+    - 0.0
+    moment_needed_nm: 1.158787
+    moment_available_nm: 1.227948
+    tilt_stiffness_nm_per_rad: 20.181372
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.190282
+    buckle_threshold_deg: 0.540218
+    tilt_stiffness_soft_nm_per_rad: 2.018137
+    buckled_under_load: true
+    bend_static_deg: 28.036496
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.02446
+    - 0.04893
+    - 0.07339
+    - 0.09786
+    - 0.12232
+    - 0.14679
+    - 0.17125
+    - 0.24737
+    - 0.30128
+    - 0.35519
+    - 0.40911
+    - 0.46302
+    - 0.51693
+    - 0.57085
+    tilt_curve_deg:
+    - 0.0
+    - 0.0695
+    - 0.1389
+    - 0.2084
+    - 0.2778
+    - 0.3473
+    - 0.4167
+    - 0.4862
+    - 1.9612
+    - 3.5225
+    - 5.0543
+    - 6.5849
+    - 8.1156
+    - 9.6462
+    - 11.1768
+    buckle_knee_nm: 0.196851
+    tilt_curve_stiff_nm_per_rad: 20.18137
+    tilt_curve_soft_nm_per_rad: 2.018125
+    print_g: 24.90592
+    cost_ref_g: 73.399704
+    cost_norm: 0.339319
+    ms: 1372.6
+- cell:
+  - 1
+  - 0
+  fitness: 0.89801
+  d1: 0.991445
+  d2: 20.792549
+  eval: 699
+  params:
+    material: tpu95a
+    modules: 12
+    tilt_deg: 5
+    beam_w_mm: 0.82
+    height_mm: 20.0
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 0.991445
+    max_bend_deg: 20.792549
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.158787
+    - 0.0
+    moment_needed_nm: 1.158787
+    moment_available_nm: 1.275436
+    tilt_stiffness_nm_per_rad: 20.914923
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.20037
+    buckle_threshold_deg: 0.548909
+    tilt_stiffness_soft_nm_per_rad: 2.091492
+    buckled_under_load: true
+    bend_static_deg: 26.804432
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.02576
+    - 0.05152
+    - 0.07729
+    - 0.10305
+    - 0.12881
+    - 0.15457
+    - 0.18033
+    - 0.26048
+    - 0.31725
+    - 0.37402
+    - 0.4308
+    - 0.48757
+    - 0.54434
+    - 0.60111
+    tilt_curve_deg:
+    - 0.0
+    - 0.0706
+    - 0.1411
+    - 0.2117
+    - 0.2823
+    - 0.3529
+    - 0.4234
+    - 0.494
+    - 2.0003
+    - 3.5863
+    - 5.1427
+    - 6.6979
+    - 8.2532
+    - 9.8084
+    - 11.3637
+    buckle_knee_nm: 0.207001
+    tilt_curve_stiff_nm_per_rad: 20.914915
+    tilt_curve_soft_nm_per_rad: 2.091481
+    print_g: 24.953471
+    cost_ref_g: 73.399704
+    cost_norm: 0.339967
+    ms: 1366.0
+- cell:
+  - 1
+  - 1
+  fitness: 0.896427
+  d1: 0.764222
+  d2: 22.870744
+  eval: 1941
+  params:
+    material: tpu95a
+    modules: 12
+    tilt_deg: 5
+    beam_w_mm: 0.934
+    height_mm: 20.0
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 0.764222
+    max_bend_deg: 22.870744
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.158787
+    - 0.0
+    moment_needed_nm: 1.158787
+    moment_available_nm: 1.687193
+    tilt_stiffness_nm_per_rad: 27.133487
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.296096
+    buckle_threshold_deg: 0.625244
+    tilt_stiffness_soft_nm_per_rad: 2.713349
+    buckled_under_load: true
+    bend_static_deg: 18.842051
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.03807
+    - 0.07614
+    - 0.11421
+    - 0.15228
+    - 0.19035
+    - 0.22842
+    - 0.26649
+    - 0.38492
+    - 0.46882
+    - 0.55271
+    - 0.63661
+    - 0.7205
+    - 0.80439
+    - 0.88829
+    tilt_curve_deg:
+    - 0.0
+    - 0.0804
+    - 0.1608
+    - 0.2412
+    - 0.3216
+    - 0.4019
+    - 0.4823
+    - 0.5627
+    - 2.3356
+    - 4.1374
+    - 5.9096
+    - 7.6811
+    - 9.4527
+    - 11.2242
+    - 12.9957
+    buckle_knee_nm: 0.30317
+    tilt_curve_stiff_nm_per_rad: 27.13348
+    tilt_curve_soft_nm_per_rad: 2.713344
+    print_g: 25.340671
+    cost_ref_g: 73.399704
+    cost_norm: 0.345242
+    ms: 1354.0
+- cell:
+  - 3
+  - 1
+  fitness: 0.858475
+  d1: 3.182506
+  d2: 26.150525
+  eval: 1745
+  params:
+    material: tpu95a
+    modules: 10
+    tilt_deg: 29
+    beam_w_mm: 1.6
+    height_mm: 20.0
+    outer_d_mm: 60.254
+  metrics:
+    lateral_compliance_mm_per_n: 3.182506
+    max_bend_deg: 26.150525
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.160895
+    - 0.0
+    moment_needed_nm: 1.160895
+    moment_available_nm: 1.199121
+    tilt_stiffness_nm_per_rad: 6.515621
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.953294
+    buckle_threshold_deg: 8.382885
+    tilt_stiffness_soft_nm_per_rad: 0.651562
+    buckled_under_load: true
+    bend_static_deg: 26.638501
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.12257
+    - 0.24513
+    - 0.3677
+    - 0.49027
+    - 0.61283
+    - 0.7354
+    - 0.85796
+    - 0.98279
+    - 1.01065
+    - 1.03851
+    - 1.06637
+    - 1.09423
+    - 1.1221
+    - 1.14996
+    tilt_curve_deg:
+    - 0.0
+    - 1.0781
+    - 2.1559
+    - 3.2337
+    - 4.3115
+    - 5.3893
+    - 6.4671
+    - 7.5449
+    - 9.9813
+    - 12.5783
+    - 15.0511
+    - 17.5046
+    - 19.9551
+    - 22.4051
+    - 24.8551
+    buckle_knee_nm: 0.963747
+    tilt_curve_stiff_nm_per_rad: 6.515293
+    tilt_curve_soft_nm_per_rad: 0.651321
+    print_g: 34.62629
+    cost_ref_g: 73.399704
+    cost_norm: 0.47175
+    ms: 1108.0
+- cell:
+  - 4
+  - 1
+  fitness: 0.484278
+  d1: 10.136489
+  d2: 30.000912
+  eval: 979
+  params:
+    material: tpu95a
+    modules: 10
+    tilt_deg: 34
+    beam_w_mm: 1.593
+    height_mm: 22.96
+    outer_d_mm: 58.007
+  metrics:
+    lateral_compliance_mm_per_n: 10.136489
+    max_bend_deg: 30.000912
+    load_margin: 0.456118
+    torque_needed_nm:
+    - -1.1854
+    - 0.0
+    moment_needed_nm: 1.1854
+    moment_available_nm: 0.540683
+    tilt_stiffness_nm_per_rad: 2.130643
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.476803
+    buckle_threshold_deg: 12.821845
+    tilt_stiffness_soft_nm_per_rad: 0.213064
+    buckled_under_load: true
+    bend_static_deg: 30.0
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.0613
+    - 0.12261
+    - 0.18391
+    - 0.24521
+    - 0.30652
+    - 0.36782
+    - 0.42912
+    - 0.48447
+    - 0.49171
+    - 0.49895
+    - 0.50619
+    - 0.51343
+    - 0.52067
+    - 0.52791
+    tilt_curve_deg:
+    - 0.0
+    - 1.6459
+    - 3.2944
+    - 4.9429
+    - 6.5915
+    - 8.24
+    - 9.8885
+    - 11.537
+    - 13.6585
+    - 15.4015
+    - 17.2761
+    - 19.1973
+    - 21.1351
+    - 23.0788
+    - 25.0245
+    buckle_knee_nm: 0.482939
+    tilt_curve_stiff_nm_per_rad: 2.131324
+    tilt_curve_soft_nm_per_rad: 0.214055
+    print_g: 33.030894
+    cost_ref_g: 73.399704
+    cost_norm: 0.450014
+    ms: 1072.0
+- cell:
+  - 5
+  - 1
+  fitness: 0.315943
+  d1: 31.94208
+  d2: 30.001403
+  eval: 935
+  params:
+    material: tpu95a
+    modules: 9
+    tilt_deg: 31
+    beam_w_mm: 1.591
+    height_mm: 32.579
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 31.94208
+    max_bend_deg: 30.001403
+    load_margin: 0.194382
+    torque_needed_nm:
+    - -1.264993
+    - 0.0
+    moment_needed_nm: 1.264993
+    moment_available_nm: 0.245892
+    tilt_stiffness_nm_per_rad: 0.767545
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.228559
+    buckle_threshold_deg: 17.06152
+    tilt_stiffness_soft_nm_per_rad: 0.076754
+    buckled_under_load: true
+    bend_static_deg: 30.0
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.02939
+    - 0.05877
+    - 0.08816
+    - 0.11754
+    - 0.14693
+    - 0.17632
+    - 0.2057
+    - 0.23064
+    - 0.2326
+    - 0.23457
+    - 0.23653
+    - 0.2385
+    - 0.24046
+    - 0.24243
+    tilt_curve_deg:
+    - 0.0
+    - 2.3623
+    - 4.5553
+    - 6.7487
+    - 8.9423
+    - 11.136
+    - 13.3296
+    - 15.5232
+    - 17.518
+    - 18.4469
+    - 19.5875
+    - 20.8717
+    - 22.2363
+    - 23.6458
+    - 25.0803
+    buckle_knee_nm: 0.231875
+    tilt_curve_stiff_nm_per_rad: 0.755832
+    tilt_curve_soft_nm_per_rad: 0.081758
+    print_g: 29.390353
+    cost_ref_g: 73.399704
+    cost_norm: 0.400415
+    ms: 1061.8
+- cell:
+  - 6
+  - 1
+  fitness: 0.24496
+  d1: 100.351975
+  d2: 30.001747
+  eval: 1490
+  params:
+    material: tpu95a
+    modules: 8
+    tilt_deg: 45
+    beam_w_mm: 1.376
+    height_mm: 23.783
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 100.351975
+    max_bend_deg: 30.001747
+    load_margin: 0.076122
+    torque_needed_nm:
+    - -1.190622
+    - 0.0
+    moment_needed_nm: 1.190622
+    moment_available_nm: 0.090633
+    tilt_stiffness_nm_per_rad: 0.217632
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.088042
+    buckle_threshold_deg: 23.178647
+    tilt_stiffness_soft_nm_per_rad: 0.021763
+    buckled_under_load: true
+    bend_static_deg: 30.0
+    bend_load_run_beyond_knee: true
+    tilt_curve_moment_nm:
+    - 0.0
+    - 0.01132
+    - 0.02264
+    - 0.03396
+    - 0.04528
+    - 0.0566
+    - 0.06792
+    - 0.07924
+    - 0.08835
+    - 0.08865
+    - 0.08894
+    - 0.08923
+    - 0.08953
+    - 0.08982
+    - 0.09011
+    tilt_curve_deg:
+    - 0.0
+    - 2.8238
+    - 5.8618
+    - 8.8297
+    - 11.8119
+    - 14.7917
+    - 17.7718
+    - 20.7519
+    - 23.1821
+    - 23.8204
+    - 24.1999
+    - 24.6803
+    - 25.2415
+    - 25.8614
+    - 26.5237
+    buckle_knee_nm: 0.088415
+    tilt_curve_stiff_nm_per_rad: 0.218866
+    tilt_curve_soft_nm_per_rad: 0.028757
+    print_g: 26.503613
+    cost_ref_g: 73.399704
+    cost_norm: 0.361086
+    ms: 955.6
+- cell:
+  - 7
+  - 1
+  fitness: 0.211531
+  d1: 319.338297
+  d2: 30.001716
+  eval: 904
+  params:
+    material: tpu95a
+    modules: 12
+    tilt_deg: 42
+    beam_w_mm: 1.267
+    height_mm: 34.921
+    outer_d_mm: 52.0
+  metrics:
+    lateral_compliance_mm_per_n: 319.338297
+    max_bend_deg: 30.001716
+    load_margin: 0.032229
+    torque_needed_nm:
+    - -1.284878
+    - 0.0
+    moment_needed_nm: 1.284878
+    moment_available_nm: 0.04141
+    tilt_stiffness_nm_per_rad: 0.079088
+    tilt_stop_deg: 30.0
+    kind: passive
+    buckle_threshold_nm: 0.041781
+    buckle_threshold_deg: 30.268789
+    tilt_stiffness_soft_nm_per_rad: 0.007909
+    buckled_under_load: true
+    bend_static_deg: 30.0
+    bend_load_run_beyond_knee: false
+    tilt_curve_moment_nm: null
+    tilt_curve_deg: null
+    buckle_knee_nm: null
+    print_g: 27.165003
+    cost_ref_g: 73.399704
+    cost_norm: 0.370097
+    ms: 1399.0

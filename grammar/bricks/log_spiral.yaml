@@ -1,0 +1,20 @@
+# 2026-10-20 (cad-engineer): batch-3 merge blk_tapered_tpu_disc_spine_tendon_backbone is a source; no change, docs/decisions/2026-10-20-batch-03-merge-variants.md
+name: log_spiral
+family: segment
+restricted: false
+status: available
+sources: [blk_log_spiral, blk_tapered_backbone_curling_to_log_spiral, blk_constant_lumen_instrument_bore_through, blk_graded_taper_probe_curling_to_log_spiral, blk_log_ratio_tapered_disc_stack_backbone, blk_tapered_tpu_disc_spine_tendon_backbone]   # level-1 card ids (2026-10-05)
+biology: octopus arm and elephant trunk (SpiRobs, arXiv 2303.09861)
+ports: {mech_in: pin2, mech_out: pin2, tendon: passthrough}
+params:
+  pitch_mm: {min: 3.0,  max: 16.0, default: 9.0}
+  ratio:    {min: 0.80, max: 0.95, default: 0.88}
+  start_mm: {min: 6.0,  max: 25.0, default: 18.0}
+  count:    {min: 4,    max: 14,   default: 9}
+  material: {enum: [tpu95a, petg, pla], default: tpu95a}
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: pin_axis_vertical
+cad: biogripper.compiler.cad.log_spiral:LogSpiralCAD
+mjcf: {joint: hinge, axis: y}

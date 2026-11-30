@@ -1,0 +1,107 @@
+{
+  "id": "blk_spherical_four_bar_two_axis_knuckle",
+  "name": "Spherical four-bar two-axis knuckle",
+  "organism": "Homo sapiens (metacarpophalangeal knuckle of the four fingers)",
+  "structure": "A finger-base joint built as a spatial spherical four-bar instead of the usual differential bevel gears, sitting under a proximal phalanx that itself carries the curl actuator; a crossed four-bar runs from the PIP to the DIP segment.",
+  "function": "The human knuckle gives each finger a curl axis and a spread axis inside a few cubic centimetres, and the fingers spread as a group rather than one at a time.",
+  "mechanism": "The spherical four-bar decouples flexion/extension from abduction/adduction so one motor can drive curl while a separate small servo drives spread, without the two simultaneous motors a differential gear set demands; the same lateral servo is shared by three fingers, reproducing the synergy seen in motion-capture data (strong PIP-DIP and finger-spread correlations, near-orthogonal between groups by PCA). Inside the finger, a crossed four-bar locks the PIP/DIP ratio, and burying the curl actuator in the proximal phalanx prevents the MCP and PIP from coupling. The whole 19-joint, 11-actuator hand is 235 x 110 x 60 mm, 520 g, about USD 400, with worm gears at the base joints, 5 N peak fingertip force and more than 25 N payload.",
+  "bio_scale_mm": [
+    15.0,
+    30.0
+  ],
+  "print_scale_mm": [
+    18.0,
+    60.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Palm and finger structural parts 3D-printed (about USD 45 of the USD 400 build cost), process and material not stated, Wu/Wang/Feng/Li and colleagues 2026"
+  ],
+  "actuation": [
+    "servo",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "decoupled base-joint DOF",
+      "min": 2,
+      "max": 2,
+      "unit": "count",
+      "note": "flexion/extension plus abduction/adduction from one spherical four-bar"
+    },
+    {
+      "name": "finger-base module depth",
+      "min": 30,
+      "max": 60,
+      "unit": "mm",
+      "note": "hand depth budget is 60 mm, so the knuckle must fit well under it"
+    },
+    {
+      "name": "hand width shared by lateral servo",
+      "min": 110,
+      "max": 110,
+      "unit": "mm",
+      "note": "one servo spreads three fingers across this envelope"
+    },
+    {
+      "name": "fingers per lateral actuator",
+      "min": 3,
+      "max": 3,
+      "unit": "count",
+      "note": "synergistic abduction, no per-finger motor"
+    },
+    {
+      "name": "joints per actuator",
+      "min": 1.7,
+      "max": 1.8,
+      "unit": "ratio",
+      "note": "19 joints on 11 actuators"
+    },
+    {
+      "name": "fingertip peak force",
+      "min": 5,
+      "max": 5,
+      "unit": "N",
+      "note": "rigid-link transmission, not tendon"
+    },
+    {
+      "name": "passive payload",
+      "min": 25,
+      "max": null,
+      "unit": "N",
+      "note": "load path goes through links and worm gears"
+    },
+    {
+      "name": "crossed four-bar PIP-DIP ratio",
+      "min": null,
+      "max": null,
+      "unit": "ratio",
+      "note": "set by optimised link lengths to match captured human trajectories; the numeric ratio is past the 20k-character text cut"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2606.14250",
+      "title": "SyLink Hand: A Synergy-Inspired Linkage-Driven Anthropomorphic Hand for Human-Like Dexterity",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "reach",
+    "wrap"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps blk_primate_mcp_two_axis_differential_joint, blk_human_metacarpophalangeal_knuckle_joint, blk_coaxial_direct_driven_thumb_cmc and the decoupled two-axis wrist bricks; the new content is a two-axis knuckle that needs only one motor per axis (no differential gear pair running both motors) and the printed-hand cost/mass/force evidence. bio_scale_mm (knuckle condyle region) and the crossed four-bar ratio are my readings of the human-scale envelope: the paper gives the robotic hand dimensions (235 x 110 x 60 mm) but the extracted text stops at section III-B, so the joint's own anatomical numbers and the optimised link lengths were never visible to me. Confidence is low because a spherical four-bar depends on near-point contacts: printed in PLA/PETG it wants metal pins or printed bushings and will wear, which is why I rate it 0.5 and suggest the joint shell rather than the ball contacts as the brick. The paper's own citations (Yoon contractible slider-crank plus stackable four-bars, LISA Hand inverse-force self-adaptation, ILDA hybrid serial-parallel) were only seen as one-line mentions inside text I read, so they are not listed as references.",
+  "provenance": {
+    "query": "linkage-driven finger",
+    "seed": "k001",
+    "source": "arxiv",
+    "worker": "k001",
+    "batch": 2
+  }
+}

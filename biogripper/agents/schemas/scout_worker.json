@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scout-worker",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "cards"
+  ],
+  "properties": {
+    "cards": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 80
+          },
+          "organism": {
+            "type": "string"
+          },
+          "structure": {
+            "type": "string"
+          },
+          "function": {
+            "type": "string"
+          },
+          "mechanism": {
+            "type": "string"
+          },
+          "bio_scale_mm": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "print_scale_mm": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "fdm_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "other_print_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "actuation": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "tendon",
+                "passive",
+                "host_jaw",
+                "servo",
+                "pneumatic",
+                "vacuum",
+                "hydraulic",
+                "sma",
+                "other"
+              ]
+            }
+          },
+          "parameters": {
+            "type": "array",
+            "maxItems": 12,
+            "items": {
+              "type": "object",
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "min": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "max": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          },
+          "references": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "doi": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "arxiv": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 3
+                },
+                "year": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "title",
+                "year"
+              ],
+              "anyOf": [
+                {
+                  "properties": {
+                    "doi": {
+                      "type": "string",
+                      "pattern": "^(https?://(dx\\.)?doi\\.org/)?10\\."
+                    }
+                  },
+                  "required": [
+                    "doi"
+                  ]
+                },
+                {
+                  "properties": {
+                    "arxiv": {
+                      "type": "string",
+                      "minLength": 5
+                    }
+                  },
+                  "required": [
+                    "arxiv"
+                  ]
+                }
+              ]
+            }
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "grasp",
+                "wrap",
+                "lock",
+                "stiffen",
+                "conform",
+                "scrape",
+                "brush",
+                "wipe",
+                "adhere",
+                "clean",
+                "reach",
+                "capture"
+              ]
+            }
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "restricted": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "organism",
+          "structure",
+          "function",
+          "mechanism",
+          "bio_scale_mm",
+          "print_scale_mm",
+          "fdm_evidence",
+          "other_print_evidence",
+          "actuation",
+          "parameters",
+          "references",
+          "tags",
+          "confidence",
+          "notes"
+        ]
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

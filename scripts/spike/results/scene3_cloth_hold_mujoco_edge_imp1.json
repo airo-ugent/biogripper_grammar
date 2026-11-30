@@ -1,0 +1,137 @@
+{
+  "scene": "scene3_cloth_hold_mujoco_imp1",
+  "date": "2026-10-14T13:57:31+0200",
+  "machine": {
+    "host": "mammoet",
+    "cpu": "x86_64",
+    "ncpu": 64,
+    "python": "3.12.3"
+  },
+  "params": {
+    "joint_stiffness_nm_per_rad": {
+      "value": 0.04,
+      "source": "default (plan Task 14: vertebra tpu95a 40 N mm/rad)"
+    },
+    "joint_damping_nms_per_rad": {
+      "value": 0.002,
+      "source": "default (plan Task 14: vertebra tpu95a 2.0 N mm s/rad)"
+    },
+    "tendon_friction": {
+      "value": 0.0,
+      "source": "spike: off in both engines so that scene 1 compares the tendon model only"
+    },
+    "pad_friction": {
+      "value": 0.6,
+      "source": "default (plan Task 14: pad_plain 0.6)"
+    },
+    "finger_grip_friction": {
+      "value": 1.0,
+      "source": "spike: rigid finger on microfibre, not calibrated"
+    },
+    "pad_young_pa": {
+      "value": 200000.0,
+      "source": "spike: folded microfibre, not measured (wiping coupon, Task 18); 5 N compresses the 5 mm pad by about 0.3 mm"
+    },
+    "pad_poisson": {
+      "value": 0.2,
+      "source": "spike"
+    },
+    "pad_mass_kg": {
+      "value": 0.002,
+      "source": "spike: 20 x 20 x 5 mm folded microfibre"
+    },
+    "cloth_mass_kg": {
+      "value": 0.012,
+      "source": "spike: 300 g/m2 microfibre, 20 x 20 cm"
+    },
+    "joint_armature_kgm2": {
+      "value": 2e-06,
+      "source": "spike: regularisation for 1 kHz with mg-scale tip segments"
+    }
+  },
+  "engine": "mujoco",
+  "mujoco_version": "3.15.0",
+  "cloth_model": "edge",
+  "impratio": 1.0,
+  "nv": 1326,
+  "steps": 4475,
+  "wall_s": 79.30682286899537,
+  "us_per_step": 17722.195054524105,
+  "held": true,
+  "nodes_between_fingers": 1,
+  "cloth_zmax_end_m": 0.10914045516268087,
+  "stage_rise_m": 0.09993462415525996,
+  "penetration_table_max_mm": 4.148902187395832,
+  "penetration_table_p99_mm": 3.0506803721768305,
+  "penetration_finger_max_mm": 0.4146859810069196,
+  "penetration_finger_p99_mm": 0.2269148989139063,
+  "vertex_radius_mm": 1.0,
+  "phases": [
+    {
+      "phase": "press",
+      "end_s": 0.3,
+      "table_pen_max_mm": 4.148902187395832,
+      "table_pen_worst_pos_m": [
+        -0.09004034951812556,
+        -0.09009712284507307,
+        -0.002074451093697916
+      ],
+      "cloth_zmax_m": 0.009644360330689293,
+      "cloth_zmean_m": 0.0013703860157753083,
+      "finger_slide_m": [
+        1.1524587811805714e-05,
+        4.359088061281249e-06
+      ]
+    },
+    {
+      "phase": "close",
+      "end_s": 1.475,
+      "table_pen_max_mm": 3.144673890763006,
+      "table_pen_worst_pos_m": [
+        0.005291359148059766,
+        4.916816205916087e-05,
+        -0.001572336945381503
+      ],
+      "cloth_zmax_m": 0.010205624810090162,
+      "cloth_zmean_m": 0.0011807598797892033,
+      "finger_slide_m": [
+        0.019015388044841763,
+        0.01901377235045699
+      ]
+    },
+    {
+      "phase": "lift",
+      "end_s": 3.475,
+      "table_pen_max_mm": 2.7906264324828096,
+      "table_pen_worst_pos_m": [
+        0.09171832237203766,
+        -0.06168963462585716,
+        -0.0013953132162414048
+      ],
+      "cloth_zmax_m": 0.10746958164252518,
+      "cloth_zmean_m": 0.024756934885032767,
+      "finger_slide_m": [
+        0.019018940239344327,
+        0.01901905368659154
+      ]
+    },
+    {
+      "phase": "hold",
+      "end_s": 4.4750000000000005,
+      "table_pen_max_mm": 0.8753899684902595,
+      "table_pen_worst_pos_m": [
+        -0.04386775251193456,
+        0.0589500850827615,
+        -0.0004376949842451297
+      ],
+      "cloth_zmax_m": 0.10914045516268087,
+      "cloth_zmean_m": 0.024554348427150336,
+      "finger_slide_m": [
+        0.019017633170334263,
+        0.01901675931075508
+      ]
+    }
+  ],
+  "warnings": {},
+  "nan": false
+}

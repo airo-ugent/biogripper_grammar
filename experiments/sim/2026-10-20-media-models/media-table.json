@@ -1,0 +1,420 @@
+{
+ "rows": [
+  {
+   "pair": "I1",
+   "geometry": "placeholder",
+   "model": "rigid cylinder",
+   "extent_mm": [
+    30.0,
+    30.0,
+    115.0
+   ],
+   "mass_kg": 0.015,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "I1",
+   "geometry": "twin",
+   "model": "rigid cylinder",
+   "extent_mm": [
+    30.0,
+    30.0,
+    115.0
+   ],
+   "mass_kg": 0.015,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "I2",
+   "geometry": "placeholder",
+   "model": "rigid cylinder",
+   "extent_mm": [
+    90.0,
+    90.0,
+    15.0
+   ],
+   "mass_kg": 0.02,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "I2",
+   "geometry": "twin",
+   "model": "rigid cylinder",
+   "extent_mm": [
+    90.0,
+    90.0,
+    15.0
+   ],
+   "mass_kg": 0.02,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "I3",
+   "geometry": "placeholder",
+   "model": "rigid cylinder",
+   "extent_mm": [
+    60.0,
+    60.0,
+    140.0
+   ],
+   "mass_kg": 0.09,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "I3",
+   "geometry": "twin",
+   "model": "rigid cylinder",
+   "extent_mm": [
+    60.0,
+    60.0,
+    140.0
+   ],
+   "mass_kg": 0.09,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "I4",
+   "geometry": "placeholder",
+   "model": "rigid box",
+   "extent_mm": [
+    12.0,
+    200.0,
+    3.0
+   ],
+   "mass_kg": 0.03,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "I4",
+   "geometry": "twin",
+   "model": "rigid box",
+   "extent_mm": [
+    12.0,
+    200.0,
+    3.0
+   ],
+   "mass_kg": 0.03,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "M1",
+   "geometry": "placeholder",
+   "model": "flex dim 2",
+   "vertices": 121,
+   "nodes": 0,
+   "extent_mm": [
+    202.0,
+    202.0,
+    2.0
+   ],
+   "vertex_radius_mm": 1.0,
+   "mass_kg": 0.012,
+   "priority": 1,
+   "solref": [
+    0.002,
+    1.0
+   ],
+   "solimp": [
+    0.99,
+    0.999,
+    0.0001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.6
+  },
+  {
+   "pair": "M1",
+   "geometry": "twin",
+   "model": "flex dim 2",
+   "vertices": 121,
+   "nodes": 0,
+   "extent_mm": [
+    200.7,
+    200.7,
+    0.7
+   ],
+   "vertex_radius_mm": 0.35,
+   "mass_kg": 0.012,
+   "priority": 1,
+   "solref": [
+    0.002,
+    1.0
+   ],
+   "solimp": [
+    0.99,
+    0.999,
+    0.0001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.6
+  },
+  {
+   "pair": "M2",
+   "geometry": "placeholder",
+   "model": "flex dim 2",
+   "vertices": 121,
+   "nodes": 0,
+   "extent_mm": [
+    202.0,
+    202.0,
+    2.0
+   ],
+   "vertex_radius_mm": 1.0,
+   "mass_kg": 0.012,
+   "priority": 1,
+   "solref": [
+    0.002,
+    1.0
+   ],
+   "solimp": [
+    0.99,
+    0.999,
+    0.0001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.6
+  },
+  {
+   "pair": "M2",
+   "geometry": "twin",
+   "model": "flex dim 2",
+   "vertices": 121,
+   "nodes": 0,
+   "extent_mm": [
+    200.7,
+    200.7,
+    0.7
+   ],
+   "vertex_radius_mm": 0.35,
+   "mass_kg": 0.012,
+   "priority": 1,
+   "solref": [
+    0.002,
+    1.0
+   ],
+   "solimp": [
+    0.99,
+    0.999,
+    0.0001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.6
+  },
+  {
+   "pair": "M3",
+   "geometry": "placeholder",
+   "model": "flex dim 3",
+   "vertices": 90,
+   "nodes": 8,
+   "extent_mm": [
+    102.0,
+    72.0,
+    32.0
+   ],
+   "vertex_radius_mm": 1.0,
+   "mass_kg": 0.012,
+   "priority": 1,
+   "solref": [
+    0.002,
+    1.0
+   ],
+   "solimp": [
+    0.99,
+    0.999,
+    0.0001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.8
+  },
+  {
+   "pair": "M3",
+   "geometry": "twin",
+   "model": "flex dim 3",
+   "vertices": 90,
+   "nodes": 8,
+   "extent_mm": [
+    102.0,
+    72.0,
+    32.0
+   ],
+   "vertex_radius_mm": 1.0,
+   "mass_kg": 0.012,
+   "priority": 1,
+   "solref": [
+    0.002,
+    1.0
+   ],
+   "solimp": [
+    0.99,
+    0.999,
+    0.0001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.8
+  },
+  {
+   "pair": "M4",
+   "geometry": "placeholder",
+   "model": "rigid capsule,box",
+   "extent_mm": [
+    40.0,
+    292.5,
+    25.0
+   ],
+   "mass_kg": 0.06,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  },
+  {
+   "pair": "M4",
+   "geometry": "twin",
+   "model": "rigid capsule,box",
+   "extent_mm": [
+    40.0,
+    300.0,
+    25.0
+   ],
+   "mass_kg": 0.06,
+   "priority": 0,
+   "solref": [
+    0.02,
+    1.0
+   ],
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "friction": 0.5
+  }
+ ],
+ "params_sources": {
+  "pad_young_pa": "default",
+  "pad_poisson": "default",
+  "pad_mass_kg": "default",
+  "pad_friction": "default",
+  "cloth_mass_kg": "default",
+  "cloth_friction": "default",
+  "sponge_young_pa": "default",
+  "sponge_poisson": "default",
+  "sponge_mass_kg": "default",
+  "sponge_friction": "default",
+  "object_friction": "default",
+  "surface_friction": "default"
+ }
+}

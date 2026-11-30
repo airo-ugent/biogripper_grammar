@@ -1,0 +1,111 @@
+{
+  "scene": "scene1_tendon_chain_genesis_cpu_n10_dryrun",
+  "date": "2026-10-14T15:22:24+0200",
+  "machine": {
+    "host": "mammoet",
+    "cpu": "x86_64",
+    "ncpu": 64,
+    "python": "3.12.3"
+  },
+  "params": {
+    "joint_stiffness_nm_per_rad": {
+      "value": 0.04,
+      "source": "default (plan Task 14: vertebra tpu95a 40 N mm/rad)"
+    },
+    "joint_damping_nms_per_rad": {
+      "value": 0.002,
+      "source": "default (plan Task 14: vertebra tpu95a 2.0 N mm s/rad)"
+    },
+    "tendon_friction": {
+      "value": 0.0,
+      "source": "spike: off in both engines so that scene 1 compares the tendon model only"
+    },
+    "pad_friction": {
+      "value": 0.6,
+      "source": "default (plan Task 14: pad_plain 0.6)"
+    },
+    "finger_grip_friction": {
+      "value": 1.0,
+      "source": "spike: rigid finger on microfibre, not calibrated"
+    },
+    "pad_young_pa": {
+      "value": 200000.0,
+      "source": "spike: folded microfibre, not measured (wiping coupon, Task 18); 5 N compresses the 5 mm pad by about 0.3 mm"
+    },
+    "pad_poisson": {
+      "value": 0.2,
+      "source": "spike"
+    },
+    "pad_mass_kg": {
+      "value": 0.002,
+      "source": "spike: 20 x 20 x 5 mm folded microfibre"
+    },
+    "cloth_mass_kg": {
+      "value": 0.012,
+      "source": "spike: 300 g/m2 microfibre, 20 x 20 cm"
+    },
+    "joint_armature_kgm2": {
+      "value": 2e-06,
+      "source": "spike: regularisation for 1 kHz with mg-scale tip segments"
+    }
+  },
+  "engine": "genesis",
+  "mode": "emulation",
+  "genesis_version": "1.4.4",
+  "backend": "cpu",
+  "n_envs": 10,
+  "build_s": 4.502806208096445,
+  "steps": 20,
+  "episode_wall_s": 1.9141948691103607,
+  "s_per_1000_steps": 95.70974345551804,
+  "s_per_1000_steps_per_env": 9.570974345551804,
+  "tip_traj_m": [
+    [
+      0.08839981461544084,
+      0.0,
+      0.29848632989934415
+    ],
+    [
+      0.08836316846851225,
+      0.0,
+      0.2973763111474388
+    ]
+  ],
+  "curl_rad": [
+    0.0,
+    0.015753785148262978
+  ],
+  "final_curl_deg": 3.800217362678483,
+  "final_q_rad": [
+    0.01585511304438114,
+    0.01068298239260912,
+    0.007708442397415638,
+    0.006102242507040501,
+    0.005274282302707434,
+    0.0047149318270385265,
+    0.004235735163092613,
+    0.003751495387405157,
+    0.0032330777030438185,
+    0.0026770220138132572,
+    0.0020909826271235943
+  ],
+  "joints_at_upper_limit": 0,
+  "nan": false,
+  "dof_params": {
+    "stiffness": [
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033,
+      0.03999999910593033
+    ]
+  },
+  "rss_after_build_gb": 1.534824,
+  "full_episode": false
+}

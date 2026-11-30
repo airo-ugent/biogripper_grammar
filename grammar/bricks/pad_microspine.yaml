@@ -1,0 +1,69 @@
+# 2026-10-20 (cad-engineer): batch-3 merges blk_print_pause_hinged_microspine_array and
+# blk_independently_sprung_hook_array_foot are sources for the pause-and-insert route and `steel_insert`; no change, docs/decisions/2026-10-20-batch-03-merge-variants.md
+# Stub from the promotion of blk_hinged_microspine_array_in_soft_pad (plan Task 16).
+# 2026-10-19 (cad-engineer): template PadMicrospineCAD, status template -> available;
+# `hook` enum [printed_petg, steel_insert] -> [tpu95a, steel_insert], default tpu95a (a fused
+# PETG hook breaks the separate soft and hard parts rule; separate PETG hooks would be up to 24
+# parts per tip); `hinge_mm` is the spine blade thickness across the width (its root is the
+# compliant hinge); orientation spines_up with the throat face at most 45 deg from vertical.
+# docs/decisions/2026-10-19-pad_microspine-template.md
+name: pad_microspine
+family: tip
+restricted: false
+status: available
+sources:
+- blk_hinged_microspine_array_in_soft_pad
+- blk_squirrel_claw_asperity_hook_lock
+- blk_independently_sprung_hook_cassette
+- blk_independently_sprung_hook_array_foot
+- blk_print_pause_hinged_microspine_array
+biology: Hinged microspine array in soft pad (caterpillar and cockroach leg spines
+  (Lepidoptera larvae, Blattodea))
+ports:
+  mech_in: pin2
+params:
+  length_mm:
+    min: 15.0
+    max: 40.0
+    default: 25.0
+  rows:
+    min: 1
+    max: 3
+    default: 2
+  spines_per_row:
+    min: 3
+    max: 8
+    default: 5
+  pitch_mm:
+    min: 4.0
+    max: 10.0
+    default: 5.0
+  rake_deg:
+    min: 30
+    max: 60
+    default: 45
+  protrusion_mm:
+    min: 1.5
+    max: 6.0
+    default: 3.0
+  hinge_mm:
+    min: 0.8
+    max: 2.5
+    default: 1.2
+  hook:
+    enum:
+    - tpu95a
+    - steel_insert
+    default: tpu95a
+printability:
+  material: pad and spines tpu95a; steel_insert adds 0.8 mm spring-steel wires pressed into
+    printed pilots after printing (BOM)
+  orientation: spines_up
+  min_feature_mm: 0.8
+  min_wall_mm:
+    tpu95a: 0.8
+  max_overhang_deg: 45
+  notes: hooks on the grip face only, never on the tile or bowl; coupon must show
+    engagement on microfibre cloth and sponge (curator's argument, not a source result)
+cad: biogripper.compiler.cad.tips:PadMicrospineCAD
+mjcf: null

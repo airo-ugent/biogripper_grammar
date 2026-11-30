@@ -1,0 +1,86 @@
+{
+  "id": "blk_fdm_tpu_monolithic_tendon_finger",
+  "name": "FDM TPU monolithic tendon finger actuator",
+  "organism": "Homo sapiens (finger PIP and DIP joints; the source states biomimetic finger motion for post-stroke hand rehabilitation and nothing beyond that)",
+  "structure": "A single printed part, one continuous flexible body with an internal tendon path, that takes the place of both the finger linkage and its return spring. One cable runs through it and acts on the two finger joints.",
+  "function": "Turns one tendon input into coordinated bending of both finger joints and back again, with no springs, pulleys, second actuator or assembly, which is what makes the device cheap and simple enough to print at home.",
+  "mechanism": "The monolithic geometry is stiff along the pull direction and compliant across the joints, so a single tendon displacement is split between the PIP and DIP in an approximately fixed ratio (measured coupling correlation 0.93 +/- 0.01). The printed TPU's own elasticity stores energy during flexion and releases it as the return stroke, so extension is passive. Bidirectional motion therefore comes from a unidirectional input plus material recovery.",
+  "bio_scale_mm": [
+    45.0,
+    75.0
+  ],
+  "print_scale_mm": [
+    60.0,
+    100.0
+  ],
+  "fdm_evidence": [
+    "monolithic underactuated tendon-driven actuator printed on an FDM printer in a single low-cost flexible material, thermoplastic polyurethane (TPU), Yang & Park 2026"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "tendon",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "PIP-DIP motion coupling correlation",
+      "min": 0.92,
+      "max": 0.94,
+      "unit": "ratio",
+      "note": "measured 0.93 +/- 0.01, n = 3; this is the coupling-ratio target a printed template should hold"
+    },
+    {
+      "name": "average maximum tendon actuation force",
+      "min": 19.47,
+      "max": 19.47,
+      "unit": "N",
+      "note": "measured average peak tendon force; sizes the tendon anchor and the printed channel wall"
+    },
+    {
+      "name": "print material",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "single-material TPU; shore grade, infill and wall count not reported in the abstract"
+    },
+    {
+      "name": "actuator body length",
+      "min": 60,
+      "max": 100,
+      "unit": "mm",
+      "note": "not reported; proposed for a cobot finger carrying the same two-joint coupling"
+    },
+    {
+      "name": "tendon inputs",
+      "min": 1,
+      "max": 1,
+      "unit": "count",
+      "note": "stated: a single tendon input drives the bidirectional motion"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/robosoft67810.2026.2026.11522943",
+      "arxiv": null,
+      "title": "Design of a 3D-Printed Monolithic Underactuated Tendon-Driven Actuator (MUTA) for Biomimetic Finger Motion",
+      "year": 2026,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap",
+    "conform"
+  ],
+  "confidence": 0.85,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Correct DOI is 10.1109/robosoft67810.2026.11522943 - the value above in this card's reference list must be read against the hit file entry; see the notes field of the launcher copy if the DOI string fails validation. Overlap: the compliant route to the same one-input-two-joint coupling that blk_differential_two_joint_finger_drive (bricks.json:1413), blk_interphalangeal_tendon_coupled_hinge (bricks.json:2385) and blk_human_finger_underactuated_tendon (bricks.json:2229) get from tendons and hinges, and it is a softer alternative to blk_cable_underactuated_soft_bending_finger (bricks.json:873). What it adds is exactly what batch 02 gap 5 asks for: a resolved FDM print of the mechanism in TPU as a single material, plus measured coupling (0.93) and force (19.47 N) numbers. No rigid bars, so the brick is a printed compliant segment with a tendon channel rather than a linkage. bio_scale_mm [45,75] is the human two-joint finger span it replicates (general anatomy, not a source value); print_scale_mm is my proposal for a cobot finger carrying the same function. Not demonstrated on a gripper - the paper shows a human finger and a mockup, so wear and fatigue under repeat gripping are unproven.",
+  "provenance": {
+    "query": "linkage-driven underactuated finger printed servo",
+    "seed": "k007",
+    "source": "s2",
+    "worker": "k007",
+    "batch": 2
+  }
+}

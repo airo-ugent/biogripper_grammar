@@ -1,0 +1,221 @@
+{
+ "design": "tests/sim/data/rq85_pinch_control.json",
+ "pairs": "S1,S2,S3,S4",
+ "poses": 1,
+ "fold": "four",
+ "pad_dims_m": [
+  0.1,
+  0.1,
+  0.0028
+ ],
+ "rows": [
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 64.02376624359715,
+   "wall_s": 4.662321174982935,
+   "sim_s": 4.978,
+   "held": false,
+   "steps_held": 249,
+   "max_disp_mm": 254.96672733528126,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     0.001,
+     0.001,
+     0.134
+    ],
+    "world": [
+     0.0,
+     0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1243,
+    "finger_pad_n": 16.325578241298754,
+    "axial_share": 0.9991207734010239,
+    "max_pen_mm": 0.023819027733953325,
+    "n_contacts": 24,
+    "tip_r_mm": [
+     44.0,
+     45.1
+    ],
+    "tip_above_pad_bottom_mm": [
+     3.2,
+     3.1
+    ],
+    "pad_extent_mm": [
+     95.4,
+     101.5,
+     3.0
+    ],
+    "f0_curl_deg": -5.0554295617654
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "",
+   "peak_force_n": 58.40778881330268,
+   "wall_s": 24.509661104064435,
+   "sim_s": 25.182000000000002,
+   "held": false,
+   "steps_held": 249,
+   "max_disp_mm": 363.134036605139,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     0.001,
+     0.001,
+     0.134
+    ],
+    "world": [
+     0.0,
+     0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1243,
+    "finger_pad_n": 16.325578241298754,
+    "axial_share": 0.9991207734010239,
+    "max_pen_mm": 0.023819027733953325,
+    "n_contacts": 24,
+    "tip_r_mm": [
+     44.0,
+     45.1
+    ],
+    "tip_above_pad_bottom_mm": [
+     3.2,
+     3.1
+    ],
+    "pad_extent_mm": [
+     95.4,
+     101.5,
+     3.0
+    ],
+    "f0_curl_deg": -5.0554295617654
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 505.0228562932537,
+   "wall_s": 3.994213487021625,
+   "sim_s": 4.243,
+   "held": false,
+   "steps_held": 249,
+   "max_disp_mm": 242.43309106798367,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     0.001,
+     0.001,
+     0.134
+    ],
+    "world": [
+     0.0,
+     0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1243,
+    "finger_pad_n": 16.325578241298754,
+    "axial_share": 0.9991207734010239,
+    "max_pen_mm": 0.023819027733953325,
+    "n_contacts": 24,
+    "tip_r_mm": [
+     44.0,
+     45.1
+    ],
+    "tip_above_pad_bottom_mm": [
+     3.2,
+     3.1
+    ],
+    "pad_extent_mm": [
+     95.4,
+     101.5,
+     3.0
+    ],
+    "f0_curl_deg": -5.0554295617654
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 149.93478374706046,
+   "wall_s": 9.648326563183218,
+   "sim_s": 10.08,
+   "held": false,
+   "steps_held": 249,
+   "max_disp_mm": 373.13176865176433,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     0.001,
+     0.001,
+     0.134
+    ],
+    "world": [
+     0.0,
+     0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1243,
+    "finger_pad_n": 16.325578241298754,
+    "axial_share": 0.9991207734010239,
+    "max_pen_mm": 0.023819027733953325,
+    "n_contacts": 24,
+    "tip_r_mm": [
+     44.0,
+     45.1
+    ],
+    "tip_above_pad_bottom_mm": [
+     3.2,
+     3.1
+    ],
+    "pad_extent_mm": [
+     95.4,
+     101.5,
+     3.0
+    ],
+    "f0_curl_deg": -5.0554295617654
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  }
+ ]
+}

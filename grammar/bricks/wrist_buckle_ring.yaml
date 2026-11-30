@@ -1,0 +1,57 @@
+# Stub from the promotion of blk_buckling_honeycomb_bimodal_stiffness (plan Task 16).
+# 2026-10-19 (cad-engineer): template WristBuckleRingCAD, status template -> available; no
+# parameter range changed; the threshold stays a consequence of tilt_deg and beam_w_mm
+# (curator, 2026-10-15), estimated by WristBuckleRingCAD.buckle_model for the wrist bench; the
+# ring is pinned to the disks like the waterbomb (four radial 2 mm pins per end).
+# docs/decisions/2026-10-19-wrist_buckle_ring-template.md
+name: wrist_buckle_ring
+family: wrist
+restricted: false
+status: available
+sources:
+- blk_buckling_honeycomb_bimodal_stiffness
+biology: Buckling honeycomb bimodal-stiffness wrist (Homo sapiens (human wrist; stiffness
+  set by flexor-extensor co-contraction))
+ports:
+  mech_in: m3insert
+  mech_out: m3insert
+params:
+  modules:
+    min: 8
+    max: 12
+    default: 12
+  tilt_deg:
+    min: 5
+    max: 50
+    default: 25
+  beam_w_mm:
+    min: 0.8
+    max: 1.6
+    default: 1.2
+  height_mm:
+    min: 20.0
+    max: 40.0
+    default: 23.0
+  outer_d_mm:
+    min: 52.0
+    max: 63.0
+    default: 60.0
+  material:
+    enum:
+    - tpu95a
+    default: tpu95a
+printability:
+  material: ring tpu95a; disks petg, the ring pinned to their bosses with 2 mm pins
+  orientation: wrist_axis_vertical
+  min_feature_mm: 0.8
+  min_wall_mm:
+    tpu95a: 0.8
+    pla: 0.8
+    petg: 0.8
+  max_overhang_deg: 50
+  notes: 'honeycomb axis vertical so the beams are perimeters; beam width whole 0.4
+    mm lines; plates bolted with M3 or second material on the H2D; coupon: torque-angle
+    curve must show the stiffness switch near the designed torque (0.96 to 1.38 N
+    m in the source) and the return to the stiff branch'
+cad: biogripper.compiler.cad.buckle_ring:WristBuckleRingCAD
+mjcf: null

@@ -1,0 +1,21 @@
+name: fin_ray
+family: segment
+restricted: false
+status: available
+sources: [blk_fin_ray, blk_angled_fin_ray_strut_friction_lock, blk_curved_rib_fin_ray_tpu_finger]   # level-1 card ids (2026-10-05)
+biology: fish fin ray (lepidotrichia)
+ports: {mech_in: pin2, mech_out: pin2, tendon: passthrough}
+params:
+  pitch_mm:  {min: 5.0,  max: 20.0,  default: 12.5}   # segment length along the ray
+  length_mm: {min: 40.0, max: 120.0, default: 80.0}
+  base_mm:   {min: 15.0, max: 40.0,  default: 25.0}
+  rib_count: {min: 4,    max: 12,    default: 8}
+  rib_mm:    {min: 0.8,  max: 2.0,   default: 1.2}
+  wall_mm:   {min: 0.8,  max: 2.5,   default: 1.2}
+  material:  {enum: [tpu95a, petg, pla], default: tpu95a}
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: pin_axis_vertical
+cad: biogripper.compiler.cad.fin_ray:FinRayCAD
+mjcf: {joint: hinge, axis: y, compliance: distributed}

@@ -1,0 +1,344 @@
+# Physical fixtures and media of the twelve task-target pairs (spec section 6.1; plan Task 19).
+#
+# Version 1, sim-engineer, 2026-10-20. Status: proposed. Nothing here is bought or measured yet;
+# Task 26 (as built) replaces every `source: assumption` with a calliper or scale reading and a
+# photo path in `hardware/fixtures/as-built.md`. This file is the design of the fixtures; the
+# per-session measured poses on the robot live in `experiments/trials/fixtures.yaml` (spec 6.2).
+#
+# Frame: the world frame of `biogripper/compiler/mjcf/scene.py` (z up, the UR5e base axis at
+# x = y = 0 on the platform top). Lengths in metres, masses in kilograms, forces in newton.
+# Every number is a mapping {value, source}. Source kinds: `spec 6.1` (the binding spec),
+# `tasks.py` (the simulation placeholder of 2026-10-14 to 2026-10-19), `catalogue` (a standard
+# or a product class; no single product is named until Raman confirms the supplier),
+# `assumption` (with the reason).
+#
+# `twin:` blocks are what `biogripper/sim/tasks.py` reads when the fixture geometry switch is
+# "twin" (`tasks.FIXTURE_GEOMETRY`, default "placeholder" until the switch, so existing results
+# reproduce). The placeholder values stay in tasks.py (`PLACEHOLDER_GEOMETRY`).
+
+version: 1
+status: proposed 2026-10-20 (sim-engineer, plan Task 19); not bought, not measured
+
+work_surface:
+  description: >-
+    One fixture plate covers the simulated table: 18 mm plywood, 600 mm along x by 800 mm
+    along y, clamped to the lab table with two F-clamps at its far corners. Every fixture
+    drops onto two 8 mm locating pins in the plate, so a swap needs no measuring. The plate top
+    is the simulated table top and is set level with the platform top.
+  plate_x_range: {value: [0.22, 0.82], source: "tasks.py TABLE_X (the simulated table)"}
+  plate_half_width_y: {value: 0.40, source: "tasks.py TABLE_Y"}
+  plate_thickness: {value: 0.018, source: "catalogue: 18 mm plywood sheet"}
+  top_height: {value: 0.75, source: "spec D6 / tasks.py platform_height_m (default per family, fixed at G1)"}
+  top_height_tolerance: {value: 0.005, source: "assumption: spirit level and tape on the platform and the plate; 5 mm is half the pose jitter"}
+  work_centre_xy: {value: [0.45, 0.0], source: "tasks.py X0 (plan Task 19: fixtures 0.45 m in front of the base)"}
+  locating_pins: {value: "2 x 8 mm steel dowel pins per fixture, 100 mm apart along y, centred at the work centre", source: "assumption: a pin pair gives a repeatable placement and a swap of seconds"}
+  position_tolerance: {value: 0.002, source: "assumption: 8 mm pins in 8.2 mm printed holes; well under the +-0.01 m seeded pose jitter (spec 6.2)"}
+  pad_tray_xy:
+    value: [0.45, -0.27]
+    source: "tasks.py PAD_TRAY_XY (docs/decisions/2026-10-16-wiping-loose-pad.md); marked on the plate with tape, no rim (a rim would meet the fingertips in the pick)"
+  brush_station_xy:
+    value: [0.45, 0.27]
+    source: "assumption: mirror of the tray place, clear of every fixture; not in the simulation (the station is a force profile there)"
+
+fixtures:
+
+  S1_tile:
+    pairs: [S1]
+    item: flat laminated tile, white
+    spec_text: "Flat laminated tile 30 x 30 cm, dry-erase marker dot grid (spec 6.1)"
+    material:
+      value: glazed ceramic wall tile, white, gloss
+      source: >-
+        assumption: the spec says "laminated"; a gloss glazed tile takes and releases dry-erase
+        ink, is flat and stiff, and is stocked in 30 x 30 cm. If Francis meant an HPL laminate
+        (whiteboard-like), a 300 x 300 mm HPL-faced 8 to 10 mm board is the same twin.
+    side_x: {value: 0.30, source: "spec 6.1"}
+    side_y: {value: 0.30, source: "spec 6.1"}
+    thickness: {value: 0.008, source: "assumption: 30 x 30 cm wall tiles are 7 to 10 mm (catalogue range); measure in Task 26"}
+    mass: {value: 1.4, source: "assumption: 0.30 x 0.30 x 0.008 m at 2.0 g/cm3 (fired ceramic body)"}
+    copies: {value: 2, source: "spec 6.1 (two of each)"}
+    mounting: >-
+      Lies flat on the plate inside four printed corner stops (5 mm high, below the tile top)
+      pinned on the locating pins; a sheet of 1 mm anti-slip mat under it.
+    centre_xy: {value: [0.45, 0.0], source: "tasks.py X0"}
+    pattern:
+      patch: {value: "20 x 20 cm, centred", source: "spec 6.1"}
+      dot_grid: {value: "10 x 10 dots", source: "spec 6.1"}
+      dot_pitch: {value: 0.02, source: "spec 6.1 (10 dots over 20 cm); = tasks.py CELL_M"}
+      dot_diameter: {value: 0.005, source: "assumption: a bullet-tip marker fills a 5 mm hole in two strokes; a 5 mm dot leaves 15 mm between dots"}
+      marker: {value: "dry-erase marker, black, bullet tip", source: "spec 6.1 (dry-erase); colour assumption: highest contrast on white for the coverage script"}
+      stencil: {value: "printed PLA plate 220 x 220 x 1 mm, 100 holes of 5 mm, two corner pins", source: "assumption (printed fixture P5 in procurement.md)"}
+      dry_time_s: {value: 30, source: "assumption: wait before the wipe so the ink is in the state the trials compare"}
+    cleaning_criterion: &coverage_rule
+      camera: "fixed overhead camera, 0.60 m above the patch centre, optical axis vertical (camera mount)"
+      photos: "before (dots drawn, dry) and after (arm parked out of view), same exposure, fixed light"
+      cell_cleared: >-
+        a cell counts as cleared when the dark-pixel area of its dot in the after photo is below
+        10 % of that in the before photo (proposal for `biogripper trials coverage`, Task 26;
+        checked against ten hand-counted wipes, within 2 cells of 100, plan Task 26 step 4)
+      coverage: "cleared cells / patch cells (spec 6.1)"
+      source: "spec 6.1 and 9; the 10 % threshold is an assumption to be fixed with the coverage script check"
+    twin:
+      kind: {value: tile, source: "spec 6.1 (plane)"}
+      thickness: {value: 0.008, source: "this entry (assumption above)"}
+      side_x: {value: 0.30, source: "spec 6.1"}
+      side_y: {value: 0.30, source: "spec 6.1"}
+    sim_patch:
+      today: "20 x 20 cm, 100 cells of 2 cm, five 20 cm lanes at 4 cm (tasks.py)"
+      proposed: "unchanged"
+
+  S2_bowl:
+    pairs: [S2]
+    item: concave stainless bowl
+    spec_text: "Concave stainless bowl, 24 cm, same pattern and cloth (spec 6.1)"
+    material: {value: "stainless steel, brushed or satin inside (not mirror-polished)", source: "spec 6.1 (stainless); finish assumption: a mirror finish reflects the light into the coverage camera"}
+    rim_diameter: {value: 0.24, source: "spec 6.1"}
+    depth:
+      value: 0.06
+      source: >-
+        assumption: the spec gives no depth. A shallow serving bowl (5 to 7 cm at 24 cm) is
+        proposed rather than a mixing bowl (10 to 12 cm): the patch slope at 10 cm from the axis
+        is then 45 degrees and the hand stays above the rim. Raman to choose the product;
+        measure in Task 26. The twin's profile (flat base plus one wall arc tangent to it,
+        steepening outwards) needs depth <= rim radius - base radius.
+    flat_base_diameter: {value: 0.10, source: "assumption: stainless bowls have a flat base of 0.4 to 0.5 of the rim diameter (catalogue photos); measure in Task 26"}
+    wall_thickness: {value: 0.0006, source: "assumption: 0.5 to 0.8 mm sheet (catalogue range)"}
+    mass: {value: 0.30, source: "assumption: 0.6 mm stainless over about 0.065 m2 at 7.9 g/cm3"}
+    copies: {value: 2, source: "spec 6.1"}
+    mounting: >-
+      Sits on the plate in a printed cradle ring (PLA) whose conical inner face seats the outer
+      wall 5 to 10 mm above the base; the ring is pinned on the locating pins. Three silicone
+      bumpers in the ring take the lateral wipe load.
+    centre_xy: {value: [0.45, 0.0], source: "tasks.py X0"}
+    pattern:
+      patch: {value: "the 2 cm cells of the projected 20 x 20 cm square whose centres lie within 10 cm of the axis (80 cells)", source: "tasks.py patch_cells (the spec's 20 x 20 cm does not fit a 24 cm bowl: its corners are 14.1 cm from the axis)"}
+      dot_grid: {value: "80 dots, one per cell centre on the 2 cm projected grid", source: "tasks.py patch_cells"}
+      dot_diameter: {value: 0.005, source: "as S1"}
+      marker: {value: "dry-erase marker, black, bullet tip", source: "as S1"}
+      stencil: {value: "printed PETG shell following the measured bowl profile, 1.2 mm, holes on the projected grid; designed after the bowl is bought", source: "assumption (printed fixture P6)"}
+    cleaning_criterion:
+      <<: *coverage_rule
+      note: "the patch slope is at most 45 degrees (twin), so every cell is visible from the overhead camera (foreshortened to 0.71 at the patch edge)"
+    twin:
+      kind: {value: bowl, source: "spec 6.1 (spherical cap); a flat base added because real bowls have one"}
+      rim_radius: {value: 0.12, source: "spec 6.1"}
+      depth: {value: 0.06, source: "this entry (assumption above)"}
+      flat_base_radius: {value: 0.05, source: "this entry (assumption above)"}
+      base_z: {value: 0.0006, source: "inner bottom above the plate = wall thickness (this entry)"}
+      patch_radius: {value: 0.10, source: "tasks.py BOWL_PATCH_R"}
+    sim_patch:
+      today: "placeholder spherical cap R 0.18 m, rim 0.12 m (4.6 cm deep, no flat base), bottom 1 cm above the table; 80 cells within 10 cm of the axis; lanes at 4 cm clipped to 10 cm"
+      proposed: "same 80 cells and lanes on the twin (flat base 10 cm, 6 cm deep); question 6 for Francis"
+
+  S3_pipe:
+    pairs: [S3]
+    item: convex PVC pipe section on a block
+    spec_text: "Convex 63 mm PVC pipe section on a block, same pattern and cloth (spec 6.1)"
+    material: {value: "PVC-U pressure pipe, grey or white", source: "spec 6.1 (PVC); EN 1452-2 lists 63 mm as a nominal outside diameter"}
+    outer_diameter: {value: 0.063, source: "spec 6.1; EN 1452-2 nominal OD 63 mm"}
+    wall_thickness: {value: 0.003, source: "catalogue: EN 1452-2 63 mm PN10 is 3.0 mm; PN6 1.9 mm would also do"}
+    length: {value: 0.30, source: "tasks.py PIPE_LEN (20 cm patch plus 5 cm each end)"}
+    mass: {value: 0.24, source: "computed: pi x (0.0315^2 - 0.0285^2) x 0.30 m x 1.40 g/cm3"}
+    surface_finish: {value: "factory surface, degreased with isopropanol; dry-erase test on an offcut before the stencil", source: "assumption: PVC takes dry-erase ink but may ghost; check before buying both copies"}
+    copies: {value: 2, source: "spec 6.1"}
+    mounting: >-
+      Axis along world y. Two printed saddles (PLA, 60 x 40 mm, cradle face R 31.5 mm over
+      +-45 degrees from the bottom) at y = +-0.13 m hold the pipe with its bottom 30 mm above
+      the plate; one M4 countersunk screw per saddle through the pipe wall at 6 o'clock into a
+      heat-set insert (head inside the pipe, nothing on the outside above the saddles). Both
+      saddles sit on a printed base bar pinned on the locating pins.
+    centre_xy: {value: [0.45, 0.0], source: "tasks.py X0"}
+    axis_height_above_plate: {value: 0.0615, source: "tasks.py PIPE_BLOCK_H + PIPE_R (0.03 + 0.0315)"}
+    pattern:
+      patch: {value: "20 cm along the axis by the upper 10 cm of arc (+-91 degrees), 50 cells", source: "tasks.py patch_cells (the half circumference of a 63 mm pipe is 9.9 cm; a 20 cm arc would be 364 degrees)"}
+      dot_grid: {value: "10 along the axis at 2 cm by 5 around the arc at 2 cm of arc (dot centres at -4, -2, 0, 2, 4 cm of arc, +-73 degrees at the outer rows)", source: "tasks.py patch_cells"}
+      dot_diameter: {value: 0.005, source: "as S1"}
+      marker: {value: "dry-erase marker, black, bullet tip", source: "as S1"}
+      stencil: {value: "printed TPU 95A sheet 220 x 120 x 0.8 mm wrapped on the pipe, two end tabs", source: "assumption (printed fixture P7)"}
+    cleaning_criterion:
+      <<: *coverage_rule
+      note: >-
+        From overhead the outer rows (+-73 degrees of arc) are seen at 17 degrees and the arc
+        edge edge-on: the overhead photo cannot score them. Proposed: two oblique photos from a
+        side camera at +-50 degrees about the pipe axis (or one camera and a mirror); question
+        for Francis.
+    twin:
+      kind: {value: pipe, source: "spec 6.1 (cylinder)"}
+      radius: {value: 0.0315, source: "spec 6.1"}
+      length: {value: 0.30, source: "this entry"}
+      bottom_height: {value: 0.03, source: "this entry (pipe bottom 30 mm above the plate)"}
+      saddle_size_xyz: {value: [0.06, 0.04, 0.03], source: "this entry (saddle footprint and height to the pipe bottom)"}
+      saddle_y: {value: 0.13, source: "this entry (centres at +-0.13 m, inside the pipe ends)"}
+      patch_half_arc: {value: 0.05, source: "tasks.py PIPE_V"}
+    sim_patch:
+      today: "pipe on one 4 x 30 x 3 cm block; 20 cm by 10 cm of arc, 50 cells; five lanes at 2 cm of arc"
+      proposed: "same patch and lanes; the block becomes the two saddles (below the patch); question 6 for Francis"
+
+  S4_corner:
+    pairs: [S4]
+    item: inside corner of two tiles at 90 degrees
+    spec_text: "Inside corner, two tiles at 90 degrees, same pattern and cloth (spec 6.1)"
+    material: {value: "two S1 tiles", source: "spec 6.1"}
+    tile_side: {value: 0.30, source: "spec 6.1 (the S1 tile)"}
+    tile_thickness: {value: 0.008, source: "as S1 (assumption)"}
+    mass: {value: 2.9, source: "two tiles (2 x 1.4 kg, assumption above) plus two printed holders (2 x 50 g, slice 2026-10-20, procurement.md P3)"}
+    copies: {value: 2, source: "spec 6.1"}
+    mounting: >-
+      Floor tile flat on the plate in printed corner stops as S1, its far edge at
+      x = 0.55 m; wall tile standing on the plate against the floor tile's far edge, face
+      towards the arm, bonded with double-sided acrylic tape to two printed L-holders behind it
+      at y = +-0.10 m; the holders and the floor stops share the locating pins. The joint at the
+      crease is butted (gap at most 1 mm), not grouted.
+    crease_x: {value: 0.55, source: "tasks.py X0 + CORNER_WALL_DX (0.45 + 0.10)"}
+    pattern:
+      patch: {value: "20 cm along the crease by 10 cm of floor and 10 cm of wall (100 cells, 20 x 20 cm unfolded)", source: "tasks.py patch_cells"}
+      dot_grid: {value: "10 x 5 on the floor and 10 x 5 on the wall at 2 cm, first rows 1 cm from the crease", source: "tasks.py patch_cells"}
+      dot_diameter: {value: 0.005, source: "as S1"}
+      marker: {value: "dry-erase marker, black, bullet tip", source: "as S1"}
+      stencil: {value: "two printed PLA plates 220 x 120 x 1 mm (10 x 5 holes), each with a lip that registers on the crease", source: "assumption (printed fixture P8)"}
+    cleaning_criterion:
+      <<: *coverage_rule
+      note: >-
+        The wall half is vertical and edge-on from overhead. Proposed: one camera on the corner
+        bisector side (45 degrees to both faces, offset to y = +0.30 m to stay out of the arm)
+        photographs both halves; question for Francis.
+    twin:
+      kind: {value: corner, source: "spec 6.1 (two planes)"}
+      tile_thickness: {value: 0.008, source: "this entry"}
+      tile_side: {value: 0.30, source: "spec 6.1"}
+      wall_dx: {value: 0.10, source: "tasks.py CORNER_WALL_DX"}
+      wall_on_plate: {value: true, source: "this entry (the wall tile stands on the plate; the placeholder floats it on the floor tile's top)"}
+      holder_size_xyz: {value: [0.12, 0.06, 0.12], source: "this entry (printed L-holder envelope behind the wall)"}
+      holder_y: {value: 0.10, source: "this entry"}
+    sim_patch:
+      today: "20 cm by 10 + 10 cm (100 cells), lanes at v = -8, -4, 0, 4, 8 cm, normal blended over +-2 cm"
+      proposed: "unchanged"
+
+  brush_station:
+    pairs: [I1, I2, I3, I4]
+    item: fixed brush station
+    spec_text: "carried through the brush station: 10 cm path, 3 N lateral contact set by the station's height (spec 6.2)"
+    brush: {value: "nylon dish brush, the M4 product, a separate copy", source: "hardware/fixtures/README.md (2026-10-05); assumption that one product serves both"}
+    lateral_force: {value: 3.0, source: "spec 6.2 and 6.3"}
+    path_length: {value: 0.10, source: "spec 6.2"}
+    passes: {value: 3, source: "spec 6.2"}
+    mounting: >-
+      Brush head clamped bristles up in a printed holder with a 1 mm screw height adjustment,
+      pinned on the plate at the brush-station place; the height is set once per instrument so
+      that a 3 N lateral force reads on the wrist F/T sensor when the instrument passes
+      (Task 26).
+    copies: {value: 1, source: "assumption: the station does not wear in 360 instrument passes; the M4 spare is the backup"}
+    in_simulation: {value: "not modelled: a 3 N lateral force at 2 Hz for 5 s at the far end of the object", source: "spec 6.3; protocol.py"}
+    cleaning_criterion: {value: "none (no soil); success is the hold: held through the three passes and released within 2 cm of the target", source: "spec 9"}
+
+  I1_tube:
+    pairs: [I1]
+    item: 50 mL centrifuge tube, self-standing (skirted), with cap, empty
+    diameter: {value: 0.030, source: "spec 6.1"}
+    length: {value: 0.115, source: "spec 6.1"}
+    mass: {value: 0.015, source: "spec 6.1"}
+    material: {value: polypropylene, source: "catalogue: 50 mL centrifuge tubes are PP"}
+    copies: {value: 2, source: "spec 6.1"}
+    mounting: >-
+      Stands upright at the work centre on a tape outline (+-2 mm). A conical tube cannot stand
+      (the simulation stands a flat-ended cylinder), so the skirted self-standing type is
+      proposed; no holder ring (a ring would meet the fingertips at the table).
+    placement_tolerance: {value: 0.002, source: "assumption: tape outline"}
+    twin: {value: "rigid cylinder r 0.015, h 0.115, 0.015 kg (tasks.py)", source: "tasks.MEDIA_GEOMETRY twin reads diameter, length and mass of this entry (2026-10-20), equal to the placeholder"}
+    cleaning_criterion: {value: "hold (see brush_station)", source: "spec 9"}
+
+  I2_petri:
+    pairs: [I2]
+    item: 90 mm petri dish with lid, polystyrene, empty
+    diameter: {value: 0.090, source: "spec 6.1"}
+    height: {value: 0.015, source: "spec 6.1"}
+    mass: {value: 0.020, source: "spec 6.1; catalogue 90 mm PS dishes with lid weigh 15 to 20 g: weigh in Task 26"}
+    copies: {value: 2, source: "spec 6.1"}
+    mounting: "lies flat at the work centre on a tape outline; lid taped to the base at two points so the pair lifts as one body (the twin is one cylinder)"
+    placement_tolerance: {value: 0.002, source: "assumption: tape outline"}
+    twin: {value: "rigid cylinder r 0.045, h 0.015, 0.020 kg (tasks.py)", source: "tasks.MEDIA_GEOMETRY twin reads diameter, height and mass of this entry (2026-10-20), equal to the placeholder"}
+    cleaning_criterion: {value: "hold (see brush_station)", source: "spec 9"}
+
+  I3_bottle:
+    pairs: [I3]
+    item: 250 mL reagent bottle, plastic, closed
+    diameter: {value: 0.060, source: "spec 6.1"}
+    height: {value: 0.140, source: "spec 6.1"}
+    mass: {value: 0.090, source: "spec 6.1; a 250 mL HDPE or PP bottle of this size weighs about 40 g empty (catalogue class), so it is ballasted with water to 90 g and the cap taped"}
+    damage_limit: {value: 60.0, source: "spec 6.1"}
+    material:
+      value: HDPE or PP round bottle
+      source: "assumption: a 250 mL borosilicate bottle is about 70 mm wide and over 200 g, which matches neither the spec's 60 mm nor its 90 g"
+    copies: {value: 2, source: "spec 6.1"}
+    mounting: "stands upright at the work centre on a tape outline"
+    placement_tolerance: {value: 0.002, source: "assumption: tape outline"}
+    twin: {value: "rigid cylinder r 0.030, h 0.140, 0.090 kg (tasks.py)", source: "tasks.MEDIA_GEOMETRY twin reads diameter, height and mass of this entry (2026-10-20), equal to the placeholder"}
+    cleaning_criterion: {value: "hold (see brush_station)", source: "spec 9"}
+
+  I4_spatula:
+    pairs: [I4]
+    item: stainless laboratory spatula, flat blade
+    length: {value: 0.200, source: "spec 6.1"}
+    width:
+      value: 0.012
+      source: "tasks.py (the plan Task 19 text says 25 mm and 2 mm thick, 40 g; the spec gives only 200 mm); buy the 200 mm flat-blade type and measure"
+    thickness: {value: 0.003, source: "tasks.py (plan: 0.002)"}
+    mass: {value: 0.030, source: "tasks.py (plan: 0.040)"}
+    copies: {value: 2, source: "spec 6.1"}
+    mounting: "lies along world y on two printed support blocks 40 x 20 x 30 mm at y = +-0.08 m, pinned on the plate"
+    supports_size_xyz: {value: [0.04, 0.02, 0.03], source: "tasks.py _rigid_xml (support boxes)"}
+    supports_y: {value: 0.08, source: "tasks.py _rigid_xml"}
+    twin: {value: "rigid blade 12 x 200 x 3 mm, 0.030 kg on two 3 cm blocks (tasks.py)", source: "tasks.MEDIA_GEOMETRY twin reads width, length, thickness, mass and the supports of this entry (2026-10-20), equal to the placeholder until the bought spatula is measured"}
+    cleaning_criterion: {value: "hold (see brush_station)", source: "spec 9"}
+
+  M1_M2_cloth:
+    pairs: [M1, M2, S1, S2, S3, S4]
+    item: microfibre cloth 20 x 20 cm (the media cloth and the wiping cloth are the same product)
+    side: {value: 0.20, source: "spec 6.1"}
+    areal_mass_g_m2: {value: 300, source: "tasks.py MEDIA_DEFAULTS cloth_mass_kg (default, not measured)"}
+    mass: {value: 0.012, source: "params.yaml media.cloth_mass_kg (default): 300 g/m2 x 0.04 m2; weigh in Task 18"}
+    edge: {value: "hemmed or ultrasonically sealed", source: "assumption: a cut 30 x 30 cloth frays and sheds into the coverage photos"}
+    layer_thickness: {value: 0.0007, source: "tasks.py CLOTH_LAYER_TH_M (dispatch estimate, not measured; prereg draft section 15 item 3)"}
+    wiping_fold: {value: "folded in eight: 50 x 100 mm, 8 layers", source: "tasks.py PAD_FOLD (Francis, 2026-10-17 14:34)"}
+    copies: {value: 24, source: "logistics in README.md: 10 per session (one per 5 wipes, M1 and M2, one spare), washed between sessions, two sessions in rotation plus spares"}
+    mounting:
+      M1: "flat at the work centre, edges along x and y, tape outline at the corners"
+      M2: "held by one edge with the lower edge 10 cm and the upper edge 30 cm above the plate at the work centre, released, left as it settles (tasks.py crumpled_cloth; spec 6.1: dropped from 30 cm)"
+      wiping: "folded in eight, lying at the tray place, the 50 mm side along x"
+    twin: {value: "M1/M2: 2D flex 11 x 11 vertices over `side`, vertex radius layer_thickness / 2 = 0.35 mm (placeholder: 1 mm, a 2 mm sheet); wiping: pad block or sheet (tasks.py)", source: "tasks.MEDIA_GEOMETRY twin reads side and layer_thickness of this entry (2026-10-20); the mass stays params.yaml's"}
+    cleaning_criterion: {value: "M1/M2: lifted 10 cm, held 5 s, placed within 2 cm", source: "spec 9"}
+
+  M3_sponge:
+    pairs: [M3]
+    item: kitchen sponge, plain polyurethane foam, no scouring layer
+    size_xyz: {value: [0.10, 0.07, 0.03], source: "spec 6.1"}
+    mass: {value: 0.012, source: "params.yaml media.sponge_mass_kg (default); weigh in Task 18"}
+    material:
+      value: polyurethane foam, dry
+      source: "assumption: a scouring layer would make the twin two-material; the twin is one 50 kPa foam (params.yaml default)"
+    copies: {value: 8, source: "logistics: one per session for six sessions, two spare"}
+    mounting: "flat at the work centre, 100 mm side along x, tape outline"
+    twin: {value: "3D flex box 6 x 5 x 3 vertices, trilinear (tasks.py)", source: "tasks.MEDIA_GEOMETRY twin reads size_xyz of this entry (2026-10-20), equal to the placeholder; the mass stays params.yaml's"}
+    cleaning_criterion: {value: "lifted 10 cm, held 5 s, placed within 2 cm", source: "spec 9"}
+
+  M4_brush:
+    pairs: [M4]
+    item: dish brush with a round handle
+    handle_diameter: {value: 0.025, source: "spec 6.1"}
+    length: {value: 0.30, source: "spec 6.1 (tasks.py: 0.22 m handle + 0.06 m head + caps)"}
+    head_xyz: {value: [0.04, 0.06, 0.025], source: "tasks.py (assumption there)"}
+    mass: {value: 0.060, source: "tasks.py (plan Task 19 text: 0.080); weigh in Task 26"}
+    copies: {value: 3, source: "two for M4 (spec 6.1) and one for the brush station"}
+    mounting: "lies on the plate with the handle along y, centred at the work centre, head at +y, tape outline"
+    twin: {value: "capsule r = handle_diameter / 2, handle cylinder = length - r - head y = 0.2275 m (placeholder: 0.22 m, 292.5 mm overall), box head head_xyz, mass (tasks.py)", source: "tasks.MEDIA_GEOMETRY twin reads handle_diameter, length, head_xyz and mass of this entry (2026-10-20)"}
+    cleaning_criterion: {value: "lifted 10 cm, held 5 s, placed within 2 cm", source: "spec 9"}
+
+  camera_mount:
+    pairs: [S1, S2, S3, S4]
+    item: fixed overhead camera for the before and after photos
+    height_above_patch: {value: 0.60, source: "hardware/fixtures/README.md (2026-10-05, plan Task 19 step 4)"}
+    position_xy: {value: [0.45, 0.0], source: "the work centre"}
+    camera: {value: "USB camera, at least 1920 x 1080, manual focus and exposure", source: "assumption: a 20 cm patch then spans about 900 px at a 70 degree field of view, a 5 mm dot about 20 px"}
+    mount: {value: "boom from the plate's far edge (x = 0.82 m), clamped; out of the arm's path at the park pose", source: "assumption"}
+    light: {value: "LED panel, diffuse, fixed, no daylight change during a session", source: "assumption: the coverage threshold depends on exposure"}
+    extra_views: {value: "S3 and S4 need oblique views (see their criteria); question for Francis", source: "this file"}

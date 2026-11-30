@@ -1,0 +1,104 @@
+{
+  "id": "blk_servo_current_stiffness_probing_with",
+  "name": "Servo-current stiffness probing with printed fingers",
+  "organism": "None (engineered sensorless stiffness estimation in a two-motor parallel jaw; the source makes no biological analogy)",
+  "structure": "A parallel-jaw gripper with one Dynamixel XM540-W150-R smart servo per jaw and fingers printed in PLA, carried on a Staubli TX40 manipulator. The abstract gives no finger length, wall thickness, horn coupling or servo bracket detail.",
+  "function": "It separates soft from rigid targets before committing to a squeeze: a kitchen sponge reads 1.33 N/mm and an apple about 53.68 N/mm, while rigid objects show near-zero compression at the measurement floor. It does this with no force-torque or tactile sensor, using only the servos' own current and encoder.",
+  "mechanism": "The jaws run a controlled current ramp; current becomes motor torque after subtracting an experimentally identified friction term, and the mechanism Jacobian maps that torque to a true linear contact force. Encoder position becomes jaw distance through a calibrated kinematic model, so compression is known and stiffness is force over compression. The PLA fingers themselves deflect under load and a separate compliance correction is needed to remove that bias, meaning the printed finger sits in the force path as a known series spring.",
+  "bio_scale_mm": [
+    0.0,
+    0.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    90.0
+  ],
+  "fdm_evidence": [
+    "Parallel-jaw gripper fingers for the stiffness-estimation rig, 3D-printed PLA (material named, extrusion process not named in the abstract), Muratkanov et al. 2026"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "servo"
+  ],
+  "parameters": [
+    {
+      "name": "object_stiffness_span",
+      "min": 1.33,
+      "max": 53.68,
+      "unit": "N/mm",
+      "note": "kitchen sponge to apple, geometry-independent linear stiffness across six household objects"
+    },
+    {
+      "name": "servo_model",
+      "min": null,
+      "max": null,
+      "unit": "model",
+      "note": "Dynamixel XM540-W150-R, one per jaw; not in hardware/servos.yaml, whose nearest entry is xm430_w350 at 4.1 N.m and 12.0 V"
+    },
+    {
+      "name": "servos_per_gripper",
+      "min": 2,
+      "max": 2,
+      "unit": "count",
+      "note": "two smart servos, so each jaw is independently actuated and independently readable"
+    },
+    {
+      "name": "finger_length_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "not reported"
+    },
+    {
+      "name": "printed_finger_compliance",
+      "min": null,
+      "max": null,
+      "unit": "N/mm",
+      "note": "structural deflection of the PLA finger under load, corrected for in the method; magnitude not in the abstract, and it is the number a printed-finger template must reproduce"
+    },
+    {
+      "name": "friction_compensation",
+      "min": null,
+      "max": null,
+      "unit": "N.m",
+      "note": "experimentally identified offset between current and applied torque; value not in the abstract"
+    },
+    {
+      "name": "encoder_to_jaw_travel",
+      "min": null,
+      "max": null,
+      "unit": "mm/count",
+      "note": "calibrated encoder-to-distance kinematic model; coefficients not given"
+    },
+    {
+      "name": "trials_per_object",
+      "min": 5,
+      "max": 5,
+      "unit": "count",
+      "note": "five repeated trials per object, six objects, soft to rigid"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/icca69928.2026.11617996",
+      "arxiv": null,
+      "title": "Design and Experimental Evaluation of a Robotic Gripper for Object Stiffness Estimation Via Motor Torque Analysis",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp"
+  ],
+  "confidence": 0.75,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: this is the built engineering side of blk_golgi_tendon_organ_current_based_force (bricks.json:1983) and blk_golgi_tendon_organ_series_elastic_force (:1989), and it touches blk_muscle_tendon_series_elastic_joint (:2829) and blk_joint_cartridge_with_band_and_encoder (:2445). It adds what those batch-1 bio cards lack: a named servo (XM540-W150-R), PLA-printed fingers, a measured stiffness ladder from 1.33 to 53.68 N/mm, and the printed-finger deflection as an explicit error term. That error term is the useful brick content: a TPU or PETG finger deliberately made to be the calibrated series spring, so the same build senses compliance instead of biasing it. bio_scale_mm is [0,0] because there is no organism and the schema needs two numbers. print_scale_mm [40,90] is my proposal, not a source figure: jaw inserts long enough to reach around a 250 mL bottle and a 90 mm petri dish in the batch-02 task set, whose soft cloth, sponge and crushable dish all sit inside the measured band. Abstract only, no full text supplied for this seed, no embedded instructions found.",
+  "provenance": {
+    "query": "Dynamixel AX-12A gripper 3D printed design",
+    "seed": "v021",
+    "source": "s2",
+    "worker": "v021",
+    "batch": 2
+  }
+}

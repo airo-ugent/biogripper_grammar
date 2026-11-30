@@ -1,0 +1,698 @@
+family: dxl_joint
+group: segments
+restricted: false
+evals: 2000
+invalid: 338
+n_elites: 19
+coverage: 0.2969
+qd_score: 12.7245
+best_fitness: 0.796
+seed: 6001
+processes: 16
+wall_s: 94.6
+ms_per_eval: 47.3
+ms_per_eval_single: 886.6
+cost_ref_g: 349.992
+bench_version: 9
+descriptors:
+  d1:
+    name: tip_stiffness_n_per_mm
+    range:
+    - 3.0e-05
+    - 3.0
+    scale: log
+  d2:
+    name: curl_deg
+    range:
+    - 0.0
+    - 360.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  force: 0.5
+  conformity: 0.3
+  cost: 0.2
+calibration_elites:
+- cell:
+  - 3
+  - 7
+  fitness: 0.795966
+  d1: 0.004829
+  d2: 383.359359
+  eval: 1041
+  params:
+    servo: xl330_m288
+    pitch_mm: 48
+    range_deg: 180
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.004829
+    curl_deg: 383.359359
+    enclosing_force_n: 31.348234
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.5
+    segments_in_contact: 3.0
+    print_g: 94.556552
+    cost_ref_g: 349.992265
+    cost_norm: 0.270168
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 1.6e-05
+    enclosing_force_sd_n: 4.0e-06
+    conformity_sd: 0.0
+    ms: 1147.4
+- cell:
+  - 5
+  - 2
+  fitness: 0.699536
+  d1: 0.044315
+  d2: 132.52783
+  eval: 622
+  params:
+    servo: xc330_m288
+    pitch_mm: 34
+    range_deg: 38
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.044315
+    curl_deg: 132.52783
+    enclosing_force_n: 45.169422
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.309665
+    cost_ref_g: 349.992265
+    cost_norm: 0.252319
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 790.0
+- cell:
+  - 5
+  - 5
+  fitness: 0.699572
+  d1: 0.044315
+  d2: 268.832962
+  eval: 313
+  params:
+    servo: xc330_m288
+    pitch_mm: 34
+    range_deg: 75
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.044315
+    curl_deg: 268.832962
+    enclosing_force_n: 47.054704
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.247085
+    cost_ref_g: 349.992265
+    cost_norm: 0.25214
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 2.0e-06
+    conformity_sd: 0.0
+    ms: 823.4
+elites:
+- cell:
+  - 3
+  - 7
+  fitness: 0.795966
+  d1: 0.004829
+  d2: 383.359359
+  eval: 1041
+  params:
+    servo: xl330_m288
+    pitch_mm: 48
+    range_deg: 180
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.004829
+    curl_deg: 383.359359
+    enclosing_force_n: 31.348234
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.5
+    segments_in_contact: 3.0
+    print_g: 94.556552
+    cost_ref_g: 349.992265
+    cost_norm: 0.270168
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 1.6e-05
+    enclosing_force_sd_n: 4.0e-06
+    conformity_sd: 0.0
+    ms: 1147.4
+- cell:
+  - 4
+  - 7
+  fitness: 0.794643
+  d1: 0.01978
+  d2: 402.791262
+  eval: 939
+  params:
+    servo: xc330_m288
+    pitch_mm: 53
+    range_deg: 180
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.01978
+    curl_deg: 402.791262
+    enclosing_force_n: 65.59827
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.5
+    segments_in_contact: 3.0
+    print_g: 96.873363
+    cost_ref_g: 349.992265
+    cost_norm: 0.276787
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 3.9e-05
+    enclosing_force_sd_n: 1.1e-05
+    conformity_sd: 0.0
+    ms: 1120.5
+- cell:
+  - 5
+  - 7
+  fitness: 0.788344
+  d1: 0.040021
+  d2: 362.785735
+  eval: 1527
+  params:
+    servo: xc330_m288
+    pitch_mm: 36
+    range_deg: 180
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.040021
+    curl_deg: 362.785735
+    enclosing_force_n: 51.422985
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.464
+    segments_in_contact: 2.78
+    print_g: 88.996205
+    cost_ref_g: 349.992265
+    cost_norm: 0.25428
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 4.0e-06
+    enclosing_force_sd_n: 2.0e-05
+    conformity_sd: 0.0
+    ms: 1128.7
+- cell:
+  - 4
+  - 6
+  fitness: 0.770608
+  d1: 0.038105
+  d2: 313.658305
+  eval: 560
+  params:
+    servo: xc330_m288
+    pitch_mm: 37
+    range_deg: 106
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.038105
+    curl_deg: 313.658305
+    enclosing_force_n: 39.143024
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.406
+    segments_in_contact: 2.44
+    print_g: 89.584729
+    cost_ref_g: 349.992265
+    cost_norm: 0.255962
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 1.7e-05
+    conformity_sd: 0.0
+    ms: 980.1
+- cell:
+  - 5
+  - 6
+  fitness: 0.755069
+  d1: 0.040021
+  d2: 309.506115
+  eval: 1503
+  params:
+    servo: xc330_m288
+    pitch_mm: 36
+    range_deg: 104
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.040021
+    curl_deg: 309.506115
+    enclosing_force_n: 29.998686
+    force_ref_n: 31.2
+    force_norm: 0.961496
+    conformity: 0.4175
+    segments_in_contact: 2.5
+    print_g: 89.12476
+    cost_ref_g: 349.992265
+    cost_norm: 0.254648
+    replicates: 8
+    fitness_sd: 1.0e-06
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 3.2e-05
+    conformity_sd: 0.0
+    ms: 972.6
+- cell:
+  - 5
+  - 5
+  fitness: 0.699572
+  d1: 0.044315
+  d2: 268.832962
+  eval: 313
+  params:
+    servo: xc330_m288
+    pitch_mm: 34
+    range_deg: 75
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.044315
+    curl_deg: 268.832962
+    enclosing_force_n: 47.054704
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.247085
+    cost_ref_g: 349.992265
+    cost_norm: 0.25214
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 2.0e-06
+    conformity_sd: 0.0
+    ms: 823.4
+- cell:
+  - 5
+  - 4
+  fitness: 0.69956
+  d1: 0.044315
+  d2: 224.263072
+  eval: 907
+  params:
+    servo: xc330_m288
+    pitch_mm: 34
+    range_deg: 63
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.044315
+    curl_deg: 224.263072
+    enclosing_force_n: 45.09263
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.267383
+    cost_ref_g: 349.992265
+    cost_norm: 0.252198
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 857.0
+- cell:
+  - 5
+  - 3
+  fitness: 0.699549
+  d1: 0.044315
+  d2: 179.856281
+  eval: 422
+  params:
+    servo: xc330_m288
+    pitch_mm: 34
+    range_deg: 51
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.044315
+    curl_deg: 179.856281
+    enclosing_force_n: 44.781017
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.287681
+    cost_ref_g: 349.992265
+    cost_norm: 0.252256
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 813.8
+- cell:
+  - 5
+  - 2
+  fitness: 0.699536
+  d1: 0.044315
+  d2: 132.52783
+  eval: 622
+  params:
+    servo: xc330_m288
+    pitch_mm: 34
+    range_deg: 38
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.044315
+    curl_deg: 132.52783
+    enclosing_force_n: 45.169422
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.309665
+    cost_ref_g: 349.992265
+    cost_norm: 0.252319
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 790.0
+- cell:
+  - 4
+  - 5
+  fitness: 0.698778
+  d1: 0.038105
+  d2: 268.683319
+  eval: 603
+  params:
+    servo: xc330_m288
+    pitch_mm: 37
+    range_deg: 75
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.038105
+    curl_deg: 268.683319
+    enclosing_force_n: 45.578012
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 89.637171
+    cost_ref_g: 349.992265
+    cost_norm: 0.256112
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 814.0
+- cell:
+  - 4
+  - 4
+  fitness: 0.698766
+  d1: 0.038105
+  d2: 223.955826
+  eval: 793
+  params:
+    servo: xc330_m288
+    pitch_mm: 37
+    range_deg: 63
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.038105
+    curl_deg: 223.955826
+    enclosing_force_n: 44.698167
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 89.657469
+    cost_ref_g: 349.992265
+    cost_norm: 0.25617
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 768.9
+- cell:
+  - 4
+  - 3
+  fitness: 0.698754
+  d1: 0.038105
+  d2: 179.420364
+  eval: 931
+  params:
+    servo: xc330_m288
+    pitch_mm: 37
+    range_deg: 51
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.038105
+    curl_deg: 179.420364
+    enclosing_force_n: 44.362366
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 89.677768
+    cost_ref_g: 349.992265
+    cost_norm: 0.256228
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 811.6
+- cell:
+  - 4
+  - 2
+  fitness: 0.698742
+  d1: 0.038105
+  d2: 132.053617
+  eval: 1082
+  params:
+    servo: xc330_m288
+    pitch_mm: 37
+    range_deg: 38
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.038105
+    curl_deg: 132.053617
+    enclosing_force_n: 44.798172
+    force_ref_n: 31.2
+    force_norm: 1.0
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 89.699752
+    cost_ref_g: 349.992265
+    cost_norm: 0.256291
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 768.3
+- cell:
+  - 3
+  - 5
+  fitness: 0.586428
+  d1: 0.009011
+  d2: 264.378008
+  eval: 1187
+  params:
+    servo: xl330_m288
+    pitch_mm: 34
+    range_deg: 75
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.009011
+    curl_deg: 264.378008
+    enclosing_force_n: 24.139847
+    force_ref_n: 31.2
+    force_norm: 0.773713
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.247085
+    cost_ref_g: 349.992265
+    cost_norm: 0.25214
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 2.9e-05
+    conformity_sd: 0.0
+    ms: 881.2
+- cell:
+  - 3
+  - 6
+  fitness: 0.582404
+  d1: 0.009011
+  d2: 270.714754
+  eval: 1661
+  params:
+    servo: xl330_m288
+    pitch_mm: 34
+    range_deg: 77
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.009011
+    curl_deg: 270.714754
+    enclosing_force_n: 23.888581
+    force_ref_n: 31.2
+    force_norm: 0.76566
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.243691
+    cost_ref_g: 349.992265
+    cost_norm: 0.25213
+    replicates: 8
+    fitness_sd: 1.2e-05
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.000756
+    conformity_sd: 0.0
+    ms: 871.1
+- cell:
+  - 3
+  - 4
+  fitness: 0.578332
+  d1: 0.009011
+  d2: 223.038982
+  eval: 763
+  params:
+    servo: xl330_m288
+    pitch_mm: 34
+    range_deg: 65
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.009011
+    curl_deg: 223.038982
+    enclosing_force_n: 23.635236
+    force_ref_n: 31.2
+    force_norm: 0.75754
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.263989
+    cost_ref_g: 349.992265
+    cost_norm: 0.252188
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 790.4
+- cell:
+  - 3
+  - 3
+  fitness: 0.573589
+  d1: 0.009011
+  d2: 178.642477
+  eval: 741
+  params:
+    servo: xl330_m288
+    pitch_mm: 34
+    range_deg: 54
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.009011
+    curl_deg: 178.642477
+    enclosing_force_n: 23.33994
+    force_ref_n: 31.2
+    force_norm: 0.748075
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.282601
+    cost_ref_g: 349.992265
+    cost_norm: 0.252242
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 801.9
+- cell:
+  - 3
+  - 2
+  fitness: 0.519152
+  d1: 0.009011
+  d2: 133.648455
+  eval: 1502
+  params:
+    servo: xl330_m288
+    pitch_mm: 34
+    range_deg: 42
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.009011
+    curl_deg: 133.648455
+    enclosing_force_n: 19.943796
+    force_ref_n: 31.2
+    force_norm: 0.639224
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 88.302899
+    cost_ref_g: 349.992265
+    cost_norm: 0.2523
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 785.5
+- cell:
+  - 3
+  - 1
+  fitness: 0.386758
+  d1: 0.006733
+  d2: 89.435415
+  eval: 1740
+  params:
+    servo: xl330_m288
+    pitch_mm: 40
+    range_deg: 30
+    horn: axial
+    material: pla
+  metrics:
+    tip_stiffness_n_per_mm: 0.006733
+    curl_deg: 89.435415
+    enclosing_force_n: 11.782238
+    force_ref_n: 31.2
+    force_norm: 0.377636
+    conformity: 0.166667
+    segments_in_contact: 1.0
+    print_g: 91.103371
+    cost_ref_g: 349.992265
+    cost_norm: 0.260301
+    replicates: 8
+    fitness_sd: 0.0
+    curl_sd_deg: 0.0
+    enclosing_force_sd_n: 0.0
+    conformity_sd: 0.0
+    ms: 760.0

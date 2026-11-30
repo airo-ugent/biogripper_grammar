@@ -1,0 +1,90 @@
+{
+  "id": "blk_spherical_four_bar_two_axis_knuckle_3",
+  "name": "Spherical four-bar two-axis knuckle",
+  "organism": "Homo sapiens (hand; the paper states it imitates the flexion-extension and abduction-adduction motions of the human hand)",
+  "structure": "At each proximal finger joint, a spherical four-bar mechanism whose links pivot about intersecting axes, driving flexion and adduction at once, with a bevel-gear set feeding the abduction axis and an underactuated planar linkage beyond it for the phalanges. Three identical fingers share one palm.",
+  "function": "Bends and spreads the proximal phalanx from one mechanism, so the hand gets human-like sideways placement of the fingers, adaptive wrap and in-hand manipulation without a servo per abduction joint.",
+  "mechanism": "One input crank on the spherical four-bar produces two simultaneous rotations about intersecting axes, so flexion-extension and abduction-adduction of the proximal joint are driven together from a single actuated degree of freedom. The authors model it with screw theory and score the design with a maximum available workspace index (MAW) computed at equal adduction and abduction ranges; optimizing the spherical link parameters raised MAW by up to 3.5 times, and the same study maps how those parameters trade workspace against transmission efficiency.",
+  "bio_scale_mm": [
+    20.0,
+    30.0
+  ],
+  "print_scale_mm": [
+    30.0,
+    55.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "servo",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "output degrees of freedom from one input",
+      "min": 2,
+      "max": 2,
+      "unit": "count",
+      "note": "stated: the spherical four-bar provides 2-DOF actuation driving f/e and a/a simultaneously"
+    },
+    {
+      "name": "workspace gain from parameter optimization",
+      "min": 1,
+      "max": 3.5,
+      "unit": "x baseline",
+      "note": "stated: MAW increased by up to 3.5 times over the unoptimized spherical mechanism"
+    },
+    {
+      "name": "spherical link lengths and twist angles",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "not reported in the abstract; they are the optimization variables behind the MAW result"
+    },
+    {
+      "name": "abduction/adduction angle range",
+      "min": null,
+      "max": null,
+      "unit": "deg",
+      "note": "not reported; MAW is compared at equal a/a ranges only"
+    },
+    {
+      "name": "transmission efficiency",
+      "min": null,
+      "max": null,
+      "unit": "ratio",
+      "note": "abstract gives a parameter trend, no value"
+    },
+    {
+      "name": "identical fingers per hand",
+      "min": 3,
+      "max": 3,
+      "unit": "count",
+      "note": "stated: three identical underactuated fingers"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/tase.2023.3273721",
+      "arxiv": null,
+      "title": "A Linkage-Driven Underactuated Robotic Hand for Adaptive Grasping and In-Hand Manipulation",
+      "year": 2024,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "reach"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: the single-input two-axis knuckle is the engineered answer to blk_primate_mcp_two_axis_differential_joint (bricks.json:3267), blk_coaxial_direct_driven_thumb_cmc (bricks.json:1077) and blk_saddle_thumb_with_cable_crossed (bricks.json:3555); it also extends blk_single_servo_linkage_coupled_finger (bricks.json:3753) from two coupled joints in one plane to two axes at one joint. Relevance to our tasks: finger spreading is what lets a gripper open around a 250 mL bottle or enter a gap, and it does it without a second servo. Doubts, and the reason confidence is low: a spherical four-bar needs conforming ball-and-socket link pivots plus bevel gears, which are the hardest FDM parts in this batch (printed bevel gears at 30-55 mm bind unless clearance is designed in); no fabrication, material, servo model or dimension appears in the abstract, so printability here is a mechanical argument, not evidence. bio_scale_mm [20,30] mm is the adult metacarpophalangeal joint as a scale anchor (general anatomy, not source-reported). Recommend the curator fetch the IEEE TA-SV full text for the optimized link set before promoting.",
+  "provenance": {
+    "query": "linkage-driven underactuated finger printed servo",
+    "seed": "k007",
+    "source": "s2",
+    "worker": "k007",
+    "batch": 2
+  }
+}

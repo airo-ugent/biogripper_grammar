@@ -1,0 +1,116 @@
+{
+  "id": "blk_concave_tipped_pillars_wet_liquid",
+  "name": "Concave-tipped pillars, wet liquid bridges",
+  "organism": "Tree frogs (nanoscale concavities on top of the pad nanopillars)",
+  "structure": "The tips of the pad's closely packed keratin nanopillars end in a small nanoscale concave, a dimple rather than a flat or rounded cap, and the biomimetic copies reproduce it: PCL nanorods with concave tops, and composite micropillars whose tops carry micro- and nano-sized pits left by removed nanopillars.",
+  "function": "It is proposed to help the frog build liquid bridges at the contact interface and so hold on under a flooded surface, where a continuous liquid film would otherwise act as a lubricant. In the artificial versions, cavities on pillar tops improved boundary friction by more than 3.5 times over a smooth surface, and pit-topped composite pillars reached roughly 36.5 times the wet adhesion of a tree frog toe pad.",
+  "mechanism": "Under normal load the squeezed film is drawn into the cavities, where it stays as many discrete micro- and nano-bridges instead of one continuous film; each bridge resists separation through capillary and suction contributions, so the holding force grows with the load the robot applies rather than saturating. The surrounding groove network is what keeps the bridges small by draining the excess film, which is why this card is meant to be printed together with the hexagonal-channel pad rather than alone.",
+  "bio_scale_mm": [
+    0.0003,
+    0.005
+  ],
+  "print_scale_mm": [
+    40.0,
+    60.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "PCL nanorod arrays with concave tips (dopaNRA / HexNRA family), replicated from AAO template, polycaprolactone, Shi 2021",
+    "Composite PDMS micropillars carrying nano/micro pits on their tops, made by embedding PS nanoparticles in PDMS and removing them from the surface, cited by Shi 2021 as prior work by the same group (process stated only as moulding/templating), Shi 2021"
+  ],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "cavity diameter (biology)",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "sources describe a nanoscale concave with no dimension; reported as unquantified"
+    },
+    {
+      "name": "host pillar diameter (biology)",
+      "min": 0.0003,
+      "max": 0.0004,
+      "unit": "mm",
+      "note": "the cavity sits on a 300-400 nm keratin nanopillar"
+    },
+    {
+      "name": "printed dimple diameter",
+      "min": 0.5,
+      "max": 2.0,
+      "unit": "mm",
+      "note": "shallow cup printable at the top of each island or pillar with a round nozzle or a ball-nose finish pass"
+    },
+    {
+      "name": "printed dimple depth",
+      "min": 0.3,
+      "max": 1.0,
+      "unit": "mm",
+      "note": "must be shallower than the drained film head or the cup cannot empty between wipes"
+    },
+    {
+      "name": "printed dimple pitch",
+      "min": 2.0,
+      "max": 5.0,
+      "unit": "mm",
+      "note": "one dimple per hexagonal island keeps bridges discrete and lets grooves drain them"
+    },
+    {
+      "name": "cavity areal fraction",
+      "min": null,
+      "max": null,
+      "unit": "fraction",
+      "note": "not reported in either source; free template knob to sweep against the drainage groove pattern"
+    },
+    {
+      "name": "wet adhesion gain",
+      "min": 36.5,
+      "max": 36.5,
+      "unit": "x frog toe pad",
+      "note": "reported for pit-topped composite micropillars in wet adhesion; a benchmark, not a printable geometry"
+    },
+    {
+      "name": "boundary friction gain from top cavities",
+      "min": 3.5,
+      "max": 3.5,
+      "unit": "x smooth top",
+      "note": "stated as 'over 3.5 times' versus a smooth pillar top"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1021/acsnano.7b04994",
+      "arxiv": "2103.03090",
+      "title": "Tree frog-inspired nanopillar arrays for enhancement of adhesion and friction",
+      "year": 2021,
+      "resolved": false
+    },
+    {
+      "doi": "10.1116/6.0000747",
+      "arxiv": "2103.03090",
+      "title": "Tree frog-inspired nanopillar arrays for enhancement of adhesion and friction",
+      "year": 2021,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "adhere",
+    "conform",
+    "wipe",
+    "clean"
+  ],
+  "confidence": 0.45,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Weakest of the four on evidence: the source attributes the concave-tip function to prior work it cites (its refs 25-26) rather than measuring the cavities itself, so the mechanism is 'proposed' in the source's own wording; the 36.5x and 3.5x figures are the source's summary of that cited work and were not independently read here. Most relevant brick for the cleaning duty cycle (a wet wiping pad that grips harder the more the arm presses). Overlaps adhesion-without-vacuum class bricks only in intent; no existing brick covers cavity-tipped pads. Distinct from pad_pocket, whose pocket is a Hall-taxel sensing cavity, not a load-bearing liquid bridge, so keep both. Should be printed as a top-face modification of the hexagonal drainage pad card, since the cavities depend on the grooves to drain them. No source printed anything by FDM, and no whole-toe-pad size is reported, so both scale fields describe the patterned surface element.",
+  "provenance": {
+    "query": "hexagonal friction pad",
+    "seed": "s056",
+    "source": "arxiv",
+    "worker": "s056",
+    "batch": 1
+  }
+}

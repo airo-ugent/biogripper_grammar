@@ -1,0 +1,100 @@
+{
+  "id": "blk_thermally_recoverable_pla_tpu_double",
+  "name": "Thermally recoverable PLA/TPU double hooks",
+  "organism": "none (engineered 4D-printed hook laminate; device part: hooked PLA/TPU sandwich skin - the source calls the hook shape bio-inspired without naming an organism)",
+  "structure": "A laminate in which stiff shape-memory polylactide (PLA) and compliant thermoplastic polyurethane (TPU) are spatially organised into a controlled sandwich, with hook geometries carried on the surface. Stiffness is decoupled from recoverability by which phase occupies which layer, and a double-hook cell replaces the single hook.",
+  "function": "Gives a reusable hook-and-loop style interlock that springs back to its original hook shape after being pulled open, so engagement does not decay cycle by cycle the way monolithic PLA hooks do. Aimed at fastening and attachment systems that must survive repeated engagement.",
+  "mechanism": "Hooks engage by elastic bending and then hold by interference; past the yield point the hook stays open and the joint weakens. Heating the PLA phase drives the stored deformation back, and activation near the cold-crystallisation regime gave uniformly high shape fixity and recoverability across all laminates, whereas programming near the glass transition gave architecture-dependent recovery. Pairing two hooks per cell distributed the load, suppressed interfacial delamination, and preserved both force and dissipated energy through repeated cycles with thermal recovery; single hooks localised stress and fatigued.",
+  "bio_scale_mm": [
+    1.0,
+    10.0
+  ],
+  "print_scale_mm": [
+    30.0,
+    70.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "4D-printed PLA/TPU hook laminates by multi-material additive manufacturing; the abstract names no FDM, FFF or filament printer, so the process is unstated, Homssi 2026"
+  ],
+  "actuation": [
+    "passive",
+    "other"
+  ],
+  "parameters": [
+    {
+      "name": "hooks_per_cell",
+      "min": 1,
+      "max": 2,
+      "unit": "count",
+      "note": "double-hook outperformed single-hook on fatigue, load spreading and delamination"
+    },
+    {
+      "name": "hook_height",
+      "min": 1.5,
+      "max": 5,
+      "unit": "mm",
+      "note": "my proposal; dimensions are not in the abstract"
+    },
+    {
+      "name": "hook_pitch",
+      "min": 3,
+      "max": 8,
+      "unit": "mm",
+      "note": "my proposal"
+    },
+    {
+      "name": "laminate_thickness",
+      "min": 2,
+      "max": 6,
+      "unit": "mm",
+      "note": "my proposal for a hook strip on a fingertip"
+    },
+    {
+      "name": "tpu_surface_layer_fraction",
+      "min": 0.15,
+      "max": 0.5,
+      "unit": "thickness fraction",
+      "note": "my proposal; the source gives the sandwich idea but no ratios"
+    },
+    {
+      "name": "activation_temperature_regime",
+      "min": null,
+      "max": null,
+      "unit": "degC",
+      "note": "source names the glass-transition and cold-crystallisation regimes, no values in the abstract"
+    },
+    {
+      "name": "cyclic_force_retention",
+      "min": null,
+      "max": null,
+      "unit": "%",
+      "note": "reported only qualitatively (improved vs monolithic PLA); no number in the abstract"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1088/1361-665x/ae65ea",
+      "arxiv": null,
+      "title": "Thermally recoverable PLA/TPU hooks for durable 4D-printed mechanical interlocks",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "lock",
+    "capture",
+    "adhere"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "The abstract reports trends only - improved cyclic interlocking performance versus monolithic PLA, uniformly high shape fixity and recoverability when activated near the cold-crystallisation regime, architecture-dependent recovery when programmed near Tg, double-hook better than single-hook - and gives no snap force, peel force, energy value or temperature I can quote. Abstract-only hit (no text_file). fdm_evidence left empty deliberately: PLA and TPU name filaments, but the source says only multi-material additive manufacturing, and the brief forbids inferring the process. print_scale_mm is my proposal for a 30-70 mm hook strip wrapping a fingertip. Overlap: shares the hook-lock idea with pad_microspine (sprung hook cassette, squirrel-claw hook lock) and the soft-on-hard anchoring with pad_core; its unique contribution is recovering a hook that has been pulled open by fabric loops, which none of the existing hook bricks addresses. Doubt: PLA/TPU dual-extrusion has mismatched nozzle temperatures and weak inter-phase bonding (the paper itself studies interfacial delamination), and the recovery step needs a hot-water or hot-air cycle by hand between jobs.",
+  "provenance": {
+    "query": "mechanical interlocking 3D printed hooks",
+    "seed": "h017",
+    "source": "openalex",
+    "worker": "h017",
+    "batch": 4
+  }
+}

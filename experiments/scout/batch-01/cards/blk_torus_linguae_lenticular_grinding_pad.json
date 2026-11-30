@@ -1,0 +1,108 @@
+{
+  "id": "blk_torus_linguae_lenticular_grinding_pad",
+  "name": "Torus linguae lenticular grinding pad",
+  "organism": "Capra hircus (goat) and Camelus dromedarius (camel)",
+  "structure": "Behind the transverse fossa the tongue swells into an elliptical dorsal prominence, the torus linguae, whose free face carries lens-shaped lenticular papillae in two parallel rows with the largest domes on the midline and the smallest toward the edges. Rows of conical papillae flank the domes laterally, and in the camel the caudal row points backward while the small rostral row points forward.",
+  "function": "It presses and crushes fibrous food against the hard palate, which the comparative literature reads as a functional substitute for the incomplete upper dental arcade of ruminants. In the camel it is the grinding face behind a tongue that does not grasp at all.",
+  "mechanism": "The prominence concentrates the clamp load on a small number of high domes, so contact pressure at the dome facets is far above the mean while the soft muscular body around them conforms to the food shape. Two rows with midline-dominant sizing give a coarse patterned face that crushes rather than slides, and the flanking conical rows present bristles of opposite lean, so material is held over the field from either direction.",
+  "bio_scale_mm": [
+    25.0,
+    95.0
+  ],
+  "print_scale_mm": [
+    25.0,
+    70.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "prominence_height_mm",
+      "min": 4,
+      "max": 18,
+      "unit": "mm",
+      "note": "bio thickness at the torus is the tongue's maximum (camel 92.5 mm on a 623 mm tongue, goat thickness maximal at the torus); scaled to a fingertip pad"
+    },
+    {
+      "name": "dome_diameter_mm",
+      "min": 3,
+      "max": 12,
+      "unit": "mm",
+      "note": "lenticular domes, largest along the midline"
+    },
+    {
+      "name": "dome_midline_size_ratio",
+      "min": 1.5,
+      "max": 3,
+      "unit": "ratio",
+      "note": "midline domes larger than edge domes (goat and camel)"
+    },
+    {
+      "name": "dome_row_count",
+      "min": 2,
+      "max": 2,
+      "unit": "count",
+      "note": "two parallel rows in the adult goat and camel"
+    },
+    {
+      "name": "border_bristle_incline_deg",
+      "min": 20,
+      "max": 45,
+      "unit": "deg",
+      "note": "opposite sign in the rostral and caudal conical rows (camel): a two-direction border around the domes"
+    },
+    {
+      "name": "surrounding_moat_depth_mm",
+      "min": 0.3,
+      "max": 1.5,
+      "unit": "mm",
+      "note": "vallate-type domes sit in a deep moat ringed by a higher mucosal ring (goat); candidate debris sink around a contact patch"
+    },
+    {
+      "name": "domes_per_pad",
+      "min": 4,
+      "max": 24,
+      "unit": "count",
+      "note": "proposed count for a 25 to 70 mm pad"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.21276/aatccreview.2025.13.02.479",
+      "arxiv": null,
+      "title": "Age related gross anatomical studies on the tongue of non-descript goats of Jammu region with special emphasis on lingual papillae",
+      "year": 2025,
+      "resolved": true
+    },
+    {
+      "doi": "10.46966/msjar.v5i2.181",
+      "arxiv": null,
+      "title": "Histological and Histochemical Study of Some Lingual Papillae in Male Indigenous Camel Camelus dromedaries",
+      "year": 2024,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "conform",
+    "scrape",
+    "wipe",
+    "clean",
+    "capture",
+    "grasp"
+  ],
+  "confidence": 0.72,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps pad_plain (a plain conforming tip) and pad_scales, and is the coarse-facets counterpart to the fine bristle cards: few large domes for high contact pressure instead of many small bristles for drag. Worth flagging that the camel DOI is NOT the OpenAlex value for that hit (the hit has doi null); 10.46966/msjar.v5i2.181 is copied from the article's own PDF text, so scout verify may fail to resolve it and drop this card. The camel does not use its tongue for prehension, so this brick is a grinding and scraping face, not a grip. Camel filiform heights measured 76.3 to 105.4 um (root, body, apex) and the keratinised mucosa 253.6 to 296.1 um, which is the only absolute papilla sizing in the whole seed.",
+  "provenance": {
+    "query": "cattle tongue papillae prehension",
+    "seed": "s072",
+    "source": "openalex",
+    "worker": "s072",
+    "batch": 1
+  }
+}

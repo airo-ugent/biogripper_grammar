@@ -1,0 +1,10 @@
+{
+  "brief": "experiments/scout/brief-02.md",
+  "batch": 2,
+  "mode": "plan",
+  "seeds_in_brief": 171,
+  "seeds_run": 171,
+  "cards": 678,
+  "escalations": 2,
+  "wall_s": 12876.1
+}

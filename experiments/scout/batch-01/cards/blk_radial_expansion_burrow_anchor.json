@@ -1,0 +1,123 @@
+{
+  "id": "blk_radial_expansion_burrow_anchor",
+  "name": "Radial-expansion burrow anchor",
+  "organism": "Nereis virens and Cirriformia moorei (burrowing polychaetes), Lumbricus terrestris",
+  "structure": "A short region of a pressurized worm body that swells radially against the surrounding sediment, alternating with narrowed elongated regions; some species evert a balloon-like pharynx into the crack, and earthworms add rearward-pointing setae and an anterior suction peristomium.",
+  "function": "It fixes part of the body and pries the burrow open as a wedge, amplifying stress at the crack tip so the animal can advance through elastic mud.",
+  "mechanism": "Circular and longitudinal muscle contract together, which raises pressure without changing length, and that pressure inflates the expanded region outward, converting internal pressure into a large radial normal force held by friction. Earthworms exert larger radial than axial forces, highest near the front, and their pressure peaks during longitudinal contraction with radial expansion while burrowing rather than during the elongation peaks of crawling. Widening the anchor also shifts body weight onto the stationary segments, raising the static friction available for thrust.",
+  "bio_scale_mm": [
+    1.0,
+    10.0
+  ],
+  "print_scale_mm": [
+    12.0,
+    45.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "tendon",
+    "passive",
+    "hydraulic",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "bore diameter served",
+      "min": 12,
+      "max": 60,
+      "unit": "mm",
+      "note": "mine; chosen to reach a centrifuge tube, a reagent neck and the convex-pipe target"
+    },
+    {
+      "name": "inflated to deflated diameter ratio",
+      "min": 1.05,
+      "max": 1.6,
+      "unit": "ratio",
+      "note": "mine; bio expanded regions are visibly thicker than neighbouring segments (Dorgan 2010)"
+    },
+    {
+      "name": "radial interference against the wall",
+      "min": 0.5,
+      "max": 5.0,
+      "unit": "mm",
+      "note": "mine; sets normal force and therefore friction hold"
+    },
+    {
+      "name": "anchor bulge length",
+      "min": 5,
+      "max": 40,
+      "unit": "mm",
+      "note": "mine"
+    },
+    {
+      "name": "wedge half-angle of the leading face",
+      "min": 10,
+      "max": 40,
+      "unit": "deg",
+      "note": "Dorgan 2010 describes a tongue-depressor-shaped crack driven forward like a wedge; the angle band is mine"
+    },
+    {
+      "name": "radial to axial force ratio",
+      "min": 1,
+      "max": 5,
+      "unit": "ratio",
+      "note": "Dorgan 2010: burrowing earthworms exert larger radial than axial forces, highest near the anterior end; numeric band mine"
+    },
+    {
+      "name": "moving-segment fraction q",
+      "min": 0.3,
+      "max": 0.7,
+      "unit": "ratio",
+      "note": "q less than mu_back over the sum of mu_back and mu_forward, from Alexander as quoted by Dorgan 2010: keep most units anchored so the rest can advance"
+    },
+    {
+      "name": "backward friction rake angle",
+      "min": 20,
+      "max": 60,
+      "unit": "deg",
+      "note": "rearward setae raise the backward static friction coefficient (Dorgan 2010); angle is my printable choice"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1007/s11340-010-9399-2",
+      "arxiv": null,
+      "title": "Environmental Constraints on the Mechanics of Crawling and Burrowing Using Hydrostatic Skeletons",
+      "year": 2010,
+      "resolved": true
+    },
+    {
+      "doi": "10.1242/jeb.056549",
+      "arxiv": null,
+      "title": "The diversity of hydrostatic skeletons",
+      "year": 2012,
+      "resolved": true
+    },
+    {
+      "doi": "10.1038/s41598-022-16087-5",
+      "arxiv": null,
+      "title": "Locomotion of an untethered, worm-inspired soft robot driven by a shape-memory alloy skeleton",
+      "year": 2022,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "stiffen",
+    "lock",
+    "conform",
+    "reach",
+    "grasp"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Printable without fluid: an axial tendon, or the host jaw closing, pulls a barrel-shaped wedge inside a slitted TPU sleeve so the sleeve bulges radially and jams the brick against a bore wall, then releases. Overlap: blk_snake_scale already carries rearward anisotropic friction and this card keeps only what it lacks, generating the normal force by radial expansion instead of by scale geometry; blk_beaded_string and jamming_string lock an interlocking chain by vacuum or tension, this one locks against the environment. Useful for wiping inside a pipe or a concave bowl while the rest of the finger stays free. The mag-bot paper is cited only for combining anisotropic surface pattern with load carrying in a soft worm robot; its abstract states no printing process, so nothing goes in either evidence field, and its SMA actuation is blocked by criterion 2. bio_scale_mm is my estimate, the sources use worm half-thickness only as an algebraic symbol.",
+  "provenance": {
+    "query": "hydrostatic skeleton muscle stiffness worm",
+    "seed": "s042",
+    "source": "openalex",
+    "worker": "s042",
+    "batch": 1
+  }
+}

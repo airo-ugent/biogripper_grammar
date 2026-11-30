@@ -1,0 +1,110 @@
+{
+  "id": "blk_drawstring_cinch_of_wire_threaded",
+  "name": "Drawstring cinch of wire-threaded pockets",
+  "organism": "No organism named in source (drawstring-bag cinch; the cnidarian sphincter look-alike is this scout's analogy, not the authors')",
+  "structure": "Two curved pockets printed in TPU 95A, each built as a pair of hollow cushion tubes (6.5 mm outer diameter, 61 mm developed arc, 0.4 mm wall) with alternating perforated and solid bands. A steel wire runs through the tubes with its ends crimped together in pairs, and the pockets ride on a PLA mount above two Dynamixel XL330-M288T motors on a PLA motor base.",
+  "function": "It closes a soft envelope around fruit of very different sizes and reopens by pulling the two pockets apart, so one end-effector covers a whole size range. On tomatoes it harvested with 0% immediate damage and under 9% minor bruising after five days, at 3.94 g of gripping structure.",
+  "mechanism": "Pulling one cable shortens the fixed wire length inside the tube, so the pocket edge gathers toward the centre and a linear pull becomes radial constriction. Each pocket pair shifts toward the horizontal mid-plane, constraining the object from above and below at the same time. Any attempt to withdraw the object increases the downward force component of the upper cable segments, so the envelope tightens instead of releasing.",
+  "bio_scale_mm": [
+    6.5,
+    61.0
+  ],
+  "print_scale_mm": [
+    6.5,
+    61.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Gripping pockets in TPU 95A, 0.4 mm wall, 6.5 mm tube OD (process stated only as \"3D-printed\") - Patel et al. 2025 (arXiv 2510.18127)",
+    "Upper pocket mount, motor base and electronics mount in PLA (process stated only as \"3D-printed\") - Patel et al. 2025 (arXiv 2510.18127)"
+  ],
+  "actuation": [
+    "servo",
+    "tendon"
+  ],
+  "parameters": [
+    {
+      "name": "pocket_curvature",
+      "min": 35,
+      "max": 35,
+      "unit": "deg",
+      "note": "chosen for greater contact area and more uniform force"
+    },
+    {
+      "name": "cushion_tube_outer_diameter",
+      "min": 6.5,
+      "max": 6.5,
+      "unit": "mm",
+      "note": "as built"
+    },
+    {
+      "name": "cushion_tube_arc_length",
+      "min": 61,
+      "max": 61,
+      "unit": "mm",
+      "note": "source gives 6.1 cm"
+    },
+    {
+      "name": "pocket_wall_thickness",
+      "min": 0.4,
+      "max": 0.4,
+      "unit": "mm",
+      "note": "thin wall keeps the pocket 3.94 g and light"
+    },
+    {
+      "name": "cushion_tubes_per_pocket",
+      "min": 2,
+      "max": null,
+      "unit": "count",
+      "note": "two as built; source states more tubes or larger tube diameter gives a softer touch"
+    },
+    {
+      "name": "perforation_extent",
+      "min": null,
+      "max": null,
+      "unit": "fraction of contact area",
+      "note": "perforations lower pocket stiffness for flexure, solid fill raises contact area; source shows variants but gives no fraction"
+    },
+    {
+      "name": "motor_reference_current",
+      "min": 100,
+      "max": 100,
+      "unit": "mA",
+      "note": "grip-force set point; above 100 mA risked fruit damage, below it grasps were slower"
+    },
+    {
+      "name": "grip_structure_mass",
+      "min": 3.94,
+      "max": 3.94,
+      "unit": "g",
+      "note": "printed pocket assembly"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2510.18127",
+      "title": "ANGEL: A Novel Gripper for Versatile and Light-touch Fruit Harvesting",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap",
+    "conform",
+    "lock",
+    "capture"
+  ],
+  "confidence": 0.85,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: adds printed evidence and geometry to the constriction family already in the library (blk_spiral_constricting_collar, blk_constrictor_loop_against_high_friction_pad, blk_snake_constriction_coil_loops, blk_anemone_sphincter_volume_trap_lock); the new part is the wire-inside-tube cinch that converts axial pull into aperture closure plus the self-tightening on pull-out. The current-as-force-proxy control overlaps blk_golgi_tendon_organ_current_based_force_read. SCALES: the source names no organism and reports no fruit size, so both scale fields carry its own printed pocket geometry (6.5 mm tube section to 61 mm developed arc), not an animal's unit. PROCESS: the paper says only \"3D-printed\" TPU 95A and PLA, never FDM or filament, so per the field rule those entries sit in other_print_evidence, not fdm_evidence; TPU 95A at 0.4 mm wall is nonetheless a routine filament print, hence the high confidence. Unverified: perforation fraction, minimum and maximum fit-in size are shown only in figures (Fig. 5, Fig. 6) whose numbers are not in the fetched text.",
+  "provenance": {
+    "query": "servo-driven soft gripper",
+    "seed": "v016",
+    "source": "arxiv",
+    "worker": "v016",
+    "batch": 2
+  }
+}

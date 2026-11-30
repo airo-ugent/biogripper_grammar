@@ -1,0 +1,753 @@
+{
+  "note": "Existing bricks of the library, for overlap only. One entry per brick.",
+  "bricks": [
+    {
+      "name": "coupler",
+      "family": "actuator",
+      "status": "template",
+      "biology": "shared flexor drive (brittle-star central disc; human carpal flexor synergy)",
+      "parameters": {
+        "inputs": "2|3",
+        "pitch_radius_mm": "4..10",
+        "thickness_mm": "3..6",
+        "hole_mm": "1..2",
+        "spool_radius_mm": "7..15",
+        "servo": "xl330_m288|xm430_w350",
+        "material": "petg|pla"
+      },
+      "sources": [
+        "blk_brittle_star_disc: Brittle-star central disc",
+        "blk_whiffletree_tendon_differential: Whiffletree tendon differential",
+        "blk_carpal_tunnel_shared_flexor_tendon: Carpal-tunnel shared flexor tendon routing",
+        "blk_shared_servo_adjacent_finger_pair: Shared-servo adjacent finger pair"
+      ]
+    },
+    {
+      "name": "dg2f_tip",
+      "family": "mount",
+      "status": "pending_drawing",
+      "biology": "none",
+      "parameters": {},
+      "sources": []
+    },
+    {
+      "name": "dxl_joint",
+      "family": "segment",
+      "status": "pending_drawing",
+      "biology": "intersegmental muscle (abstracted); decision D7 2026-10-14",
+      "parameters": {
+        "servo": "xl330_m288|xc330_m288|xm430_w350",
+        "pitch_mm": "34..55",
+        "range_deg": "30..180",
+        "horn": "axial|offset",
+        "material": "petg|pla"
+      },
+      "sources": [
+        "blk_human_metacarpophalangeal_knuckle_joint: Human metacarpophalangeal knuckle joint",
+        "blk_joint_level_direct_drive_servo_finger: Joint-level direct-drive servo finger",
+        "blk_muscle_tendon_series_elastic_joint: Muscle-tendon series elastic joint",
+        "blk_abducting_finger_root_hinge: Abducting finger root hinge",
+        "blk_cable_duct_inside_printed_finger_link: Cable duct inside printed finger link",
+        "blk_enclosed_daisy_chain_cable_conduit_link: Enclosed daisy-chain cable conduit link",
+        "blk_joint_level_servo_finger_module_d_claw: Joint-level servo finger module (D'Claw)",
+        "blk_per_joint_direct_drive_printed_phalanx: Per-joint direct-drive printed phalanx",
+        "blk_servo_current_stiffness_probe_finger: Servo-current stiffness probe finger",
+        "blk_symmetric_load_servo_joint_link: Symmetric-load servo joint link",
+        "blk_xm430_jaw_servo_with_tpu_95a_fin_ray: XM430 jaw servo with TPU 95A fin-ray fingertips on a PLA body"
+      ]
+    },
+    {
+      "name": "dxl_wrist",
+      "family": "wrist",
+      "status": "pending_drawing",
+      "biology": "seahorse tail base, vertebrate wrist; decision D7 2026-10-14",
+      "parameters": {
+        "servo": "xl330_m288|xc330_m288|xm430_w350",
+        "axis": "flex|roll",
+        "range_deg": "30..180",
+        "material": "petg|pla"
+      },
+      "sources": [
+        "blk_coaxial_direct_driven_thumb_cmc: Coaxial direct-driven thumb CMC abduction joint",
+        "blk_carpal_tunnel_sheath_across_a_moving: Carpal-tunnel sheath across a moving wrist",
+        "blk_concentric_rigid_transmission_two_axis: Concentric rigid-transmission two-axis wrist",
+        "blk_tendon_passing_hollow_axis_servo_wrist: Tendon-passing hollow-axis servo wrist",
+        "blk_tendon_passthrough_at_the_wrist_rotation: Tendon passthrough at the wrist rotation centre"
+      ]
+    },
+    {
+      "name": "fin_ray",
+      "family": "segment",
+      "status": "available",
+      "biology": "fish fin ray (lepidotrichia)",
+      "parameters": {
+        "pitch_mm": "5..20",
+        "length_mm": "40..120",
+        "base_mm": "15..40",
+        "rib_count": "4..12",
+        "rib_mm": "0.8..2",
+        "wall_mm": "0.8..2.5",
+        "material": "tpu95a|petg|pla"
+      },
+      "sources": [
+        "blk_fin_ray: Fish fin ray (lepidotrichia)",
+        "blk_angled_fin_ray_strut_friction_lock: Angled Fin Ray strut friction-lock",
+        "blk_curved_rib_fin_ray_tpu_finger: Curved-rib Fin Ray TPU finger"
+      ]
+    },
+    {
+      "name": "finger_root",
+      "family": "root",
+      "status": "available",
+      "biology": "none",
+      "parameters": {
+        "base_h_mm": "10..30",
+        "base_w_mm": "18..25",
+        "angle_deg": "-15..15",
+        "material": "tpu95a|petg|pla"
+      },
+      "sources": [
+        "blk_thumb_saddle_cmc_opposition_joint: Thumb saddle CMC opposition joint",
+        "blk_rotatable_thumb_with_swap_in_base: Rotatable thumb with swap-in base",
+        "blk_swappable_printed_thumb_angle_insert: Swappable printed thumb-angle insert"
+      ]
+    },
+    {
+      "name": "flexure",
+      "family": "segment",
+      "status": "available",
+      "biology": "none (compliant-mechanism hinge)",
+      "parameters": {
+        "pitch_mm": "10..16",
+        "hinge_mm": "0.4..1.2",
+        "hinge_len_mm": "2..8",
+        "width_mm": "6..25",
+        "material": "tpu95a|petg|pla"
+      },
+      "sources": [
+        "blk_mammalian_digit_condylar_hinge_joint: Mammalian digit condylar hinge joint",
+        "blk_monolithic_three_joint_tpu_finger: Monolithic three-joint TPU finger",
+        "blk_monolithic_tpu_tendon_finger: Monolithic TPU tendon finger",
+        "blk_monolithic_tpu_tendon_finger_one_servo: Monolithic TPU tendon finger, one servo",
+        "blk_printed_tpu_monolithic_flexure_finger: Printed TPU monolithic flexure finger joint",
+        "blk_servo_drawn_wire_monolithic_tpu_gripper: Servo-drawn wire monolithic TPU gripper",
+        "blk_tendon_fingers_that_encircle_a_limb: Tendon fingers that encircle a limb",
+        "blk_tpu_pin_push_fit_finger_mount: TPU pin push-fit finger mount",
+        "blk_insect_tarsus_pad_finger_chain: Insect tarsus pad finger chain",
+        "blk_print_in_place_notched_tarsal_chain: Print-in-place notched tarsal chain"
+      ]
+    },
+    {
+      "name": "host_jaw",
+      "family": "actuator",
+      "status": "available",
+      "biology": "none",
+      "parameters": {},
+      "sources": []
+    },
+    {
+      "name": "intervertebral",
+      "family": "lock",
+      "status": "available",
+      "biology": "brittle-star half-round boss and recess (Nijs 2026, fig. 46C)",
+      "parameters": {
+        "boss_r_mm": "3..8",
+        "chamfer_mm": "0.5..2",
+        "engage_deg": "5..20"
+      },
+      "sources": [
+        "blk_brittle_star_lock: Brittle-star intervertebral boss-and-recess lock"
+      ]
+    },
+    {
+      "name": "iso50",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "parameters": {},
+      "sources": []
+    },
+    {
+      "name": "jamming_string",
+      "family": "segment",
+      "status": "available",
+      "biology": "beaded-string jamming joint (arXiv 2502.04190)",
+      "parameters": {
+        "pitch_mm": "4..14",
+        "bead_mm": "4..12",
+        "bead_count": "4..12",
+        "string_mm": "0.5..1",
+        "material": "tpu95a|petg|pla",
+        "collar": "none|tpu"
+      },
+      "sources": [
+        "blk_beaded_string: Beaded-string jamming joint",
+        "blk_sprung_bead_chain_that_tendon_jams: Sprung bead chain that tendon-jams",
+        "blk_tendon_jammed_compliant_bead_hinge: Tendon-jammed compliant bead hinge",
+        "blk_tendon_jammed_vertebral_bead_column: Tendon-jammed vertebral bead column",
+        "blk_tension_jammed_compliant_tpu_knuckle: Tension-jammed compliant TPU knuckle joint"
+      ]
+    },
+    {
+      "name": "link_loop",
+      "family": "interface",
+      "status": "template",
+      "biology": "intervertebral ligaments of the brittle-star arm",
+      "parameters": {
+        "centre_mm": "3..30",
+        "thickness_mm": "0.8..2",
+        "band_mm": "0.8..2",
+        "eye_clearance_mm": "0..0.6",
+        "material": "tpu95a"
+      },
+      "sources": [
+        "blk_brittle_star_ossicle: Brittle-star arm ossicle",
+        "blk_printed_tpu_flat_belt_finger_tendon: Printed TPU flat-belt finger tendon"
+      ]
+    },
+    {
+      "name": "log_spiral",
+      "family": "segment",
+      "status": "available",
+      "biology": "octopus arm and elephant trunk (SpiRobs, arXiv 2303.09861)",
+      "parameters": {
+        "pitch_mm": "3..16",
+        "ratio": "0.8..0.95",
+        "start_mm": "6..25",
+        "count": "4..14",
+        "material": "tpu95a|petg|pla"
+      },
+      "sources": [
+        "blk_log_spiral: Logarithmic-spiral tapered appendage",
+        "blk_tapered_backbone_curling_to_log_spiral: Tapered backbone curling to log spiral",
+        "blk_constant_lumen_instrument_bore_through: Constant-lumen instrument bore through taper",
+        "blk_graded_taper_probe_curling_to_log_spiral: Graded-taper probe curling to log spiral",
+        "blk_log_ratio_tapered_disc_stack_backbone: Log-ratio tapered disc-stack backbone",
+        "blk_tapered_tpu_disc_spine_tendon_backbone: Tapered TPU disc-spine tendon backbone"
+      ]
+    },
+    {
+      "name": "pad_bristle",
+      "family": "tip",
+      "status": "template",
+      "biology": "insect grooming setae and combs",
+      "parameters": {
+        "length_mm": "8..30",
+        "bristle_pitch_mm": "1..3",
+        "bristle_h_mm": "2..8",
+        "bristle_d_mm": "0.6..1.2",
+        "material": "tpu95a",
+        "rake_deg": "0..40"
+      },
+      "sources": [
+        "blk_cat_tongue_cavo_papillae_comb: Cat tongue cavo papillae comb",
+        "blk_long_span_bridged_brush_tuft: Long-span bridged brush tuft",
+        "blk_tapered_rooted_hair_bristle_array: Tapered rooted hair-bristle array",
+        "blk_bristle_layout_switches_translation_to: Bristle layout switches translation to spin",
+        "blk_thin_wall_pla_bristle_beats_soft_resin: Thin-wall PLA bristle beats soft resin",
+        "blk_bridged_bristle_tuft_freed_by_cutting: Bridged bristle tuft freed by cutting",
+        "blk_drag_strung_single_root_bristle_field: Drag-strung single-root bristle field",
+        "blk_gap_sized_conical_bristle_interference: Gap-sized conical bristle interference brush",
+        "blk_raster_steered_printed_tpu_bristle: Raster-steered printed TPU bristle",
+        "blk_softer_bristles_clean_better_while: Softer bristles clean better while wearing",
+        "blk_string_drawn_fdm_bristle_field: String-drawn FDM bristle field",
+        "blk_anchor_drop_printed_hairline_pile: Anchor-drop printed hairline pile",
+        "blk_backward_raked_bristle_friction_diode: Backward-raked bristle friction diode",
+        "blk_layer_height_tuned_tpu_95a_bristle: Layer-height tuned TPU-95A bristle hardness",
+        "blk_length_tuned_flat_bristle_field: Length-tuned flat bristle field",
+        "blk_raked_fdm_bristle_legs_vibration_drive: Raked FDM bristle legs, vibration drive",
+        "blk_z_lift_drawn_upright_printed_hair: Z-lift drawn upright printed hair"
+      ]
+    },
+    {
+      "name": "pad_core",
+      "family": "tip",
+      "status": "template",
+      "biology": "digital pulp and heel-pad septa (walls anchored on both faces; mammalian fingertip and plantar pads)",
+      "parameters": {
+        "length_mm": "8..30",
+        "core": "lamella|auxetic_rib|buckling_post",
+        "cell_mm": "2..6",
+        "wall_mm": "0.8..1.6",
+        "skin_mm": "0.8..2",
+        "material": "tpu95a"
+      },
+      "sources": [
+        "blk_spring_array_tpu_fingertip_pad: Spring-array TPU fingertip pad",
+        "blk_spring_lamella_tpu_fingertip_pad: Spring-lamella TPU fingertip pad",
+        "blk_spring_array_thin_sheet_tpu_pad: Spring-array thin-sheet TPU pad",
+        "blk_printed_tpu_pad_over_pla_jaw: Printed TPU pad over PLA jaw",
+        "blk_auxetic_rib_conforming_contact_liner: Auxetic rib conforming contact liner",
+        "blk_tpu_auxetic_rib_conformal_liner: TPU auxetic rib conformal liner",
+        "blk_buckling_gated_printed_tpu_post_array: Buckling-gated printed TPU post array",
+        "blk_dermis_to_bone_tethered_piston_columns: Dermis-to-bone tethered piston columns",
+        "blk_septal_strain_stiffening_heel_fat_pad: Septal strain-stiffening heel fat pad",
+        "blk_elephant_digital_cushion_compartment: Elephant digital cushion compartment lattice",
+        "blk_bonded_tpu_skin_on_rigid_brick: Bonded TPU skin on rigid brick",
+        "blk_fff_tpu_cellular_lamella_fatigue_array: FFF TPU cellular lamella fatigue array",
+        "blk_tpu_re_entrant_auxetic_lattice_backing: TPU re-entrant auxetic lattice backing"
+      ]
+    },
+    {
+      "name": "pad_microspine",
+      "family": "tip",
+      "status": "available",
+      "biology": "Hinged microspine array in soft pad (caterpillar and cockroach leg spines (Lepidoptera larvae, Blattodea))",
+      "parameters": {
+        "length_mm": "15..40",
+        "rows": "1..3",
+        "spines_per_row": "3..8",
+        "pitch_mm": "4..10",
+        "rake_deg": "30..60",
+        "protrusion_mm": "1.5..6",
+        "hinge_mm": "0.8..2.5",
+        "hook": "tpu95a|steel_insert"
+      },
+      "sources": [
+        "blk_hinged_microspine_array_in_soft_pad: Hinged microspine array in soft pad",
+        "blk_squirrel_claw_asperity_hook_lock: Squirrel claw asperity hook lock",
+        "blk_independently_sprung_hook_cassette: Independently sprung hook cassette",
+        "blk_independently_sprung_hook_array_foot: Independently sprung hook-array foot",
+        "blk_print_pause_hinged_microspine_array: Print-pause hinged microspine array"
+      ]
+    },
+    {
+      "name": "pad_miura",
+      "family": "tip",
+      "status": "template",
+      "biology": "Rough-face Miura pinch panels (none (tessellated PLA grip panel with TPU living hinges, origami fabric gripper face))",
+      "parameters": {
+        "length_mm": "20..50",
+        "panel_mm": "8..18",
+        "acute_deg": "35..55",
+        "panel_t_mm": "1.6..3",
+        "hinge_mm": "0.8..1.6",
+        "hinge_t_mm": "0.4..1",
+        "relief_mm": "0..1.2",
+        "material": "pla|petg"
+      },
+      "sources": [
+        "blk_rough_face_miura_pinch_panels: Rough-face Miura pinch panels",
+        "blk_double_hook_soft_hard_printed_interface: Double-hook soft-hard printed interface",
+        "blk_miura_origami_curve_adaptive_textile: Miura-origami curve-adaptive textile face",
+        "blk_pla_tpu_printed_bimaterial_bond_line: PLA-TPU printed bimaterial bond line"
+      ]
+    },
+    {
+      "name": "pad_plain",
+      "family": "tip",
+      "status": "available",
+      "biology": "none",
+      "parameters": {
+        "length_mm": "8..30",
+        "material": "tpu95a|petg|pla",
+        "infill_pct": "5..100",
+        "skin": "none|tape",
+        "tendon_exit": "blind|through",
+        "seat_mm": "2..4",
+        "seat_depth_mm": "1..4"
+      },
+      "sources": [
+        "blk_heel_pad_compartmented_lattice: Heel-pad compartmented lattice",
+        "blk_mammalian_fingertip_digital_pulp: Mammalian fingertip digital pulp",
+        "blk_body_mass_scaled_plantar_pad_depth: Body-mass-scaled plantar pad depth",
+        "blk_fascia_bounded_plantar_fat_compartment: Fascia-bounded plantar fat compartment",
+        "blk_heel_fat_pad_microchamber_macrochamber: Heel fat pad microchamber-macrochamber stack",
+        "blk_infill_graded_tpu_friction_face: Infill-graded TPU friction face",
+        "blk_lateral_confinement_ring_for_soft_pad: Lateral-confinement ring for soft pad",
+        "blk_microchamber_macrochamber_layered_pad: Microchamber-macrochamber layered pad",
+        "blk_paw_pad_trilayer_hydrostatic_cushion: Paw pad trilayer hydrostatic cushion",
+        "blk_printed_foam_tpu_pad_with_taped_friction: Printed foam-TPU pad with taped friction skin",
+        "blk_tpu_fingertip_cap_over_rigid_link: TPU fingertip cap over rigid link",
+        "blk_foamed_tpu_infill_independent_friction: Foamed TPU infill-independent friction face",
+        "blk_microfoamed_fdm_lattice_pad_body: Microfoamed FDM lattice pad body",
+        "blk_rebounding_graded_tpu_lattice_backing: Rebounding graded TPU lattice backing",
+        "blk_solid_skin_over_sparse_infill_grip_face: Solid skin over sparse-infill grip face",
+        "blk_infill_density_tuned_tpu_friction_face: Infill-density tuned TPU friction face",
+        "blk_infill_tuned_compliance_tpu_friction: Infill-tuned compliance TPU friction face"
+      ]
+    },
+    {
+      "name": "pad_pocket",
+      "family": "tip",
+      "status": "available",
+      "biology": "none (Hall taxel pocket with Halberd header)",
+      "parameters": {
+        "length_mm": "15..30",
+        "pocket_x_mm": "12",
+        "pocket_y_mm": "12",
+        "pocket_z_mm": "4",
+        "material": "tpu95a|petg|pla"
+      },
+      "sources": [
+        "blk_human_palmar_pad_with_foam_core: Human palmar pad with foam core"
+      ]
+    },
+    {
+      "name": "pad_scales",
+      "family": "tip",
+      "status": "available",
+      "biology": "snake ventral scales (anisotropic friction)",
+      "parameters": {
+        "length_mm": "8..30",
+        "scale_pitch_mm": "1..4",
+        "material": "tpu95a|petg|pla"
+      },
+      "sources": [
+        "blk_snake_scale: Snake ventral scales (anisotropic friction)",
+        "blk_fish_scale_shingle_micro_papillae_tread: Fish scale shingle micro-papillae tread",
+        "blk_ball_python_ventral_scale_fibril_tread: Ball python ventral scale fibril tread",
+        "blk_overlapping_scale_shingle_fdm_skin: Overlapping scale shingle FDM skin"
+      ]
+    },
+    {
+      "name": "pad_tread",
+      "family": "tip",
+      "status": "template",
+      "biology": "Knurled TPU friction insert face (None reported (FFF knurled inserts in a PLA jaw; the biological analogue is primate friction-ridge fingertip skin))",
+      "parameters": {
+        "length_mm": "10..40",
+        "pattern": "knurl|hex_channel|ridge",
+        "pitch_mm": "1.2..8",
+        "relief_mm": "0.4..1.6",
+        "contact_frac": "0.3..0.9",
+        "direction_deg": "0..90",
+        "material": "tpu95a"
+      },
+      "sources": [
+        "blk_knurled_tpu_friction_insert_face: Knurled TPU friction insert face",
+        "blk_honeycomb_pad_face_true_contact_friction: Honeycomb pad face true-contact friction",
+        "blk_layer_ridge_directional_friction_face: Layer-ridge directional friction face",
+        "blk_print_ridge_directional_friction_tread: Print-ridge directional friction tread",
+        "blk_printed_soft_friction_jaw_insert: Printed soft friction jaw insert",
+        "blk_shark_riblet_directional_friction_facing: Shark riblet directional friction facing",
+        "blk_tree_frog_hexagon_channel_fdm_tread: Tree frog hexagon-channel FDM tread",
+        "blk_knurled_tpu_friction_insert: Knurled TPU friction insert"
+      ]
+    },
+    {
+      "name": "palm",
+      "family": "hub",
+      "status": "available",
+      "biology": "brittle-star central disc",
+      "parameters": {
+        "finger_count": "2|3|4",
+        "spacing_mm": "20..62",
+        "angle_deg": "0..30",
+        "diameter_mm": "50..90",
+        "material": "pla|petg",
+        "layout": "radial|anisodactyl|zygodactyl"
+      },
+      "sources": [
+        "blk_brittle_star_disc: Brittle-star central disc",
+        "blk_modular_palm_with_adjustable_digit_bases: Modular palm with adjustable digit bases",
+        "blk_staggered_finger_roots_on_palmar_arc: Staggered finger roots on palmar arc",
+        "blk_anisodactyl_and_zygodactyl_claw_digits: Anisodactyl and zygodactyl claw digits"
+      ]
+    },
+    {
+      "name": "ratchet",
+      "family": "lock",
+      "status": "available",
+      "biology": "avian digital tendon-locking mechanism",
+      "parameters": {
+        "pitch_mm": "1.6..3",
+        "teeth": "6..24",
+        "material": "tpu95a|petg|pla",
+        "release": "none|cable_pawl"
+      },
+      "sources": [
+        "blk_bird_tendon_lock: Avian digital tendon-locking mechanism",
+        "blk_resettable_perching_tendon_lock_ratchet: Resettable perching tendon-lock ratchet"
+      ]
+    },
+    {
+      "name": "return_strip",
+      "family": "antagonist",
+      "status": "available",
+      "biology": "extensor ligaments",
+      "parameters": {
+        "thickness_mm": "2..5",
+        "pretension_n": "0..30",
+        "rest_curl_deg": "0..45",
+        "material": "tpu95a|petg|pla"
+      },
+      "sources": [
+        "blk_graded_restoring_stiffness_along_the: Graded restoring stiffness along the digit",
+        "blk_graded_return_stiffness_closes_knuckle: Graded return stiffness closes knuckle first",
+        "blk_printed_tpu_hinge_finger_return: Printed TPU hinge finger return",
+        "blk_single_servo_spring_return_tendon_finger: Single-servo spring-return tendon finger"
+      ]
+    },
+    {
+      "name": "rm49",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "parameters": {},
+      "sources": []
+    },
+    {
+      "name": "rolling_contact",
+      "family": "segment",
+      "status": "available",
+      "biology": "Rolling-contact flexure knee hinge (Homo sapiens (human femorotibial knee); CORE/D-CORE compliant abstraction)",
+      "parameters": {
+        "pitch_mm": "16..30",
+        "cam_d_mm": "8..20",
+        "cam_ratio": "0.75..1",
+        "range_deg": "30..90",
+        "band_t_mm": "0.8..2",
+        "band_w_mm": "6..15",
+        "width_mm": "12..25",
+        "band_material": "tpu95a|petg"
+      },
+      "sources": [
+        "blk_rolling_contact_flexure_knee_hinge: Rolling-contact flexure knee hinge",
+        "blk_cross_ligament_rolling_contact_finger: Cross-ligament rolling-contact finger joint"
+      ]
+    },
+    {
+      "name": "route",
+      "family": "tendon",
+      "status": "available",
+      "biology": "intersegmental muscle bands",
+      "parameters": {
+        "channel_mm": "1..5",
+        "offset_mm": "0..6",
+        "tendon": "tpu_strip|nylon_0_7"
+      },
+      "sources": [
+        "blk_spider_monkey_prehensile_tail_chain: Spider monkey prehensile tail chain",
+        "blk_split_tendon_chiasma_with_shared_sheath: Split-tendon chiasma with shared sheath",
+        "blk_annular_ligament_tendon_guides: Annular ligament tendon guides",
+        "blk_antagonist_tendon_termination_picks: Antagonist tendon termination picks joint",
+        "blk_balanced_two_tendon_stiffness_control: Balanced two-tendon stiffness control",
+        "blk_cable_wraps_over_phalangeal_pulley: Cable wraps over phalangeal pulley bosses",
+        "blk_chevron_ventral_flexor_anchor_rail: Chevron ventral flexor anchor rail",
+        "blk_coupling_cable_ties_two_distal_joints: Coupling cable ties two distal joints",
+        "blk_flat_printed_tpu_strap_tendon: Flat printed TPU strap tendon",
+        "blk_guide_hole_monofilament_finger_tendon: Guide-hole monofilament finger tendon",
+        "blk_intertransversarii_oblique_flexion_roll: Intertransversarii oblique flexion-roll pull",
+        "blk_monofilament_tendon_in_printed_canals: Monofilament tendon in printed canals",
+        "blk_printed_tpu_flat_belt_finger_tendon: Printed TPU flat-belt finger tendon",
+        "blk_ventral_biased_caudal_muscle_gradient: Ventral-biased caudal muscle gradient",
+        "blk_vertebra_crossing_span_of_caudal_tendons: Vertebra-crossing span of caudal tendons",
+        "blk_agonist_antagonist_tendon_graded_finger: Agonist-antagonist tendon graded finger",
+        "blk_bolted_cable_guide_nodes_on_tendon: Bolted cable-guide nodes on tendon finger",
+        "blk_functionally_graded_hard_soft_tendon: Functionally graded hard-soft tendon finger",
+        "blk_neutral_line_tendon_precompression: Neutral-line tendon precompression stiffening"
+      ]
+    },
+    {
+      "name": "rq85_finger",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "parameters": {},
+      "sources": []
+    },
+    {
+      "name": "spool",
+      "family": "actuator",
+      "status": "available",
+      "biology": "none",
+      "parameters": {
+        "spool_radius_mm": "7..15",
+        "servo": "xl330_m288|xm430_w350|ax12a",
+        "pulley": "round|flat",
+        "belt_clearance_mm": "0.3..1",
+        "mount": "horn|shaft"
+      },
+      "sources": [
+        "blk_constant_ratio_servo_winch_cable_drum: Constant-ratio servo winch cable drum",
+        "blk_printed_servo_horn_closed_loop_tendon: Printed servo-horn closed-loop tendon",
+        "blk_servo_horn_pulley_tendon_finger_drive: Servo-horn pulley tendon finger drive",
+        "blk_shared_servo_adjacent_finger_pair: Shared-servo adjacent finger pair",
+        "blk_single_tendon_two_joint_underactuated: Single-tendon two-joint underactuated finger",
+        "blk_spooled_cable_cinch_drive_mount: Spooled cable cinch drive mount",
+        "blk_two_motor_pretensioned_tpu_finger: Two-motor pretensioned TPU finger",
+        "blk_two_servo_tendon_gripper_with_pulley: Two-servo tendon gripper with pulley pretensioner",
+        "blk_underactuated_tendon_finger_with_spring: Underactuated tendon finger with spring return"
+      ]
+    },
+    {
+      "name": "taper",
+      "family": "chain",
+      "status": "available",
+      "biology": "brittle-star and seahorse tapers, SpiRobs",
+      "parameters": {
+        "kind": "sequence|log_spiral",
+        "ratio": "0.8..1"
+      },
+      "sources": [
+        "blk_log_spiral: Logarithmic-spiral tapered appendage",
+        "blk_constant_absolute_width_distal_chain: Constant absolute width distal chain"
+      ]
+    },
+    {
+      "name": "tip_bistable",
+      "family": "tip",
+      "status": "available",
+      "biology": "Venus flytrap bistable leaf",
+      "parameters": {
+        "snap_n": "1..10",
+        "material": "tpu95a|petg",
+        "frame": "none|pla|petg"
+      },
+      "sources": [
+        "blk_venus_flytrap: Venus flytrap bistable leaf",
+        "blk_thumb_index_snap_pinch_for_limp_sheets: Thumb-index snap pinch for limp sheets",
+        "blk_bistable_snap_pinch_gathers_fabric_cusp: Bistable snap pinch gathers fabric cusp",
+        "blk_flytrap_lobe_fdm_printed_in_tpe: Flytrap lobe FDM-printed in TPE",
+        "blk_prestressed_ribbon_snap_pinch_cloth_cusp: Prestressed ribbon snap-pinch cloth cusp",
+        "blk_filament_choice_for_printed_bistable: Filament choice for printed bistable switch",
+        "blk_preshaped_curved_beam_with_stop_blocks: Preshaped curved beam with stop blocks",
+        "blk_print_biased_tpu_sinusoidal_bistable: Print-biased TPU sinusoidal bistable beam",
+        "blk_venus_flytrap_bistable_snap_lobe: Venus flytrap bistable snap lobe"
+      ]
+    },
+    {
+      "name": "tip_corner_scraper",
+      "family": "tip",
+      "status": "template",
+      "biology": "none (engineered inside-corner scraper; the sources are design hints for tasks S4 and S2)",
+      "parameters": {
+        "length_mm": "12..30",
+        "lip_width_mm": "8..25",
+        "lip_mm": "0.8..3",
+        "wedge_deg": "20..60",
+        "lip_radius_mm": "0.4..1.5",
+        "material": "tpu95a|petg"
+      },
+      "sources": [
+        "blk_compliant_bowl_rim_inside_corner_wedge: Compliant bowl-rim inside-corner wedge",
+        "blk_conformal_inside_corner_wedge_tip: Conformal inside-corner wedge tip"
+      ]
+    },
+    {
+      "name": "tip_nail_scoop",
+      "family": "tip",
+      "status": "template",
+      "biology": "Nail-backed slanted peeling lip (Primates (nail-backed fingertip pinch), including Homo sapiens)",
+      "parameters": {
+        "length_mm": "12..30",
+        "nail_width_mm": "6..25",
+        "protrusion_mm": "0.5..6",
+        "edge_mm": "0.8..2",
+        "wedge_deg": "10..45",
+        "pad_mm": "1.5..4.5",
+        "yield_deg": "0..30",
+        "material": "petg|pla"
+      },
+      "sources": [
+        "blk_nail_backed_slanted_peeling_lip: Nail-backed slanted peeling lip",
+        "blk_human_fingertip_scoop_under_wedge: Human fingertip scoop-under wedge",
+        "blk_one_way_compliant_fingertip_edge: One-way compliant fingertip edge",
+        "blk_primate_fingernail_leading_edge: Primate fingernail leading edge",
+        "blk_primate_fingernail_scooping_edge: Primate fingernail scooping edge",
+        "blk_duck_lingual_nail_hard_backed_soft_tip: Duck lingual nail hard-backed soft tip",
+        "blk_fingernail_backed_soft_fingertip_pad: Fingernail-backed soft fingertip pad",
+        "blk_replaceable_nail_lip_for_thin_card_scoop: Replaceable nail lip for thin-card scoop",
+        "blk_sheet_insert_edge_with_flattening: Sheet-insert edge with flattening counter-finger",
+        "blk_soft_tpu_fingertip_with_embedded_nail: Soft TPU fingertip with embedded nail",
+        "blk_tilted_finger_asymmetric_scoop: Tilted finger asymmetric scoop",
+        "blk_printed_rigid_tip_nail_prying_flat: Printed rigid tip nail prying flat objects"
+      ]
+    },
+    {
+      "name": "vertebra",
+      "family": "segment",
+      "status": "available",
+      "biology": "brittle-star arm ossicle (Nijs 2026, pp. 30-31, 60-64)",
+      "parameters": {
+        "pitch_mm": "3..20",
+        "height_mm": "6..30",
+        "width_mm": "6..25",
+        "wedge_deg": "30..90",
+        "joint": "round|rectangular|full_width|half_round_lock",
+        "wall_mm": "0.8..3",
+        "infill_pct": "5..100",
+        "material": "tpu95a|petg|pla",
+        "chain": "loops|one_piece",
+        "bridge_mm": "0.8..1.6"
+      },
+      "sources": [
+        "blk_brittle_star_ossicle: Brittle-star arm ossicle",
+        "blk_interphalangeal_rolling_and_gliding: Interphalangeal rolling-and-gliding condyle",
+        "blk_transition_vertebra_process_pair_switch: Transition vertebra process-pair switch"
+      ]
+    },
+    {
+      "name": "wrist",
+      "family": "wrist",
+      "status": "available",
+      "biology": "seahorse tail base",
+      "parameters": {
+        "segments": "2|3",
+        "family": "vertebra",
+        "pitch_mm": "4..16",
+        "servo": "xl330_m288|xc330_m288|xm430_w350"
+      },
+      "sources": [
+        "blk_spring_return_single_tendon_wrist: Spring-return single-tendon wrist",
+        "blk_clock_spring_as_the_tendon_antagonist: Clock spring as the tendon antagonist"
+      ]
+    },
+    {
+      "name": "wrist_buckle_ring",
+      "family": "wrist",
+      "status": "available",
+      "biology": "Buckling honeycomb bimodal-stiffness wrist (Homo sapiens (human wrist; stiffness set by flexor-extensor co-contraction))",
+      "parameters": {
+        "modules": "8..12",
+        "tilt_deg": "5..50",
+        "beam_w_mm": "0.8..1.6",
+        "height_mm": "20..40",
+        "outer_d_mm": "52..63",
+        "material": "tpu95a"
+      },
+      "sources": [
+        "blk_buckling_honeycomb_bimodal_stiffness: Buckling honeycomb bimodal-stiffness wrist"
+      ]
+    },
+    {
+      "name": "wrist_cross_flexure",
+      "family": "wrist",
+      "status": "template",
+      "biology": "Cross-axis flexural pivot wrist joint (None (engineering flexure; two-axis analog of a vertebrate limb joint))",
+      "parameters": {
+        "axes": "1|2",
+        "blade_len_mm": "10..40",
+        "blade_t_mm": "0.8..2.5",
+        "blade_w_mm": "4..15",
+        "taper": "0.4..1",
+        "outer_d_mm": "52..63",
+        "range_deg": "10..45",
+        "material": "petg|pla|tpu95a"
+      },
+      "sources": [
+        "blk_cross_axis_flexural_pivot_wrist_joint: Cross-axis flexural pivot wrist joint"
+      ]
+    },
+    {
+      "name": "wrist_waterbomb",
+      "family": "wrist",
+      "status": "template",
+      "biology": "Constant-force tapered waterbomb panel (none (waterbomb crease pattern; thin-shell post-buckling))",
+      "parameters": {
+        "panels": "3..4",
+        "height_mm": "30..45",
+        "base_mm": "37.5..50",
+        "taper_deg": "0..16",
+        "protrusion_mm": "2..4.5",
+        "crease_mm": "0.4..1.1",
+        "facet_mm": "1.2..2",
+        "material": "tpu95a"
+      },
+      "sources": [
+        "blk_constant_force_tapered_waterbomb_panel: Constant-force tapered waterbomb panel"
+      ]
+    }
+  ]
+}

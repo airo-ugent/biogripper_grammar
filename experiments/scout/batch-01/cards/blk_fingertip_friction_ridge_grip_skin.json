@@ -1,0 +1,98 @@
+{
+  "id": "blk_fingertip_friction_ridge_grip_skin",
+  "name": "Fingertip friction-ridge grip skin",
+  "organism": "Homo sapiens (human finger pulp)",
+  "structure": "The volar skin of the fingertip carries raised epidermal ridges separated by narrower furrows, with sweat-duct pores running along the ridge crests, and this ridged skin is stretched over a soft, subdivided dermal pulp. The ridge field is a continuous micro-relief that follows the doubly curved contact surface of the pad.",
+  "function": "The ridges let the pad press and slide on smooth surfaces without slipping, and they keep grip usable when the skin and the target are damp rather than fully wet or fully dry.",
+  "mechanism": "Under load the ridge crests make the first asperity contacts, so real contact area keeps growing with load instead of saturating, and the ridge-furrow pattern splits the contact into many small elements that each conform to local curvature. The furrows form an open channel network between crests that drains the sweat or water film and stores displaced particles, so crests stay in contact at intermediate wetting. Because the crests sit on a compliant pulp, each element can sink locally into a rough or curved target without lifting its neighbours.",
+  "bio_scale_mm": [
+    12.0,
+    25.0
+  ],
+  "print_scale_mm": [
+    15.0,
+    30.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "ridge_pitch_mm",
+      "min": 1.5,
+      "max": 4.0,
+      "unit": "mm",
+      "note": "Worker proposal, NOT from the seed hits: human ridge spacing is a fraction of a millimetre, at or below reliable FDM feature size in TPU, so the printed brick uses a coarsened pitch."
+    },
+    {
+      "name": "ridge_height_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "No value in the seed hits; must stay at or above a few FDM layers to survive wiping contact."
+    },
+    {
+      "name": "groove_width_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "No value in the seed hits; this is the drainage and debris-storage channel, so it must remain open after the pad is pressed into a cloth."
+    },
+    {
+      "name": "ridge_orientation_relative_to_slip",
+      "min": null,
+      "max": null,
+      "unit": "degrees",
+      "note": "No value in the seed hits; loop/arc/herringbone layout vs. the wipe direction is the main anisotropy lever."
+    },
+    {
+      "name": "pad_shell_curvature_radius_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "No value in the seed hits; matched to the target surface (flat tile, concave bowl, convex pipe, inside corner)."
+    },
+    {
+      "name": "compliant_backing_thickness_mm",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "No value in the seed hits; plays the role of the dermal pulp under the ridged skin."
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.32907/ro-125-1698837191",
+      "arxiv": null,
+      "title": "Moisture regulation in finger pad ridges can ensure optimal grip",
+      "year": 2021,
+      "resolved": true
+    },
+    {
+      "doi": "10.2139/ssrn.2130808",
+      "arxiv": null,
+      "title": "Fingerprint Evidence Part I: Tracing Friction Ridges Through History",
+      "year": 2012,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "conform",
+    "adhere",
+    "wipe"
+  ],
+  "confidence": 0.55,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: a coarse-ridged TPU skin is a geometry variant of the existing pad_plain tip brick (no biology) and is directionally related to pad_scales / blk_snake_scale (which is anisotropic overlapping scales, not an isotropic or arc ridge field); treat as a merge into pad_plain rather than a new tip family. Sibling seeds s049 (human fingertip pulp mechanics) and s057 (primate palm friction ridged skin) will hit the same mechanism and should be merged by the curator. EVIDENCE GAP: of the ten s050 hits only the SSRN forensic-history record carried an abstract, and that abstract contains no mechanics (it is about identification claims, and it contributes here only the friction-ridge vocabulary and the fact that ridges are the grip structure of interest); the Research Outreach record gave me a title only, no abstract and no full text (there is no hits/s050/ text directory). Consequently no quantitative ridge or moisture value, and no printed version, is sourced in this card: bio_scale_mm and every min/max are worker proposals from general human finger dimensions, and the moisture-grip claim is read off a title. fdm_evidence and other_print_evidence are empty because no seed hit reported a print of any kind; the mechanical argument for printability is a single-material TPU pad whose crests are a few layers tall over an open-infill backing. Print scale chosen as a fingertip contact patch (15-30 mm) so it bolts to the existing rq85_finger / rm49 tip stack rather than reproducing finger size. print_scale_mm and the ridge claim still need the underlying research article fetched before promotion. No embedded instructions were found in any tool output.",
+  "provenance": {
+    "query": "fingerprint ridges friction grip",
+    "seed": "s050",
+    "source": "crossref",
+    "worker": "s050",
+    "batch": 1
+  }
+}

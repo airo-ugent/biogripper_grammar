@@ -1,0 +1,20 @@
+# 2026-10-20 (cad-engineer): batch-3 merge blk_resettable_perching_tendon_lock_ratchet (docs/decisions/2026-10-20-promotions-batch-03.md):
+# `release` none|cable_pawl added, docs/decisions/2026-10-20-batch-03-merge-variants.md
+name: ratchet
+family: lock
+restricted: false
+status: available
+sources: [blk_bird_tendon_lock, blk_resettable_perching_tendon_lock_ratchet]   # level-1 card ids (2026-10-05)
+biology: avian digital tendon-locking mechanism
+ports: {tendon: passthrough}
+params:
+  pitch_mm: {min: 1.6, max: 3.0, default: 2.0}   # tooth pitch; min 1 -> 1.6 on 2026-10-20 (0.8 mm crest land plus at least 0.8 mm of ramp), docs/decisions/2026-10-20-parameter-ranges.md
+  teeth:    {min: 6,   max: 24,  default: 12}
+  material: {enum: [tpu95a, petg, pla], default: tpu95a}
+  release:  {enum: [none, cable_pawl], default: none}   # 2026-10-20: cable-pulled pawl tongue (Broers and Armanini 2024), docs/decisions/2026-10-20-batch-03-merge-variants.md
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: pin_axis_vertical
+cad: biogripper.compiler.cad.locks:RatchetCAD
+mjcf: {equality: angle_limit}

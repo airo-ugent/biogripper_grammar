@@ -1,0 +1,323 @@
+--- a/fetch_inspiration.py
++++ b/fetch_inspiration.py
+@@ -4,6 +4,11 @@
+ Approved by Raman on 2026-10-16: only a short organism search term from unrestricted cards is
+ sent to en.wikipedia.org. Incremental: a key already in the index is skipped unless its query
+ changed or --refresh is given. Negative results are cached too. The repo is only read.
++
++Corrections (2026-10-20): an optional JSON file {key: {query, reason}} from the biogripper image
++audit overrides the search term per key; a null query means "no image". Entries written from a
++correction carry "correction": <file name> in the index. --refresh-corrected redoes every
++corrected key that does not yet record that correction.
+ """
+ 
+ from __future__ import annotations
+@@ -26,8 +31,28 @@
+ DEFAULT_CACHE = HERE / "cache" / "inspiration"
+ API = "https://en.wikipedia.org/w/api.php"
+ USER_AGENT = "biogripper-dashboard/1.0 (local lab dashboard; python urllib)"
+-SKIP = re.compile(r"^\s*(none|no\b|not\b|n/a|nothing|engineered|abstract|generic|unknown|unspecified|-)", re.I)
++SKIP = re.compile(r"^\s*(none|no\b|not\b|n/a|nothing|engineered|abstract|generic|unknown|unspecified|unnamed|-)", re.I)
+ SPLIT = re.compile(r"\s*(?:\(|,|;|:|/| - | — | – |\bvia\b)")
++# A citation inside parentheses, not anatomy: "(Nijs 2026, pp. 30-31)", "(SpiRobs, arXiv 2303.09861)".
++CITATION = re.compile(r"\b(?:19|20)\d\d\b|arxiv|\bdoi\b|\bfigs?\.|\bpp?\.\s*\d|et al", re.I)
++# A detail that describes the source or the scout, not the organism (audit rule 2).
++METADATA = re.compile(
++    r"\b(?:analog\w*|abstract\w*|sources?|named|stated|benchmark\w*|scout\w*|my|tested|used|copied|et al)\b"
++    r"|\be\.g\.|\bn\s*=|\bfigs?\.|\bpp\.|arxiv|\b(?:1[89]|20)\d\d\b", re.I)
++# A leading "Genus species" (not a family or order, not "Remora fishes" or "Poaceae and").
++BINOMIAL = re.compile(
++    r"^((?![A-Z][a-z]+(?:idae|inae|oidea|aceae|ptera|poda|formes)\b)[A-Z][a-z]{2,}"
++    r" (?!(?:and|or|with|from|of|the|spp|sp|species|larvae?|fish(?:es)?|nymphs?|adults?|workers?)\b)[a-z]{3,})"
++    r"(?=$|\s*[(,;:]|\s+and\b|\s+[A-Z0-9])")
++HUMAN = re.compile(r"^(?:Homo sapiens|Homo\b|Humans?\b|Primates\b)")
++# Class or higher: searched only as the last resort (audit rule 7).
++HIGH_TAXA = {
++    "vertebrata", "invertebrata", "chordata", "tetrapoda", "mammalia", "aves", "reptilia", "amphibia",
++    "actinopterygii", "chondrichthyes", "arthropoda", "hexapoda", "insecta", "arachnida", "crustacea",
++    "mollusca", "gastropoda", "bivalvia", "cephalopoda", "echinodermata", "annelida", "cnidaria",
++    "animalia", "metazoa", "plantae", "eukaryota", "bacteria",
++}
++BAD_TITLE = re.compile(r"^(?:List of|Lists of|Outline of|Glossary of|Index of|\d{3,4}s? in )|\(disambiguation\)$")
+ 
+ 
+ def clean(phrase: str) -> str:
+@@ -36,27 +61,110 @@
+     return " ".join(phrase.split()).strip(" .'\"")
+ 
+ 
++def normalise(raw: str) -> str:
++    """One line, citations in parentheses stripped (audit rule 8), and the organism of a brick-style
++    "Title (Organism (detail))" text unwrapped."""
++    text = " ".join(txt(raw).split()).strip(" .'\"")
++
++    def uncite(match):  # drop the ";" clauses of a parenthetical that cite a source
++        kept = [part for part in re.split(r"\s*;\s*", match.group(1)) if part and not CITATION.search(part)]
++        return f" ({'; '.join(kept)})" if kept else ""
++    text = re.sub(r"\s*\(([^()]*)\)", uncite, text).strip(" .,;'\"")
++    start, depth, nested = text.find("("), 0, False
++    for pos in range(max(start, 0), len(text) if start >= 0 else 0):
++        depth += {"(": 1, ")": -1}.get(text[pos], 0)
++        nested = nested or depth > 1
++        if depth == 0:
++            return text[start + 1:pos].strip(" .'\"") if nested else text
++    return text
++
++
++def is_high_taxon(term: str | None) -> bool:
++    return bool(term) and term.split()[0].lower().strip(",;") in HIGH_TAXA
++
++
+ def query_for(raw: str) -> str | None:
+     """The PART first: the parenthetical detail ("thumb metacarpophalangeal joint", "lepidotrichia",
+-    "Rattus norvegicus mystacial vibrissae"); the lead taxon only when the card names no detail."""
+-    text = " ".join(txt(raw).split()).strip(" .'\"")
+-    if not text or SKIP.match(text):
++    "Rattus norvegicus mystacial vibrissae"); the lead taxon only when the card names no detail.
++    Audit rules (2026-10-17): citations stripped; no term for a card that names only an analogue;
++    a Homo sapiens card goes to the ANATOMY article first; a leading binomial beats a common name
++    in the parentheses; a detail that is metadata or a class-level taxon is not searched."""
++    text = normalise(raw)
++    if not text or SKIP.match(text) or re.search(r"\banalog", text.split("(", 1)[0], re.I):
+         return None
+     inside = re.search(r"\(([^()]*)\)", text)
+-    if inside:
+-        detail = clean(re.split(r"[;:]", inside.group(1), 1)[0])
+-        if len(detail) > 3 and not SKIP.match(detail):
+-            return detail[:80]
+-    return fallback_for(text)
++    detail = clean(re.split(r"[;:]", inside.group(1), 1)[0]) if inside else ""
++    usable = (len(detail) > 3 and not SKIP.match(detail) and not METADATA.search(detail)
++              and not is_high_taxon(detail))
++    if HUMAN.match(text):
++        part = anatomy_for(detail if usable else None) or anatomy_for(text)
++        if part:
++            return part
++    binomial = BINOMIAL.match(text)
++    latin_detail = usable and re.fullmatch(r"[A-Z][a-z]+(?: [a-z]+)?", detail)  # "Tree frogs (Rhacophoridae)"
++    if binomial and not latin_detail and not HUMAN.match(text) and not is_high_taxon(binomial.group(1)):
++        return binomial.group(1)
++    if usable:
++        return detail[:80]
++    lead = fallback_for(text)
++    if is_high_taxon(lead):  # "Vertebrata skeletal muscle-tendon unit": the part, the class only last
++        return anatomy_for(text) or " ".join(lead.split()[1:])[:80] or lead
++    return lead
+ 
+ 
+ def fallback_for(raw: str) -> str | None:
+     """The plain lead term (the animal, e.g. "Ophiuroidea"), used when the part query finds nothing."""
+-    text = " ".join(txt(raw).split()).strip(" .'\"")
++    text = normalise(raw)
+     lead = SPLIT.split(text, 1)[0].strip(" .'\"") if text else ""
+     return lead[:80] if lead and not SKIP.match(lead) else None
+ 
+ 
++def candidates_for(query: str | None, raw: str) -> list[str]:
++    """Search terms in order: the query, the lead taxon, the anatomy article (human or class-level cards
++    only, so an octopus arm never becomes Arm), a class-level taxon last."""
++    terms, last = [], []
++    lead = fallback_for(raw)
++    human = bool(HUMAN.match(normalise(raw))) or is_high_taxon(lead)
++    for term in (query, lead, (anatomy_for(query) or anatomy_for(raw)) if human else None):
++        if term and term not in terms and term not in last:
++            (last if is_high_taxon(term) and term != query else terms).append(term)
++    return terms + last
++
++
++def stems(text: str | None) -> set[str]:
++    words = re.findall(r"[a-z]+", txt(text).lower())
++    return {w[:5] for w in words if len(w) >= 4} | {w for w in words if 2 < len(w) < 4 and w not in {"the", "and", "for"}}
++
++
++def plausible(term: str, found: dict) -> bool:
++    """Audit rule 4: the article title shares a word stem with the search term."""
++    return bool(stems(term) & stems(found.get("title")))
++
++
++def bad_page(found: dict | None) -> bool:
++    """Audit rule 5: list, outline, glossary, "<year> in" and disambiguation pages are never used."""
++    return bool(found) and (bool(found.get("disambiguation")) or bool(BAD_TITLE.search(txt(found.get("title")))))
++
++
++def load_corrections(path: Path | None) -> tuple[dict, str | None]:
++    """{key: query or None} from the audit's corrections file; ({}, None) when there is none."""
++    if path is None or not Path(path).is_file():
++        return {}, None
++    try:
++        data = json.loads(Path(path).read_text(encoding="utf-8"))
++    except (ValueError, OSError) as exc:
++        warn(f"corrections {path}: {exc}")
++        return {}, None
++    table = {key: (txt(value.get("query")).strip() or None) for key, value in data.items()
++             if isinstance(value, dict) and "query" in value} if isinstance(data, dict) else {}
++    return table, Path(path).name
++
++
++def newest_corrections(repo: Path) -> Path | None:
++    found = sorted((repo / "experiments" / "dashboard").glob("image-corrections-*.json"))
++    return found[-1] if found else None
++
++
+ def cards(repo: Path):
+     """Yield (key, organism text) for every unrestricted block and brick."""
+     for path in sorted((repo / "grammar" / "blocks").glob("*.md")):
+@@ -96,7 +204,8 @@
+ def lookup(query: str) -> dict | None:
+     params = {
+         "action": "query", "generator": "search", "gsrsearch": query, "gsrlimit": 1, "gsrnamespace": 0,
+-        "prop": "pageimages|info", "pithumbsize": 480, "inprop": "url", "format": "json", "formatversion": 2,
++        "prop": "pageimages|info|pageprops", "ppprop": "disambiguation", "pithumbsize": 480, "inprop": "url",
++        "format": "json", "formatversion": 2,
+     }
+     data = json.loads(get(API + "?" + urllib.parse.urlencode(params)).decode("utf-8"))
+     pages = data.get("query", {}).get("pages", [])
+@@ -104,21 +213,28 @@
+         return None
+     page = pages[0]
+     return {"title": page.get("title"), "page": page.get("fullurl"),
+-            "thumb": page.get("thumbnail", {}).get("source")}
++            "thumb": page.get("thumbnail", {}).get("source"),
++            "disambiguation": "disambiguation" in page.get("pageprops", {})}
+ 
+ 
+ GENERIC_TITLES = {"Human", "Homo sapiens", "Mammal", "Vertebrate", "Primate", "Animal", "Organism"}
+ ANATOMY = [  # (pattern in the query, Wikipedia article) - first match wins
++    (r"extensor (?:hood|expansion)", "Extensor expansion"),
++    (r"tendon sheath|flexor sheath|annular|pulley", "Tendon sheath"),
++    (r"carpal tunnel", "Carpal tunnel"),
++    (r"intervertebral|\bdiscs?\b", "Intervertebral disc"), (r"cervical", "Cervical vertebrae"),
++    (r"\bnails?\b", "Nail (anatomy)"), (r"heel|plantar|fat pad", "Heel"), (r"proprioc", "Proprioception"),
+     (r"thumb|carpometacarpal|trapeziometacarpal", "Thumb"),
+-    (r"wrist|radiocarpal|carpus|carpal|midcarpal", "Wrist"),
+-    (r"fingertip|finger ?pad|pulp|glabrous|fingerprint|nail", "Finger"),
++    (r"wrist|radiocarpal|carpus|(?<!meta)carpal|midcarpal", "Wrist"),
++    (r"fingertip|finger ?pad|pulp|glabrous|fingerprint", "Finger"),
+     (r"finger|phalan|digit|interphalangeal|metacarpophalangeal|\b(mcp|pip|dip)\b|knuckle", "Finger"),
+     (r"flexor|extensor|tendon|retinacul|pulley|sheath|lumbrical|interosse", "Tendon"),
+-    (r"heel", "Heel"), (r"elbow", "Elbow"), (r"knee|tibiofemoral|condyl", "Knee"),
++    (r"elbow", "Elbow"), (r"knee|tibiofemoral|condyl", "Knee"),
+     (r"shoulder|upper limb|\barm\b|\blimb\b", "Arm"),
+     (r"vertebra|cervical|intervertebral|disc", "Vertebral column"),
+     (r"tongue|papilla", "Tongue"), (r"skin|mechanoreceptor|receptor|afferent|cutaneous", "Skin"),
+     (r"hand|palm|metacarpal|grasp|pinch|synergy|prehension", "Hand"),
++    (r"muscle", "Skeletal muscle"),
+ ]
+ 
+ 
+@@ -141,8 +257,20 @@
+     parser.add_argument("--limit", type=int, default=0, help="stop after this many lookups (0 = no limit)")
+     parser.add_argument("--delay", type=float, default=1.2, help="seconds between requests (Wikimedia limits bursts)")
+     parser.add_argument("--refresh", action="store_true", help="redo every key, not only new or changed ones")
++    parser.add_argument("--corrections", type=Path, default=None,
++                        help="audit corrections JSON {key: {query, reason}} (default: the newest "
++                             "REPO/experiments/dashboard/image-corrections-*.json; 'none' to ignore)")
++    parser.add_argument("--refresh-corrected", action="store_true", dest="refresh_corrected",
++                        help="redo every corrected key whose index entry does not yet record the correction")
+     args = parser.parse_args(argv)
+ 
++    repo = args.repo.expanduser()
++    if args.corrections is not None and str(args.corrections).lower() == "none":
++        corrections_path = None
++    else:
++        corrections_path = args.corrections.expanduser() if args.corrections else newest_corrections(repo)
++    corrections, correction_name = load_corrections(corrections_path)
++
+     cache = args.cache.expanduser()
+     cache.mkdir(parents=True, exist_ok=True)
+     index_path = cache / "index.json"
+@@ -151,11 +279,17 @@
+     def save():
+         index_path.write_text(json.dumps(index, indent=1, sort_keys=True), encoding="utf-8")
+ 
+-    done = hits = skipped = errors = 0
+-    for key, raw in cards(args.repo.expanduser()):
++    done = hits = skipped = errors = corrected = 0
++    for key, raw in cards(repo):
+         query = query_for(raw)
++        correction = None
++        # A correction applies unless the card names no organism (no analogue images, audit rule).
++        if key in corrections and (query is not None or corrections[key] is None):
++            query, correction = corrections[key], correction_name
+         entry = index.get(key)
+-        if (entry and not args.refresh and entry.get("query") == query and not entry.get("error")
++        stale_correction = bool(correction) and args.refresh_corrected and entry and entry.get("correction") != correction
++        if (entry and not args.refresh and not stale_correction and entry.get("query") == query
++                and not entry.get("error")
+                 and (entry.get("title") not in GENERIC_TITLES or entry.get("refined"))):
+             continue  # cached (positive or negative) for the same query
+         if args.limit and done >= args.limit:
+@@ -163,17 +297,27 @@
+         done += 1
+         record = {"query": query, "title": None, "page": None, "file": None,
+                   "fetched": datetime.now().astimezone().isoformat(timespec="seconds")}
++        if correction:
++            record["correction"] = correction
++            corrected += 1
+         if query is None:
+             skipped += 1
+             index[key] = record
+             continue
+         try:
+-            found = lookup(query)
+-            time.sleep(args.delay)
+-            alt = fallback_for(raw)
+-            if not (found and found.get("thumb")) and alt and alt != query:
+-                found = lookup(alt)
++            found = illustrated = first = None
++            for term in candidates_for(query, raw):  # audit rules 4 and 5: retry on an implausible or list page
++                hit = lookup(term)
+                 time.sleep(args.delay)
++                if not hit or bad_page(hit):
++                    continue
++                first = first or hit
++                if hit.get("thumb"):
++                    if plausible(term, hit):
++                        found = hit
++                        break
++                    illustrated = illustrated or hit
++            found = found or illustrated or first  # nothing plausible: keep the first usable hit (retry, not drop)
+             if found and found.get("title") in GENERIC_TITLES:
+                 record["refined"] = True  # the anatomy retry was attempted; do not redo it every run
+                 part = anatomy_for(query) or anatomy_for(raw)
+@@ -200,7 +344,8 @@
+             save()
+     save()
+     with_image = sum(1 for e in index.values() if e.get("file"))
+-    print(f"inspiration: {done} looked up, {hits} images, {skipped} no organism, {errors} errors; "
++    print(f"inspiration: {done} looked up ({corrected} from {correction_name or 'no corrections file'}), "
++          f"{hits} images, {skipped} no organism, {errors} errors; "
+           f"index {len(index)} keys, {with_image} with image; cache {cache}")
+     return 0
+ 
+--- a/README.md
++++ b/README.md
+@@ -47,6 +47,28 @@
+ shows them as block tiles and in the detail panes with a link to the article. The run is
+ incremental; `--refresh` redoes everything, `--limit N` caps one run.
+ 
++Search rules from the image audit of 2026-10-17 (`REPO/experiments/dashboard/image-audit-2026-10-17.md`):
++citations in parentheses ("Nijs 2026, pp. 30-31", "arXiv 2502.04190") are stripped; a detail that
++describes the source rather than the organism ("abstracted", "analogy proposed by this scout",
++"n = 5", a year) is not searched; a leading binomial ("Asterias rubens") beats a common name in
++the parentheses; Homo sapiens cards go to the `ANATOMY` article first (Wrist, Tendon sheath,
++Heel, Nail (anatomy), ...); a class or higher taxon ("Vertebrata") is searched last; a card that
++names only an analogue gets no image. A hit on a "List of", "Outline of", "Glossary of",
++"<year> in" or disambiguation page is never used, and a hit whose title shares no word stem
++with the search term triggers a retry with the next term (the hit is kept if nothing better
++turns up).
++
++Corrections: the fetcher reads the newest `REPO/experiments/dashboard/image-corrections-*.json`
++(`{key: {query, reason}}`; `--corrections FILE` picks another, `--corrections none` ignores
++it). A key listed there is searched with the corrected term; a `null` term means no image. A
++correction for a card whose organism is "none" is ignored (no analogue images). Index entries
++written from a correction carry `"correction": "<file name>"`. After a new corrections file:
++
++    python3 fetch_inspiration.py --refresh-corrected
++
++redoes every corrected key whose entry does not yet record that file (and, as usual, every
++key whose search term changed).
++
+ ## Hourly rebuild
+ 
+ Cron line (installed with `crontab -e`): fetch up to 100 new photos, then rebuild.

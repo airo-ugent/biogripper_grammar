@@ -1,0 +1,92 @@
+{
+  "id": "blk_mineral_reinforced_hook_wall",
+  "name": "Mineral-reinforced hook wall",
+  "organism": "Galium aparine, Arctium minus and Cynoglossum officinale diaspore hooks (epizoochorous plants)",
+  "structure": "Single hooks of three unrelated hook-bearing species, compared by SEM with energy-dispersive X-ray element mapping and nanoindentation: they differ in microstructure and in where within the wall silicon and calcium accumulate, so the same hooked-cone shape carries a different local material content in each species.",
+  "function": "Mineral reinforcement lowers the risk that an interlocked hook bends flat or breaks before the diaspore is carried off, which is why hooks that must catch reliably are reinforced at all.",
+  "mechanism": "Mechanical properties follow the mineralization pattern rather than the shape alone: elastic modulus and hardness are reported to decrease along the series C. officinale, then G. aparine, then A. minus, so the same interlock duty is met with quite different wall stiffness. Within one hook the radial and longitudinal directions differ, i.e. the wall is mechanically anisotropic, so a hook is stiff against being flattened sideways but compliant enough along its own length to bend and slip over a fibre. A print cannot change its chemistry locally, so the same two levers have to be bought with geometry: graded wall thickness, infill density and lay-up direction, or a second stiffer material only at the tip.",
+  "bio_scale_mm": [
+    0.2,
+    3.0
+  ],
+  "print_scale_mm": [
+    5.0,
+    20.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "modulus spread between species' hooks",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "the abstract gives an ordering (C. officinale > G. aparine > A. minus), not values; a printed template should sweep three filament or infill settings and record the same ordering of hold force"
+    },
+    {
+      "name": "radial-to-longitudinal stiffness anisotropy",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "reported as present in every single hook, not quantified in the abstract; in a print it is set by wall build direction vs hook length"
+    },
+    {
+      "name": "printed hook wall thickness (proposed)",
+      "min": 0.4,
+      "max": 1.6,
+      "unit": "mm",
+      "note": "proposed local span: thick at the tip, thin at the neck, one perimeter, as the FDM stand-in for a mineral gradient"
+    },
+    {
+      "name": "printed infill fraction (proposed)",
+      "min": 0,
+      "max": 100,
+      "unit": "%",
+      "note": "proposed: the second stiffness knob available in one print"
+    },
+    {
+      "name": "hook height (proposed copy)",
+      "min": 3,
+      "max": 10,
+      "unit": "mm",
+      "note": "proposed; the species' own hook sizes are not stated in the abstract"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.actbio.2024.07.041",
+      "arxiv": null,
+      "title": "Comparative study on mechanical properties and biomineralization of hooks in the diaspores of three epizoochorous plant species",
+      "year": 2024,
+      "resolved": true
+    },
+    {
+      "doi": "10.2495/dn020151",
+      "arxiv": null,
+      "title": "Natural Hook-and-loop Fasteners: Anatomy, Mechanical Properties, And Attachment Force Of The Jointed Hooks Of The Galium Aparine Fruit",
+      "year": 2002,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "adhere",
+    "capture",
+    "lock",
+    "stiffen"
+  ],
+  "confidence": 0.45,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: Arctium minus is already the organism of blk_burdock_burr_hooked_bract_array, and G. aparine hooks are covered by cards 1-3 here; what this card adds is a cross-species material rule - equal shape, unequal wall - plus the within-hook radial/longitudinal anisotropy, which is the argument for building a hook so its wall is stiffer sideways than along its length. It also reinforces card 2's point that the hook body is far stiffer (2.02-23.2 GPa) than any single filament print, so the joint, not the shaft, is what a print must supply. DOUBT: I had only the abstract, and in the OpenAlex record the comparison signs of the modulus/hardness series were stripped from the text, so the ordering is read from the sentence 'decrease in the series' and should be checked against the paper's figures before use; no nanoindentation values are quoted here. Sizes are inference (the abstract gives none). This is a design rule, not a parameterised template, hence the low confidence.",
+  "provenance": {
+    "query": "Galium aparine hooks attachment",
+    "seed": "o005",
+    "source": "openalex",
+    "worker": "o005",
+    "batch": 2
+  }
+}

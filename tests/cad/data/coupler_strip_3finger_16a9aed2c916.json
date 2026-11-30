@@ -1,0 +1,634 @@
+{
+  "grammar_version": "0.1",
+  "mount": {
+    "type": "iso50",
+    "params": {}
+  },
+  "hub": {
+    "type": "palm",
+    "params": {
+      "finger_count": 3,
+      "spacing_mm": 40.58,
+      "angle_deg": 23,
+      "diameter_mm": 89.44,
+      "material": "petg"
+    }
+  },
+  "wrist": null,
+  "fingers": [
+    {
+      "root": {
+        "type": "finger_root",
+        "params": {
+          "base_h_mm": 27,
+          "base_w_mm": 19,
+          "angle_deg": -1,
+          "material": "tpu95a"
+        }
+      },
+      "taper": {
+        "type": "taper",
+        "params": {
+          "kind": "log_spiral",
+          "ratio": 0.92
+        }
+      },
+      "segments": [
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 16.14,
+            "height_mm": 15.76,
+            "width_mm": 24.49,
+            "wedge_deg": 88,
+            "joint": "half_round_lock",
+            "wall_mm": 0.93,
+            "infill_pct": 87,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 14.86,
+            "height_mm": 15.76,
+            "width_mm": 24.49,
+            "wedge_deg": 88,
+            "joint": "half_round_lock",
+            "wall_mm": 0.93,
+            "infill_pct": 87,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 13.67,
+            "height_mm": 15.76,
+            "width_mm": 24.49,
+            "wedge_deg": 88,
+            "joint": "half_round_lock",
+            "wall_mm": 0.93,
+            "infill_pct": 87,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 12.85,
+            "height_mm": 15.76,
+            "width_mm": 24.49,
+            "wedge_deg": 88,
+            "joint": "half_round_lock",
+            "wall_mm": 0.93,
+            "infill_pct": 87,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 12.85,
+            "height_mm": 15.76,
+            "width_mm": 24.49,
+            "wedge_deg": 88,
+            "joint": "half_round_lock",
+            "wall_mm": 0.93,
+            "infill_pct": 87,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 12.85,
+            "height_mm": 15.76,
+            "width_mm": 24.49,
+            "wedge_deg": 88,
+            "joint": "half_round_lock",
+            "wall_mm": 0.93,
+            "infill_pct": 87,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 12.85,
+            "height_mm": 15.76,
+            "width_mm": 24.49,
+            "wedge_deg": 88,
+            "joint": "half_round_lock",
+            "wall_mm": 0.93,
+            "infill_pct": 87,
+            "material": "tpu95a"
+          }
+        }
+      ],
+      "locks": [
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 4.68,
+            "chamfer_mm": 0.88,
+            "engage_deg": 18
+          },
+          "after": 0
+        },
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 3.7,
+            "chamfer_mm": 1.3,
+            "engage_deg": 11
+          },
+          "after": 1
+        },
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 6.77,
+            "chamfer_mm": 1.37,
+            "engage_deg": 9
+          },
+          "after": 2
+        }
+      ],
+      "tip": {
+        "type": "pad_microspine",
+        "params": {
+          "length_mm": 30.84,
+          "rows": 2,
+          "spines_per_row": 6,
+          "pitch_mm": 5.51,
+          "rake_deg": 39,
+          "protrusion_mm": 2.46,
+          "hinge_mm": 1.88,
+          "hook": "steel_insert"
+        }
+      },
+      "tendons": [
+        {
+          "actuator": {
+            "type": "coupler",
+            "params": {
+              "servo": "xl330_m288"
+            }
+          },
+          "anchor_segment": 6,
+          "route": {
+            "type": "route",
+            "params": {
+              "channel_mm": 4.6,
+              "offset_mm": 2,
+              "tendon": "tpu_strip"
+            }
+          }
+        }
+      ],
+      "antagonist": {
+        "type": "return_strip",
+        "params": {
+          "thickness_mm": 2.09,
+          "pretension_n": 19,
+          "rest_curl_deg": 27,
+          "material": "petg"
+        }
+      }
+    },
+    {
+      "root": {
+        "type": "finger_root",
+        "params": {
+          "base_h_mm": 14,
+          "base_w_mm": 25,
+          "angle_deg": -7,
+          "material": "tpu95a"
+        }
+      },
+      "taper": {
+        "type": "taper",
+        "params": {
+          "kind": "log_spiral",
+          "ratio": 0.901
+        }
+      },
+      "segments": [
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 20.0,
+            "height_mm": 25.22,
+            "width_mm": 22.9,
+            "wedge_deg": 37,
+            "joint": "half_round_lock",
+            "wall_mm": 2.77,
+            "infill_pct": 42,
+            "material": "pla"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 20.0,
+            "height_mm": 25.22,
+            "width_mm": 22.9,
+            "wedge_deg": 37,
+            "joint": "half_round_lock",
+            "wall_mm": 2.77,
+            "infill_pct": 42,
+            "material": "pla"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 18.07,
+            "height_mm": 25.22,
+            "width_mm": 22.9,
+            "wedge_deg": 37,
+            "joint": "half_round_lock",
+            "wall_mm": 2.77,
+            "infill_pct": 42,
+            "material": "pla"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 16.28,
+            "height_mm": 25.22,
+            "width_mm": 22.9,
+            "wedge_deg": 37,
+            "joint": "half_round_lock",
+            "wall_mm": 2.77,
+            "infill_pct": 42,
+            "material": "pla"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 14.66,
+            "height_mm": 25.22,
+            "width_mm": 22.9,
+            "wedge_deg": 37,
+            "joint": "half_round_lock",
+            "wall_mm": 2.77,
+            "infill_pct": 42,
+            "material": "pla"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 13.21,
+            "height_mm": 25.22,
+            "width_mm": 22.9,
+            "wedge_deg": 37,
+            "joint": "half_round_lock",
+            "wall_mm": 2.77,
+            "infill_pct": 42,
+            "material": "pla"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 11.9,
+            "height_mm": 25.22,
+            "width_mm": 22.9,
+            "wedge_deg": 37,
+            "joint": "half_round_lock",
+            "wall_mm": 2.77,
+            "infill_pct": 42,
+            "material": "pla"
+          }
+        }
+      ],
+      "locks": [
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 6.32,
+            "chamfer_mm": 1.27,
+            "engage_deg": 13
+          },
+          "after": 0
+        },
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 5.62,
+            "chamfer_mm": 0.54,
+            "engage_deg": 9
+          },
+          "after": 1
+        },
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 6.28,
+            "chamfer_mm": 0.55,
+            "engage_deg": 14
+          },
+          "after": 2
+        }
+      ],
+      "tip": {
+        "type": "pad_scales",
+        "params": {
+          "length_mm": 21.42,
+          "scale_pitch_mm": 3.43,
+          "material": "pla"
+        }
+      },
+      "tendons": [
+        {
+          "actuator": {
+            "type": "coupler",
+            "params": {
+              "servo": "xl330_m288"
+            }
+          },
+          "anchor_segment": 6,
+          "route": {
+            "type": "route",
+            "params": {
+              "channel_mm": 4.09,
+              "offset_mm": 5,
+              "tendon": "tpu_strip"
+            }
+          }
+        }
+      ],
+      "antagonist": {
+        "type": "return_strip",
+        "params": {
+          "thickness_mm": 4.45,
+          "pretension_n": 0,
+          "rest_curl_deg": 15,
+          "material": "petg"
+        }
+      }
+    },
+    {
+      "root": {
+        "type": "finger_root",
+        "params": {
+          "base_h_mm": 15,
+          "base_w_mm": 18,
+          "angle_deg": -9,
+          "material": "pla"
+        }
+      },
+      "taper": {
+        "type": "taper",
+        "params": {
+          "kind": "log_spiral",
+          "ratio": 0.9
+        }
+      },
+      "segments": [
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 20.0,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 20.0,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 20.0,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 18.52,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 16.68,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 15.02,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 13.53,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 12.18,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 10.97,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 9.88,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        },
+        {
+          "type": "vertebra",
+          "params": {
+            "pitch_mm": 9.12,
+            "height_mm": 20.96,
+            "width_mm": 21.71,
+            "wedge_deg": 59,
+            "joint": "full_width",
+            "wall_mm": 2.29,
+            "infill_pct": 77,
+            "material": "tpu95a"
+          }
+        }
+      ],
+      "locks": [
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 7.08,
+            "chamfer_mm": 0.6,
+            "engage_deg": 19
+          },
+          "after": 0
+        },
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 6.78,
+            "chamfer_mm": 1.51,
+            "engage_deg": 9
+          },
+          "after": 1
+        },
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 7.84,
+            "chamfer_mm": 1.96,
+            "engage_deg": 13
+          },
+          "after": 2
+        },
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 5.11,
+            "chamfer_mm": 1.42,
+            "engage_deg": 10
+          },
+          "after": 3
+        },
+        {
+          "type": "intervertebral",
+          "params": {
+            "boss_r_mm": 5.7,
+            "chamfer_mm": 1.53,
+            "engage_deg": 15
+          },
+          "after": 4
+        }
+      ],
+      "tip": {
+        "type": "pad_microspine",
+        "params": {
+          "length_mm": 16.11,
+          "rows": 2,
+          "spines_per_row": 7,
+          "pitch_mm": 4.12,
+          "rake_deg": 45,
+          "protrusion_mm": 5.59,
+          "hinge_mm": 2.31,
+          "hook": "steel_insert"
+        }
+      },
+      "tendons": [
+        {
+          "actuator": {
+            "type": "coupler",
+            "params": {
+              "servo": "xl330_m288"
+            }
+          },
+          "anchor_segment": 10,
+          "route": {
+            "type": "route",
+            "params": {
+              "channel_mm": 4.21,
+              "offset_mm": 3,
+              "tendon": "tpu_strip"
+            }
+          }
+        }
+      ],
+      "antagonist": {
+        "type": "return_strip",
+        "params": {
+          "thickness_mm": 2.31,
+          "pretension_n": 23,
+          "rest_curl_deg": 18,
+          "material": "petg"
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "agent": "human",
+    "worker": null,
+    "round": 0,
+    "parent": null
+  }
+}

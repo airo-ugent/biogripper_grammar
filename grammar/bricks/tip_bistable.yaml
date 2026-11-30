@@ -1,0 +1,47 @@
+# 2026-10-21 (cad-engineer): batch-4 merges. `frame` none | pla | petg (blk_print_biased_tpu_sinusoidal_bistable,
+# Weaver and Mailen 2025): with pla or petg the leaf (`material`) is a separate part pressed into slots in a rigid
+# frame part (no printed bond); `material` loses pla (blk_filament_choice_for_printed_bistable: 5 to 21 cycles to
+# failure in PLA against 210 to 321 in PETG, inside one gripper's 120 trials); `tpu95a` with `frame: none` has no
+# rigid restraint and needs coupon bs_tpu_none to show a snap (TipBistableCAD.snap_restraint); the leaf prints in
+# the state it returns to (rest, crown proud) in both routes. docs/decisions/2026-10-21-tip_bistable-frame.md
+# 2026-10-20 (cad-engineer): `bench: pitch_holdoff: exempt` (no geometry or range change); the crown stands
+# proud of the end blocks by design, docs/decisions/2026-10-20-tip-template-fixes.md
+# 2026-10-20 (cad-engineer): batch-3 merges blk_prestressed_ribbon_snap_pinch_cloth_cusp and
+# blk_bistable_snap_pinch_gathers_fabric_cusp (`form` ribbon_pair) are an open variant (a prestressed PETG ribbon pair
+# of 20 to 40 mm prestress does not fit the 8 to 30 mm tip); blk_flytrap_lobe_fdm_printed_in_tpe supports the snap_n
+# thickness law (0.6 to 1.5 mm); no change, docs/decisions/2026-10-20-batch-03-merge-variants.md
+# 2026-10-16: pin_holes(p) query for the joint links, docs/decisions/2026-10-16-chain-joint-links.md (no geometry change)
+name: tip_bistable
+family: tip
+restricted: false
+status: available
+sources: [blk_venus_flytrap, blk_thumb_index_snap_pinch_for_limp_sheets, blk_bistable_snap_pinch_gathers_fabric_cusp, blk_flytrap_lobe_fdm_printed_in_tpe, blk_prestressed_ribbon_snap_pinch_cloth_cusp, blk_filament_choice_for_printed_bistable, blk_preshaped_curved_beam_with_stop_blocks, blk_print_biased_tpu_sinusoidal_bistable, blk_venus_flytrap_bistable_snap_lobe]   # level-1 card ids (2026-10-05)
+biology: Venus flytrap bistable leaf
+ports: {mech_in: pin2}
+params:
+  snap_n:    {min: 1, max: 10, default: 4}   # snap-through force in N at the pad centre (target); the template prints the leaf 0.5 + 0.1 x snap_n mm thick (0.6 to 1.5 mm), a law the Task 18 coupon calibrates; docs/decisions/2026-10-14-task-12-templates.md
+  material:  {enum: [tpu95a, petg], default: tpu95a}   # the leaf; pla dropped 2026-10-21 (5 to 21 cycles to failure)
+  frame:     {enum: [none, pla, petg], default: none}   # none: one part in `material`; pla | petg: rigid frame part, leaf pressed in; 2026-10-21
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: flat   # dorsal face on the bed, contact face (+Z) up: scales, pocket and arch print without bridging
+  # with a frame: part_orientations, frame `flat` (slots open up), leaf `edge_flat` (arch profile on the bed)
+  joining: press_fit   # frame pla | petg: leaf tabs 1.6 mm x (width - 2.4) x up to 3 mm in closed slots, line to line
+  notes: 'print the leaf in the state it returns to (rest, crown proud): the trigger press is the
+    high-force direction (6 N in the source), the return the low one (about 3 N). A TPU leaf snaps
+    only against a rigid restraint: tpu95a with frame none waits for coupon bs_tpu_none
+    (coupons.yaml coupons.tip_bistable). Frame slot under 1.5 mm deep (sections under about 9 mm)
+    is reported by check()'
+cad: biogripper.compiler.cad.tips:TipBistableCAD
+mjcf: {geom: box}
+bench:
+  # read by biogripper/sim/bench.py (`pitch_holdoff_exempt`): the tips bench's pitch hold-off
+  # (bench.yaml tips.options.pitch_hold_off) does not apply to this brick.
+  pitch_holdoff: exempt
+  reason: the contact face is the 1.5 mm pad on the leaf's crown, which stands 1.5 mm + the arch
+    rise (2.24 mm at the fixed 18 mm length) proud of the end blocks, and still 1.5 mm - rise
+    (0.76 mm) after the leaf inverts; on a flat it is the only contact and the tip rocks on any
+    pitch compliance until a block edge lands. No parameter (snap_n, material, frame) changes that, and
+    blocks raised to the crown would carry the press so the leaf never snaps. Hold-off scoring would
+    leave the cost term only; the family needs a pitch-locked or pinch bench instead.

@@ -1,0 +1,229 @@
+{
+ "design": "tests/fixtures/vertebral_3finger.json",
+ "pairs": "S1,S2,S3,S4",
+ "poses": 1,
+ "fold": "eight",
+ "pad_dims_m": [
+  0.05,
+  0.1,
+  0.0056
+ ],
+ "rows": [
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.546875,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "",
+   "peak_force_n": 8.081075337929772,
+   "wall_s": 24.758040247950703,
+   "sim_s": 30.23,
+   "held": false,
+   "steps_held": 233,
+   "max_disp_mm": 378.7172076040315,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.002,
+     -0.002,
+     0.137
+    ],
+    "world": [
+     -0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1243,
+    "finger_pad_n": 0.0,
+    "axial_share": null,
+    "max_pen_mm": 0.0,
+    "n_contacts": 0,
+    "tip_r_mm": [
+     9.5,
+     14.1,
+     15.7
+    ],
+    "tip_above_pad_bottom_mm": [
+     9.4,
+     13.4,
+     14.3
+    ],
+    "pad_extent_mm": [
+     50.0,
+     100.0,
+     5.6
+    ],
+    "f0_curl_deg": 26.535417734743337
+   },
+   "group": "contact",
+   "design_id": "a460bbd39fbb"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.546875,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "",
+   "peak_force_n": 6.457365694846897,
+   "wall_s": 22.550560880918056,
+   "sim_s": 26.387,
+   "held": false,
+   "steps_held": 233,
+   "max_disp_mm": 391.9284780858274,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.002,
+     -0.002,
+     0.137
+    ],
+    "world": [
+     -0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1243,
+    "finger_pad_n": 0.0,
+    "axial_share": null,
+    "max_pen_mm": 0.0,
+    "n_contacts": 0,
+    "tip_r_mm": [
+     9.5,
+     14.1,
+     15.7
+    ],
+    "tip_above_pad_bottom_mm": [
+     9.4,
+     13.4,
+     14.3
+    ],
+    "pad_extent_mm": [
+     50.0,
+     100.0,
+     5.6
+    ],
+    "f0_curl_deg": 26.535417734743337
+   },
+   "group": "contact",
+   "design_id": "a460bbd39fbb"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.546875,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 114.55301193826851,
+   "wall_s": 3.560278802877292,
+   "sim_s": 4.329,
+   "held": false,
+   "steps_held": 233,
+   "max_disp_mm": 223.51663962816207,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.002,
+     -0.002,
+     0.137
+    ],
+    "world": [
+     -0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1243,
+    "finger_pad_n": 0.0,
+    "axial_share": null,
+    "max_pen_mm": 0.0,
+    "n_contacts": 0,
+    "tip_r_mm": [
+     9.5,
+     14.1,
+     15.7
+    ],
+    "tip_above_pad_bottom_mm": [
+     9.4,
+     13.4,
+     14.3
+    ],
+    "pad_extent_mm": [
+     50.0,
+     100.0,
+     5.6
+    ],
+    "f0_curl_deg": 26.535417734743337
+   },
+   "group": "contact",
+   "design_id": "a460bbd39fbb"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.546875,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 70.78835365692922,
+   "wall_s": 13.925530578009784,
+   "sim_s": 16.404,
+   "held": false,
+   "steps_held": 233,
+   "max_disp_mm": 374.59965655342137,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.002,
+     -0.002,
+     0.137
+    ],
+    "world": [
+     -0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1243,
+    "finger_pad_n": 0.0,
+    "axial_share": null,
+    "max_pen_mm": 0.0,
+    "n_contacts": 0,
+    "tip_r_mm": [
+     9.5,
+     14.1,
+     15.7
+    ],
+    "tip_above_pad_bottom_mm": [
+     9.4,
+     13.4,
+     14.3
+    ],
+    "pad_extent_mm": [
+     50.0,
+     100.0,
+     5.6
+    ],
+    "f0_curl_deg": 26.535417734743337
+   },
+   "group": "contact",
+   "design_id": "a460bbd39fbb"
+  }
+ ]
+}

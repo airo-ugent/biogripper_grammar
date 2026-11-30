@@ -1,0 +1,297 @@
+family: dxl_wrist
+group: wrists
+restricted: false
+evals: 2000
+invalid: 0
+n_elites: 7
+coverage: 0.1094
+qd_score: 6.1873
+best_fitness: 0.9351
+seed: 6001
+processes: 16
+wall_s: 57.0
+ms_per_eval: 28.5
+ms_per_eval_single: 583.9
+cost_ref_g: 121.532
+bench_version: 8
+descriptors:
+  d1:
+    name: lateral_compliance_mm_per_n
+    range:
+    - 0.1
+    - 1000.0
+    scale: log
+  d2:
+    name: max_bend_deg
+    range:
+    - 0.0
+    - 180.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  margin: 0.7
+  cost: 0.3
+calibration_elites:
+- cell:
+  - 2
+  - 4
+  fitness: 0.935133
+  d1: 1.136772
+  d2: 90.0
+  eval: 157
+  params:
+    servo: xm430_w350
+    axis: flex
+    range_deg: 180
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.136772
+    max_bend_deg: 90.0
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.193929
+    moment_needed_nm: 1.193929
+    moment_available_nm: 4.1
+    capacity_ratio: 0.291202
+    tilt_under_load_deg: 90.0
+    print_g: 26.278117
+    cost_ref_g: 121.53177
+    cost_norm: 0.216224
+    ms: 782.3
+- cell:
+  - 0
+  - 0
+  fitness: 0.927082
+  d1: 0.0
+  d2: 0.0
+  eval: 210
+  params:
+    servo: xl330_m288
+    axis: roll
+    range_deg: 30
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 0.0
+    max_bend_deg: 0.0
+    load_margin: 1.0
+    torque_needed_nm:
+    - 0.0
+    moment_needed_nm: 0.0
+    moment_available_nm: 0.52
+    capacity_ratio: 0.0
+    tilt_under_load_deg: 0.0
+    print_g: 29.539685
+    cost_ref_g: 121.53177
+    cost_norm: 0.243061
+    ms: 288.7
+- cell:
+  - 2
+  - 1
+  fitness: 0.935074
+  d1: 1.136772
+  d2: 44.935069
+  eval: 233
+  params:
+    servo: xm430_w350
+    axis: flex
+    range_deg: 95
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.136772
+    max_bend_deg: 44.935069
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.193929
+    moment_needed_nm: 1.193929
+    moment_available_nm: 4.1
+    capacity_ratio: 0.291202
+    tilt_under_load_deg: 44.935069
+    print_g: 26.302079
+    cost_ref_g: 121.53177
+    cost_norm: 0.216421
+    ms: 701.4
+elites:
+- cell:
+  - 2
+  - 4
+  fitness: 0.935133
+  d1: 1.136772
+  d2: 90.0
+  eval: 157
+  params:
+    servo: xm430_w350
+    axis: flex
+    range_deg: 180
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.136772
+    max_bend_deg: 90.0
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.193929
+    moment_needed_nm: 1.193929
+    moment_available_nm: 4.1
+    capacity_ratio: 0.291202
+    tilt_under_load_deg: 90.0
+    print_g: 26.278117
+    cost_ref_g: 121.53177
+    cost_norm: 0.216224
+    ms: 782.3
+- cell:
+  - 2
+  - 3
+  fitness: 0.935132
+  d1: 1.136772
+  d2: 89.466247
+  eval: 413
+  params:
+    servo: xm430_w350
+    axis: flex
+    range_deg: 179
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.136772
+    max_bend_deg: 89.466247
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.193929
+    moment_needed_nm: 1.193929
+    moment_available_nm: 4.1
+    capacity_ratio: 0.291202
+    tilt_under_load_deg: 89.466247
+    print_g: 26.278398
+    cost_ref_g: 121.53177
+    cost_norm: 0.216227
+    ms: 852.6
+- cell:
+  - 2
+  - 2
+  fitness: 0.935103
+  d1: 1.136772
+  d2: 67.089492
+  eval: 307
+  params:
+    servo: xm430_w350
+    axis: flex
+    range_deg: 137
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.136772
+    max_bend_deg: 67.089492
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.193929
+    moment_needed_nm: 1.193929
+    moment_available_nm: 4.1
+    capacity_ratio: 0.291202
+    tilt_under_load_deg: 67.089492
+    print_g: 26.290237
+    cost_ref_g: 121.53177
+    cost_norm: 0.216324
+    ms: 746.4
+- cell:
+  - 2
+  - 1
+  fitness: 0.935074
+  d1: 1.136772
+  d2: 44.935069
+  eval: 233
+  params:
+    servo: xm430_w350
+    axis: flex
+    range_deg: 95
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.136772
+    max_bend_deg: 44.935069
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.193929
+    moment_needed_nm: 1.193929
+    moment_available_nm: 4.1
+    capacity_ratio: 0.291202
+    tilt_under_load_deg: 44.935069
+    print_g: 26.302079
+    cost_ref_g: 121.53177
+    cost_norm: 0.216421
+    ms: 701.4
+- cell:
+  - 2
+  - 0
+  fitness: 0.935043
+  d1: 1.136772
+  d2: 22.143997
+  eval: 506
+  params:
+    servo: xm430_w350
+    axis: flex
+    range_deg: 51
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 1.136772
+    max_bend_deg: 22.143997
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.193929
+    moment_needed_nm: 1.193929
+    moment_available_nm: 4.1
+    capacity_ratio: 0.291202
+    tilt_under_load_deg: 22.143997
+    print_g: 26.314484
+    cost_ref_g: 121.53177
+    cost_norm: 0.216523
+    ms: 670.6
+- cell:
+  - 0
+  - 0
+  fitness: 0.927082
+  d1: 0.0
+  d2: 0.0
+  eval: 210
+  params:
+    servo: xl330_m288
+    axis: roll
+    range_deg: 30
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 0.0
+    max_bend_deg: 0.0
+    load_margin: 1.0
+    torque_needed_nm:
+    - 0.0
+    moment_needed_nm: 0.0
+    moment_available_nm: 0.52
+    capacity_ratio: 0.0
+    tilt_under_load_deg: 0.0
+    print_g: 29.539685
+    cost_ref_g: 121.53177
+    cost_norm: 0.243061
+    ms: 288.7
+- cell:
+  - 4
+  - 0
+  fitness: 0.584693
+  d1: 15.000835
+  d2: 0.0
+  eval: 254
+  params:
+    servo: xl330_m288
+    axis: flex
+    range_deg: 180
+    material: pla
+  metrics:
+    lateral_compliance_mm_per_n: 15.000835
+    max_bend_deg: 0.0
+    load_margin: 0.48324
+    torque_needed_nm:
+    - -1.07607
+    moment_needed_nm: 1.07607
+    moment_available_nm: 0.52
+    capacity_ratio: 2.069365
+    tilt_under_load_deg: -61.218942
+    print_g: 21.703663
+    cost_ref_g: 121.53177
+    cost_norm: 0.178584
+    ms: 753.4

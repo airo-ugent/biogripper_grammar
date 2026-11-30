@@ -1,0 +1,109 @@
+{
+  "id": "blk_ant_tarsal_pad_with_hair_standoff",
+  "name": "Ant tarsal pad with hair standoff",
+  "organism": "Formicidae (ants), foreleg tarsus: setal pads / euplantulae and the hairs covering them",
+  "structure": "On the inner face of a long slim leg a thin high-friction elastic pad is ringed by protruding hairs that lean about 60 degrees off the surface, with a short flexible tip beyond it. The biological version is thousands of fine setae on a compliant cuticular pad; the robot abstracts it as a 0.6 mm elastic sheet standing behind a TPU hair array.",
+  "function": "Ants grasp and carry objects of many shapes with their forelegs, and the same features let a four-leg gripper pick single items out of dense clutter. The hairs keep the sticky face clear of everything until the grasp load arrives, then the pad takes the shear.",
+  "mechanism": "Hairs touch first and, being slender and low-friction, they bend aside under closing force so the high-friction pad is finally pressed onto the object. The thin elastic pad conforms to smooth packaging and irregular shapes and multiplies real contact area, so grip comes from friction alone with no vacuum. Slim legs (35 mm squared footprint each) slide between cluttered items instead of pushing them aside.",
+  "bio_scale_mm": [
+    1.0,
+    3.0
+  ],
+  "print_scale_mm": [
+    25.0,
+    100.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Four-leg gripper: hairs and tarsus tips in TPU, hair bases in hard resin, 0.6 mm friction pads in F80 elastic resin Shore 50-60A, legs in polished stainless steel; print process not stated, Sorour & Webb 2026"
+  ],
+  "actuation": [
+    "passive",
+    "servo",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "pad_thickness",
+      "min": 0.6,
+      "max": 0.6,
+      "unit": "mm",
+      "note": "high-friction elastic pad in the source design"
+    },
+    {
+      "name": "pad_hardness",
+      "min": 50,
+      "max": 60,
+      "unit": "Shore A",
+      "note": "F80 elastic resin pad"
+    },
+    {
+      "name": "hair_angle_from_surface",
+      "min": 60,
+      "max": 60,
+      "unit": "deg",
+      "note": "protruding hairs angled at 60 deg, chosen in the authors' earlier ant-mandible work"
+    },
+    {
+      "name": "covered_length",
+      "min": 100,
+      "max": 150,
+      "unit": "mm",
+      "note": "pads and hairs cover the lower 100 mm of a 150 mm leg"
+    },
+    {
+      "name": "leg_diameter",
+      "min": 4,
+      "max": 5,
+      "unit": "mm",
+      "note": "5 mm from the cantilever stress analysis; 4 mm possible for regular shapes"
+    },
+    {
+      "name": "leg_footprint_area",
+      "min": 35,
+      "max": 140,
+      "unit": "mm^2",
+      "note": "one leg (35) to all four legs (140); lower is better in clutter"
+    },
+    {
+      "name": "gripper_opening",
+      "min": 5,
+      "max": 120,
+      "unit": "mm",
+      "note": "single-DoF belt-driven range, +-1 mm positioning"
+    },
+    {
+      "name": "object_height_range",
+      "min": 15,
+      "max": 120,
+      "unit": "mm",
+      "note": "range of the maximum-force model; 34 N worst case on two legs at 15 mm"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2602.00935",
+      "title": "Minimal Footprint Grasping Inspired by Ants",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "conform",
+    "adhere",
+    "reach"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: pad_bristle family (blk_tapered_rooted_hair_bristle_array), blk_beetle_hairy_tarsal_adhesive_pad, blk_functionally_graded_tarsal_setae, blk_zoned_directional_tarsal_pads, and blk_actively_retractable_setae_friction_gate, which uses the same trick (hairs lift the friction face off the target until load). Adds: the pre-grasp standoff role of low-friction hairs on a high-friction pad, the 0.6 mm / 60 deg / Shore 50-60A stack, and the footprint metric for grasping in clutter. No FDM claim is possible - the paper names TPU and resins but never the process, and the resin parts argue against a filament printer; the FDM route I propose is TPU bristles over a taped or printed friction face (cf. blk_printed_foam_tpu_pad_with_taped_friction), which is why confidence is mid. bio_scale_mm is my own estimate for an ant foreleg tarsus - the source reports no biological measurement. The extracted text also drops the numeric symbols in the stress-analysis paragraphs, so some forces and moduli there are unavailable to me.",
+  "provenance": {
+    "query": "insect gripper",
+    "seed": "b012",
+    "source": "arxiv",
+    "worker": "b012",
+    "batch": 3
+  }
+}

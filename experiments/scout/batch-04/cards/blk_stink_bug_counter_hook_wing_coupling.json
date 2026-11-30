@@ -1,0 +1,99 @@
+{
+  "id": "blk_stink_bug_counter_hook_wing_coupling",
+  "name": "Stink bug counter-hook wing coupling",
+  "organism": "Brown marmorated stink bug (Halyomorpha halys; species name supplied by me from the source's common name), forewing/hindwing coupling hooks formed of microtrichia",
+  "structure": "A rolled-up leading edge of the hind wing, coated in flattened microtrichia, faces a forewing protrusion whose lower row of longer microtrichia forms a hook and whose upper row is short. Two hooked protrusions in opposite orientations interpenetrate where the wings overlap; the same principle recurs in wasps, may beetles and ladybirds.",
+  "function": "Holds the stiff forewing and the membranous hind wing together as one bearing surface during the stroke while still letting the wings fold at rest. It releases along one defined slide path and re-engages automatically, so no latch is needed to keep it closed.",
+  "mechanism": "Each hook resists motion only against its rake, so a counter-oriented pair blocks pull-out in both directions while remaining free to slide along the engagement trajectory; the joint is held by geometric interference, not adhesion. Strength scales with hook depth and with the number of hooks sharing load, and the printed abstraction rotated a mirrored arrow 60 degrees so three cells lock at one junction from several orientations. Engagement must be guided, because a wrongly oriented pair will not seat.",
+  "bio_scale_mm": [
+    1.0,
+    15.0
+  ],
+  "print_scale_mm": [
+    20.0,
+    60.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Rhombic-dodecahedron unit cells with counter-hook bevels, ABS-like resin on an LCD masked-stereolithography printer (Creality HALOT-MAGE S 14K), Marte 2025"
+  ],
+  "actuation": [
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "counter_hook_pair_rotation",
+      "min": 60,
+      "max": 60,
+      "unit": "deg",
+      "note": "arrow rotated 60 degrees and mirrored so the cell interlocks in several orientations (Marte 2025)"
+    },
+    {
+      "name": "bodies_per_junction",
+      "min": 3,
+      "max": 3,
+      "unit": "count",
+      "note": "three printed cells meet and lock at one junction"
+    },
+    {
+      "name": "printed_cell_max_radius",
+      "min": 26,
+      "max": 31,
+      "unit": "mm",
+      "note": "full 31 mm cells plus nine cells trimmed to 26 mm for a flat base"
+    },
+    {
+      "name": "hook_depth",
+      "min": 0.8,
+      "max": 2.5,
+      "unit": "mm",
+      "note": "my proposal; the paper gives no hook dimensions (SEM images only)"
+    },
+    {
+      "name": "hook_pitch",
+      "min": 2,
+      "max": 6,
+      "unit": "mm",
+      "note": "my proposal for a 0.4 mm nozzle on a cloth-capture band"
+    },
+    {
+      "name": "hook_band_length",
+      "min": 20,
+      "max": 60,
+      "unit": "mm",
+      "note": "my proposal, sized to a fingertip pad edge"
+    },
+    {
+      "name": "build_orientation_of_hook_axis",
+      "min": null,
+      "max": null,
+      "unit": "-",
+      "note": "printed feature thickness varied with build orientation; keep all hook axes in one plane"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.3390/biomimetics10060400",
+      "arxiv": null,
+      "title": "Towards Self-Assembling 3D-Printed Shapes Through Βiomimetic Μechanical Interlocking",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "lock",
+    "capture",
+    "adhere"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Measured values reported: a single printed unit cell withstood up to 1000 N with no plastic deformation; hand-assembled 5-cell pyramids averaged 294 N in compression; after self-assembly a maximum average of 34% of 20 unit cells stayed stable and 20% were mechanically interlocked. Resin settings: 30 s initial exposure, 2.8 s exposure time, 8 mm rising height, 5 mm/s motor speed, 6 s light-off delay. No hook peel or shear force on fabric or foam is reported anywhere in this seed's sources. bio_scale_mm is my estimate - the paper reports no dimensions for the insect or its microtrichia; print_scale_mm was taken from their own 26-31 mm printed cells, which already sit inside the 5-150 mm brick window. Overlap: nearest existing brick is pad_microspine (hinged microspine array, squirrel-claw hook lock) - this adds a two-sided counter-oriented hook PAIR geometry, a printed build and load numbers that brick lacks; the one-way-lock idea is also in intervertebral and ratchet. Doubt: the biological field is micrometre-scale microtrichia, so an FDM brick reproduces the abstracted arrow pair rather than the graded hair field, and the only build reported is resin, not filament, so fdm_evidence is empty.",
+  "provenance": {
+    "query": "mechanical interlocking 3D printed hooks",
+    "seed": "h017",
+    "source": "openalex",
+    "worker": "h017",
+    "batch": 4
+  }
+}

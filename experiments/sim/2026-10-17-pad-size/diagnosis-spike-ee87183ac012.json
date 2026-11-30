@@ -1,0 +1,2004 @@
+{
+ "design": "tests/sim/data/rq85_pinch_control.json",
+ "pairs": "S1,S2,S3,S4",
+ "poses": 1,
+ "fold": "spike",
+ "pad_dims_m": [
+  0.02,
+  0.02,
+  0.005
+ ],
+ "rows": [
+  {
+   "variant": "base",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.4,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 27.29146558834424,
+   "wall_s": 11.689789925003424,
+   "sim_s": 29.647000000000002,
+   "held": true,
+   "steps_held": 28370,
+   "max_disp_mm": 1.3910746033186216,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "-",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "base",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.55,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 21.576104874056643,
+   "wall_s": 15.173549266066402,
+   "sim_s": 26.052,
+   "held": true,
+   "steps_held": 24775,
+   "max_disp_mm": 1.1870373568565515,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "-",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "base",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 1226.994217174244,
+   "wall_s": 1.6168232699856162,
+   "sim_s": 4.407,
+   "held": false,
+   "steps_held": 2675,
+   "max_disp_mm": 66.1764793487896,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.31,
+     0.066,
+     0.284
+    ],
+    "world": [
+     0.429,
+     0.225,
+     0.226
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "-",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "base",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.05,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 143.43908374748997,
+   "wall_s": 4.433204096043482,
+   "sim_s": 11.059000000000001,
+   "held": true,
+   "steps_held": 9782,
+   "max_disp_mm": 1.286627999039772,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "-",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "no_priority",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "",
+   "peak_force_n": 29.09189690790916,
+   "wall_s": 9.90951462998055,
+   "sim_s": 29.426000000000002,
+   "held": false,
+   "steps_held": 227,
+   "max_disp_mm": 380.64914549918944,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.065,
+     -0.029,
+     0.201
+    ],
+    "world": [
+     -0.064,
+     0.028,
+     -0.061
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 15.543959421472122,
+    "axial_share": 0.30320745589451725,
+    "max_pen_mm": 4.407438833517112,
+    "n_contacts": 96,
+    "tip_r_mm": [
+     10.6,
+     10.7
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.1,
+     1.1
+    ],
+    "pad_extent_mm": [
+     13.2,
+     23.3,
+     6.4
+    ],
+    "f0_curl_deg": -5.102426430110274
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "no_priority",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "",
+   "peak_force_n": 17.88256243756282,
+   "wall_s": 9.311752842040733,
+   "sim_s": 25.852,
+   "held": false,
+   "steps_held": 227,
+   "max_disp_mm": 370.30404445128966,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.065,
+     -0.029,
+     0.201
+    ],
+    "world": [
+     -0.064,
+     0.028,
+     -0.061
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 15.543959421472122,
+    "axial_share": 0.30320745589451725,
+    "max_pen_mm": 4.407438833517112,
+    "n_contacts": 96,
+    "tip_r_mm": [
+     10.6,
+     10.7
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.1,
+     1.1
+    ],
+    "pad_extent_mm": [
+     13.2,
+     23.3,
+     6.4
+    ],
+    "f0_curl_deg": -5.102426430110274
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "no_priority",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 1015.265975348341,
+   "wall_s": 1.5003673729952425,
+   "sim_s": 4.406,
+   "held": false,
+   "steps_held": 227,
+   "max_disp_mm": 265.186137570931,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.065,
+     -0.029,
+     0.201
+    ],
+    "world": [
+     -0.064,
+     0.028,
+     -0.061
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 15.543959421472122,
+    "axial_share": 0.30320745589451725,
+    "max_pen_mm": 4.407438833517112,
+    "n_contacts": 96,
+    "tip_r_mm": [
+     10.6,
+     10.7
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.1,
+     1.1
+    ],
+    "pad_extent_mm": [
+     13.2,
+     23.3,
+     6.4
+    ],
+    "f0_curl_deg": -5.102426430110274
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "no_priority",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 149.72757088129404,
+   "wall_s": 3.7248431949410588,
+   "sim_s": 10.841000000000001,
+   "held": false,
+   "steps_held": 227,
+   "max_disp_mm": 375.13168791448334,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.065,
+     -0.029,
+     0.201
+    ],
+    "world": [
+     -0.064,
+     0.028,
+     -0.061
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 15.543959421472122,
+    "axial_share": 0.30320745589451725,
+    "max_pen_mm": 4.407438833517112,
+    "n_contacts": 96,
+    "tip_r_mm": [
+     10.6,
+     10.7
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.1,
+     1.1
+    ],
+    "pad_extent_mm": [
+     13.2,
+     23.3,
+     6.4
+    ],
+    "f0_curl_deg": -5.102426430110274
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "mu_1.0",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.54,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 34.29320061741754,
+   "wall_s": 11.530421047937125,
+   "sim_s": 29.656000000000002,
+   "held": true,
+   "steps_held": 28379,
+   "max_disp_mm": 1.2640620681943147,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.96322673132987,
+    "axial_share": 0.06585132446644568,
+    "max_pen_mm": 0.04728506725082249,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.5,
+     12.5
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.8,
+     0.8
+    ],
+    "pad_extent_mm": [
+     7.0,
+     21.6,
+     6.5
+    ],
+    "f0_curl_deg": -5.128765468858326
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "mu_1.0",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.7375,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 25.539189600324143,
+   "wall_s": 14.341777715133503,
+   "sim_s": 26.072,
+   "held": true,
+   "steps_held": 24795,
+   "max_disp_mm": 1.187695519836045,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.96322673132987,
+    "axial_share": 0.06585132446644568,
+    "max_pen_mm": 0.04728506725082249,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.5,
+     12.5
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.8,
+     0.8
+    ],
+    "pad_extent_mm": [
+     7.0,
+     21.6,
+     6.5
+    ],
+    "f0_curl_deg": -5.128765468858326
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "mu_1.0",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 1225.9767890140631,
+   "wall_s": 1.4844117898028344,
+   "sim_s": 4.407,
+   "held": false,
+   "steps_held": 2672,
+   "max_disp_mm": 65.16847561426816,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.384,
+     0.183,
+     0.257
+    ],
+    "world": [
+     0.422,
+     0.172,
+     0.265
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.96322673132987,
+    "axial_share": 0.06585132446644568,
+    "max_pen_mm": 0.04728506725082249,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.5,
+     12.5
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.8,
+     0.8
+    ],
+    "pad_extent_mm": [
+     7.0,
+     21.6,
+     6.5
+    ],
+    "f0_curl_deg": -5.128765468858326
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "mu_1.0",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.11,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 149.80937812284768,
+   "wall_s": 4.279721623985097,
+   "sim_s": 11.076,
+   "held": true,
+   "steps_held": 9799,
+   "max_disp_mm": 1.15183830067808,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.96322673132987,
+    "axial_share": 0.06585132446644568,
+    "max_pen_mm": 0.04728506725082249,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.5,
+     12.5
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.8,
+     0.8
+    ],
+    "pad_extent_mm": [
+     7.0,
+     21.6,
+     6.5
+    ],
+    "f0_curl_deg": -5.128765468858326
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "mass_8g",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.18,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 26.78408636435628,
+   "wall_s": 11.078820122871548,
+   "sim_s": 29.638,
+   "held": true,
+   "steps_held": 28361,
+   "max_disp_mm": 1.4689843093428276,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.93250956928714,
+    "axial_share": 0.06589331380175366,
+    "max_pen_mm": 0.021225913561808845,
+    "n_contacts": 46,
+    "tip_r_mm": [
+     12.1,
+     12.1
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.5,
+     1.5
+    ],
+    "pad_extent_mm": [
+     6.2,
+     23.2,
+     7.1
+    ],
+    "f0_curl_deg": -5.134105571831985
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "mass_8g",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.55,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 20.61773995302863,
+   "wall_s": 19.886517466045916,
+   "sim_s": 26.041,
+   "held": true,
+   "steps_held": 24764,
+   "max_disp_mm": 1.4065276560932256,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.93250956928714,
+    "axial_share": 0.06589331380175366,
+    "max_pen_mm": 0.021225913561808845,
+    "n_contacts": 46,
+    "tip_r_mm": [
+     12.1,
+     12.1
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.5,
+     1.5
+    ],
+    "pad_extent_mm": [
+     6.2,
+     23.2,
+     7.1
+    ],
+    "f0_curl_deg": -5.134105571831985
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "mass_8g",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 1227.8029911818187,
+   "wall_s": 1.7972381920553744,
+   "sim_s": 4.407,
+   "held": false,
+   "steps_held": 2564,
+   "max_disp_mm": 78.49730881004074,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.138,
+     0.269,
+     0.839
+    ],
+    "world": [
+     0.864,
+     -0.762,
+     -1.98
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.93250956928714,
+    "axial_share": 0.06589331380175366,
+    "max_pen_mm": 0.021225913561808845,
+    "n_contacts": 46,
+    "tip_r_mm": [
+     12.1,
+     12.1
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.5,
+     1.5
+    ],
+    "pad_extent_mm": [
+     6.2,
+     23.2,
+     7.1
+    ],
+    "f0_curl_deg": -5.134105571831985
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "mass_8g",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.01,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 142.6937183531493,
+   "wall_s": 4.393304619938135,
+   "sim_s": 11.055,
+   "held": true,
+   "steps_held": 9778,
+   "max_disp_mm": 1.6071396195721812,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.93250956928714,
+    "axial_share": 0.06589331380175366,
+    "max_pen_mm": 0.021225913561808845,
+    "n_contacts": 46,
+    "tip_r_mm": [
+     12.1,
+     12.1
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.5,
+     1.5
+    ],
+    "pad_extent_mm": [
+     6.2,
+     23.2,
+     7.1
+    ],
+    "f0_curl_deg": -5.134105571831985
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.34,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 27.205289280662118,
+   "wall_s": 16.24651229986921,
+   "sim_s": 29.637,
+   "held": true,
+   "steps_held": 28360,
+   "max_disp_mm": 1.3558070246105856,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 17.185218069760893,
+    "axial_share": 0.0657432178883278,
+    "max_pen_mm": 0.03453875250893835,
+    "n_contacts": 100,
+    "tip_r_mm": [
+     11.9,
+     11.9
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.1,
+     1.1
+    ],
+    "pad_extent_mm": [
+     5.8,
+     22.5,
+     6.9
+    ],
+    "f0_curl_deg": -5.13286150901111
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.5375,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 21.290801350600038,
+   "wall_s": 26.52956938999705,
+   "sim_s": 26.052,
+   "held": true,
+   "steps_held": 24775,
+   "max_disp_mm": 1.1255213213882147,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 17.185218069760893,
+    "axial_share": 0.0657432178883278,
+    "max_pen_mm": 0.03453875250893835,
+    "n_contacts": 100,
+    "tip_r_mm": [
+     11.9,
+     11.9
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.1,
+     1.1
+    ],
+    "pad_extent_mm": [
+     5.8,
+     22.5,
+     6.9
+    ],
+    "f0_curl_deg": -5.13286150901111
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 932.6003312762689,
+   "wall_s": 2.3097668800037354,
+   "sim_s": 4.407,
+   "held": false,
+   "steps_held": 2768,
+   "max_disp_mm": 51.9600090375585,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.299,
+     -0.094,
+     0.278
+    ],
+    "world": [
+     0.219,
+     0.18,
+     -0.513
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 17.185218069760893,
+    "axial_share": 0.0657432178883278,
+    "max_pen_mm": 0.03453875250893835,
+    "n_contacts": 100,
+    "tip_r_mm": [
+     11.9,
+     11.9
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.1,
+     1.1
+    ],
+    "pad_extent_mm": [
+     5.8,
+     22.5,
+     6.9
+    ],
+    "f0_curl_deg": -5.13286150901111
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "grid_9x9x5",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.03,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 141.43196868077473,
+   "wall_s": 6.183973410865292,
+   "sim_s": 11.054,
+   "held": true,
+   "steps_held": 9777,
+   "max_disp_mm": 1.2543823915853318,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 17.185218069760893,
+    "axial_share": 0.0657432178883278,
+    "max_pen_mm": 0.03453875250893835,
+    "n_contacts": 100,
+    "tip_r_mm": [
+     11.9,
+     11.9
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.1,
+     1.1
+    ],
+    "pad_extent_mm": [
+     5.8,
+     22.5,
+     6.9
+    ],
+    "f0_curl_deg": -5.13286150901111
+   },
+   "group": "contact",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "g_0.25",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.25,
+   "success": false,
+   "coverage": 0.54,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 29.730264841965308,
+   "wall_s": 12.179939622059464,
+   "sim_s": 29.78,
+   "held": true,
+   "steps_held": 28503,
+   "max_disp_mm": 1.1714573100435464,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 21.10833798832854,
+    "axial_share": 0.06679707437571546,
+    "max_pen_mm": 0.050917485534752345,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     10.8,
+     10.8
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.0,
+     1.0
+    ],
+    "pad_extent_mm": [
+     3.6,
+     22.7,
+     7.0
+    ],
+    "f0_curl_deg": -5.162677229111759
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "g_0.25",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.25,
+   "success": false,
+   "coverage": 0.6375,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 24.15148083040034,
+   "wall_s": 14.843250915175304,
+   "sim_s": 26.195,
+   "held": true,
+   "steps_held": 24918,
+   "max_disp_mm": 1.2663915025204795,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 21.10833798832854,
+    "axial_share": 0.06679707437571546,
+    "max_pen_mm": 0.050917485534752345,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     10.8,
+     10.8
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.0,
+     1.0
+    ],
+    "pad_extent_mm": [
+     3.6,
+     22.7,
+     7.0
+    ],
+    "f0_curl_deg": -5.162677229111759
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "g_0.25",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.25,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 1049.9549091821798,
+   "wall_s": 1.3757591540925205,
+   "sim_s": 4.407,
+   "held": false,
+   "steps_held": 2718,
+   "max_disp_mm": 75.41346737474053,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     0.202,
+     -0.122,
+     0.288
+    ],
+    "world": [
+     0.355,
+     0.146,
+     0.038
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 21.10833798832854,
+    "axial_share": 0.06679707437571546,
+    "max_pen_mm": 0.050917485534752345,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     10.8,
+     10.8
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.0,
+     1.0
+    ],
+    "pad_extent_mm": [
+     3.6,
+     22.7,
+     7.0
+    ],
+    "f0_curl_deg": -5.162677229111759
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "g_0.25",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.25,
+   "success": false,
+   "coverage": 0.11,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 141.86801875545788,
+   "wall_s": 4.4862271239981055,
+   "sim_s": 11.219,
+   "held": true,
+   "steps_held": 9942,
+   "max_disp_mm": 1.1258829091459737,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 21.10833798832854,
+    "axial_share": 0.06679707437571546,
+    "max_pen_mm": 0.050917485534752345,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     10.8,
+     10.8
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.0,
+     1.0
+    ],
+    "pad_extent_mm": [
+     3.6,
+     22.7,
+     7.0
+    ],
+    "f0_curl_deg": -5.162677229111759
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "g_1.0",
+   "pair": "S1",
+   "pose": 0,
+   "g": 1.0,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "",
+   "peak_force_n": 7.003295750658562,
+   "wall_s": 9.682887009112164,
+   "sim_s": 29.584,
+   "held": false,
+   "steps_held": 232,
+   "max_disp_mm": 376.7050211825331,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.001,
+     -0.001,
+     0.137
+    ],
+    "world": [
+     0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 0.0,
+    "axial_share": null,
+    "max_pen_mm": 0.0,
+    "n_contacts": 0,
+    "tip_r_mm": [
+     14.2,
+     15.6
+    ],
+    "tip_above_pad_bottom_mm": [
+     2.9,
+     8.7
+    ],
+    "pad_extent_mm": [
+     20.8,
+     20.8,
+     5.1
+    ],
+    "f0_curl_deg": -5.181315024622193
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "g_1.0",
+   "pair": "S2",
+   "pose": 0,
+   "g": 1.0,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "",
+   "peak_force_n": 12.044791443228227,
+   "wall_s": 8.546588085824624,
+   "sim_s": 26.058,
+   "held": false,
+   "steps_held": 232,
+   "max_disp_mm": 374.5298007911524,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.001,
+     -0.001,
+     0.137
+    ],
+    "world": [
+     0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 0.0,
+    "axial_share": null,
+    "max_pen_mm": 0.0,
+    "n_contacts": 0,
+    "tip_r_mm": [
+     14.2,
+     15.6
+    ],
+    "tip_above_pad_bottom_mm": [
+     2.9,
+     8.7
+    ],
+    "pad_extent_mm": [
+     20.8,
+     20.8,
+     5.1
+    ],
+    "f0_curl_deg": -5.181315024622193
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "g_1.0",
+   "pair": "S3",
+   "pose": 0,
+   "g": 1.0,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 437.8908465158808,
+   "wall_s": 1.1628167869057506,
+   "sim_s": 4.389,
+   "held": false,
+   "steps_held": 232,
+   "max_disp_mm": 244.886437881832,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.001,
+     -0.001,
+     0.137
+    ],
+    "world": [
+     0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 0.0,
+    "axial_share": null,
+    "max_pen_mm": 0.0,
+    "n_contacts": 0,
+    "tip_r_mm": [
+     14.2,
+     15.6
+    ],
+    "tip_above_pad_bottom_mm": [
+     2.9,
+     8.7
+    ],
+    "pad_extent_mm": [
+     20.8,
+     20.8,
+     5.1
+    ],
+    "f0_curl_deg": -5.181315024622193
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "g_1.0",
+   "pair": "S4",
+   "pose": 0,
+   "g": 1.0,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 137.54307493918714,
+   "wall_s": 3.4643730509560555,
+   "sim_s": 11.017,
+   "held": false,
+   "steps_held": 232,
+   "max_disp_mm": 371.6890216077542,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.001,
+     -0.001,
+     0.137
+    ],
+    "world": [
+     0.0,
+     -0.0,
+     -0.0
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 0.0,
+    "axial_share": null,
+    "max_pen_mm": 0.0,
+    "n_contacts": 0,
+    "tip_r_mm": [
+     14.2,
+     15.6
+    ],
+    "tip_above_pad_bottom_mm": [
+     2.9,
+     8.7
+    ],
+    "pad_extent_mm": [
+     20.8,
+     20.8,
+     5.1
+    ],
+    "f0_curl_deg": -5.181315024622193
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "tips_at_bottom",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.39,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 27.68529809138761,
+   "wall_s": 11.748760097194463,
+   "sim_s": 29.634,
+   "held": true,
+   "steps_held": 28337,
+   "max_disp_mm": 1.845943175544009,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1298,
+    "finger_pad_n": 17.50487929643975,
+    "axial_share": 0.06704870978407226,
+    "max_pen_mm": 0.05154929027602146,
+    "n_contacts": 46,
+    "tip_r_mm": [
+     12.0,
+     12.0
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.7,
+     1.7
+    ],
+    "pad_extent_mm": [
+     6.1,
+     23.2,
+     7.4
+    ],
+    "f0_curl_deg": -5.139747311535109
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "tips_at_bottom",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.5375,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 22.350575332038137,
+   "wall_s": 14.660323329968378,
+   "sim_s": 26.043,
+   "held": true,
+   "steps_held": 24746,
+   "max_disp_mm": 1.6408938786692908,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1298,
+    "finger_pad_n": 17.50487929643975,
+    "axial_share": 0.06704870978407226,
+    "max_pen_mm": 0.05154929027602146,
+    "n_contacts": 46,
+    "tip_r_mm": [
+     12.0,
+     12.0
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.7,
+     1.7
+    ],
+    "pad_extent_mm": [
+     6.1,
+     23.2,
+     7.4
+    ],
+    "f0_curl_deg": -5.139747311535109
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "tips_at_bottom",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 970.3664067050853,
+   "wall_s": 1.3303286528680474,
+   "sim_s": 4.415,
+   "held": false,
+   "steps_held": 2734,
+   "max_disp_mm": 54.15438029932534,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.121,
+     -0.142,
+     0.273
+    ],
+    "world": [
+     0.264,
+     0.196,
+     -0.297
+    ]
+   },
+   "grasp": {
+    "step": 1298,
+    "finger_pad_n": 17.50487929643975,
+    "axial_share": 0.06704870978407226,
+    "max_pen_mm": 0.05154929027602146,
+    "n_contacts": 46,
+    "tip_r_mm": [
+     12.0,
+     12.0
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.7,
+     1.7
+    ],
+    "pad_extent_mm": [
+     6.1,
+     23.2,
+     7.4
+    ],
+    "f0_curl_deg": -5.139747311535109
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "tips_at_bottom",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.06,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 140.25173409870112,
+   "wall_s": 4.014699541963637,
+   "sim_s": 11.047,
+   "held": true,
+   "steps_held": 9750,
+   "max_disp_mm": 1.74509434327548,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1298,
+    "finger_pad_n": 17.50487929643975,
+    "axial_share": 0.06704870978407226,
+    "max_pen_mm": 0.05154929027602146,
+    "n_contacts": 46,
+    "tip_r_mm": [
+     12.0,
+     12.0
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.7,
+     1.7
+    ],
+    "pad_extent_mm": [
+     6.1,
+     23.2,
+     7.4
+    ],
+    "f0_curl_deg": -5.139747311535109
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "tips_top_20pc",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.46,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 27.647700345104965,
+   "wall_s": 12.011046477826312,
+   "sim_s": 29.597,
+   "held": true,
+   "steps_held": 28340,
+   "max_disp_mm": 1.6149871244228955,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1258,
+    "finger_pad_n": 16.757537782573582,
+    "axial_share": 0.06645349895252428,
+    "max_pen_mm": 0.052454859749391666,
+    "n_contacts": 40,
+    "tip_r_mm": [
+     12.1,
+     12.0
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.6,
+     1.6
+    ],
+    "pad_extent_mm": [
+     6.1,
+     24.6,
+     7.5
+    ],
+    "f0_curl_deg": -5.133229109195494
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "tips_top_20pc",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.45,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 22.076634089649076,
+   "wall_s": 13.65833559492603,
+   "sim_s": 26.013,
+   "held": true,
+   "steps_held": 24756,
+   "max_disp_mm": 1.4969431500441088,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1258,
+    "finger_pad_n": 16.757537782573582,
+    "axial_share": 0.06645349895252428,
+    "max_pen_mm": 0.052454859749391666,
+    "n_contacts": 40,
+    "tip_r_mm": [
+     12.1,
+     12.0
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.6,
+     1.6
+    ],
+    "pad_extent_mm": [
+     6.1,
+     24.6,
+     7.5
+    ],
+    "f0_curl_deg": -5.133229109195494
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "tips_top_20pc",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 891.3781067489193,
+   "wall_s": 1.2128351728897542,
+   "sim_s": 4.381,
+   "held": false,
+   "steps_held": 2739,
+   "max_disp_mm": 50.94966010261469,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.099,
+     -0.155,
+     0.253
+    ],
+    "world": [
+     0.252,
+     0.208,
+     -0.266
+    ]
+   },
+   "grasp": {
+    "step": 1258,
+    "finger_pad_n": 16.757537782573582,
+    "axial_share": 0.06645349895252428,
+    "max_pen_mm": 0.052454859749391666,
+    "n_contacts": 40,
+    "tip_r_mm": [
+     12.1,
+     12.0
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.6,
+     1.6
+    ],
+    "pad_extent_mm": [
+     6.1,
+     24.6,
+     7.5
+    ],
+    "f0_curl_deg": -5.133229109195494
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "tips_top_20pc",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.08,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 142.02790487966618,
+   "wall_s": 4.01277173589915,
+   "sim_s": 11.018,
+   "held": true,
+   "steps_held": 9761,
+   "max_disp_mm": 1.5111375099139177,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1258,
+    "finger_pad_n": 16.757537782573582,
+    "axial_share": 0.06645349895252428,
+    "max_pen_mm": 0.052454859749391666,
+    "n_contacts": 40,
+    "tip_r_mm": [
+     12.1,
+     12.0
+    ],
+    "tip_above_pad_bottom_mm": [
+     1.6,
+     1.6
+    ],
+    "pad_extent_mm": [
+     6.1,
+     24.6,
+     7.5
+    ],
+    "f0_curl_deg": -5.133229109195494
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "press_in",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.4,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 27.29146558834424,
+   "wall_s": 11.470868553966284,
+   "sim_s": 29.647000000000002,
+   "held": true,
+   "steps_held": 28370,
+   "max_disp_mm": 1.3910746033186216,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "press_in",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.55,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 21.576104874056643,
+   "wall_s": 14.273857600986958,
+   "sim_s": 26.052,
+   "held": true,
+   "steps_held": 24775,
+   "max_disp_mm": 1.1870373568565515,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "press_in",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 1226.994217174244,
+   "wall_s": 1.3052634769119322,
+   "sim_s": 4.407,
+   "held": false,
+   "steps_held": 2675,
+   "max_disp_mm": 66.1764793487896,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.31,
+     0.066,
+     0.284
+    ],
+    "world": [
+     0.429,
+     0.225,
+     0.226
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "press_in",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.05,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 143.43908374748997,
+   "wall_s": 4.144963063998148,
+   "sim_s": 11.059000000000001,
+   "held": true,
+   "steps_held": 9782,
+   "max_disp_mm": 1.286627999039772,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "transit_5cm_s",
+   "pair": "S1",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.41,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 27.4610358042237,
+   "wall_s": 12.807263974100351,
+   "sim_s": 38.121,
+   "held": true,
+   "steps_held": 36844,
+   "max_disp_mm": 1.402380780917421,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "transit_5cm_s",
+   "pair": "S2",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.5625,
+   "retained": true,
+   "reason": "",
+   "peak_force_n": 21.658685284795368,
+   "wall_s": 16.206119917100295,
+   "sim_s": 34.684,
+   "held": true,
+   "steps_held": 33407,
+   "max_disp_mm": 1.1794167025688653,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "transit_5cm_s",
+   "pair": "S3",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.0,
+   "retained": false,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 1043.6932148906176,
+   "wall_s": 2.815572649007663,
+   "sim_s": 11.822000000000001,
+   "held": false,
+   "steps_held": 10005,
+   "max_disp_mm": 59.32795605725653,
+   "lost_at": "carry",
+   "lost_velocity_m_s": {
+    "flange": [
+     -0.11,
+     -0.111,
+     0.294
+    ],
+    "world": [
+     0.292,
+     0.159,
+     -0.285
+    ]
+   },
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  },
+  {
+   "variant": "transit_5cm_s",
+   "pair": "S4",
+   "pose": 0,
+   "g": 0.140625,
+   "success": false,
+   "coverage": 0.07,
+   "retained": true,
+   "reason": "protective stop: contact force over 60 N",
+   "peak_force_n": 143.53044735533615,
+   "wall_s": 5.955045853974298,
+   "sim_s": 19.286,
+   "held": true,
+   "steps_held": 18009,
+   "max_disp_mm": 1.295493396898712,
+   "lost_at": null,
+   "lost_velocity_m_s": null,
+   "grasp": {
+    "step": 1278,
+    "finger_pad_n": 16.87677848652741,
+    "axial_share": 0.06588110685693498,
+    "max_pen_mm": 0.04713180470842451,
+    "n_contacts": 47,
+    "tip_r_mm": [
+     12.2,
+     12.2
+    ],
+    "tip_above_pad_bottom_mm": [
+     0.9,
+     0.9
+    ],
+    "pad_extent_mm": [
+     6.5,
+     22.7,
+     6.6
+    ],
+    "f0_curl_deg": -5.132434404021306
+   },
+   "group": "policy",
+   "design_id": "ee87183ac012"
+  }
+ ]
+}

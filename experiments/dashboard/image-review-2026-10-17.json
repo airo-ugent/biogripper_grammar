@@ -1,0 +1,870 @@
+{
+ "_checked": [
+  "block:blk_3d_printed_interlooped_knit_entanglement",
+  "block:blk_87_row_hardness_ladder_replacement",
+  "block:blk_abduct_then_flex_thumb_synergy",
+  "block:blk_abducting_finger_root_hinge",
+  "block:blk_accelerator_muscle_elastic_pre_charge",
+  "block:blk_actively_entangling_slender_filament_pad",
+  "block:blk_actively_retractable_setae_friction_gate",
+  "block:blk_adductor_aponeurosis_band_keeper",
+  "block:blk_adjustable_coupling_ratio_linkage_finger",
+  "block:blk_adjustable_radius_pad_ring",
+  "block:blk_advancing_radular_tooth_row_ribbon",
+  "block:blk_african_elephant_two_finger_trunk_tip",
+  "block:blk_agitation_set_spine_ligament_catch",
+  "block:blk_air_entrapping_underwater_mushroom_array",
+  "block:blk_allogrooming_pick_up_and_carry",
+  "block:blk_allometric_caudal_bending_strength",
+  "block:blk_alternating_elastomer_washer_shear",
+  "block:blk_ammonite_hierarchical_fractal_suture",
+  "block:blk_anemone_sphincter_volume_trap_lock",
+  "block:blk_angled_bristle_array_anisotropic",
+  "block:blk_angled_fin_ray_strut_friction_lock",
+  "block:blk_angled_groove_swappable_bristle_comb",
+  "block:blk_anisotropic_fingertip_shear_strain_field",
+  "block:blk_annular_ligament_tendon_guides",
+  "block:blk_annular_pulley_tendon_trochlea",
+  "block:blk_ant_basitarsal_comb_antenna_strigil",
+  "block:blk_antagonist_muscle_co_contraction",
+  "block:blk_antagonist_tendon_termination_picks",
+  "block:blk_antagonistic_air_muscle_pairs_valve",
+  "block:blk_antagonistic_bowden_cable_stiffness_co",
+  "block:blk_antagonistic_co_contraction_finger",
+  "block:blk_antagonistic_dual_tendon_underactuated",
+  "block:blk_antagonistic_flexor_extensor_co",
+  "block:blk_antagonistic_flexor_extensor_tendon",
+  "block:blk_antagonistic_hyoid_muscles_steering",
+  "block:blk_antagonistic_pre_curved_tube_probe",
+  "block:blk_antagonistic_tendon_co_contraction",
+  "block:blk_antenna_cleaner_notch_spur_clamp",
+  "block:blk_antennal_cleaner_pass_through_comb",
+  "block:blk_antennal_scrobe_retention_channel",
+  "block:blk_antisymmetric_bending_curved_shell",
+  "block:blk_apical_ratchet_of_inclined_needle_hairs",
+  "block:blk_apodeme_integrated_joint_bearing_shell",
+  "block:blk_armadillo_banded_plate_chain",
+  "block:blk_armadillo_lizard_osteoderm_island_skin",
+  "block:blk_armadillo_osteoderm_layer_jamming",
+  "block:blk_armadillo_xenarthral_vertebral",
+  "block:blk_arthropod_arthrodial_membrane_hinge",
+  "block:blk_articulated_primate_palm_carpus",
+  "block:blk_artificial_bristle_contact_whisker",
+  "block:blk_asian_elephant_ventral_bulb_wrap_clamp",
+  "block:blk_assembly_free_printed_tpu_finger_joints",
+  "block:blk_asymmetric_claw_pulvillus_fur_grip",
+  "block:blk_asymmetric_insect_knee_compliance",
+  "block:blk_ateline_tail_tip_dermatoglyphic_friction",
+  "block:blk_autotomy_plane_sacrificial_breakage",
+  "block:blk_auxetic_lattice_orientation_tuned_caging",
+  "block:blk_auxetic_rib_conformal_contact_skin",
+  "block:blk_auxetic_rib_conforming_contact_liner",
+  "block:blk_avian_cervical_two_axis_condylar_joint",
+  "block:blk_avian_four_bar_gape_transmission",
+  "block:blk_backdrivable_low_ratio_joint_module",
+  "block:blk_backdriven_low_friction_rail_leader_jaw",
+  "block:blk_backward_facing_tip_hook_array",
+  "block:blk_backward_raked_setae_anchor_band",
+  "block:blk_balanced_two_tendon_stiffness_control",
+  "block:blk_baleen_horn_tube_lateral_bending",
+  "block:blk_baleen_plate_elastic_stowage",
+  "block:blk_baleen_rack_fringe_sieve",
+  "block:blk_ball_and_socket_digit_root_for_borehole",
+  "block:blk_barnacle_cirral_capture_net",
+  "block:blk_basally_anchored_multicuspid_scraping",
+  "block:blk_bat_brush_tongue_lapping_papillae",
+  "block:blk_bat_fur_divaricate_hair_scales",
+  "block:blk_bat_tongue_filiform_papillae_brush",
+  "block:blk_beach_shell_fingertip_rubbing_grain",
+  "block:blk_beaded_string",
+  "block:blk_beak_gape_gauge_for_media_sizing",
+  "block:blk_beak_pinch_and_draw_fibre_stripping",
+  "block:blk_bean_leaf_hooked_trichome_capture_field",
+  "block:blk_bear_paw_pad_friction_papillae",
+  "block:blk_bee_galeal_capillary_channel",
+  "block:blk_bee_labellum_bristled_scoop_tip",
+  "block:blk_bee_louse_comb_toothed_claw",
+  "block:blk_bee_mandible_propolis_scraper",
+  "block:blk_beetle_claw_spiny_interlocking_grip",
+  "block:blk_beetle_hairy_tarsal_adhesive_pad",
+  "block:blk_beetle_hind_wing_radial_fan_pleats",
+  "block:blk_beetle_joint_hairy_brush_sweeper",
+  "block:blk_beetle_mushroom_shaped_fibrillar_pad",
+  "block:blk_beetle_wing_over_centre_self_locking",
+  "block:blk_belt_driven_transverse_wrist_joint",
+  "block:blk_bend_and_shorten_cable_joint_column",
+  "block:blk_bend_away_soft_finger_crush_limiter",
+  "block:blk_bending_plane_rolling_joint_with_geared",
+  "block:blk_bending_slender_probe_into_tight_bore",
+  "block:blk_bidirectional_antagonistic_tendon",
+  "block:blk_bifurcated_tendon_wrap_cascade",
+  "block:blk_bill_made_tuck_stitch_fastener",
+  "block:blk_bill_skeleton_sensory_pit_field",
+  "block:blk_bill_tip_mechanosensory_probe_window",
+  "block:blk_bill_tip_sensory_pit_array",
+  "block:blk_bill_tip_wringing_of_loaded_grooves",
+  "block:blk_bill_tongue_organ_gate_load_ridges",
+  "block:blk_bimalleolar_ankle_mortise_hinge",
+  "block:blk_biofilm_lodges_in_print_corrugation",
+  "block:blk_bird_tendon_lock",
+  "block:blk_bistable_auxetic_snap_through_energy",
+  "block:blk_bistable_high_ratio_jaw_deployment",
+  "block:blk_bistable_mid_wing_four_plate_node",
+  "block:blk_bistable_snap_through_dome_foot",
+  "block:blk_bistable_snap_through_wrist_orientation",
+  "block:blk_bivalve_laterofrontal_cirri_paddle",
+  "block:blk_body_mass_scaled_plantar_pad_depth",
+  "block:blk_bond_speed_dependent_needle_penetration",
+  "block:blk_boxfish_tessellated_scute_armor",
+  "block:blk_braked_mid_path_tendon_pulley",
+  "block:blk_braked_pivoting_roller_fingertip",
+  "block:blk_branch_angle_hook_kept_in_tension",
+  "block:blk_branched_setae_double_peel_release",
+  "block:blk_branched_stellate_hair_anchor_scaffold",
+  "block:blk_branching_food_groove_debris_channels",
+  "block:blk_bristle_anchor_rings_in_a_bore",
+  "block:blk_bristle_layout_switches_translation_to",
+  "block:blk_bristle_seal_with_sliding_membrane_wiper",
+  "block:blk_bristle_tuft_abrasion_of_a_petg_skin",
+  "block:blk_bristled_magnetic_fibre_probe_tip",
+  "block:blk_brittle_star_disc",
+  "block:blk_brittle_star_lock",
+  "block:blk_brittle_star_ossicle",
+  "block:blk_bubble_train_film_intake_at_tip",
+  "block:blk_buckling_free_low_density_gyroid_tpu",
+  "block:blk_buckling_honeycomb_bimodal_stiffness",
+  "block:blk_buckling_planta_adaptive_finger",
+  "block:blk_bug_druckknopf_snap_knob_fastener",
+  "block:blk_bug_frenum_ridge_in_groove_fastener",
+  "block:blk_bump_and_uvula_printed_force_pocket",
+  "block:blk_burdock_burr_hook_array",
+  "block:blk_burdock_burr_hook_on_a_fibre_loop",
+  "block:blk_burdock_burr_hooked_bract_array",
+  "block:blk_burdock_needle_profile_hooked_bract",
+  "block:blk_burr_hook_interlayer_lock_between",
+  "block:blk_cable_duct_inside_printed_finger_link",
+  "block:blk_cable_spring_passive_finger_extension",
+  "block:blk_cable_tensioned_rolling_contact_joint",
+  "block:blk_cable_underactuated_soft_bending_finger",
+  "block:blk_cable_wraps_over_phalangeal_pulley",
+  "block:blk_caddisfly_granular_case_armour",
+  "block:blk_caddisfly_suspended_capture_net",
+  "block:blk_calamistrum_antiadhesive_nanoripple_skin",
+  "block:blk_compact_ingress_tool_body_with_cutter",
+  "block:blk_compression_strain_bounded_grip_stop",
+  "block:blk_constant_ratio_servo_winch_cable_drum",
+  "block:blk_cross_layer_jamming_finger_body",
+  "block:blk_current_limited_servo_grip_load_gate",
+  "block:blk_curved_beam_instrumented_compliant",
+  "block:blk_diameter_graded_bristle_sets_steer_by",
+  "block:blk_differential_gear_force_switched_twist",
+  "block:blk_direct_drive_servo_at_every_printed",
+  "block:blk_dual_track_rotary_microspine_grasper",
+  "block:blk_electrically_gated_active_hook_seam",
+  "block:blk_form_enclosing_finger_boundary_profile",
+  "block:blk_four_phalanx_tendon_finger_with_spine",
+  "block:blk_four_tendon_spacer_retainer_disc",
+  "block:blk_functionally_graded_hard_soft_printed",
+  "block:blk_gear_shifted_stepped_stiffness_spring",
+  "block:blk_helical_electrostatic_layer_jamming",
+  "block:blk_hook_and_loop_cinch_strap_joint",
+  "block:blk_hook_patch_carrier_for_loop_faced_pads",
+  "block:blk_inflation_locked_two_axis_finger_knuckle",
+  "block:blk_kirigami_cut_supersoft_thermal_wrap_cuff",
+  "block:blk_kirigami_stretch_relief_skin_wrap",
+  "block:blk_lockable_differential_pose_hold",
+  "block:blk_marker_embedded_disposable_flexure",
+  "block:blk_mechanically_coupled_finger_spread_drive",
+  "block:blk_membrane_enclosed_flexure_monolithic",
+  "block:blk_mesh_textured_elastomer_enveloping",
+  "block:blk_modular_palm_with_adjustable_digit_bases",
+  "block:blk_moving_frame_knuckle_abduction_axis",
+  "block:blk_multi_stable_kirigami_trigger_segment",
+  "block:blk_needle_anchor_with_suction_sealed",
+  "block:blk_non_backdrivable_worm_gear_finger_joint",
+  "block:blk_one_servo_spool_drives_three_tendons",
+  "block:blk_petg_miura_thin_fold_panel_chain",
+  "block:blk_phalanx_inserts_in_a_compliant_sleeve",
+  "block:blk_preload_stinger_for_hook_pads",
+  "block:blk_press_arch_wipe_single_layer_fabric_lift",
+  "block:blk_print_in_place_non_assembly_polymer",
+  "block:blk_printed_ratchet_pawl_cyclic_grip",
+  "block:blk_printed_servo_horn_closed_loop_tendon",
+  "block:blk_printed_three_servo_finger_with_spring",
+  "block:blk_ratcheting_tendon_tensioning_spool",
+  "block:blk_ratcheting_tether_cleat_for_pretension",
+  "block:blk_scoop_pair_closing_into_a_plate",
+  "block:blk_self_locking_tendon_clutch_power_off",
+  "block:blk_self_sensing_origami_tpu_bending_chamber",
+  "block:blk_servo_horn_pulley_tendon_finger_drive",
+  "block:blk_singular_grasp_pinch_mode_shift_linkage",
+  "block:blk_spiral_spring_monolithic_compliant",
+  "block:blk_spooled_cable_cinch_drive_mount",
+  "block:blk_spring_pawl_with_cable_release",
+  "block:blk_staggered_hook_attack_angle_set",
+  "block:blk_tactile_skin_fingertip_with_trigger_hold",
+  "block:blk_tendon_driven_printed_tpu_conforming",
+  "block:blk_thermally_re_settable_printed_hook",
+  "block:blk_thin_sheet_spring_array_fingertip_pad",
+  "block:blk_thin_wall_pla_bristle_beats_soft_resin",
+  "block:blk_three_opposing_fingers_on_one_rod_input",
+  "block:blk_twist_stiff_bend_soft_torque_conduit",
+  "block:blk_twisted_beam_compliant_revolute_joint",
+  "block:blk_twisted_string_tendon_muscle",
+  "block:blk_twisted_tower_bending_and_twisting",
+  "block:blk_two_sided_gripper_finger_friction_facing",
+  "block:blk_two_stage_cam_path_deploying_finger",
+  "block:blk_variable_curvature_rolling_contact_joint",
+  "block:blk_worm_rack_spring_stop_grasp_respan",
+  "block:blk_wrap_angle_sized_compliant_finger",
+  "block:blk_xm430_jaw_servo_with_tpu_95a_fin_ray",
+  "brick:dg2f_tip",
+  "brick:dxl_joint",
+  "brick:dxl_wrist",
+  "brick:fin_ray",
+  "brick:finger_root",
+  "brick:flexure",
+  "brick:host_jaw",
+  "brick:intervertebral",
+  "brick:iso50",
+  "brick:jamming_string",
+  "brick:link_loop",
+  "brick:log_spiral",
+  "brick:pad_bristle",
+  "brick:pad_microspine",
+  "brick:pad_plain",
+  "brick:pad_pocket",
+  "brick:pad_scales",
+  "brick:palm",
+  "brick:ratchet",
+  "brick:return_strip",
+  "brick:rm49",
+  "brick:rolling_contact",
+  "brick:route",
+  "brick:rq85_finger",
+  "brick:spool",
+  "brick:taper",
+  "brick:tip_bistable",
+  "brick:tip_nail_scoop",
+  "brick:vertebra",
+  "brick:wrist",
+  "brick:wrist_buckle_ring",
+  "brick:wrist_cross_flexure",
+  "brick:wrist_waterbomb"
+ ],
+ "block:blk_abducting_finger_root_hinge": {
+  "query": "Metacarpophalangeal joint",
+  "reason": "Search landed on 'Outline of human anatomy'; the card is about the MCP joint",
+  "verdict": "generic"
+ },
+ "block:blk_actively_entangling_slender_filament_pad": {
+  "query": null,
+  "reason": "No organism named (engineered filament pad); cilia are only an analogue, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_angled_fin_ray_strut_friction_lock": {
+  "query": "Fish fin",
+  "reason": "Chimaera is a cartilaginous fish without fin rays; the card is about ray-finned fish fin rays",
+  "verdict": "wrong"
+ },
+ "block:blk_annular_ligament_tendon_guides": {
+  "query": "Prehensile tail",
+  "reason": "New World monkey is broad; the card is about tendon guides in the prehensile tail ('Annular ligament' would hit the forearm ligament)",
+  "verdict": "generic"
+ },
+ "block:blk_annular_pulley_tendon_trochlea": {
+  "query": "Tendon sheath",
+  "reason": "Cephalopod has nothing to do with the finger flexor sheath",
+  "verdict": "wrong"
+ },
+ "block:blk_antagonist_muscle_co_contraction": {
+  "query": "Biceps",
+  "reason": "Spinal column is unrelated; an antagonistic muscle pair (biceps/triceps) shows the abstracted mechanism",
+  "verdict": "wrong"
+ },
+ "block:blk_antagonistic_air_muscle_pairs_valve": {
+  "query": "Hand",
+  "reason": "Upper limb is broad; the source builds a humanoid hand",
+  "verdict": "generic"
+ },
+ "block:blk_antagonistic_bowden_cable_stiffness_co": {
+  "query": "Biceps",
+  "reason": "Spinal column for abstracted antagonistic muscle pairs; biceps/triceps is the textbook pair",
+  "verdict": "generic"
+ },
+ "block:blk_antagonistic_flexor_extensor_co": {
+  "query": "Biceps",
+  "reason": "Upper limb for abstracted antagonistic muscle pairs; biceps/triceps is the textbook pair",
+  "verdict": "generic"
+ },
+ "block:blk_antagonistic_pre_curved_tube_probe": {
+  "query": "Snake skeleton",
+  "reason": "'Outline of robotics' without image; the analogue named is the snake spine",
+  "verdict": "missing"
+ },
+ "block:blk_antagonistic_tendon_co_contraction": {
+  "query": null,
+  "reason": "Elephant lead photo shows the trunk the card is about",
+  "verdict": "correct"
+ },
+ "block:blk_antenna_cleaner_notch_spur_clamp": {
+  "query": null,
+  "reason": "Carpenter ant is the genus Camponotus named in the card",
+  "verdict": "correct"
+ },
+ "block:blk_antennal_cleaner_pass_through_comb": {
+  "query": "Ant",
+  "reason": "Hymenoptera is an order; the card names the antenna cleaner of ants and bees",
+  "verdict": "generic"
+ },
+ "block:blk_apical_ratchet_of_inclined_needle_hairs": {
+  "query": "Trichome",
+  "reason": "Parenthetical 'Roridula, Rumex as traction pair' found nothing; the card is about apically directed needle hairs",
+  "verdict": "missing"
+ },
+ "block:blk_arthropod_arthrodial_membrane_hinge": {
+  "query": "Arthropod exoskeleton",
+  "reason": "Arthropod is a phylum page; the card is about intersegmental membranes of the cuticle",
+  "verdict": "generic"
+ },
+ "block:blk_artificial_bristle_contact_whisker": {
+  "query": null,
+  "reason": "Caterpillar is the Lepidoptera larva the card names",
+  "verdict": "correct"
+ },
+ "block:blk_auxetic_lattice_orientation_tuned_caging": {
+  "query": null,
+  "reason": "No organism in the source; the tomato is only the handled object",
+  "verdict": "missing"
+ },
+ "block:blk_avian_cervical_two_axis_condylar_joint": {
+  "query": "Bird anatomy",
+  "reason": "Owl is one bird; the card is about bird cervical vertebrae (Columba livia)",
+  "verdict": "generic"
+ },
+ "block:blk_avian_four_bar_gape_transmission": {
+  "query": "Cranial kinesis",
+  "reason": "Neognathae is a superorder page; the card is about the kinetic bird skull linkage",
+  "verdict": "generic"
+ },
+ "block:blk_backdriven_low_friction_rail_leader_jaw": {
+  "query": null,
+  "reason": "Hand matches the teleoperator's hand the card names",
+  "verdict": "correct"
+ },
+ "block:blk_backward_facing_tip_hook_array": {
+  "query": null,
+  "reason": "Cockroach is the Blattodea named in the card",
+  "verdict": "correct"
+ },
+ "block:blk_backward_raked_setae_anchor_band": {
+  "query": null,
+  "reason": "Earthworm matches the Oligochaeta metameres named first",
+  "verdict": "correct"
+ },
+ "block:blk_bat_brush_tongue_lapping_papillae": {
+  "query": null,
+  "reason": "Leaf-nosed bat is the family Phyllostomidae named in the card",
+  "verdict": "correct"
+ },
+ "block:blk_bat_fur_divaricate_hair_scales": {
+  "query": "Megabat",
+  "reason": "Pollination article; the card is about bat fur of flower-feeding bats",
+  "verdict": "wrong"
+ },
+ "block:blk_beaded_string": {
+  "query": null,
+  "reason": "Spinal column matches 'vertebrate spine (abstracted)'",
+  "verdict": "correct"
+ },
+ "block:blk_bee_galeal_capillary_channel": {
+  "query": "Insect mouthparts",
+  "reason": "Honey bee photo is right animal but the card is about the galeal capillary channel of the mouthparts",
+  "verdict": "generic"
+ },
+ "block:blk_bee_labellum_bristled_scoop_tip": {
+  "query": "Insect mouthparts",
+  "reason": "Honey bee photo; the card is about the bristled glossa tip ('Labellum' would hit the orchid or fly page)",
+  "verdict": "generic"
+ },
+ "block:blk_beetle_claw_spiny_interlocking_grip": {
+  "query": null,
+  "reason": "Beetle is the only taxon the card names (Coleoptera)",
+  "verdict": "correct"
+ },
+ "block:blk_beetle_hairy_tarsal_adhesive_pad": {
+  "query": null,
+  "reason": "Leaf beetle is the family Chrysomelidae named in the card",
+  "verdict": "correct"
+ },
+ "block:blk_bending_plane_rolling_joint_with_geared": {
+  "query": null,
+  "reason": "Snake matches Serpentes",
+  "verdict": "correct"
+ },
+ "block:blk_bill_tip_wringing_of_loaded_grooves": {
+  "query": null,
+  "reason": "Hummingbird is Trochilidae",
+  "verdict": "correct"
+ },
+ "block:blk_bistable_snap_through_dome_foot": {
+  "query": "Tube feet",
+  "reason": "Starfish photo; the card is about the sea-star podium (tube foot)",
+  "verdict": "generic"
+ },
+ "block:blk_body_mass_scaled_plantar_pad_depth": {
+  "query": "Heel",
+  "reason": "Achilles tendon is not the heel fat pad the card is about",
+  "verdict": "wrong"
+ },
+ "block:blk_branch_angle_hook_kept_in_tension": {
+  "query": "Vine",
+  "reason": "Glossary of botanical terms without image; the card is about hook-climbing plants",
+  "verdict": "missing"
+ },
+ "block:blk_branched_setae_double_peel_release": {
+  "query": "Lily leaf beetle",
+  "reason": "Leaf beetle family page; Lilioceris lilii has its own illustrated page",
+  "verdict": "generic"
+ },
+ "block:blk_branching_food_groove_debris_channels": {
+  "query": null,
+  "reason": "Sand dollar is the right animal group",
+  "verdict": "correct"
+ },
+ "block:blk_bristle_layout_switches_translation_to": {
+  "query": null,
+  "reason": "No organism (synthetic bristle-bot); no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_buckling_planta_adaptive_finger": {
+  "query": "Proleg",
+  "reason": "Lepidoptera order page; the card is about the caterpillar proleg",
+  "verdict": "generic"
+ },
+ "block:blk_bug_druckknopf_snap_knob_fastener": {
+  "query": null,
+  "reason": "Western conifer seed bug is a true bug (Heteroptera), the group named",
+  "verdict": "correct"
+ },
+ "block:blk_bug_frenum_ridge_in_groove_fastener": {
+  "query": null,
+  "reason": "Cicada is one of the named groups",
+  "verdict": "correct"
+ },
+ "block:blk_cable_tensioned_rolling_contact_joint": {
+  "query": "Knee",
+  "reason": "Dry suit is unrelated; the card is about the human knee",
+  "verdict": "wrong"
+ },
+ "block:blk_cable_wraps_over_phalangeal_pulley": {
+  "query": "Tendon sheath",
+  "reason": "Interphalangeal joints page; the card is about the annular pulleys of the flexor sheath ('Flexor retinaculum' is the wrist)",
+  "verdict": "generic"
+ },
+ "block:blk_caddisfly_suspended_capture_net": {
+  "query": null,
+  "reason": "Hydropsychidae is the net-spinning caddisfly family named",
+  "verdict": "correct"
+ },
+ "block:blk_compact_ingress_tool_body_with_cutter": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_compression_strain_bounded_grip_stop": {
+  "query": "Golgi tendon organ",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_constant_ratio_servo_winch_cable_drum": {
+  "query": null,
+  "reason": "Tendon fits the abstracted muscle-tendon unit",
+  "verdict": "correct"
+ },
+ "block:blk_cross_layer_jamming_finger_body": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_current_limited_servo_grip_load_gate": {
+  "query": "Golgi tendon organ",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_curved_beam_instrumented_compliant": {
+  "query": "Finger",
+  "reason": "'Mitsubishi Magna' (a car) from 'fingertip pulp in series...'",
+  "verdict": "wrong"
+ },
+ "block:blk_diameter_graded_bristle_sets_steer_by": {
+  "query": "Chaeta",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_differential_gear_force_switched_twist": {
+  "query": "Octopus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_direct_drive_servo_at_every_printed": {
+  "query": "Skeletal muscle",
+  "reason": "Human leg for an abstracted muscle across a joint",
+  "verdict": "wrong"
+ },
+ "block:blk_dual_track_rotary_microspine_grasper": {
+  "query": null,
+  "reason": "Arboreal locomotion fits 'climbing animals that wrap a branch' (no taxon named)",
+  "verdict": "correct"
+ },
+ "block:blk_electrically_gated_active_hook_seam": {
+  "query": null,
+  "reason": "Denisovan (hominin) for unnamed micro hooks; no organism named, show no image",
+  "verdict": "wrong"
+ },
+ "block:blk_form_enclosing_finger_boundary_profile": {
+  "query": "Cephalopod",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_four_phalanx_tendon_finger_with_spine": {
+  "query": "Insect leg",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_four_tendon_spacer_retainer_disc": {
+  "query": "Retinaculum",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_functionally_graded_hard_soft_printed": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_gear_shifted_stepped_stiffness_spring": {
+  "query": "Hip",
+  "reason": "Gluteus maximus for a hip-assist test; no structure claimed",
+  "verdict": "generic"
+ },
+ "block:blk_helical_electrostatic_layer_jamming": {
+  "query": "Snake",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_hook_and_loop_cinch_strap_joint": {
+  "query": "Cervical vertebrae",
+  "reason": "Klippel-Feil syndrome (a disease) for the cervical motion segment",
+  "verdict": "wrong"
+ },
+ "block:blk_hook_patch_carrier_for_loop_faced_pads": {
+  "query": "Burdock",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_inflation_locked_two_axis_finger_knuckle": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_kirigami_cut_supersoft_thermal_wrap_cuff": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_kirigami_stretch_relief_skin_wrap": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_lockable_differential_pose_hold": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_marker_embedded_disposable_flexure": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_mechanically_coupled_finger_spread_drive": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_membrane_enclosed_flexure_monolithic": {
+  "query": "Arthrodial membrane",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_mesh_textured_elastomer_enveloping": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_modular_palm_with_adjustable_digit_bases": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_moving_frame_knuckle_abduction_axis": {
+  "query": "Metacarpophalangeal joint",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_multi_stable_kirigami_trigger_segment": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_needle_anchor_with_suction_sealed": {
+  "query": "Octopus sucker",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_non_backdrivable_worm_gear_finger_joint": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_one_servo_spool_drives_three_tendons": {
+  "query": "Flexor digitorum profundus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_petg_miura_thin_fold_panel_chain": {
+  "query": "Earwig",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_phalanx_inserts_in_a_compliant_sleeve": {
+  "query": "Phalanx bone",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_preload_stinger_for_hook_pads": {
+  "query": "Cockroach",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_press_arch_wipe_single_layer_fabric_lift": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_print_in_place_non_assembly_polymer": {
+  "query": "Interphalangeal joints of the hand",
+  "reason": "Prosthesis page; the card is about digit joints",
+  "verdict": "generic"
+ },
+ "block:blk_printed_ratchet_pawl_cyclic_grip": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_printed_servo_horn_closed_loop_tendon": {
+  "query": "Tendon",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_printed_three_servo_finger_with_spring": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_ratcheting_tendon_tensioning_spool": {
+  "query": "Flexor tendon",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_ratcheting_tether_cleat_for_pretension": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_scoop_pair_closing_into_a_plate": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_self_locking_tendon_clutch_power_off": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_self_sensing_origami_tpu_bending_chamber": {
+  "query": "Golgi tendon organ",
+  "reason": "Rat for a Golgi-tendon-organ analogy",
+  "verdict": "wrong"
+ },
+ "block:blk_servo_horn_pulley_tendon_finger_drive": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_singular_grasp_pinch_mode_shift_linkage": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_spiral_spring_monolithic_compliant": {
+  "query": "Octopus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_spooled_cable_cinch_drive_mount": {
+  "query": "Tendon sheath",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_spring_pawl_with_cable_release": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_staggered_hook_attack_angle_set": {
+  "query": "Cockroach",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_tactile_skin_fingertip_with_trigger_hold": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_tendon_driven_printed_tpu_conforming": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_thermally_re_settable_printed_hook": {
+  "query": "Burdock",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_thin_sheet_spring_array_fingertip_pad": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_thin_wall_pla_bristle_beats_soft_resin": {
+  "query": "Seta",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_three_opposing_fingers_on_one_rod_input": {
+  "query": "Hand",
+  "reason": "'Grip (occupation)' (film crew job) for the tripod chuck grip",
+  "verdict": "wrong"
+ },
+ "block:blk_twist_stiff_bend_soft_torque_conduit": {
+  "query": "Octopus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_twisted_beam_compliant_revolute_joint": {
+  "query": "Finger joint",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_twisted_string_tendon_muscle": {
+  "query": "Tendon",
+  "reason": "Allosaurus (a dinosaur) for an abstracted muscle-tendon unit",
+  "verdict": "wrong"
+ },
+ "block:blk_twisted_tower_bending_and_twisting": {
+  "query": "Octopus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_two_sided_gripper_finger_friction_facing": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_two_stage_cam_path_deploying_finger": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_variable_curvature_rolling_contact_joint": {
+  "query": "Vertebral column",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "block:blk_worm_rack_spring_stop_grasp_respan": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_wrap_angle_sized_compliant_finger": {
+  "query": null,
+  "reason": "Source names no organism; Qwen's term was a handled object or an engineering topic, no image wanted",
+  "verdict": "missing"
+ },
+ "block:blk_xm430_jaw_servo_with_tpu_95a_fin_ray": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)",
+  "verdict": "missing"
+ },
+ "brick:dxl_joint": {
+  "query": "Skeletal muscle",
+  "reason": "'Standing' (posture) for an abstracted intersegmental muscle",
+  "verdict": "wrong"
+ },
+ "brick:fin_ray": {
+  "query": null,
+  "reason": "Fish fin covers lepidotrichia (the redirect target)",
+  "verdict": "correct"
+ },
+ "brick:jamming_string": {
+  "query": null,
+  "reason": "Search term was an arXiv id and hit 'Multi-service tactical brevity code'; no organism, show no image",
+  "verdict": "wrong"
+ },
+ "brick:log_spiral": {
+  "query": "Octopus",
+  "reason": "Logarithmic spiral is the geometry, not the octopus arm or elephant trunk named",
+  "verdict": "wrong"
+ },
+ "brick:pad_bristle": {
+  "query": null,
+  "reason": "Bumblebee shows the hairy grooming insect the brick abstracts",
+  "verdict": "correct"
+ },
+ "brick:pad_scales": {
+  "query": "Snake scale",
+  "reason": "Physical vapor deposition hit from 'anisotropic friction'; the brick is about snake ventral scales",
+  "verdict": "wrong"
+ },
+ "brick:ratchet": {
+  "query": "Bird feet and legs",
+  "reason": "Hand for the avian digital tendon-locking mechanism",
+  "verdict": "wrong"
+ },
+ "brick:return_strip": {
+  "query": "Extensor expansion",
+  "reason": "Superior extensor retinaculum of the foot; the brick is the finger extensor return",
+  "verdict": "wrong"
+ },
+ "brick:route": {
+  "query": "Tendon",
+  "reason": "Vespula infernalis (a wasp) for intersegmental muscle bands",
+  "verdict": "wrong"
+ },
+ "brick:wrist": {
+  "query": null,
+  "reason": "Seahorse is the organism named",
+  "verdict": "correct"
+ },
+ "brick:wrist_cross_flexure": {
+  "query": "Wrist",
+  "reason": "Flexure (engineering) page; the brick is the two-axis wrist analogue",
+  "verdict": "wrong"
+ },
+ "brick:wrist_waterbomb": {
+  "query": null,
+  "reason": "Origami notation page; no organism, show no image",
+  "verdict": "wrong"
+ }
+}

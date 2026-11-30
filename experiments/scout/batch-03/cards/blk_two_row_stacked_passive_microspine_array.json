@@ -1,0 +1,97 @@
+{
+  "id": "blk_two_row_stacked_passive_microspine_array",
+  "name": "Two-row stacked passive microspine array",
+  "organism": "Insecta: leg spines of climbing insects (caterpillar and cockroach are the source's own examples)",
+  "structure": "A short row of bare spines, each held in its own printed TPU hinge carrier, with two rows offset and stacked one behind the other at the tip of a soft limb. Every carrier is independent, so each spine finds its own asperity.",
+  "function": "Lets a climber push or pull against rough ground without slipping where the surface bumps are spaced irregularly. The spines engage microscopic edges in shear instead of sticking to the surface.",
+  "mechanism": "Each carrier is a compliant hinge, so a spine rotates until its tip seats in a pit, crack or slope; load is shared by whichever spines land on asperities. The stacked upper row stays clear of the surface on gentle terrain and only engages on steep or irregular ground, so one passive element covers two asperity scales. Only the normal load from the limb is needed, and a single actuator drives the whole array because the carriers move independently.",
+  "bio_scale_mm": [
+    2.0,
+    15.0
+  ],
+  "print_scale_mm": [
+    15.0,
+    45.0
+  ],
+  "fdm_evidence": [
+    "Hinged spine carrier with a centre spine channel, TPU Shore 95A, printed with a mid-print pause to insert the bare spine, Ervin 2025"
+  ],
+  "other_print_evidence": [
+    "Soft limb cast in DragonSkin silicone from a custom mould with a microspine-compatible tip insert, mould process unstated, Ervin 2025"
+  ],
+  "actuation": [
+    "tendon",
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "spines per array",
+      "min": 10,
+      "max": 10,
+      "unit": "count",
+      "note": "4 in the upper row, 6 in the lower row"
+    },
+    {
+      "name": "spines engaged per grip",
+      "min": 2,
+      "max": 6,
+      "unit": "count",
+      "note": "all six of the lower row on uniform rock; 2 lower + 3 upper on steeper rock - the array works even when most spines float"
+    },
+    {
+      "name": "spine engagement angle",
+      "min": null,
+      "max": null,
+      "unit": "deg",
+      "note": "set by re-bending the bare spine in its channel; the fixed test value is lost in the text extraction"
+    },
+    {
+      "name": "row stacking offset",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "upper row set so it clears uniform terrain; not dimensioned in the paper"
+    },
+    {
+      "name": "carrier hardness",
+      "min": 95,
+      "max": 95,
+      "unit": "Shore A",
+      "note": "TPU 95A carrier, rigid spine inserted after printing"
+    },
+    {
+      "name": "arrays per robot",
+      "min": 1,
+      "max": 2,
+      "unit": "count",
+      "note": "one or two limbs fitted, 10 or 20 spines total"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2502.12347",
+      "title": "Improving Grip Stability Using Passive Compliant Microspine Arrays for Soft Robots in Unstructured Terrain",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "adhere",
+    "lock",
+    "conform",
+    "capture"
+  ],
+  "confidence": 0.8,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: pad_microspine family - same mechanism as blk_hinged_microspine_array_in_soft_pad (promoted) and blk_hinged_microspine_carrier_array (verified). What is new here is the FDM TPU 95A print-pause carrier and the two-row 4/6 stacking rule (upper row loads only on steep terrain), plus engagement counts. The source gives no measurement for the biological unit, so 2-15 mm is my estimate for an insect tarsal spine field, and 15-45 mm is my proposal for a cobot fingertip pad carrying 4-6 spines; no printed size is reported. Geometry numerals (spine length, angle, row offset) were dropped by the arXiv HTML-to-text conversion, hence the nulls. Reported displacement gains (39.63 cm vs 1.32 cm baseline on concrete) support putting the array on only one or two of several contact elements. Embedded instructions: none - only arXiv/ar5iv page boilerplate.",
+  "provenance": {
+    "query": "microspine gripper",
+    "seed": "p003",
+    "source": "arxiv",
+    "worker": "p003",
+    "batch": 3
+  }
+}

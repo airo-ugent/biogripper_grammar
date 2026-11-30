@@ -1,0 +1,95 @@
+{
+  "id": "blk_nail_backed_elastomeric_printed",
+  "name": "Nail-backed elastomeric printed fingertip",
+  "organism": "Primates including Homo sapiens (nail-backed distal phalanx with soft pulp); the source reports only the printed fingertip",
+  "structure": "A deformable fingertip shell printed in 60A Shore filament, with a fingernail plate embedded behind the pulp so the soft pad has a hard backing along its dorsal edge. The fingertip body also has room to be modified for a fingertip tactile sensor.",
+  "function": "A primate fingertip pairs a conforming soft pulp with a stiff nail: the pulp gives contact area and friction, while the nail backs it and presents a hard thin edge for pinch and peel. The printed equivalent is deformable to ease manipulation and its embedded nails are used for precision pinching grasps such as plucking small objects.",
+  "mechanism": "The soft shell flattens and grows the real contact area at low normal load, while the embedded stiff plate keeps the pad from being pushed backwards off the tip and defines a hard leading edge that can catch a thin or floppy object instead of sliding off it. Force grows by recruiting backed surfaces in parallel rather than by squeezing one pad harder: 3.5 N from thumb plus index alone rose to 5.6 N once the middle finger and palm were added.",
+  "bio_scale_mm": [
+    12.0,
+    20.0
+  ],
+  "print_scale_mm": [
+    15.0,
+    30.0
+  ],
+  "fdm_evidence": [
+    "ISyHand deformable fingertips with embedded fingernails, Filaflex 60A (Recreus) - Richardson 2025"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw",
+    "servo"
+  ],
+  "parameters": [
+    {
+      "name": "pad filament hardness",
+      "min": 60,
+      "max": 60,
+      "unit": "Shore A",
+      "note": "Filaflex 60A; the only hardness value the source states for a printed contact element"
+    },
+    {
+      "name": "fingertip length",
+      "min": 15,
+      "max": 30,
+      "unit": "mm",
+      "note": "my proposal; the source gives no fingertip dimension"
+    },
+    {
+      "name": "fingertip width",
+      "min": 12,
+      "max": 25,
+      "unit": "mm",
+      "note": "my proposal, scaled from the 255 x 130 mm hand"
+    },
+    {
+      "name": "nail plate embedment",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "nail is embedded in the soft shell; its material, thickness and protrusion are not reported - leave as a template parameter"
+    },
+    {
+      "name": "sensor cavity",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "fingertips are stated to be easily modified to accommodate fingertip tactile sensors"
+    },
+    {
+      "name": "pinch force at backed fingertip",
+      "min": 3.5,
+      "max": 5.6,
+      "unit": "N",
+      "note": "single digit pair up to digit pair plus palm"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2509.26236",
+      "title": "ISyHand: A Dexterous Multi-finger Robot Hand with an Articulated Palm",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "conform",
+    "capture",
+    "scrape"
+  ],
+  "confidence": 0.9,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: brick 'tip_nail_scoop' (blk_nail_backed_slanted_peeling_lip, blk_primate_fingernail_leading_edge, blk_primate_fingernail_scooping_edge), blk_fingernail_plate_behind_the_pad, plus bricks 'pad_plain' and 'pad_pocket'. Value added is FDM evidence, not a new mechanism: this is the batch's confirmed print of a nail-backed soft fingertip in a named 60A filament, so the tip_nail_scoop template gains a realisable material. CAVEAT: the source says the fingernails are 'embedded' but never states their material nor whether they went in the same print job, so do not upgrade this to dual-extrusion evidence. ORGANISM IS MY ATTRIBUTION. bio_scale_mm and print_scale_mm are both my estimates from typical human fingertip size and the stated 255 x 130 x 38 mm hand; the paper dimensions no fingertip.",
+  "provenance": {
+    "query": "Dynamixel hand",
+    "seed": "v002",
+    "source": "arxiv",
+    "worker": "v002",
+    "batch": 2
+  }
+}

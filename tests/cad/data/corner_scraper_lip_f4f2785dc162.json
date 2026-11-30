@@ -1,0 +1,41 @@
+{
+ "grammar_version": "0.1",
+ "mount": {"type": "rq85_finger", "params": {}},
+ "hub": null,
+ "wrist": null,
+ "fingers": [
+  {
+   "root": {"type": "finger_root", "params": {}},
+   "taper": {"type": "taper", "params": {"kind": "sequence"}},
+   "segments": [
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}}
+   ],
+   "locks": [],
+   "tip": {"type": "tip_corner_scraper", "params": {"form": "tooth"}},
+   "tendons": [],
+   "antagonist": null
+  },
+  {
+   "root": {"type": "finger_root", "params": {}},
+   "taper": {"type": "taper", "params": {"kind": "sequence"}},
+   "segments": [
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}},
+    {"type": "flexure", "params": {"material": "petg", "hinge_mm": 1.2, "hinge_len_mm": 2.0, "pitch_mm": 10.0}}
+   ],
+   "locks": [],
+   "tip": {"type": "tip_corner_scraper", "params": {"form": "tooth", "material": "petg"}},
+   "tendons": [],
+   "antagonist": null
+  }
+ ],
+ "provenance": {"agent": "human", "round": 0, "parent": "951f5850a4ff"}
+}

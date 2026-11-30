@@ -1,0 +1,15 @@
+name: rm49
+family: mount
+restricted: false
+status: available
+sources: []   # level-1 card ids (2026-10-05)
+biology: none
+ports: {mech_in: rm49, mech_out: m3insert}
+params: {}
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: flange_down
+cad: biogripper.compiler.cad.mounts:Rm49CAD
+mjcf: {body: fixed}
+notes: Realman 6 x M4 on 49 mm

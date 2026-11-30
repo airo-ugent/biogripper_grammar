@@ -1,0 +1,916 @@
+family: tip_nail_scoop
+group: tips
+restricted: false
+evals: 2000
+invalid: 433
+n_elites: 19
+coverage: 0.2969
+qd_score: 12.7898
+best_fitness: 0.9536
+seed: 6001
+processes: 12
+wall_s: 90.3
+ms_per_eval: 45.1
+ms_per_eval_single: 470.7
+cost_ref_g: 7.338
+descriptors:
+  d1:
+    name: patch_area_mm2
+    range:
+    - 0.0
+    - 256.0
+    scale: linear
+  d2:
+    name: lateral_to_normal_textured
+    range:
+    - 0.4
+    - 2.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  cells: 0.7
+  cost: 0.3
+calibration_elites:
+- cell:
+  - 0
+  - 1
+  fitness: 0.953572
+  d1: 16.0
+  d2: 0.740812
+  eval: 1757
+  params:
+    length_mm: 12.0
+    nail_width_mm: 6.0
+    protrusion_mm: 4.876
+    edge_mm: 0.8
+    wedge_deg: 39
+    pad_mm: 1.5
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 16.0
+    lateral_to_normal_textured: 0.740812
+    lateral_to_normal_plane: 0.578158
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 1.0
+    normal_n: 4.96616
+    contact_time_fraction: 0.725
+    contact_time_fraction_textured: 0.705
+    patch_area_textured_mm2: 18.420804
+    contact_cells: 40
+    pitch_deg: 19.533009
+    pitch_deg_textured: 17.50565
+    scoop_rise_push_mm: 3.641614
+    scoop_rise_lift_mm: 10.389502
+    scoop_edge_past_front_mm: 1.088475
+    scoop_edge_clearance_mm: -0.422353
+    scoop_cloth_pushed_mm: 8.636668
+    scoop_tip_lift_mm: 9.846042
+    scoop_lift_fraction: 1.0
+    print_g: 1.135557
+    cost_ref_g: 7.337558
+    cost_norm: 0.15476
+    ms: 198.6
+- cell:
+  - 4
+  - 1
+  fitness: 0.817555
+  d1: 133.729258
+  d2: 0.664661
+  eval: 1602
+  params:
+    length_mm: 30.0
+    nail_width_mm: 6.153
+    protrusion_mm: 4.444
+    edge_mm: 0.992
+    wedge_deg: 44
+    pad_mm: 1.5
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 133.729258
+    lateral_to_normal_textured: 0.664661
+    lateral_to_normal_plane: 0.586033
+    frac_cells_above_half_mean: 0.844744
+    frac_cells_above_0_5n: 0.246179
+    normal_n: 5.004312
+    contact_time_fraction: 0.763333
+    contact_time_fraction_textured: 0.705
+    patch_area_textured_mm2: 75.574468
+    contact_cells: 112
+    pitch_deg: 0.020375
+    pitch_deg_textured: -0.402182
+    scoop_rise_push_mm: 3.645507
+    scoop_rise_lift_mm: 10.339132
+    scoop_edge_past_front_mm: 0.772807
+    scoop_edge_clearance_mm: -0.666101
+    scoop_cloth_pushed_mm: 8.887103
+    scoop_tip_lift_mm: 9.8426
+    scoop_lift_fraction: 1.0
+    print_g: 3.133262
+    cost_ref_g: 7.337558
+    cost_norm: 0.427017
+    ms: 465.6
+- cell:
+  - 2
+  - 1
+  fitness: 0.858332
+  d1: 72.373832
+  d2: 0.60576
+  eval: 702
+  params:
+    length_mm: 24.312
+    nail_width_mm: 6.373
+    protrusion_mm: 4.541
+    edge_mm: 0.8
+    wedge_deg: 45
+    pad_mm: 1.623
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 72.373832
+    lateral_to_normal_textured: 0.60576
+    lateral_to_normal_plane: 0.599951
+    frac_cells_above_half_mean: 0.88785
+    frac_cells_above_0_5n: 0.538941
+    normal_n: 5.011506
+    contact_time_fraction: 0.713333
+    contact_time_fraction_textured: 0.455
+    patch_area_textured_mm2: 33.758242
+    contact_cells: 88
+    pitch_deg: 0.250585
+    pitch_deg_textured: 2.130996
+    scoop_rise_push_mm: 3.54661
+    scoop_rise_lift_mm: 10.29694
+    scoop_edge_past_front_mm: 0.908308
+    scoop_edge_clearance_mm: -0.626219
+    scoop_cloth_pushed_mm: 8.849313
+    scoop_tip_lift_mm: 9.843708
+    scoop_lift_fraction: 1.0
+    print_g: 2.504933
+    cost_ref_g: 7.337558
+    cost_norm: 0.341385
+    ms: 270.5
+elites:
+- cell:
+  - 0
+  - 1
+  fitness: 0.953572
+  d1: 16.0
+  d2: 0.740812
+  eval: 1757
+  params:
+    length_mm: 12.0
+    nail_width_mm: 6.0
+    protrusion_mm: 4.876
+    edge_mm: 0.8
+    wedge_deg: 39
+    pad_mm: 1.5
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 16.0
+    lateral_to_normal_textured: 0.740812
+    lateral_to_normal_plane: 0.578158
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 1.0
+    normal_n: 4.96616
+    contact_time_fraction: 0.725
+    contact_time_fraction_textured: 0.705
+    patch_area_textured_mm2: 18.420804
+    contact_cells: 40
+    pitch_deg: 19.533009
+    pitch_deg_textured: 17.50565
+    scoop_rise_push_mm: 3.641614
+    scoop_rise_lift_mm: 10.389502
+    scoop_edge_past_front_mm: 1.088475
+    scoop_edge_clearance_mm: -0.422353
+    scoop_cloth_pushed_mm: 8.636668
+    scoop_tip_lift_mm: 9.846042
+    scoop_lift_fraction: 1.0
+    print_g: 1.135557
+    cost_ref_g: 7.337558
+    cost_norm: 0.15476
+    ms: 198.6
+- cell:
+  - 1
+  - 2
+  fitness: 0.95303
+  d1: 32.0
+  d2: 0.901372
+  eval: 1547
+  params:
+    length_mm: 12.0
+    nail_width_mm: 6.0
+    protrusion_mm: 4.725
+    edge_mm: 0.888
+    wedge_deg: 41
+    pad_mm: 1.868
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 32.0
+    lateral_to_normal_textured: 0.901372
+    lateral_to_normal_plane: 0.6
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 0.512195
+    normal_n: 5.009654
+    contact_time_fraction: 0.82
+    contact_time_fraction_textured: 0.791667
+    patch_area_textured_mm2: 31.898947
+    contact_cells: 40
+    pitch_deg: 19.939563
+    pitch_deg_textured: 20.040591
+    scoop_rise_push_mm: 3.466677
+    scoop_rise_lift_mm: 10.224914
+    scoop_edge_past_front_mm: 0.988916
+    scoop_edge_clearance_mm: -0.284494
+    scoop_cloth_pushed_mm: 8.781476
+    scoop_tip_lift_mm: 9.845993
+    scoop_lift_fraction: 1.0
+    print_g: 1.148816
+    cost_ref_g: 7.337558
+    cost_norm: 0.156567
+    ms: 252.9
+- cell:
+  - 0
+  - 2
+  fitness: 0.952299
+  d1: 18.237288
+  d2: 0.805687
+  eval: 1284
+  params:
+    length_mm: 12.0
+    nail_width_mm: 6.066
+    protrusion_mm: 4.565
+    edge_mm: 0.8
+    wedge_deg: 43
+    pad_mm: 1.5
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 18.237288
+    lateral_to_normal_textured: 0.805687
+    lateral_to_normal_plane: 0.594669
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 0.860169
+    normal_n: 4.998413
+    contact_time_fraction: 0.786667
+    contact_time_fraction_textured: 0.765
+    patch_area_textured_mm2: 24.191721
+    contact_cells: 40
+    pitch_deg: 19.528999
+    pitch_deg_textured: 19.377919
+    scoop_rise_push_mm: 3.651132
+    scoop_rise_lift_mm: 10.352167
+    scoop_edge_past_front_mm: 0.941582
+    scoop_edge_clearance_mm: -0.677109
+    scoop_cloth_pushed_mm: 8.814836
+    scoop_tip_lift_mm: 9.845987
+    scoop_lift_fraction: 1.0
+    print_g: 1.166695
+    cost_ref_g: 7.337558
+    cost_norm: 0.159003
+    ms: 197.6
+- cell:
+  - 1
+  - 1
+  fitness: 0.94447
+  d1: 35.395918
+  d2: 0.614897
+  eval: 1903
+  params:
+    length_mm: 13.677
+    nail_width_mm: 9.746
+    protrusion_mm: 5.467
+    edge_mm: 1.075
+    wedge_deg: 32
+    pad_mm: 2.217
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 35.395918
+    lateral_to_normal_textured: 0.614897
+    lateral_to_normal_plane: 0.6
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 0.677551
+    normal_n: 5.008216
+    contact_time_fraction: 0.816667
+    contact_time_fraction_textured: 0.78
+    patch_area_textured_mm2: 30.08547
+    contact_cells: 40
+    pitch_deg: 20.055448
+    pitch_deg_textured: 19.989513
+    scoop_rise_push_mm: 3.813946
+    scoop_rise_lift_mm: 10.567631
+    scoop_edge_past_front_mm: 1.290731
+    scoop_edge_clearance_mm: 0.630754
+    scoop_cloth_pushed_mm: 8.210299
+    scoop_tip_lift_mm: 9.845602
+    scoop_lift_fraction: 1.0
+    print_g: 1.358181
+    cost_ref_g: 7.337558
+    cost_norm: 0.1851
+    ms: 252.2
+- cell:
+  - 0
+  - 0
+  fitness: 0.939763
+  d1: 20.04914
+  d2: 0.579088
+  eval: 1268
+  params:
+    length_mm: 14.257
+    nail_width_mm: 6.141
+    protrusion_mm: 5.122
+    edge_mm: 0.866
+    wedge_deg: 44
+    pad_mm: 1.5
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 20.04914
+    lateral_to_normal_textured: 0.579088
+    lateral_to_normal_plane: 0.579448
+    frac_cells_above_half_mean: 0.986896
+    frac_cells_above_0_5n: 0.891073
+    normal_n: 5.063497
+    contact_time_fraction: 0.678333
+    contact_time_fraction_textured: 0.656667
+    patch_area_textured_mm2: 20.263959
+    contact_cells: 48
+    pitch_deg: 15.149926
+    pitch_deg_textured: 15.819276
+    scoop_rise_push_mm: 3.657445
+    scoop_rise_lift_mm: 10.362658
+    scoop_edge_past_front_mm: 1.220617
+    scoop_edge_clearance_mm: -0.182986
+    scoop_cloth_pushed_mm: 8.495987
+    scoop_tip_lift_mm: 9.845647
+    scoop_lift_fraction: 1.0
+    print_g: 1.361131
+    cost_ref_g: 7.337558
+    cost_norm: 0.185502
+    ms: 230.2
+- cell:
+  - 1
+  - 0
+  fitness: 0.939411
+  d1: 32.0
+  d2: 0.58194
+  eval: 1734
+  params:
+    length_mm: 13.8
+    nail_width_mm: 7.416
+    protrusion_mm: 4.106
+    edge_mm: 0.8
+    wedge_deg: 45
+    pad_mm: 1.5
+    yield_deg: 0
+    material: petg
+  metrics:
+    patch_area_mm2: 32.0
+    lateral_to_normal_textured: 0.58194
+    lateral_to_normal_plane: 0.595387
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 1.0
+    normal_n: 5.002018
+    contact_time_fraction: 0.785
+    contact_time_fraction_textured: 0.765
+    patch_area_textured_mm2: 29.211329
+    contact_cells: 44
+    pitch_deg: 19.6532
+    pitch_deg_textured: 19.846782
+    scoop_rise_push_mm: 3.614258
+    scoop_rise_lift_mm: 9.957798
+    scoop_edge_past_front_mm: 0.653766
+    scoop_edge_clearance_mm: -1.0531
+    scoop_cloth_pushed_mm: 9.08761
+    scoop_tip_lift_mm: 9.845554
+    scoop_lift_fraction: 0.99578
+    print_g: 1.445788
+    cost_ref_g: 7.337558
+    cost_norm: 0.197039
+    ms: 237.0
+- cell:
+  - 2
+  - 1
+  fitness: 0.858332
+  d1: 72.373832
+  d2: 0.60576
+  eval: 702
+  params:
+    length_mm: 24.312
+    nail_width_mm: 6.373
+    protrusion_mm: 4.541
+    edge_mm: 0.8
+    wedge_deg: 45
+    pad_mm: 1.623
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 72.373832
+    lateral_to_normal_textured: 0.60576
+    lateral_to_normal_plane: 0.599951
+    frac_cells_above_half_mean: 0.88785
+    frac_cells_above_0_5n: 0.538941
+    normal_n: 5.011506
+    contact_time_fraction: 0.713333
+    contact_time_fraction_textured: 0.455
+    patch_area_textured_mm2: 33.758242
+    contact_cells: 88
+    pitch_deg: 0.250585
+    pitch_deg_textured: 2.130996
+    scoop_rise_push_mm: 3.54661
+    scoop_rise_lift_mm: 10.29694
+    scoop_edge_past_front_mm: 0.908308
+    scoop_edge_clearance_mm: -0.626219
+    scoop_cloth_pushed_mm: 8.849313
+    scoop_tip_lift_mm: 9.843708
+    scoop_lift_fraction: 1.0
+    print_g: 2.504933
+    cost_ref_g: 7.337558
+    cost_norm: 0.341385
+    ms: 270.5
+- cell:
+  - 3
+  - 1
+  fitness: 0.820586
+  d1: 96.0
+  d2: 0.677774
+  eval: 1160
+  params:
+    length_mm: 26.421
+    nail_width_mm: 6.0
+    protrusion_mm: 4.623
+    edge_mm: 0.8
+    wedge_deg: 44
+    pad_mm: 1.5
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 96.0
+    lateral_to_normal_textured: 0.677774
+    lateral_to_normal_plane: 0.586704
+    frac_cells_above_half_mean: 0.802809
+    frac_cells_above_0_5n: 0.217978
+    normal_n: 4.980928
+    contact_time_fraction: 0.741667
+    contact_time_fraction_textured: 0.545
+    patch_area_textured_mm2: 39.33945
+    contact_cells: 96
+    pitch_deg: -0.030386
+    pitch_deg_textured: 4.377072
+    scoop_rise_push_mm: 3.615928
+    scoop_rise_lift_mm: 10.35477
+    scoop_edge_past_front_mm: 0.966004
+    scoop_edge_clearance_mm: -0.629599
+    scoop_cloth_pushed_mm: 8.783162
+    scoop_tip_lift_mm: 9.84337
+    scoop_lift_fraction: 1.0
+    print_g: 2.700157
+    cost_ref_g: 7.337558
+    cost_norm: 0.367991
+    ms: 348.2
+- cell:
+  - 4
+  - 1
+  fitness: 0.817555
+  d1: 133.729258
+  d2: 0.664661
+  eval: 1602
+  params:
+    length_mm: 30.0
+    nail_width_mm: 6.153
+    protrusion_mm: 4.444
+    edge_mm: 0.992
+    wedge_deg: 44
+    pad_mm: 1.5
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 133.729258
+    lateral_to_normal_textured: 0.664661
+    lateral_to_normal_plane: 0.586033
+    frac_cells_above_half_mean: 0.844744
+    frac_cells_above_0_5n: 0.246179
+    normal_n: 5.004312
+    contact_time_fraction: 0.763333
+    contact_time_fraction_textured: 0.705
+    patch_area_textured_mm2: 75.574468
+    contact_cells: 112
+    pitch_deg: 0.020375
+    pitch_deg_textured: -0.402182
+    scoop_rise_push_mm: 3.645507
+    scoop_rise_lift_mm: 10.339132
+    scoop_edge_past_front_mm: 0.772807
+    scoop_edge_clearance_mm: -0.666101
+    scoop_cloth_pushed_mm: 8.887103
+    scoop_tip_lift_mm: 9.8426
+    scoop_lift_fraction: 1.0
+    print_g: 3.133262
+    cost_ref_g: 7.337558
+    cost_norm: 0.427017
+    ms: 465.6
+- cell:
+  - 1
+  - 3
+  fitness: 0.595027
+  d1: 32.0
+  d2: 1.000318
+  eval: 1397
+  params:
+    length_mm: 13.56
+    nail_width_mm: 6.355
+    protrusion_mm: 4.581
+    edge_mm: 0.932
+    wedge_deg: 42
+    pad_mm: 1.557
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 32.0
+    lateral_to_normal_textured: 1.000318
+    lateral_to_normal_plane: 0.6
+    frac_cells_above_half_mean: 1.0
+    frac_cells_above_0_5n: 0.464646
+    normal_n: 5.009726
+    contact_time_fraction: 0.825
+    contact_time_fraction_textured: 0.8
+    patch_area_textured_mm2: 32.666667
+    contact_cells: 44
+    pitch_deg: 20.065853
+    pitch_deg_textured: 20.180231
+    scoop_rise_push_mm: -0.032625
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: -0.859535
+    scoop_edge_clearance_mm: -0.555597
+    scoop_cloth_pushed_mm: 11.082256
+    scoop_tip_lift_mm: 9.846659
+    scoop_lift_fraction: 0.0
+    print_g: 1.344552
+    cost_ref_g: 7.337558
+    cost_norm: 0.183242
+    ms: 239.6
+- cell:
+  - 0
+  - 3
+  fitness: 0.580876
+  d1: 21.058824
+  d2: 1.063649
+  eval: 1963
+  params:
+    length_mm: 15.416
+    nail_width_mm: 7.85
+    protrusion_mm: 5.588
+    edge_mm: 0.878
+    wedge_deg: 43
+    pad_mm: 1.666
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 21.058824
+    lateral_to_normal_textured: 1.063649
+    lateral_to_normal_plane: 0.588829
+    frac_cells_above_half_mean: 0.977124
+    frac_cells_above_0_5n: 0.859477
+    normal_n: 4.855002
+    contact_time_fraction: 0.68
+    contact_time_fraction_textured: 0.721667
+    patch_area_textured_mm2: 19.953811
+    contact_cells: 48
+    pitch_deg: 15.509061
+    pitch_deg_textured: 14.577606
+    scoop_rise_push_mm: 0.546849
+    scoop_rise_lift_mm: -0.003559
+    scoop_edge_past_front_mm: -0.804913
+    scoop_edge_clearance_mm: 0.300836
+    scoop_cloth_pushed_mm: 10.959025
+    scoop_tip_lift_mm: 9.846316
+    scoop_lift_fraction: 0.0
+    print_g: 1.494835
+    cost_ref_g: 7.337558
+    cost_norm: 0.203724
+    ms: 277.5
+- cell:
+  - 5
+  - 1
+  fitness: 0.48464
+  d1: 162.016807
+  d2: 0.696023
+  eval: 366
+  params:
+    length_mm: 28.301
+    nail_width_mm: 6.705
+    protrusion_mm: 2.64
+    edge_mm: 1.359
+    wedge_deg: 19
+    pad_mm: 1.508
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 162.016807
+    lateral_to_normal_textured: 0.696023
+    lateral_to_normal_plane: 0.599229
+    frac_cells_above_half_mean: 0.90129
+    frac_cells_above_0_5n: 0.17507
+    normal_n: 5.006309
+    contact_time_fraction: 0.793333
+    contact_time_fraction_textured: 0.718333
+    patch_area_textured_mm2: 82.932715
+    contact_cells: 108
+    pitch_deg: 0.260423
+    pitch_deg_textured: -0.043842
+    scoop_rise_push_mm: -0.000557
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: 5.255623
+    scoop_edge_clearance_mm: -1.928759
+    scoop_cloth_pushed_mm: 4.521287
+    scoop_tip_lift_mm: 9.843416
+    scoop_lift_fraction: 0.0
+    print_g: 3.199454
+    cost_ref_g: 7.337558
+    cost_norm: 0.436038
+    ms: 502.3
+- cell:
+  - 2
+  - 0
+  fitness: 0.442648
+  d1: 80.653061
+  d2: 0.595047
+  eval: 1036
+  params:
+    length_mm: 21.814
+    nail_width_mm: 16.38
+    protrusion_mm: 1.241
+    edge_mm: 0.842
+    wedge_deg: 12
+    pad_mm: 3.34
+    yield_deg: 2
+    material: pla
+  metrics:
+    patch_area_mm2: 80.653061
+    lateral_to_normal_textured: 0.595047
+    lateral_to_normal_plane: 0.5843
+    frac_cells_above_half_mean: 0.817838
+    frac_cells_above_0_5n: 0.470522
+    normal_n: 5.023997
+    contact_time_fraction: 0.735
+    contact_time_fraction_textured: 0.728333
+    patch_area_textured_mm2: 52.768879
+    contact_cells: 90
+    pitch_deg: 0.121071
+    pitch_deg_textured: 0.204768
+    scoop_rise_push_mm: -0.009027
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: 3.2363
+    scoop_edge_clearance_mm: -2.3205
+    scoop_cloth_pushed_mm: 4.784288
+    scoop_tip_lift_mm: 9.843479
+    scoop_lift_fraction: 0.0
+    print_g: 3.512136
+    cost_ref_g: 7.337558
+    cost_norm: 0.478652
+    ms: 454.6
+- cell:
+  - 5
+  - 0
+  fitness: 0.439387
+  d1: 160.176211
+  d2: 0.595852
+  eval: 1978
+  params:
+    length_mm: 23.537
+    nail_width_mm: 16.094
+    protrusion_mm: 0.5
+    edge_mm: 0.8
+    wedge_deg: 10
+    pad_mm: 1.654
+    yield_deg: 10
+    material: pla
+  metrics:
+    patch_area_mm2: 160.176211
+    lateral_to_normal_textured: 0.595852
+    lateral_to_normal_plane: 0.588125
+    frac_cells_above_half_mean: 0.84668
+    frac_cells_above_0_5n: 0.211454
+    normal_n: 5.002536
+    contact_time_fraction: 0.756667
+    contact_time_fraction_textured: 0.756667
+    patch_area_textured_mm2: 100.76652
+    contact_cells: 99
+    pitch_deg: -0.06541
+    pitch_deg_textured: 0.006175
+    scoop_rise_push_mm: -0.018639
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: 4.236624
+    scoop_edge_clearance_mm: -3.918632
+    scoop_cloth_pushed_mm: 4.777476
+    scoop_tip_lift_mm: 9.843052
+    scoop_lift_fraction: 0.0
+    print_g: 3.838803
+    cost_ref_g: 7.337558
+    cost_norm: 0.523172
+    ms: 574.4
+- cell:
+  - 3
+  - 0
+  fitness: 0.436048
+  d1: 101.756757
+  d2: 0.596544
+  eval: 1057
+  params:
+    length_mm: 23.212
+    nail_width_mm: 15.784
+    protrusion_mm: 1.306
+    edge_mm: 0.881
+    wedge_deg: 12
+    pad_mm: 2.976
+    yield_deg: 0
+    material: pla
+  metrics:
+    patch_area_mm2: 101.756757
+    lateral_to_normal_textured: 0.596544
+    lateral_to_normal_plane: 0.58532
+    frac_cells_above_half_mean: 0.798986
+    frac_cells_above_0_5n: 0.283784
+    normal_n: 5.042978
+    contact_time_fraction: 0.74
+    contact_time_fraction_textured: 0.735
+    patch_area_textured_mm2: 77.687075
+    contact_cells: 99
+    pitch_deg: 0.333945
+    pitch_deg_textured: 0.151076
+    scoop_rise_push_mm: -0.011896
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: 3.561245
+    scoop_edge_clearance_mm: -2.453667
+    scoop_cloth_pushed_mm: 4.777159
+    scoop_tip_lift_mm: 9.843233
+    scoop_lift_fraction: 0.0
+    print_g: 3.512171
+    cost_ref_g: 7.337558
+    cost_norm: 0.478657
+    ms: 461.2
+- cell:
+  - 6
+  - 1
+  fitness: 0.428918
+  d1: 197.935484
+  d2: 0.685035
+  eval: 1831
+  params:
+    length_mm: 25.44
+    nail_width_mm: 17.706
+    protrusion_mm: 0.651
+    edge_mm: 0.8
+    wedge_deg: 10
+    pad_mm: 1.996
+    yield_deg: 10
+    material: pla
+  metrics:
+    patch_area_mm2: 197.935484
+    lateral_to_normal_textured: 0.685035
+    lateral_to_normal_plane: 0.593751
+    frac_cells_above_half_mean: 0.884707
+    frac_cells_above_0_5n: 0.179211
+    normal_n: 5.002347
+    contact_time_fraction: 0.775
+    contact_time_fraction_textured: 0.71
+    patch_area_textured_mm2: 108.169014
+    contact_cells: 120
+    pitch_deg: 0.002614
+    pitch_deg_textured: -0.030586
+    scoop_rise_push_mm: -0.01541
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: 4.027565
+    scoop_edge_clearance_mm: -3.598776
+    scoop_cloth_pushed_mm: 4.776285
+    scoop_tip_lift_mm: 9.842175
+    scoop_lift_fraction: 0.0
+    print_g: 4.420384
+    cost_ref_g: 7.337558
+    cost_norm: 0.602433
+    ms: 620.9
+- cell:
+  - 4
+  - 0
+  fitness: 0.420656
+  d1: 156.678261
+  d2: 0.589279
+  eval: 618
+  params:
+    length_mm: 27.023
+    nail_width_mm: 15.723
+    protrusion_mm: 0.601
+    edge_mm: 1.163
+    wedge_deg: 10
+    pad_mm: 3.164
+    yield_deg: 5
+    material: pla
+  metrics:
+    patch_area_mm2: 156.678261
+    lateral_to_normal_textured: 0.589279
+    lateral_to_normal_plane: 0.587053
+    frac_cells_above_half_mean: 0.845807
+    frac_cells_above_0_5n: 0.206522
+    normal_n: 4.992631
+    contact_time_fraction: 0.766667
+    contact_time_fraction_textured: 0.748333
+    patch_area_textured_mm2: 105.861915
+    contact_cells: 117
+    pitch_deg: -0.101751
+    pitch_deg_textured: 0.045946
+    scoop_rise_push_mm: -0.022271
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: 2.91304
+    scoop_edge_clearance_mm: -2.761588
+    scoop_cloth_pushed_mm: 4.776081
+    scoop_tip_lift_mm: 9.841996
+    scoop_lift_fraction: 0.0
+    print_g: 4.289458
+    cost_ref_g: 7.337558
+    cost_norm: 0.584589
+    ms: 762.3
+- cell:
+  - 7
+  - 1
+  fitness: 0.392353
+  d1: 239.832985
+  d2: 0.641616
+  eval: 1707
+  params:
+    length_mm: 29.894
+    nail_width_mm: 18.69
+    protrusion_mm: 0.5
+    edge_mm: 1.075
+    wedge_deg: 16
+    pad_mm: 2.034
+    yield_deg: 9
+    material: pla
+  metrics:
+    patch_area_mm2: 239.832985
+    lateral_to_normal_textured: 0.641616
+    lateral_to_normal_plane: 0.599141
+    frac_cells_above_half_mean: 0.899513
+    frac_cells_above_0_5n: 0.12874
+    normal_n: 4.995437
+    contact_time_fraction: 0.798333
+    contact_time_fraction_textured: 0.738333
+    patch_area_textured_mm2: 145.282167
+    contact_cells: 140
+    pitch_deg: 0.334475
+    pitch_deg_textured: 0.075261
+    scoop_rise_push_mm: -0.037316
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: 3.833731
+    scoop_edge_clearance_mm: -3.542939
+    scoop_cloth_pushed_mm: 4.739614
+    scoop_tip_lift_mm: 9.840256
+    scoop_lift_fraction: 0.0
+    print_g: 5.441455
+    cost_ref_g: 7.337558
+    cost_norm: 0.741589
+    ms: 761.4
+- cell:
+  - 6
+  - 0
+  fitness: 0.390193
+  d1: 196.307692
+  d2: 0.594553
+  eval: 1659
+  params:
+    length_mm: 26.317
+    nail_width_mm: 20.051
+    protrusion_mm: 0.5
+    edge_mm: 0.888
+    wedge_deg: 12
+    pad_mm: 2.018
+    yield_deg: 9
+    material: pla
+  metrics:
+    patch_area_mm2: 196.307692
+    lateral_to_normal_textured: 0.594553
+    lateral_to_normal_plane: 0.588108
+    frac_cells_above_half_mean: 0.850863
+    frac_cells_above_0_5n: 0.185714
+    normal_n: 5.011636
+    contact_time_fraction: 0.758333
+    contact_time_fraction_textured: 0.746667
+    patch_area_textured_mm2: 110.785714
+    contact_cells: 143
+    pitch_deg: -0.098769
+    pitch_deg_textured: -0.020243
+    scoop_rise_push_mm: -0.015492
+    scoop_rise_lift_mm: -0.003329
+    scoop_edge_past_front_mm: 3.887191
+    scoop_edge_clearance_mm: -3.659376
+    scoop_cloth_pushed_mm: 4.789505
+    scoop_tip_lift_mm: 9.84113
+    scoop_lift_fraction: 0.0
+    print_g: 5.077804
+    cost_ref_g: 7.337558
+    cost_norm: 0.692029
+    ms: 659.7

@@ -1,0 +1,25 @@
+job: 2026-10-15-a
+design_id: cfd08e0de7ef        # grammar-compiled vertebral finger, PLA root and spool (build/first-finger-v2/)
+parts: [f0_root, f0_spool0]
+print_class: first_print
+printer: h2d
+file: build/first-finger-v2/cfd08e0de7ef/plate-pla.gcode.3mf
+material: PLA
+nozzle: left                   # external spool, white PLA; AMS removed 2026-10-15 (request 6); bambu print --no-ams --ams-map 254
+approved_by: Raman
+approved_at: "2026-10-15T13:00"
+snapshots:
+  - state/prints/2026-10-15-a/plate-clear.jpg   # 13:00
+  - state/prints/2026-10-15-a/layer-3.jpg       # recorder frame 13:58, layer 3 of 100
+  - state/prints/2026-10-15-a/final.jpg         # 14:22
+status: confirmed_ok           # Raman, #request 2026-10-16 11:38 ("print OK", reply to the top-level post of 11:23)
+confirmed_by: Raman
+removed: true                  # Raman cleared the plate 2026-10-16 before 11:22 (#show-and-tell)
+inspection: []                 # no calliper numbers given; nominal spool centre hole 4.5 mm, root pin hole 2.0 mm, root insert bore 4.0 mm, to be measured at assembly
+defects: []
+notes: >
+  First attempt 13:01 paused itself at 13:03 during preparation (error 0x07FE8012, "failed to get mapping
+  table": empty filament mapping without the AMS); the bambu CLI now maps external spools 254 left, 255 right.
+  Second attempt sent 13:47, finished 14:23, 100 layers, 36 min, no error. Tree supports on the build plate only.
+  Camera recording /data/biobricks-printer/2026-10-15-1347-plate-pla.gcode/ (bambu-record);
+  timelapse scratchpad/prints/plate-pla-timelapse-20261015.mp4 (#show-and-tell 2026-10-15 21:21).

@@ -1,0 +1,70 @@
+# Promoted from blk_constant_force_tapered_waterbomb_panel (plan Task 16); template 2026-10-14,
+# docs/decisions/2026-10-14-passive-wrist-templates.md. Status stays template until the curator
+# changes it; the coupon must show the force plateau first.
+# 2026-11-14 (cad-engineer): retired, status unavailable, reason below (Raman Talwar,
+# docs/decisions/2026-11-14-bio-audit-actions.md; docs/decisions/2026-11-14-retire-waterbomb-miura.md).
+# Template, MJCF hook and tests stay so old design_ids still compile; the samplers, the workers'
+# library summary, `bricks qd --all`, the validator and the coupon expansion no longer offer it.
+name: wrist_waterbomb
+family: wrist
+restricted: false
+status: unavailable
+reason: no biological source (2026-11-14, docs/decisions/2026-11-14-bio-audit-actions.md)
+sources:
+- blk_constant_force_tapered_waterbomb_panel
+biology: Constant-force tapered waterbomb panel (none (waterbomb crease pattern; thin-shell
+  post-buckling))
+ports:
+  mech_in: m3insert
+  mech_out: m3insert
+params:
+  panels:       # 3-6 -> 3-4 (2026-10-14): five or six panels of base_mm >= 37.5 do not fit the 63 mm disks
+    min: 3
+    max: 4
+    default: 4
+  height_mm:    # free panel height between the ring tabs
+    min: 30.0
+    max: 45.0
+    default: 32.5
+  base_mm:      # four panels fit the 63 mm disks up to 41.8 mm (check)
+    min: 37.5
+    max: 50.0
+    default: 40.0
+  taper_deg:
+    min: 0
+    max: 16
+    default: 4
+  protrusion_mm:
+    min: 2.0
+    max: 4.5
+    default: 3.0
+  crease_mm:    # template minimum 0.40 mm (one line), at most 0.75 x facet_mm (check)
+    min: 0.4
+    max: 1.1
+    default: 0.54
+  facet_mm:
+    min: 1.2
+    max: 2.0
+    default: 1.5
+  material:     # the panel ring; the disks are PETG
+    enum:
+    - tpu95a
+    default: tpu95a
+printability:
+  material: panel ring tpu95a, end disks petg (pla also works)
+  orientation: wrist_axis_vertical   # brick level (benches); parts: part_orientations
+  part_orientation: disk0, ring wrist_axis_vertical; disk1 wrist_axis_reversed (boss up)
+  min_feature_mm: 0.8
+  min_wall_mm:   # tpu95a 0.8 -> 0.38 (2026-10-14): the creases, one 0.4 mm line less the 0.02 mm STL chord the DfM sampler sees
+    tpu95a: 0.38
+    pla: 0.8
+    petg: 0.8
+  max_overhang_deg: 50
+  notes: the ring prints axis vertical in its protruded shape, as in the source, so a crease
+    is a one-line wall (crease_mm 0.40 to 1.1, the one exception to 0.8 mm; printed at 0.43
+    to 1.08 mm in TPU 95A HF on a Bambu X1, Ni 2025); the slice must use the Arachne wall
+    generator (Bambu Studio default) so a 0.40 mm wall stays one bead; disks 63 mm (iso50
+    footprint); ring tabs over disk bosses with one radial 2 mm pin per panel and end;
+    coupon must show the force plateau (hardware/calibration/coupons.yaml)
+cad: biogripper.compiler.cad.passive_wrist:WristWaterbombCAD
+mjcf: {body: w_seg0, joint: hinge, axes: 2, axis: [y, x], range: 30 deg default, stiffness: params.yaml joint_stiffness_law, actuator: none, axial: plateau}   # axial: slide w_axial with the constant-force law of params.yaml wrist_axial_force (sim-engineer, 2026-10-14)

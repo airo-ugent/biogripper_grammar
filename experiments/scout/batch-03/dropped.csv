@@ -1,0 +1,12 @@
+id,name,seed,worker,reference,reason
+blk_chameleon_tongue_pad_viscous_stefan,Chameleon tongue-pad viscous (Stefan) adhesion,b028,b028,arxiv:1411.6126,unresolved or title mismatch
+blk_co_tension_antagonistic_pair_stiffening,Co-tension antagonistic pair stiffening,j024,j024,10.70675/7262831cz7e47z4363zb0e4ze575b63d6101,unresolved or title mismatch
+blk_cup_forming_tongue_pad_with_deformable,Cup-forming tongue pad with deformable lips,b028,b028,arxiv:1411.6126,unresolved or title mismatch
+blk_pretension_set_thumb_base_sensorless,"Pretension-set thumb base, sensorless angle",j024,j024,10.70675/7262831cz7e47z4363zb0e4ze575b63d6101,unresolved or title mismatch
+blk_two_row_stacked_passive_microspine_array,Two-row stacked passive microspine array,p003,p003,,duplicate of blk_print_pause_hinged_microspine_array
+blk_tendon_stiffened_beetle_tarsal_claw,Tendon-stiffened beetle tarsal claw joint,b023,b023,,duplicate of blk_cable_stiffened_beetle_tarsal_chain
+blk_ant_tarsal_pad_with_hair_standoff,Ant tarsal pad with hair standoff,b012,b012,,duplicate of blk_ant_tarsal_pad_with_standoff_setae
+blk_serial_chain_of_printed_bistable_strips,Serial chain of printed bistable strips,j033,j033,,duplicate of blk_load_carrying_fff_printed_bistable_snap
+blk_addressable_dual_clamp_snap_ribbon,Addressable dual-clamp snap ribbon,j015,j015,,duplicate of blk_crease_augmented_snap_ribbon
+blk_mirrored_graded_durometer_fibres,Mirrored graded-durometer fibres,j008,j008,,duplicate of blk_fibre_jammed_graded_durometer_tendon
+blk_helically_wound_electrostatic_layer,Helically wound electrostatic layer jamming,j001,j001,,duplicate of blk_helically_wound_electrostatic_layer_2

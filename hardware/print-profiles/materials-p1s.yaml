@@ -1,0 +1,45 @@
+# Material mapping for the Bambu Lab P1S (single nozzle, 256 x 256 mm bed), TPU 95A only.
+# Same format as materials.yaml; read by `scripts/coupons_p1s.py` (and usable with
+# `biogripper slice --materials`). Copied from the first finger's P1S mapping of 2026-11-09
+# (build/first-finger-v3/ac1f4f7a1a4c-p1s/materials-p1s.yaml,
+# docs/decisions/2026-11-09-first-finger-tpu-on-p1s.md) and used for tranche 1 of the calibration
+# coupons (docs/decisions/2026-11-17-tranche-1-tpu-on-p1s.md). The `tpu95a` overrides are the
+# H2D entry's in materials.yaml, unchanged (0.15 mm layers, 3 walls, 8 % gyroid, tree supports).
+# The P1S prints are hand-started from the USB stick by Raman: no camera workflow.
+
+machine:
+  PRINTER: "Bambu Lab P1S 0.4 nozzle"
+  # Flattened machine profile (Bambu Studio 02.08.02.61, read 2026-11-17): printable_area
+  # 0x0 to 256x256, printable_height 250, bed_exclude_area 0x0 to 18x28 (front left).
+  build_volume_mm: [256, 256, 250]
+  bed_exclude_area_mm: {x: [0, 18], y: [0, 28]}
+  nozzle_area_mm:
+    left: {x: [0, 256], y: [0, 256], z_max: 250}
+    right: {x: [0, 256], y: [0, 256], z_max: 250}
+
+tpu95a:
+  PRINTER: "Bambu Lab P1S 0.4 nozzle"
+  PROCESS: "0.20mm Standard @BBL X1C"
+  FILAMENT: "Generic TPU"
+  EXTRUDER: 1
+  BED: "Textured PEI Plate"
+  feed: external
+  density_g_cm3: 1.21
+  overrides:
+    filament:
+      nozzle_temperature: "240"
+      nozzle_temperature_initial_layer: "240"
+      filament_max_volumetric_speed: "3.2"
+      filament_retraction_length: "0.4"
+    process:
+      outer_wall_speed: "20"
+      layer_height: "0.15"
+      wall_loops: "3"
+      sparse_infill_density: "8%"
+      sparse_infill_pattern: gyroid
+      top_shell_layers: "5"
+      bottom_shell_layers: "3"
+      enable_support: "1"
+      support_type: "tree(auto)"
+      support_threshold_angle: "30"
+      support_on_build_plate_only: "1"

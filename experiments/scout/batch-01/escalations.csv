@@ -1,0 +1,46 @@
+seed,kind,detail,action
+s011,schema,"ValidationError: 'restricted' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus
+s033,schema,"ValidationError: 'restricted' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus
+s039,schema,"ValidationError: Additional properties are not allowed ('spare' was unexpected)
+
+Failed validating 'additionalProperties' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             ",escalate to Opus
+s044,schema,"ValidationError: Additional properties are not allowed ('' was unexpected)
+
+Failed validating 'additionalProperties' in schema:
+    {'$schema': 'https://json-schema.org/draft/2020-12/schema',
+     'title': 'scout-worker',
+     'type': 'object',
+     'additionalProperties': False,
+     'required': ['",escalate to Opus
+s122,schema,"ValidationError: Additional properties are not allowed ('doi', 'title', 'year' were unexpected)
+
+Failed validating 'additionalProperties' in schema:
+    {'$schema': 'https://json-schema.org/draft/2020-12/schema',
+     'title': 'scout-worker',
+     'type': 'object',
+     'additionalProperties': False",escalate to Opus
+s142,schema,"ValidationError: Additional properties are not allowed ('status' was unexpected)
+
+Failed validating 'additionalProperties' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                            ",escalate to Opus

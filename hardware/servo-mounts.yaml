@@ -1,0 +1,21 @@
+# Servo output interfaces measured on the lab's own parts, not taken from the ROBOTIS e-manual
+# (hardware/servos.yaml cites the e-manual on every line). `kit.servo(model)` merges
+# `mounts.<model>` into the servo entry; the same numbers are the fallback in
+# biogripper/compiler/cad/kit.py. Every entry carries its `source:`.
+mounts:
+  ax12a:
+    # horn-less mount on the bare splined output shaft (2026-11-09,
+    # docs/decisions/2026-11-09-spool-shaft-mount-ax12a.md): the lab's AX-12A has no horn (Raman,
+    # #general thread 1794223785.014919); the numbers are copied from the 3D-printed orange pulley
+    # that fits it today, as printed (no print offset applied); read by SpoolCAD `mount: shaft`
+    shaft_mount:
+      source: measured on the lab's orange pulley, Raman 2026-11-09   # callipers, 17:32 to 17:44
+      bore_d_mm: 6.22          # shaft bore on the servo face
+      bore_depth_mm: 4.08      # from the servo face (the hub ring's face) to the floor
+      floor_mm: 1.71           # derived: height 15.94 - head recess 10.15 - bore 4.08 ("about 1.7")
+      key_hole_d_mm: 2.55      # keyhole through the floor: the screw hole, concentric
+      key_slot_w_mm: 1.75      # keyhole slot from the centre out to the bore circle, one side (keyhole about 4.4 mm long)
+      head_recess_d_mm: 5.6    # centre screw head recess from the far face down to the floor
+      hub_ring_od_mm: 9.28     # hub ring round the bore on the servo face; its height was not measured
+      pulley_height_mm: 15.94  # reference only: the orange pulley's height
+      head_recess_depth_mm: 10.15   # reference only: the orange pulley's recess depth

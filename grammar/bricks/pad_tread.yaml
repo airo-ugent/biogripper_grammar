@@ -1,0 +1,70 @@
+# Stub from the promotion of blk_knurled_tpu_friction_insert_face (plan Task 16, docs/decisions/2026-10-20-promotions-batch-03.md).
+# 2026-10-20 (cad-engineer): template PadTreadCAD (biogripper/compiler/cad/tips.py), the curator's seven
+# parameters unchanged; pad thickness and width from the last segment as every tip; relief cut as
+# vertical-walled grooves from 4.4 mm behind the proximal face to the distal face; status stays
+# `template` until the friction coupon (coupons.yaml coupons.pad_tread), `unavailable` if no pattern
+# beats pad_plain on any medium. docs/decisions/2026-10-20-pad_tread-template.md
+name: pad_tread
+family: tip
+restricted: false
+status: template
+sources:
+- blk_knurled_tpu_friction_insert_face
+- blk_honeycomb_pad_face_true_contact_friction
+- blk_layer_ridge_directional_friction_face
+- blk_print_ridge_directional_friction_tread
+- blk_printed_soft_friction_jaw_insert
+- blk_shark_riblet_directional_friction_facing
+- blk_tree_frog_hexagon_channel_fdm_tread
+- blk_knurled_tpu_friction_insert
+- blk_tree_frog_hexagonal_drainage_pad          # 2026-11-14 (bio-source audit)
+- blk_fingerprint_ridge_moisture_softened_skin  # 2026-11-14 (bio-source audit)
+biology: "tree-frog toe-pad hexagonal cells and drainage channels (`hex_channel`) and human friction-ridge skin (`ridge`); `knurl` has no biological source"   # 2026-11-14, bio-source audit, docs/decisions/2026-11-14-retire-waterbomb-miura.md
+ports:
+  mech_in: pin2
+params:
+  length_mm:
+    min: 10.0
+    max: 40.0
+    default: 20.0
+  pattern:
+    enum:
+    - knurl
+    - hex_channel
+    - ridge
+    default: knurl
+  pitch_mm:
+    min: 1.2
+    max: 8.0
+    default: 2.4
+  relief_mm:
+    min: 0.4
+    max: 1.6
+    default: 0.8
+  contact_frac:
+    min: 0.3
+    max: 0.9
+    default: 0.6
+  direction_deg:
+    min: 0
+    max: 90
+    default: 90
+  material:
+    enum:
+    - tpu95a
+    default: tpu95a
+printability:
+  material: tpu95a
+  orientation: flat
+  min_feature_mm: 0.8
+  min_wall_mm:
+    tpu95a: 0.8
+  max_overhang_deg: 45
+  notes: 'contact face up so the relief is top layers and perimeters; lands at least
+    0.8 mm (two lines); relief at least 0.4 mm (two 0.2 mm layers); at least four
+    solid layers under the relief (sparse infill under a friction face made friction
+    fluctuate, rank 14); coupon: sliding friction per pattern, across and along direction_deg,
+    on microfibre, the 50 mL PP tube and a wet PS petri dish, against pad_plain at
+    the same load; unavailable if no pattern beats pad_plain on any medium'
+cad: biogripper.compiler.cad.tips:PadTreadCAD
+mjcf: {geom: box}   # friction pad_friction.pad_tread x pad_tread_friction_multiplier.<pattern> (params.yaml)

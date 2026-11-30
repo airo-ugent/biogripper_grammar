@@ -1,0 +1,295 @@
+# Simulation parameters read by biogripper/compiler/mjcf (CalibParams).
+# Every leaf is {value, source}. source is one of:
+#   default          a starting value, not measured on our parts
+#   datasheet        copied from a manufacturer document named in the comment
+#   derived          computed from datasheet values by the formula in the comment
+#   default-law      the factor of a geometry law (joint_stiffness_law), not measured yet
+#   fitted <date>    written by `biogripper calibrate fit` from hardware/calibration/measurements/
+# Values are never hand-tuned to make a design look better (agent rule); Task 18 replaces them.
+# Units are in the key names: N mm/rad, N mm s/rad, kg/m^3, MPa, N, N m/rad, kg m^2.
+source: default   # file-level status; becomes "fitted <date>" once Task 18 has run
+
+joint_stiffness_nmm_per_rad:
+  vertebra:
+    tpu95a:
+      default: {value: 40.0, source: default}
+      half_round_lock: {value: 60.0, source: default}
+    petg:
+      default: {value: 400.0, source: default}
+    pla:
+      default: {value: 800.0, source: default}
+  wrist:
+    tpu95a:
+      default: {value: 62.2, source: default}
+  fin_ray:
+    tpu95a:
+      default: {value: 25.0, source: default}
+  flexure:
+    tpu95a:
+      default: {value: 15.0, source: default}
+    petg:
+      default: {value: 120.0, source: default}
+  log_spiral:
+    tpu95a:
+      default: {value: 35.0, source: default}
+  jamming_string:
+    tpu95a:
+      default: {value: 10.0, source: default}
+  rolling_contact:      # one module (flexion theta = q1 + q2 of build_mjcf's coupled cam hinges): no law;
+                        # the crossed bands add near zero while rolling (their mid-surface on the
+                        # rolling circles), pretension unknown; the value build_mjcf took as the
+                        # code fallback until 2026-10-20, made explicit; the coupon fits it
+    tpu95a:
+      default: {value: 50.0, source: default}
+
+materials:            # modulus of the printed material, MPa (the stiffness laws below)
+  tpu95a: {modulus_mpa: {value: 26.0, source: default}}
+  petg: {modulus_mpa: {value: 2000.0, source: default}}
+  pla: {modulus_mpa: {value: 3500.0, source: default}}
+
+# Geometry-dependent joint stiffness, N mm/rad = factor x formula; lengths in mm, E in MPa
+# (materials:), so E w t^3 / (12 L) is N mm/rad as written. A family listed here takes its
+# stiffness from the law; joint_stiffness_nmm_per_rad above stays for the other families (wrist)
+# and as the anchor of the anchored factors. Task 18 fits `factor` (one scalar per family).
+# Decision and formulas: docs/decisions/2026-10-14-brick-benches.md.
+#   default-law  a formula from the segment's parameters; factor 1 where the formula is a beam
+#                law, else anchored so the family's default brick keeps its previous default value
+joint_stiffness_law:
+  flexure:          # E w t^3 / (12 l): w width_mm, t hinge_mm, l hinge_len_mm
+    factor: {value: 1.0, source: default-law}
+  vertebra:         # E phi w t^3 / (12 p) x 1.5 for half_round_lock: t wall_mm, w width_mm, p pitch_mm
+                    # (the segment web); phi the web's printed solid fraction (effective.web_fill_fraction,
+                    # the mass model on a plate of thickness t: 1 for TPU 95A webs up to 1.94 mm). Until
+                    # 2026-10-20 phi = 0.35 + 0.65 infill_pct/100 (0.4475 at the YAML 15 %): the old law is
+                    # this one with factor 0.4475 / phi (docs/research/2026-10-20-mass-model.md). A return
+                    # strip adds E_s w t_s^3 / (12 p) to the joint (build_mjcf, antagonist)
+    factor: {value: 1.0, source: default-law}
+    half_round_lock: {value: 1.5, source: default-law}   # 60 / 40, the ratio of the previous defaults
+  fin_ray:          # (n_r p / len) E w t_r^3 / (12 b): n_r rib_count, len length_mm, t_r rib_mm,
+                    # b base_mm (rib span), w the ray's width (FinRayCAD 18 mm, the build_mjcf
+                    # box since 2026-10-26; 20 mm before, docs/decisions/2026-10-26-finray-dxl-archive-rerun.md)
+    factor: {value: 1.0, source: default-law}
+  jamming_string:   # factor n_b mu (pi d^2 / 4) (b / 2): n_b bead_count, mu segment_friction of the
+                    # material, d string_mm, b bead_mm; factor = pretension stress over the
+                    # breakaway angle, anchored: the default brick (8, 0.6, 0.7, 8) keeps 10 N mm/rad
+    factor: {value: 1.35336, source: default-law}
+  log_spiral:       # factor E s^4 / (12 p): s = start_mm ratio^index (the section law), a backbone
+                    # of thickness c s on a section s with factor = c^3, anchored: the default
+                    # brick at index 0 keeps 35 N mm/rad (c = 0.111)
+    factor: {value: 1.38493e-3, source: default-law}
+  tip_nail_scoop:   # one-way nail hinge (yield_deg > 0), not a segment joint: E_tpu95a w t^3 / (12 s),
+                    # w the two TPU side webs, t the nail thickness (edge_mm + 1.2), s the slit
+                    # (compiler/cad/nail_geometry.py hinge_stiffness_nmm; build_mjcf joint f<i>_nail_yield)
+    factor: {value: 1.0, source: default-law}
+  tip_corner_scraper:   # the lip's neck (form tooth, 2026-11-14), one-way hinge f<i>_tip_neck, not a segment
+                        # joint: E w t^3 / (12 l), w lip_width_mm, t neck_mm, l the 1.6 mm keyhole
+                        # (tips.NECK_KEY_MM), E of the tip's material (materials: above). A first-principles
+                        # prior, UNCALIBRATED: 26 x 16 x 1.2^3 / 19.2 = 37.4 N mm/rad at the TPU 95A defaults,
+                        # 2,880 in PETG. The neck_bend measurement of coupons.yaml coupons.tip_corner_scraper
+                        # (free-side moment-angle slope) fits the factor; the stop angle stays the template's
+                        # (TipCornerScraperCAD.neck_geometry theta_stop_deg). Wedge designs (no form) have no
+                        # hinge. docs/decisions/2026-11-16-scraper-lip-hinge-sim.md
+    factor: {value: 1.0, source: default-law}
+
+  # Passive wrists: tilt stiffness of each hinge w_j0, w_j1, N mm/rad = factor x formula
+  # (calibration.py; docs/decisions/2026-10-14-passive-wrist-stiffness-laws.md). source: default
+  # until the coupons of hardware/calibration/coupons.yaml fit the factor.
+  wrist_cross_flexure:   # one cross-axis flexural pivot per hinge, blades joined at the crossing:
+                         # 1 / (C22 - C12^2 / C11) of a half-blade (root t, crossing taper x t,
+                         # width blade_w_mm, half length blade_len_mm / 2, E of `material`);
+                         # 8 E I / L at taper 1 (921.6 at the PETG defaults); the moment_angle
+                         # coupon fits the factor
+    factor: {value: 1.0, source: default}
+  wrist_waterbomb:       # plate-and-hinge ring: n k_p r_m^2 / 2, k_p creases (E c^3 / (12 x 1.2 mm))
+                         # in series with facet bending (calibration.waterbomb_ring); the tilt run
+                         # of the force_compression coupon fits the factor
+    factor: {value: 1.0, source: default}
+  wrist_buckle_ring:     # chevron ring (WristBuckleRingCAD.buckle_model, E of TPU 95A above): stiff
+                         # branch k = factor k_tilt (guided-cantilever chevrons in series with the
+                         # beams' axial stiffness, k_module r_t^2 n / 2) up to the buckling moment
+                         # M_th = factor x (Euler load of the chevron) r_t n / 2, then the compliant
+                         # branch post_buckle_ratio x k (build_mjcf two-branch hinge, no hysteresis).
+                         # Defaults 2.96 N m/rad, 0.37 N m at about 7 deg. The moment_angle coupon
+                         # fits factor and post_buckle_ratio (2026-10-20)
+    factor: {value: 1.0, source: default}
+    post_buckle_ratio: {value: 0.1, source: default}   # no number in the card (BiFlex, Jeong 2025:
+                                                       # "a much lower stiffness"); a placeholder
+
+joint_damping_nmm_s_per_rad:
+  vertebra:
+    tpu95a: {value: 2.0, source: default}
+  wrist:
+    tpu95a: {value: 52.8, source: default}
+  fin_ray:
+    tpu95a: {value: 1.0, source: default}
+  flexure:
+    tpu95a: {value: 0.5, source: default}
+  default: {value: 1.0, source: default}   # families and materials without an entry
+
+tendon_friction:      # frictionloss of the spatial tendon, N
+  nylon_0_7: {value: 0.15, source: default}
+  tpu_strip: {value: 0.30, source: default}
+
+pad_friction:         # sliding friction coefficient of the tip geom
+  pad_plain: {value: 0.6, source: default}
+  pad_scales: {value: 1.0, source: default}
+  pad_pocket: {value: 0.6, source: default}
+  pad_bristle: {value: 0.8, source: default}
+  tip_bistable: {value: 0.6, source: default}
+  tip_nail_scoop: {value: 0.6, source: default}   # the TPU pad; the nail geom takes segment_friction of its material
+  pad_microspine: {value: 0.6, source: default}   # TPU 95A pad and spine tips as pad_plain (was the 0.8 code
+                                                  # fallback); steel_insert tips have no value of their own; the
+                                                  # drag coupon on microfibre and sponge fits it (2026-10-20)
+  pad_core: {value: 0.6, source: default}         # solid TPU 95A skin as pad_plain (2026-10-20, pad_plain split)
+  pad_tread: {value: 0.6, source: default}        # the land face as pad_plain; the pattern enters through the
+                                                  # multiplier below (2026-10-20, docs/decisions/2026-10-20-pad_tread-template.md)
+  pad_miura: {value: 0.6, source: default}        # pad_plain's value (TPU 95A): the source card (Alebooyeh 2026) reports
+                                                  # no grip force or friction; the contact face is PLA or PETG panels
+                                                  # (segment_friction 0.4 below), so this stands until the pick coupon fits
+                                                  # it (docs/decisions/2026-10-21-pad-miura-bench.md)
+  tip_corner_scraper: {value: 0.6, source: default}   # TPU 95A lip as pad_plain (was the 0.8 code fallback); a PETG
+                                                  # tip takes segment_friction.petg (CalibParams.pad_friction). The
+                                                  # corner_wipe coupon (coupons.yaml coupons.tip_corner_scraper) fits it
+                                                  # once it records the drag force along the corner (its `fits:` is
+                                                  # none today) (docs/decisions/2026-10-26-tip-corner-scraper-bench.md)
+
+pad_tread_friction_multiplier:   # pad_tread geom friction = pad_friction.pad_tread x this, by pattern. 1.0 until the
+  # friction coupon (hardware/calibration/coupons.yaml coupons.pad_tread): sliding friction of each pattern
+  # across and along direction_deg on microfibre, the 50 mL PP tube and a wet tile at 5 N normal load,
+  # over pad_plain at the same load; the fit is the median ratio over the media. MuJoCo friction is
+  # isotropic here: the across/along anisotropy is reported by the coupon, not simulated.
+  knurl: {value: 1.0, source: default}
+  hex_channel: {value: 1.0, source: default}
+  ridge: {value: 1.0, source: default}
+
+pad_core_stiffness_law:   # normal stiffness of the pad_core profile (tips bench, sim/bench.core_stiffness): every
+  # member between the dorsal base and the skin a beam clamped at both ends, k_n = k_a k_t / (k_a sin^2 + k_t cos^2)
+  # (axial E t W / l, transverse 12 E I / l^3, E of TPU 95A above, skin free to shift along the pad), times this
+  # factor. The force_compression press of coupons.yaml coupons.pad_core fits it (2026-10-20).
+  factor: {value: 1.0, source: default}
+
+pad_miura_hinge_law:   # bending stiffness of one pad_miura crease (compiler/mjcf/miura.py, `miura_model: panels` only):
+  # the exposed TPU 95A strip hinge_mm long, hinge_t_mm thick and the face width wide as a beam, k = factor x E W t^3 /
+  # (12 hinge_mm) N mm/rad, E of TPU 95A above. The fold coupon of pad_miura (moment at a set fold angle) fits the
+  # factor (docs/decisions/2026-10-21-pad-miura-bench.md).
+  factor: {value: 1.0, source: default}
+
+segment_friction:     # sliding friction coefficient of segment, root and hub geoms, by material
+  tpu95a: {value: 0.6, source: default}
+  petg: {value: 0.4, source: default}
+  pla: {value: 0.4, source: default}
+
+material_density_kg_m3:   # solid density; segment mass uses the wall and infill fraction
+  tpu95a: {value: 1220.0, source: default}
+  petg: {value: 1270.0, source: default}
+  pla: {value: 1240.0, source: default}
+
+antagonist_modulus_mpa:   # bending modulus of the return strip (distributed joint stiffness E I / pitch)
+  tpu95a: {value: 26.0, source: default}
+  petg: {value: 2000.0, source: default}
+  pla: {value: 3500.0, source: default}
+
+joint_armature_kgm2:      # added rotor-like inertia on every printed joint: numerical regularisation of
+                          # the sub-gram distal segments at 1 kHz; it has no effect on static poses
+  value: 1.0e-6
+  source: default
+
+wrist_axial_force:        # axial constant-force law of a passive wrist whose brick YAML has
+                          # `mjcf.axial: plateau` (wrist_waterbomb): slide joint w_axial, compression
+                          # q = strain x height_mm; the force rises linearly to plateau_n at
+                          # onset_strain, stays at plateau_n to end_strain, then stiffens with
+                          # densify_ratio x the onset slope; hard stop at stop_strain
+                          # (build_mjcf `axial_plateau`). Placeholders from the source's 20 N module
+                          # (Ni 2025: plateau within +-5 % over strain 0.1 to 0.6); the stop strain is a
+                          # guess. The force_compression coupon (hardware/calibration/coupons.yaml
+                          # wrist_waterbomb) fits plateau_n, onset_strain and end_strain.
+  wrist_waterbomb:
+    plateau_n: {value: 20.0, source: default}
+    onset_strain: {value: 0.1, source: default}
+    end_strain: {value: 0.6, source: default}
+    densify_ratio: {value: 1.0, source: default}
+    stop_strain: {value: 0.75, source: default}
+    damping_n_s_per_m: {value: 20.0, source: default}
+    plateau_law:            # plateau_n above is the reference module's force; another ring gets
+                            # plateau_n x S(p at the reference protrusion) / S(reference)
+                            # x (protrusion_mm / 3.0)^protrusion_exponent, S the ring's
+                            # plate-and-hinge axial stiffness (calibration.waterbomb_plateau_n).
+                            # Exponent 1.0 = ln(20/15) / ln(3.0/2.25), the source's two TPU modules
+                            # (Ni 2025); the four force_compression coupons fit it with plateau_n.
+      protrusion_exponent: {value: 1.0, source: default}
+      reference: {panels: 4, height_mm: 32.5, base_mm: 40.0, taper_deg: 4.0, protrusion_mm: 3.0,
+                  crease_mm: 0.54, facet_mm: 1.5}   # the source's 20 N module (geometry, not a fit)
+
+# wrist_tendon_force_n (maximum pull of each wrist tendon actuator, w_act_a and w_act_b): no
+# entry since 2026-10-21. The pull is the wrist servo's stall torque over its drum radius
+# (WristCAD.drive; datasheet values from hardware/servos.yaml, overrides under `servos:`), for
+# the default XL330 0.52 N m / 7.0 mm = 74.3 N; the 30 N default of 2026-10-14 had no source.
+# A fitted entry here ({value, source: fitted <date>}) would override the drive's pull.
+# docs/decisions/2026-10-21-wrist-drive-sim.md
+
+servos:
+  # Datasheet constants (stall torque at supply_v, no-load speed, mass, body size) are read from
+  # hardware/servos.yaml; an entry here with the same key overrides the datasheet value.
+  # kp: stall torque x (Position P Gain / 128) x (4096 / 2 pi) / PWM limit 885
+  #     (e-manual control table, position controller block diagram, default gains).
+  # armature: reflected rotor inertia; ROBOTIS does not publish the rotor inertia, so it is an
+  #     estimate until a step-response fit in Task 18.
+  xl330_m288:
+    kp_nm_per_rad: {value: 1.197, source: derived}
+    armature_kgm2: {value: 0.001, source: default}
+  xc330_m288:
+    kp_nm_per_rad: {value: 5.887, source: derived}
+    armature_kgm2: {value: 0.001, source: default}
+  xm430_w350:
+    kp_nm_per_rad: {value: 18.88, source: derived}
+    armature_kgm2: {value: 0.01, source: default}
+  ax12a:
+    # 2026-11-04 (sim-engineer, docs/decisions/2026-11-04-one-piece-chain-mjcf.md; the 2026-11-03
+    # placeholders 9.26 and 0.001 of the cad-engineer replaced). Protocol 1.0 has no Position P Gain:
+    # the position loop is the compliance curve of the control table (e-manual
+    # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#control-table: CW/CCW Compliance Margin,
+    # addresses 26 and 27, default 1; CW/CCW Compliance Slope, 28 and 29, default 32; Torque Limit, 34,
+    # default 1023; Punch, 48, default 32). No torque inside the margin, then the output ramps to the
+    # Torque Limit over the slope. One step is 300 deg / 1023 = 0.2933 deg (0 to 1023 over 0 to 300 deg,
+    # https://emanual.robotis.com/docs/en/dxl/ax/ax-12a/#specifications). Linear stand-in through zero,
+    # slope counted from the goal position (ESTIMATE: the reading of the e-manual's compliance figure):
+    #   kp = (Torque Limit / 1023) x stall / (slope x 0.2933 deg) = 1.5 N m / 0.16379 rad = 9.16 N m/rad
+    # at the defaults (stall 1.5 N m at 12 V, hardware/servos.yaml). It scales with the Torque Limit:
+    # 205 / 1023 gives 1.835 N m/rad and a 0.3006 N m cap, the bench curl's setting
+    # (scripts/first_finger_sim_curl.py --v3). Not modelled: the 1-step margin (a 0.29 deg dead band,
+    # 0.06 mm of tendon on the 11.5 mm drum) and the Punch (32 / 1023 of the limit at the margin edge).
+    # The values were not re-read online in this dispatch; they are the e-manual figures cited in
+    # hardware/servos.yaml (read 2026-11-03) and the control table's documented defaults.
+    kp_nm_per_rad: {value: 9.16, source: derived}
+    # armature: reflected rotor inertia N^2 J_rotor, N = 254 (gear ratio, #specifications). ROBOTIS
+    # publishes no rotor inertia: J_rotor ESTIMATE 2e-8 kg m2 (0.2 g cm2, a cored DC motor of the
+    # size in the 32 x 50 x 40 mm case) gives 254^2 x 2e-8 = 1.29e-3 kg m2. Used on dxl_joint bodies
+    # only (the spool's position actuator has no rotor term); estimate until a step-response fit (Task 18).
+    armature_kgm2: {value: 0.0013, source: default}
+
+hosts:
+  rq85:   # Robotiq 2F-85 product page and manual: stroke 85 mm, grip force 20 to 235 N
+    stroke_m: {value: 0.085, source: datasheet}
+    grip_force_max_n: {value: 235.0, source: datasheet}
+    jaw_kp_n_per_m: {value: 2000.0, source: default}   # standalone jaw_act only; the scene uses the Menagerie actuator
+  dg2f:   # TESOLLO DG-2F: drawing pending, values copied from rq85 until it arrives
+    stroke_m: {value: 0.085, source: default}
+    grip_force_max_n: {value: 235.0, source: default}
+    jaw_kp_n_per_m: {value: 2000.0, source: default}
+
+media:   # task media and fixtures of the protocol (biogripper/sim/tasks.py `media_param`); Task 18
+         # fits the pad from the wiping coupon. Pad = the folded wiping cloth (tasks.PAD_FOLD, 100 x 100
+         # x 2.8 mm, mass = cloth_mass_kg; pad_mass_kg is the 20 x 20 x 5 mm spike pad), trilinear
+         # flex; cloth = 20 x 20 cm flex sheet (M1, M2); sponge = 10 x 7 x 3 cm (M3).
+  pad_young_pa: {value: 200000.0, source: default}    # Task 5 spike value, not measured
+  pad_poisson: {value: 0.2, source: default}         # Task 5 spike value
+  pad_mass_kg: {value: 0.002, source: default}       # Task 5 spike value
+  pad_friction: {value: 0.6, source: default}        # Task 5 spike value
+  cloth_mass_kg: {value: 0.012, source: default}     # 300 g/m2 microfibre, 20 x 20 cm
+  cloth_friction: {value: 0.6, source: default}
+  sponge_young_pa: {value: 50000.0, source: default} # polyurethane foam, not measured
+  sponge_poisson: {value: 0.1, source: default}
+  sponge_mass_kg: {value: 0.012, source: default}
+  sponge_friction: {value: 0.8, source: default}
+  object_friction: {value: 0.5, source: default}     # rigid instruments and the brush
+  surface_friction: {value: 0.6, source: default}    # table and fixtures

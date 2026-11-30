@@ -1,0 +1,130 @@
+{
+  "id": "blk_galium_inspired_shear_dominant_microhook",
+  "name": "Galium-inspired shear-dominant microhook tape",
+  "organism": "Galium aparine (hook-climber), replicated as an artificial hook array",
+  "structure": "A releasable interlock: a regular array of curved cone hooks standing on a flexible backing, the hook shape and proportions taken from a morphometric analysis of natural G. aparine hooks, supplied as a tape that can be carried on a fingertip or a climbing platform.",
+  "function": "In the plant it is a reversible grip on a neighbour's leaf surface; in the artificial version it holds a device to fabric, foam or rough surfaces without adhesive and releases by pulling normal to the surface.",
+  "mechanism": "In-plane load is shared by many short cantilevered hooks loaded in bending, so shear capacity far exceeds normal pull-off: the printed arrays gave up to 0.4 N/cm^2 normal hold against up to 13.8 N/cm^2 shear on abrasive materials, fabrics and artificial skin tissue, about a 35:1 ratio, and a single printed hook reached 0.26 N at the best load orientation. The curved-cone geometry sets that asymmetry: engagement loads the hook across its stiff face, while separation loads it along its easy release side. A tape of the patterned hooks on a mobile platform held it on inclined surfaces up to 45 deg, i.e. the hold is used as a walking anchor, not as a permanent bond.",
+  "bio_scale_mm": [
+    0.1,
+    1.0
+  ],
+  "print_scale_mm": [
+    15.0,
+    50.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Curved microhook arrays for reversible attachment, photopolymer by 3D direct laser (two-photon) lithography, tested in pull-off and shear on abrasives, fabrics and artificial skin, Fiorello 2020",
+    "Isomalt (biodegradable, dissolvable) micro-hooked patches by high-resolution micromanufacturing including two-photon lithography, Fiorello and Mazzolai 2022"
+  ],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "areal shear hold",
+      "min": 2,
+      "max": 13.8,
+      "unit": "N/cm^2",
+      "note": "upper value measured on printed arrays; lower value is what I would expect from a coarse mm-scale FDM copy"
+    },
+    {
+      "name": "areal normal pull-off",
+      "min": 0.1,
+      "max": 0.4,
+      "unit": "N/cm^2",
+      "note": "measured up to 0.4 N/cm^2; deliberately far below the shear value"
+    },
+    {
+      "name": "shear-to-normal hold ratio",
+      "min": 5,
+      "max": 35,
+      "unit": "ratio",
+      "note": "the design target: geometry, not material, buys the directionality"
+    },
+    {
+      "name": "single-hook separation force",
+      "min": 0.00937,
+      "max": 0.26,
+      "unit": "N",
+      "note": "0.26 N is the printed single hook at the best load orientation; the natural fruit hook is 0.0094-0.0449 N, so a printed hook can be 10x stronger than the plant's"
+    },
+    {
+      "name": "load orientation for peak single-hook force",
+      "min": 45,
+      "max": 90,
+      "unit": "deg",
+      "note": "the artificial hooks were characterised at several load orientations"
+    },
+    {
+      "name": "demonstrated climbing incline",
+      "min": 0,
+      "max": 45,
+      "unit": "deg",
+      "note": "patterned tape on a mobile platform held up to 45 deg"
+    },
+    {
+      "name": "printed hook pitch (proposed)",
+      "min": 1.5,
+      "max": 4,
+      "unit": "mm",
+      "note": "proposed scale-up: natural density 1.2-2.2 mm^-2 gives about 0.7-0.9 mm pitch, below a sane FDM feature"
+    },
+    {
+      "name": "backing thickness (proposed)",
+      "min": 1,
+      "max": 3,
+      "unit": "mm",
+      "note": "proposed TPU skin that keeps the array conforming to a curved surface"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1002/adfm.202003380",
+      "arxiv": null,
+      "title": "Climbing Plant‐Inspired Micropatterned Devices for Reversible Attachment",
+      "year": 2020,
+      "resolved": true
+    },
+    {
+      "doi": "10.5281/zenodo.7774047",
+      "arxiv": null,
+      "title": "Bioinspired microhooked patches for targeted delivery of molecules in plant leaves",
+      "year": 2022,
+      "resolved": true
+    },
+    {
+      "doi": "10.2495/dn020151",
+      "arxiv": null,
+      "title": "Natural Hook-and-loop Fasteners: Anatomy, Mechanical Properties, And Attachment Force Of The Jointed Hooks Of The Galium Aparine Fruit",
+      "year": 2002,
+      "resolved": false
+    },
+    {
+      "doi": "10.1098/rspb.2010.2038",
+      "arxiv": null,
+      "title": "Always on the bright side: the climbing mechanism of Galium aparine",
+      "year": 2010,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "adhere",
+    "capture",
+    "lock",
+    "wipe"
+  ],
+  "confidence": 0.7,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: this is the engineered copy of card 1's biological field, so it shares blk_burdock_burr_hook_array and blk_bean_leaf_hooked_trichome_capture_field; its unique contribution is quantitative print evidence: the 35:1 shear-to-normal asymmetry and the single-hook 0.26 N, which are the acceptance numbers a printed hook brick should be tested against. Scale choice: the printed originals are micro-scale (two-photon lithography), so bio_scale_mm 0.1-1 mm is the hook plus its pitch as reported for the natural hooks (Bauer 2010 density, 100 um scale bar), and print_scale_mm 15-50 mm is a fingertip patch of mm hooks, i.e. roughly a 10x scale-up of the artificial array; the source's own scaling is by morphometry, so the shape rather than the absolute size is what transfers. DOUBT: the Zenodo DOI in the hit list is 10.5281/zenodo.7774047 while the fetched Zenodo landing page prints 10.5281/zenodo.7774048 as the record DOI; I used the hit-list value verbatim and flag the mismatch. The Zenodo item is a conference paper (I-RIM 3D 2022) whose PDF I did not have, so only its abstract supports this card. NO FDM evidence: neither printed version used filament, hence the empty fdm_evidence list. The shear figure should be re-measured on a mm-scale print before trusting 13.8 N/cm^2.",
+  "provenance": {
+    "query": "Galium aparine hooks attachment",
+    "seed": "o005",
+    "source": "openalex",
+    "worker": "o005",
+    "batch": 2
+  }
+}

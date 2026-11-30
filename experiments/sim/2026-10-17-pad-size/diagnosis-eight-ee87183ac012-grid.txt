@@ -1,0 +1,8 @@
+$ python scripts/wipe_slip_diagnosis.py --design tests/sim/data/rq85_pinch_control.json --pairs S1,S2,S3,S4 --poses 1 --jobs 16 --variants grid_9x9x5 --fold eight --out experiments/sim/2026-10-17-pad-size/diagnosis-eight-ee87183ac012-grid.json
+design ee87183ac012: g* 0.1406
+variant                  group    pair pose     g held steps held max disp mm lost at        axial pen mm F_fp N tip r mm           succ   cov v lost, flange m/s       reason
+grid_9x9x5               contact  S1      0 0.141 yes       28503         0.6 -               0.08   0.02  17.47 [30.8, 30.8]       no    0.36 -                        
+grid_9x9x5               contact  S2      0 0.141 yes       24760         5.7 -               0.08   0.02  17.47 [30.8, 30.8]       yes   1.00 -                        
+grid_9x9x5               contact  S3      0 0.141 no         2698        22.8 carry           0.08   0.02  17.47 [30.8, 30.8]       no    0.00 [-0.539, -0.102, 0.197]  protective stop: contact force over 60 N
+grid_9x9x5               contact  S4      0 0.141 yes        9813         1.2 -               0.08   0.02  17.47 [30.8, 30.8]       no    0.00 -                        protective stop: contact force over 60 N
+4 trials, 29 s wall

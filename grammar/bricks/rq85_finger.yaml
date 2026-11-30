@@ -1,0 +1,15 @@
+name: rq85_finger
+family: mount
+restricted: false
+status: available
+sources: []   # level-1 card ids (2026-10-05)
+biology: none
+ports: {mech_in: rq85pad, mech_out: m3insert}
+params: {}
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: flange_down
+cad: biogripper.compiler.cad.mounts:Rq85FingerCAD
+mjcf: {body: fixed}
+notes: measure the 2F-85 finger pad pattern, record in hardware/interfaces/rq85_finger.md

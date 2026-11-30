@@ -1,0 +1,100 @@
+{
+  "id": "blk_monolithic_bistable_trigger_and_jaw",
+  "name": "Monolithic bistable trigger-and-jaw grasper",
+  "organism": "None reported (compliant-mechanism laparoscopic grasper, two-element beam constraint model)",
+  "structure": "One printed body with no rigid links or joints: a squeeze trigger built from I-beam-like flexure elements synthesised with a two-element beam constraint model, a slender control push-rod, and a compliant two-jaw tip. Part count replaces the multi-link rigid mechanisms used in industrial laparoscopic graspers.",
+  "function": "The user pinches the trigger to set the jaws and then takes their hand off: grasping is held stable with no continuous input, and the jaws adapt to the captured object by elastic deformation. Reducing part count and assembly tolerance is the stated manufacturing motivation.",
+  "mechanism": "The two halves are deliberately given different stabilities in one print. The trigger stores elastic energy in deflected I-beam-like beams while being shaped so it cannot snap through, which gives controllable deformation and stiffness; the tip is a bistable compliant gripper that pops between open and closed states and holds there. Coupling them through a push-rod transfers the trigger's stored energy into the tip's state change, so latching replaces continuous force.",
+  "bio_scale_mm": [
+    8.0,
+    40.0
+  ],
+  "print_scale_mm": [
+    30.0,
+    90.0
+  ],
+  "fdm_evidence": [
+    "monolithic trigger-induced bistable compliant laparoscopic grasper (trigger, push-rod and jaws), fused deposition 3D printing (filament not stated), Nellikkunnel & Kumar 2026"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "other",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "I-beam web thickness",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "the element the beam-constraint model sizes to set trigger stiffness and stored energy without snap-through; no values in the abstract available to me."
+    },
+    {
+      "name": "I-beam flange width",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "second sizing knob of the two-element model; abstract-level source only."
+    },
+    {
+      "name": "number of beam segments in the trigger",
+      "min": null,
+      "max": null,
+      "unit": "count",
+      "note": "two-element beam constraint model per the abstract; longer chains buy more stroke at lower force."
+    },
+    {
+      "name": "trigger stroke",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "user-input displacement needed to cross the tip's snap-through barrier; not stated in the abstract."
+    },
+    {
+      "name": "jaw gape (open to closed)",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "jaws opening and closing performance compared by nonlinear FE and experiment; numbers not in the abstract."
+    },
+    {
+      "name": "jaw tip compliance length",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "adaptive grasping is claimed to come from elastic deformation of the compliant jaw pair."
+    },
+    {
+      "name": "push-rod slenderness",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "coupling element; must transmit force without buckling over the trigger-to-tip span."
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1115/1.4072356",
+      "arxiv": "2603.18559",
+      "title": "TiBCLaG: Hybrid design approach for a trigger-induced bistable compliant laparoscopic grasper",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "lock",
+    "conform"
+  ],
+  "confidence": 0.7,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: shares latching physics with blk_engage_disengage_bistable_arch_lock and blk_bistable_snap_through_wrist_orientation, and the snap-pinch idea of blk_thumb_index_snap_pinch_for_limp_sheets / blk_thumb_index_snap_pinch_fabric_cusp_grasp. Its distinct contribution to this batch, and the main reason to keep the card: it is an explicit FDM print of a monolithic bistable compliant device in which the two halves are given different stabilities on purpose (monostable energy-storing trigger, bistable adaptive jaws) - a design recipe for our finger and lock bricks, stated with a two-element beam constraint model rather than trial and error. Read at abstract level only; this hit has no full-text file, so every parameter is null and the print is verified only as 'fused deposition 3D printing' with no filament named - I have not assumed PLA or PETG. Scales: bio_scale_mm is the instrument scale (jaw to trigger) and is not reported numerically, so treat it as bookkeeping; print_scale_mm 30-90 mm is a palm-sized cobot pinch element with the trigger actuated by a puller instead of a hand. Action for a template author: the paper's own figures and tables hold the numbers this card cannot.",
+  "provenance": {
+    "query": "bistable gripper",
+    "seed": "t004",
+    "source": "arxiv",
+    "worker": "t004",
+    "batch": 2
+  }
+}

@@ -1,0 +1,23 @@
+# 2026-11-09 (cad-engineer): parameter mount (horn | shaft), the AX-12A's bare-shaft interface, docs/decisions/2026-11-09-spool-shaft-mount-ax12a.md
+# 2026-11-03 (cad-engineer): servo ax12a (16 mm horn circle, centre bore from its head ESTIMATE) and mass_servo_g, docs/decisions/2026-11-03-vertebra-chain-integrity.md
+name: spool
+family: actuator
+restricted: false
+status: available
+sources: [blk_constant_ratio_servo_winch_cable_drum, blk_printed_servo_horn_closed_loop_tendon, blk_servo_horn_pulley_tendon_finger_drive, blk_shared_servo_adjacent_finger_pair, blk_single_tendon_two_joint_underactuated, blk_spooled_cable_cinch_drive_mount, blk_two_motor_pretensioned_tpu_finger, blk_two_servo_tendon_gripper_with_pulley, blk_underactuated_tendon_finger_with_spring]   # level-1 card ids (2026-10-05)
+biology: "none (engineered support part: servo winch drum)"   # 2026-11-14, bio-source audit, docs/decisions/2026-11-14-retire-waterbomb-miura.md
+ports: {mech_in: m3insert, tendon_out: tendon, cable_out: dxl3}
+params:
+  spool_radius_mm: {min: 7.0, max: 15.0, default: 10.0}   # min 5 -> 7 on 2026-10-20 (room for the XL330 horn screw counterbores; the XM430 needs 11.5, coupled in rules.derive), docs/decisions/2026-10-20-parameter-ranges.md
+  servo:           {enum: [xl330_m288, xm430_w350, ax12a], default: xl330_m288}   # ax12a added 2026-11-03 (the lab's bench servo; derive draws only the first two: rules.SPOOL_DRAW_SERVOS), docs/decisions/2026-11-03-vertebra-chain-integrity.md
+  pulley:          {enum: [round, flat], default: round}   # 2026-10-21: flat drum for the tpu_strip tendon; the compiler sets it from the route's tendon (effective.spool_context) unless the design does; derive does not draw it, docs/decisions/2026-10-21-spool-flat-pulley.md
+  belt_clearance_mm: {min: 0.3, max: 1.0, default: 0.5}   # 2026-10-21: flat only, strip side play each side between the flanges (drum = strip width + 2 x this); derive does not draw it, docs/decisions/2026-10-21-spool-flat-pulley.md
+  mount:           {enum: [horn, shaft], default: horn, drawn: false}   # 2026-11-09: shaft = no horn, the bare splined output shaft and one centre screw, interface measured on the lab's orange pulley (hardware/servo-mounts.yaml mounts.ax12a.shaft_mount; ax12a only, round pulley only); derive does not draw it, docs/decisions/2026-11-09-spool-shaft-mount-ax12a.md
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: axis_vertical
+cad: biogripper.compiler.cad.actuator:SpoolCAD
+# servo masses for the BOM row f<i>_servo<k> (hardware/servos.yaml mass_g), 2026-11-03
+mass_servo_g: {xl330_m288: 18.0, xm430_w350: 82.0, ax12a: 54.6}
+mjcf: {actuator: position}

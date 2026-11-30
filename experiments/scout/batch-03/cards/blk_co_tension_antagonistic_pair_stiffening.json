@@ -1,0 +1,121 @@
+{
+  "id": "blk_co_tension_antagonistic_pair_stiffening",
+  "name": "Co-tension antagonistic pair stiffening",
+  "organism": "Vertebrata / Homo sapiens (antagonistic muscle pair across a limb joint); the sources are robotic analyses of that arrangement and name no species",
+  "structure": "Two tendons run on opposite sides of the same joint or spine segment, both pulled by winches placed remotely, so the pair has a shared tension component - an internal force - that produces no net joint torque. The robotic body is a chain of rigid links on rotational joints with low-friction routing points either side of every link, the links holding piecewise-constant curvature.",
+  "function": "Lets the animal or finger hold one posture while changing how hard it resists being pushed: co-contraction stiffens for a scraping pass, slack leaves it compliant so the same finger wipes over a curved or concave surface. It also stores and returns energy and filters impact.",
+  "mechanism": "Equal opposing tensions lie in the null space of the tendon map (the row W of the coupling matrix, and in Yi et al.'s formulation the configuration-dependent input matrix B(q)), so the internal force is a redundant input that can be raised without moving the joint; the small-signal stiffness about that equilibrium grows with it. Lee et al. measured near-linear fingertip force-versus-deflection behaviour that scales with the antagonistic co-tension. Because the tendon force-extension law is nonlinear, raising pretension also moves the working point up that curve, so the tangent stiffness is set by the same knob, with a distribution law holding both tensions positive.",
+  "bio_scale_mm": [
+    20.0,
+    120.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    150.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "tendon",
+    "servo"
+  ],
+  "parameters": [
+    {
+      "name": "tendons per antagonistic DOF",
+      "min": 2,
+      "max": 2,
+      "unit": "count",
+      "note": "one pair per bending direction of the segment (Yi 2024 planar case)"
+    },
+    {
+      "name": "co-tension (internal force) range",
+      "min": 8.9,
+      "max": 178,
+      "unit": "N",
+      "note": "from Abdallah 2010: f_min = 2 lbf anti-slack floor, f_max = 40 lbf ceiling; 222 N (50 lbf) winch limit. Stiffness knob, not a geometry."
+    },
+    {
+      "name": "routing lever arm off joint axis",
+      "min": 3,
+      "max": 10,
+      "unit": "mm",
+      "note": "my mm reading of the source's inch-based tendon-map entries (0.15-0.367); larger arm gives more torque per newton but more slack travel per radian"
+    },
+    {
+      "name": "link length per segment",
+      "min": 25,
+      "max": 50,
+      "unit": "mm",
+      "note": "rigid-link approximation of one section; uniform lengths assumed (Yi 2024, Assumption 2)"
+    },
+    {
+      "name": "segments per finger",
+      "min": 3,
+      "max": 6,
+      "unit": "count",
+      "note": "sections chained to give 3-D deformation in the continuum model"
+    },
+    {
+      "name": "pretension take-up travel",
+      "min": 0.5,
+      "max": 3,
+      "unit": "mm",
+      "note": "my proposal for absorbing the tendon elongation and slacking that Lee 1994 names as the two failure modes of collocated drive"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/tase.2024.3462958",
+      "arxiv": "2306.03865",
+      "title": "Simultaneous Position-and-Stiffness Control of Underactuated Antagonistic Tendon-Driven Continuum Robots",
+      "year": 2024,
+      "resolved": true
+    },
+    {
+      "doi": "10.1109/37.320882",
+      "arxiv": null,
+      "title": "Stiffness control of a coupled tendon-driven robot hand",
+      "year": 1994,
+      "resolved": true
+    },
+    {
+      "doi": "10.1109/icsmc.1993.385101",
+      "arxiv": null,
+      "title": "Stiffness control of the coupled tendon-driven robot hand",
+      "year": 2002,
+      "resolved": true
+    },
+    {
+      "doi": "10.1109/cdc.2010.5717891",
+      "arxiv": null,
+      "title": "Immersion and invariance control for an antagonistic joint with nonlinear mechanical stiffness",
+      "year": 2010,
+      "resolved": true
+    },
+    {
+      "doi": "10.70675/7262831cz7e47z4363zb0e4ze575b63d6101",
+      "arxiv": null,
+      "title": "Modeling and control of an antagonistically actuated tendon driven anthropomorphic hand",
+      "year": 2013,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "stiffen",
+    "conform",
+    "grasp",
+    "wipe",
+    "scrape"
+  ],
+  "confidence": 0.8,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: repeats the mechanism of blk_balanced_two_tendon_stiffness_control (status merged), blk_antagonistic_co_contraction_finger, blk_antagonistic_flexor_extensor_co, blk_antagonist_muscle_co_contraction and blk_tension_redistributed_tip_stiffness. What it adds that those cards do not carry: (a) the equal-tension design rule - route the pair so equal tensions produce zero net torque, which makes co-tension a pure stiffness knob (Yi 2024 Assumption 3b, Abdallah 2010 balanced configuration); (b) a numeric tension band 8.9-178 N with a 222 N winch ceiling; (c) direct evidence of near-linear fingertip stiffness versus co-tension (Lee 1994). The two Lee records (10.1109/37.320882 and 10.1109/icsmc.1993.385101) are the same POSTECH Hand II work duplicated by openalex, the second dated 2002 in the metadata but 1993 in the DOI stem. bio_scale_mm is my anatomical estimate for a muscle-tendon unit spanning a digit: no source in this seed reports organism sizes. print_scale_mm chosen as a two-to-six-segment printed finger for a cobot fingertip-to-palm span, TPU body with PETG/PLA cable routing. No print evidence of any kind in the sources.",
+  "provenance": {
+    "query": "antagonistic stiffness control tendon-driven joint",
+    "seed": "j024",
+    "source": "openalex",
+    "worker": "j024",
+    "batch": 3
+  }
+}

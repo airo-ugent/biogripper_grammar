@@ -1,0 +1,8 @@
+g 0.020: grip force on the fixed 30 mm cylinder 0.31 N
+g 0.040: grip force on the fixed 30 mm cylinder 0.67 N
+g 0.070: grip force on the fixed 30 mm cylinder 1.21 N
+g 0.100: grip force on the fixed 30 mm cylinder 1.74 N
+g 0.150: grip force on the fixed 30 mm cylinder 2.64 N
+g 0.200: grip force on the fixed 30 mm cylinder 3.54 N
+g 0.300: grip force on the fixed 30 mm cylinder 5.35 N
+g 0.547: grip force on the fixed 30 mm cylinder 10.02 N

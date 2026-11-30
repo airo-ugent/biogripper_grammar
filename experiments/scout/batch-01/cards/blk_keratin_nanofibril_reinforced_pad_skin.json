@@ -1,0 +1,107 @@
+{
+  "id": "blk_keratin_nanofibril_reinforced_pad_skin",
+  "name": "Keratin nanofibril reinforced pad skin",
+  "organism": "Tree frogs and rock frogs (Sphaerodactylus parvus) with keratinised adhesive pads",
+  "structure": "Each soft hexagonal cell is a composite rather than a homogeneous gel: densely packed hard keratin fibrils are embedded in the soft epithelium and stand at 60-90 degrees to the pad surface, and the cell face is carpeted by 0.3-0.4 um keratin nanopillars.",
+  "function": "It gives one wetted surface both strong adhesion and strong friction, and it resists the wear and tearing that a purely soft skin of the same grip would suffer during jumping and descending.",
+  "mechanism": "The stiff inclusions relocate the peak interfacial stress from the rim of the contact to its centre: in the artificial composite the normalised normal stress peaked at 1.39 over a bonded fibril and stayed between 1.10 and 1.16 at its edge, so a peel crack has to nucleate in the middle of the contact instead of at its edge. Whether this helps or hurts depends entirely on the interface, not the stiffness contrast: covalently coupled fibrils raised adhesion and friction above the plain soft pattern, while unbonded fibrils lowered it. The thin soft skin over the hard phase is the active element - as that layer thins, the stress maximum moves toward the centre and the pull-off force rises.",
+  "bio_scale_mm": [
+    0.0003,
+    0.0004
+  ],
+  "print_scale_mm": [
+    15.0,
+    35.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Non-print analogue: PDMS micropillars (E about 2 MPa) embedded with vertically aligned polystyrene nanopillars (500 nm period, 330 nm diameter, 5-10 um tall, about 100 nm of PDMS left over the tops), replicated from an anodic aluminium oxide template and embossed with a nickel shim, Xue et al. 2017"
+  ],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "post pitch",
+      "min": 0.8,
+      "max": 2.5,
+      "unit": "mm",
+      "note": "bio fibril period is 0.0005 mm; scaled about 2000-5000x. Keep pitch no more than about three times the soft skin thickness so the inclusions interact"
+    },
+    {
+      "name": "post diameter",
+      "min": 0.4,
+      "max": 1.5,
+      "unit": "mm",
+      "note": "lower bound set by a single PETG or PLA extrusion width"
+    },
+    {
+      "name": "post embedded height",
+      "min": 1.0,
+      "max": 6.0,
+      "unit": "mm",
+      "note": "analogue used 5-10 um standing nanopillars inside a micropillar about 20 um across"
+    },
+    {
+      "name": "soft skin thickness over posts",
+      "min": 0.3,
+      "max": 1.0,
+      "unit": "mm",
+      "note": "the decisive parameter: the artificial pad kept only about 100 nm of PDMS over the PS tops and thinner skin raised the detachment force. 0.3 mm is about the thinnest TPU layer printable over a hard post field without bridging defects"
+    },
+    {
+      "name": "stiff phase volume fraction",
+      "min": 0.2,
+      "max": 0.4,
+      "unit": "dimensionless",
+      "note": "0.39 in the PDMS/PS composite, which raised the pillar modulus from 2 MPa to an estimated 1.2 GPa"
+    },
+    {
+      "name": "post tilt from pad normal",
+      "min": 0,
+      "max": 30,
+      "unit": "deg",
+      "note": "keratin fibrils run 60-90 deg to the surface, i.e. 0-30 deg from normal, and the fabricated PS rods ended slightly tilted after shearing; tilt adds a preferred shear direction"
+    },
+    {
+      "name": "hard to soft modulus ratio",
+      "min": 30,
+      "max": 1500,
+      "unit": "dimensionless",
+      "note": "PS in PDMS was about 1500x; PLA or PETG posts in TPU 95A give roughly 30-100x, so the printed version has far less contrast and needs a thinner skin or denser posts to compensate. Gecko seta arrays reach an apparent modulus of about 100 kPa from 2-4 GPa beta-keratin by hierarchy alone"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1021/acsnano.7b04994",
+      "arxiv": "1711.09066",
+      "title": "Hybrid Surface Patterns Mimicking the Design of the Adhesive Toe Pad of Tree Frog",
+      "year": 2017,
+      "resolved": true
+    },
+    {
+      "doi": "10.1116/6.0000747",
+      "arxiv": "2103.03090",
+      "title": "Tree frog-inspired nanopillar arrays for enhancement of adhesion and friction.",
+      "year": 2021,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "conform",
+    "adhere",
+    "wipe"
+  ],
+  "confidence": 0.4,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "bio_scale_mm is the keratin nanopillar diameter reported for Sphaerodactylus pad surfaces (300-400 nm) in Shi 2021; the reinforced unit as a whole is the about 10 um cell, and the printed brick is a fingertip pad 15-35 mm carrying a hard post field under a thin TPU skin. This is the second level of the same pad as card 1 and card 5, so the curator may fold it into a hierarchical pad template instead of promoting it alone. No FDM or filament print in any source read, and no print at all - the composite pillars were template-made, so criterion 1 rests on a plain mechanical argument: a stiff inclusion under a thin soft skin is scale-independent and prints either as a dual-extrusion TPU-over-PETG coupon or as TPU overprinted onto an inserted PETG post plate. Main doubt is the interface, which the source shows is the whole story: TPU to PETG or PLA bonds weakly in FDM, so an unbonded post field is expected to underperform a plain TPU pad, exactly as the unbonded Comp arrays did. Suggest a keying feature (mushroom or hooked post tops, or perforated skin) as the printability mitigation. Fibril level is four orders below FDM resolution.",
+  "provenance": {
+    "query": "tree frog toe pad hexagonal friction",
+    "seed": "s055",
+    "source": "s2",
+    "worker": "s055",
+    "batch": 1
+  }
+}

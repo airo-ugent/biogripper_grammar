@@ -1,0 +1,640 @@
+family: wrist_waterbomb
+group: wrists
+restricted: false
+evals: 2000
+invalid: 644
+n_elites: 6
+coverage: 0.0938
+qd_score: 3.4397
+best_fitness: 0.8686
+seed: 6001
+processes: 16
+wall_s: 105.1
+ms_per_eval: 52.6
+ms_per_eval_single: 827.0
+cost_ref_g: 77.453
+bench_version: 8
+descriptors:
+  d1:
+    name: lateral_compliance_mm_per_n
+    range:
+    - 0.1
+    - 1000.0
+    scale: log
+  d2:
+    name: max_bend_deg
+    range:
+    - 0.0
+    - 180.0
+    scale: linear
+  bins:
+  - 8
+  - 8
+fitness:
+  margin: 0.7
+  cost: 0.3
+calibration_elites:
+- cell:
+  - 3
+  - 1
+  fitness: 0.868567
+  d1: 9.912683
+  d2: 25.018225
+  eval: 640
+  params:
+    material: tpu95a
+    panels: 4
+    height_mm: 30.0
+    base_mm: 37.5
+    taper_deg: 15
+    protrusion_mm: 2.0
+    crease_mm: 1.1
+    facet_mm: 1.676
+  metrics:
+    lateral_compliance_mm_per_n: 9.912683
+    max_bend_deg: 25.018225
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.24747
+    - 0.0
+    moment_needed_nm: 1.24747
+    moment_available_nm: 1.252705
+    tilt_stiffness_nm_per_rad: 2.392491
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 15.24
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 45.7199
+    - 60.9599
+    axial_plateau_n: 30.479929
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -0.360859
+    print_g: 33.932888
+    cost_ref_g: 77.453175
+    cost_norm: 0.438108
+    ms: 819.9
+- cell:
+  - 3
+  - 0
+  fitness: 0.86682
+  d1: 9.084316
+  d2: 21.911697
+  eval: 1425
+  params:
+    material: tpu95a
+    panels: 4
+    height_mm: 30.0
+    base_mm: 38.976
+    taper_deg: 16
+    protrusion_mm: 2.0
+    crease_mm: 1.062
+    facet_mm: 1.698
+  metrics:
+    lateral_compliance_mm_per_n: 9.084316
+    max_bend_deg: 21.911697
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.24747
+    - 0.0
+    moment_needed_nm: 1.24747
+    moment_available_nm: 1.366935
+    tilt_stiffness_nm_per_rad: 2.610653
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 15.7112
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 47.1335
+    - 62.8447
+    axial_plateau_n: 31.422335
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -0.31218
+    print_g: 34.384084
+    cost_ref_g: 77.453175
+    cost_norm: 0.443934
+    ms: 794.9
+- cell:
+  - 4
+  - 1
+  fitness: 0.865598
+  d1: 10.010184
+  d2: 26.99163
+  eval: 806
+  params:
+    material: tpu95a
+    panels: 4
+    height_mm: 31.886
+    base_mm: 39.777
+    taper_deg: 15
+    protrusion_mm: 2.0
+    crease_mm: 1.1
+    facet_mm: 1.6
+  metrics:
+    lateral_compliance_mm_per_n: 10.010184
+    max_bend_deg: 26.99163
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.263758
+    - 0.0
+    moment_needed_nm: 1.263758
+    moment_available_nm: 1.271074
+    tilt_stiffness_nm_per_rad: 2.427572
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 13.7597
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 41.279
+    - 55.0386
+    axial_plateau_n: 27.519311
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -0.459228
+    print_g: 34.699586
+    cost_ref_g: 77.453175
+    cost_norm: 0.448007
+    ms: 833.7
+elites:
+- cell:
+  - 3
+  - 1
+  fitness: 0.868567
+  d1: 9.912683
+  d2: 25.018225
+  eval: 640
+  params:
+    material: tpu95a
+    panels: 4
+    height_mm: 30.0
+    base_mm: 37.5
+    taper_deg: 15
+    protrusion_mm: 2.0
+    crease_mm: 1.1
+    facet_mm: 1.676
+  metrics:
+    lateral_compliance_mm_per_n: 9.912683
+    max_bend_deg: 25.018225
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.24747
+    - 0.0
+    moment_needed_nm: 1.24747
+    moment_available_nm: 1.252705
+    tilt_stiffness_nm_per_rad: 2.392491
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 15.24
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 30.4799
+    - 45.7199
+    - 60.9599
+    axial_plateau_n: 30.479929
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -0.360859
+    print_g: 33.932888
+    cost_ref_g: 77.453175
+    cost_norm: 0.438108
+    ms: 819.9
+- cell:
+  - 3
+  - 0
+  fitness: 0.86682
+  d1: 9.084316
+  d2: 21.911697
+  eval: 1425
+  params:
+    material: tpu95a
+    panels: 4
+    height_mm: 30.0
+    base_mm: 38.976
+    taper_deg: 16
+    protrusion_mm: 2.0
+    crease_mm: 1.062
+    facet_mm: 1.698
+  metrics:
+    lateral_compliance_mm_per_n: 9.084316
+    max_bend_deg: 21.911697
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.24747
+    - 0.0
+    moment_needed_nm: 1.24747
+    moment_available_nm: 1.366935
+    tilt_stiffness_nm_per_rad: 2.610653
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 15.7112
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 31.4223
+    - 47.1335
+    - 62.8447
+    axial_plateau_n: 31.422335
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -0.31218
+    print_g: 34.384084
+    cost_ref_g: 77.453175
+    cost_norm: 0.443934
+    ms: 794.9
+- cell:
+  - 4
+  - 1
+  fitness: 0.865598
+  d1: 10.010184
+  d2: 26.99163
+  eval: 806
+  params:
+    material: tpu95a
+    panels: 4
+    height_mm: 31.886
+    base_mm: 39.777
+    taper_deg: 15
+    protrusion_mm: 2.0
+    crease_mm: 1.1
+    facet_mm: 1.6
+  metrics:
+    lateral_compliance_mm_per_n: 10.010184
+    max_bend_deg: 26.99163
+    load_margin: 1.0
+    torque_needed_nm:
+    - -1.263758
+    - 0.0
+    moment_needed_nm: 1.263758
+    moment_available_nm: 1.271074
+    tilt_stiffness_nm_per_rad: 2.427572
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 13.7597
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 27.5193
+    - 41.279
+    - 55.0386
+    axial_plateau_n: 27.519311
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -0.459228
+    print_g: 34.699586
+    cost_ref_g: 77.453175
+    cost_norm: 0.448007
+    ms: 833.7
+- cell:
+  - 5
+  - 1
+  fitness: 0.391
+  d1: 31.748277
+  d2: 30.001052
+  eval: 408
+  params:
+    material: tpu95a
+    panels: 4
+    height_mm: 41.936
+    base_mm: 37.852
+    taper_deg: 6
+    protrusion_mm: 3.084
+    crease_mm: 1.1
+    facet_mm: 1.484
+  metrics:
+    lateral_compliance_mm_per_n: 31.748277
+    max_bend_deg: 30.001052
+    load_margin: 0.336101
+    torque_needed_nm:
+    - -1.351109
+    - 0.0
+    moment_needed_nm: 1.351109
+    moment_available_nm: 0.454109
+    tilt_stiffness_nm_per_rad: 0.867283
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 15.4173
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 30.8346
+    - 46.2519
+    - 61.6693
+    axial_plateau_n: 30.834631
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -0.594253
+    print_g: 37.247348
+    cost_ref_g: 77.453175
+    cost_norm: 0.480901
+    ms: 780.9
+- cell:
+  - 6
+  - 1
+  fitness: 0.244524
+  d1: 101.212955
+  d2: 30.001537
+  eval: 1413
+  params:
+    material: tpu95a
+    panels: 3
+    height_mm: 39.191
+    base_mm: 38.995
+    taper_deg: 6
+    protrusion_mm: 3.022
+    crease_mm: 0.988
+    facet_mm: 1.491
+  metrics:
+    lateral_compliance_mm_per_n: 101.212955
+    max_bend_deg: 30.001537
+    load_margin: 0.103808
+    torque_needed_nm:
+    - -1.327157
+    - 0.0
+    moment_needed_nm: 1.327157
+    moment_available_nm: 0.13777
+    tilt_stiffness_nm_per_rad: 0.263121
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 12.1287
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 24.2573
+    - 36.386
+    - 48.5146
+    axial_plateau_n: 24.257318
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -0.70388
+    print_g: 33.083284
+    cost_ref_g: 77.453175
+    cost_norm: 0.427139
+    ms: 611.2
+- cell:
+  - 7
+  - 1
+  fitness: 0.203216
+  d1: 318.76125
+  d2: 30.001794
+  eval: 1859
+  params:
+    material: tpu95a
+    panels: 3
+    height_mm: 30.0
+    base_mm: 44.448
+    taper_deg: 13
+    protrusion_mm: 3.307
+    crease_mm: 0.4
+    facet_mm: 1.264
+  metrics:
+    lateral_compliance_mm_per_n: 318.76125
+    max_bend_deg: 30.001794
+    load_margin: 0.031228
+    torque_needed_nm:
+    - -1.24747
+    - 0.0
+    moment_needed_nm: 1.24747
+    moment_available_nm: 0.038956
+    tilt_stiffness_nm_per_rad: 0.074401
+    tilt_stop_deg: 30.0
+    kind: passive
+    axial_strain:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    axial_force_n:
+    - 0.0
+    - 3.8939
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 7.7878
+    - 11.6817
+    - 15.5756
+    axial_plateau_n: 7.787819
+    axial_band_pct: 0.0
+    axial_compression_under_load_mm: -1.661766
+    print_g: 30.631007
+    cost_ref_g: 77.453175
+    cost_norm: 0.395478
+    ms: 649.1

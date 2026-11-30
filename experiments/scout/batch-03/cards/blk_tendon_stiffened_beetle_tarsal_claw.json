@@ -1,0 +1,108 @@
+{
+  "id": "blk_tendon_stiffened_beetle_tarsal_claw",
+  "name": "Tendon-stiffened beetle tarsal claw joint",
+  "organism": "Coleoptera (beetle) leg; body part the tarsus, its socket joint and the pretarsal claws. Species not named in the abstract, which says only 'the beetle'",
+  "structure": "A short distal leg segment whose last articulation is a ball-and-socket closed by an elastic membrane, carrying a pair of curved claws behind it. One internal tendon (the single tarsal/claw muscle) runs through the segment to the claws.",
+  "function": "It lets the insect seat its claws in a protrusion and then draw them straight out again while actuating only one tendon, so it can run over open mesh and other plant surfaces. The same joint must also stay rigid enough to push off through the foot once the claws are engaged.",
+  "mechanism": "With the membrane slack the joint rotates in several axes, so the claws can find and sink into a substrate; tensioning the tendon loads the ball against the socket and the membrane and the segment stops bending, which locks the claws in. Ablating the socket and membrane cost secure attachment, and making the tarsus rigid by tubing it made claw withdrawal hard, so flexibility and rigidity are two states of one joint rather than properties of the claws.",
+  "bio_scale_mm": [
+    1.0,
+    5.0
+  ],
+  "print_scale_mm": [
+    12.0,
+    45.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Cable-driven bio-inspired tarsus fitted to a robotic leg and shown to attach and retract from a mesh substrate over a walking cycle; Tran-Ngoc et al. 2022; print process not stated in the abstract"
+  ],
+  "actuation": [
+    "tendon",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "tarsal segment length",
+      "min": 10,
+      "max": 40,
+      "unit": "mm",
+      "note": "printed proposal; abstract gives no dimensions"
+    },
+    {
+      "name": "ball-socket radius",
+      "min": 3,
+      "max": 12,
+      "unit": "mm",
+      "note": "printed proposal; scaled with segment length"
+    },
+    {
+      "name": "elastic membrane thickness",
+      "min": 0.4,
+      "max": 2.0,
+      "unit": "mm",
+      "note": "printed proposal; TPU wall that closes the socket and sets the free-state compliance"
+    },
+    {
+      "name": "socket half-angle of play",
+      "min": 15,
+      "max": 60,
+      "unit": "deg",
+      "note": "printed proposal; multi-axis freedom the unloaded joint needs to find a protrusion"
+    },
+    {
+      "name": "claw curvature radius",
+      "min": 4,
+      "max": 18,
+      "unit": "mm",
+      "note": "printed proposal; the hook the substrate must engage"
+    },
+    {
+      "name": "claw tip radius",
+      "min": 0.2,
+      "max": 0.8,
+      "unit": "mm",
+      "note": "printed proposal; FDM sharpening limit for a hook that penetrates a mesh aperture"
+    },
+    {
+      "name": "included angle between paired claws",
+      "min": 20,
+      "max": 70,
+      "unit": "deg",
+      "note": "printed proposal; span the pair presents to the substrate"
+    },
+    {
+      "name": "matched substrate aperture",
+      "min": 2,
+      "max": 15,
+      "unit": "mm",
+      "note": "gap, mesh or fabric aperture the claws seat on; the abstract uses mesh but states no size"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1088/1748-3190/ac78b5",
+      "arxiv": "2203.10918",
+      "title": "A robotic leg inspired from an insect leg",
+      "year": 2022,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "stiffen",
+    "lock",
+    "conform",
+    "capture"
+  ],
+  "confidence": 0.65,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Grounded on the abstract only: the hits file lists no text_file for this entry, so no sizes, materials or process were readable. bio_scale_mm [1,5] is a genus-typical beetle tarsus from general knowledge, NOT a reported source figure, and needs a full-text pass. print_scale_mm 12-45 mm chosen as a distal fingertip/tarsal segment of a cobot finger, not a scaled copy of the insect. Overlaps: 'Paired elastically connected pretarsal claws' and 'Insect claw frictional self-lock on protrusions' (both claw morphology and friction, neither has a compliance-switching joint), 'Claw-seta hybrid tarsal tip', and on the joint side 'Narrow-corridor ball-and-socket tendon wrist' plus 'Asymmetric insect knee compliance'. New content the library lacks: one tendon giving two joint states (search-and-engage soft, load-bearing stiff) and reversible claw withdrawal, which is also stiffness switching for that class; also evidence that a rigid tarsus is a failure mode, not a target. fdm_evidence left empty on purpose - the source printed nothing by filament as far as I can read, only a cable-driven robotic tarsus of unstated process.",
+  "provenance": {
+    "query": "plant-inspired robot",
+    "seed": "b023",
+    "source": "arxiv",
+    "worker": "b023",
+    "batch": 3
+  }
+}

@@ -1,0 +1,409 @@
+# Brick benches and per-brick MAP-Elites (plan Task 14b; decision D5,
+# docs/decisions/2026-10-14-ops-spec-and-brief-adoption.md). Proposed 2026-10-14 by the
+# sim-engineer; frozen in prereg-v1 (G1); later changes are amendment files.
+# Read by biogripper/sim/bench.py (scenes, descriptors, fitness) and
+# biogripper/search/brick_qd.py (grid, emitter, budget). Units are in the key names.
+version: 9   # 2: stiffness laws, textured plane, mean-based tip fitness, graded wrist margin (2026-10-14)
+             # 3: batch-1 bricks: tip_nail_scoop with the scoop run, passive wrists, waterbomb axial curve
+             #    (docs/decisions/2026-10-14-batch1-brick-benches.md); version-2 families unchanged
+             # 4: the bricks of 2026-10-19: rolling_contact (segments, two coupled cam hinges),
+             #    pad_microspine (tips, one compliant cell per spine, drags both ways),
+             #    wrist_buckle_ring (passive wrists, two-branch tilt hinge, tilt curve)
+             #    (docs/decisions/2026-10-20-rolling-microspine-buckle-benches.md); earlier families unchanged
+             # 5: pad_tread (tips, 1 mm land/groove cells, pattern friction multiplier, pitch-locked drags along
+             #    and across the stroke) and pad_core (tips, cells on the core's profile stiffness); search.frozen
+             #    (pad_plain infill_pct and skin held at their defaults)
+             #    (docs/decisions/2026-10-20-tread-core-benches.md); earlier families unchanged
+             #    Added under version 5 on 2026-10-21 (version 6 is reserved for the Francis decisions pass):
+             #    pad_miura (tips, box tip with the plane and textured runs and the group fitness, plus tips.pick
+             #    and tips.wipe_hold as metrics; tips.miura.model panels and options.media_fitness off),
+             #    tip_bistable `frame` and pad_bristle `rake_deg` read with defaults
+             #    that leave every earlier result unchanged (docs/decisions/2026-10-21-pad-miura-bench.md,
+             #    2026-10-21-bistable-frame-bench.md, 2026-10-21-bristle-rake-bench.md)
+             #    Also under version 5 on 2026-10-21: the `wrist` drive from the brick's `servo` and drum
+             #    (WristCAD.drive) replaces `tendon_drive` (XL330 on 10 mm); the `wrist` archive is not
+             #    re-run (docs/decisions/2026-10-21-wrist-drive-sim.md)
+             # 6: prereg question 21 decided by silence on 2026-10-23
+             #    (docs/decisions/2026-10-23-prereg-decisions-by-silence.md, item 21): tips stall cap and pitch
+             #    hold-off on, no min_contact_fraction; tip_bistable dragged pitch-locked with the printed leaf
+             #    travel (inversion) and `material` frozen at tpu95a; stalled elites are never calibration
+             #    coupons; the nine tip archives re-run at seed 6001 (docs/decisions/2026-10-23-bench-v6-tips.md)
+             # 7: tip_corner_scraper (tips, engineered brick of prereg question 19): the plane and textured runs
+             #    with cells from its profile, plus the corner run (tips.corner: pressed into a 90 deg inside corner
+             #    with a cloth layer, dragged along the corner line at three tilts, body-touch steps at zero);
+             #    fitness {cells: 0.35, corner: 0.35, cost: 0.3} (docs/decisions/2026-10-26-tip-corner-scraper-bench.md);
+             #    earlier families unchanged (the version-6 archives stand)
+             # 8: prereg question 27 decided by silence on 2026-11-03
+             #    (docs/decisions/2026-11-03-prereg-decisions-by-silence-2.md, item 27): `material` frozen at tpu95a
+             #    for pad_plain, pad_scales and pad_pocket; those three archives re-run at seed 6001
+             #    (docs/decisions/2026-11-04-pad-material-frozen.md); other families unchanged
+             # 9: segment bench option B after the noise floor (docs/decisions/2026-11-06-segment-bench-noise-floor.md,
+             #    2026-11-06-bench-v9-option-b.md): elliptic friction cones, enclosing force and conformity averaged
+             #    over the whole 1000-step hold, each evaluation the mean of 8 runs from qpos0 + N(0, 1e-9) with a
+             #    seed from the family and parameters, the sd as the metric fitness_sd; the segment archives re-run
+             #    at seed 6001 (docs/decisions/2026-11-09-bench-v9-segments.md); tips and wrists unchanged
+             #    Added under version 9 on 2026-11-16: tip_corner_scraper `form: tooth` (the catfish-tooth lip of
+             #    2026-11-14) gets its crown on the neck hinge in the corner run (build_mjcf corner_tooth_tip; the
+             #    cloth strips ahead of the keyhole ride on the crown); the wedge (no `form`) and every other family
+             #    unchanged; a lip whose neck does not fit on the bench section is invalid; the tip_corner_scraper archive
+             #    re-run at seed 6001
+             #    (docs/decisions/2026-11-16-scraper-lip-hinge-sim.md)
+             #    Added under version 9 on 2026-11-17: tip_corner_scraper `form: tooth_prebent` (the lip drawn
+             #    pre-bent, docs/decisions/2026-11-17-scraper-lip-prebend.md): its crown's meshes and cloth strips
+             #    as drawn, the neck's zero at the as-drawn pose; the plane and textured runs read the pressed
+             #    outline. The per-brick genome has form as an eighth dimension, and a PETG pre-bend decodes to
+             #    form tooth (brick_qd ParamSpace.decode, bench.couple_params; also in the cost reference). Every
+             #    earlier evaluation, the wedge, form tooth and every other family unchanged; the
+             #    tip_corner_scraper archive re-run at seed 6001
+             #    (docs/decisions/2026-11-17-scraper-prebend-archive-rerun.md)
+
+search:
+  evals: 2000            # per family (D5)
+  seed: 6001             # first run; 6002 for the re-run with the fitted parameters
+  grid: [8, 8]           # bins of (d1, d2)
+  random_init: 200       # first evaluations are uniform random in the parameter box
+  sigma: 0.1             # Gaussian mutation, fraction of each parameter's range
+  batch: 32              # candidates generated per batch from the archive of the previous batches
+  processes: 16
+  min_fitness_ratio: 0.7 # calibration coupons: elites with fitness >= 0.7 of the best
+  coupons: 3
+  # Parameters held at the brick YAML default in the per-brick search (brick_qd.ParamSpace), per
+  # family. pad_plain: infill_pct and skin change only the mass on the tips bench (no friction or
+  # stiffness counterweight), so the search would push infill to 5 % for the cost term alone
+  # (docs/decisions/2026-10-20-pad_plain-split.md). Lifted when the bench models them.
+  # tip_bistable (version 6): `material` at tpu95a; the template's snap law (leaf 0.5 + 0.1 snap_n mm) is a TPU
+  # law and the bench takes snap_n as the snap force whatever the material, so a PETG leaf would win on cost
+  # through a stiffness the bench does not model (docs/research/2026-10-20-bistable-bench.md section 2).
+  # Lifted when the snap law takes the material (cad-engineer).
+  # pad_plain, pad_scales, pad_pocket (version 8): `material` at tpu95a; the bench gives one face friction per
+  # family (params.yaml pad_friction, the TPU face value), so the material acts only through mass and print
+  # cost and the search picked PLA for the cost term alone (docs/decisions/2026-10-23-bench-v6-tips.md
+  # section 2). Lifted when the bench takes a friction per material.
+  frozen:
+    pad_plain: [infill_pct, skin, material]
+    pad_scales: [material]
+    pad_pocket: [material]
+    tip_bistable: [material]
+
+# Body masses of the brick under test (2026-10-20, docs/research/2026-10-20-mjcf-masses.md):
+# box = build_mjcf's box estimate (the archives on disk); compiled = the mass of the brick's own CAD
+# pieces at the evaluated parameters through the mass model (bench.bench_masses; the solids the quick
+# DfM already builds, no extra cost). Proposed: compiled for the 6002 re-run; not switched here
+# because it moves stored elites (fin_ray 13 of 30 cells, tip archives up to 12 of 18).
+body_mass: box
+
+cost:
+  # Print cost of the bench part: grams = CAD volume x material density x fill, fill =
+  # 0.35 + 0.65 infill_pct / 100 (the validator's rule). infill_pct is the genome's explicit value,
+  # else the material profile's in hardware/print-profiles/materials.yaml (TPU 95A 8 %, PLA and
+  # PETG 15 %), per piece material; since 2026-10-20 (docs/decisions/2026-10-20-default-infill.md;
+  # the archives on disk were run with 15 % for every material).
+  # Normalised per family by the grams of the heaviest corner of the parameter box (every
+  # continuous parameter at its maximum, infill 100 %, every enum combination tried).
+  # mode: volume (slicer-free, BIOGRIPPER_NO_SLICER=1 behaviour) or slicer (not wired yet).
+  mode: volume
+
+dfm_quick:
+  # Quick DfM proxy on the CAD part(s) of the bench: 5th-percentile wall thickness from 100 ray
+  # samples (critics/dfm.min_thickness) against the material's printability.min_wall_mm, and the
+  # overhang area fraction at the brick's print orientation against 0.25 (critics/dfm). Multi-
+  # solid templates (wrist, dxl_*) are not required to be watertight here; the full DfM checks it.
+  samples: 100
+  thickness_tol_mm: 0.02   # tessellation of the STL export (0.05 mm chord); 0.8 mm bristles measure 0.798 mm
+  max_overhang_fraction: 0.25
+
+groups:
+  segments:
+    families: [vertebra, fin_ray, flexure, log_spiral, jamming_string, dxl_joint, rolling_contact]
+    n_segments: 6
+    # Bench finger around the brick: iso50 mount and palm disc welded to the world, finger
+    # pointing down (gravity along the finger at rest), petg finger_root at its defaults, taper
+    # ratio 1.0 (six equal segments; log_spiral scales itself by index), pad_plain tip at its
+    # defaults, spool and route at their defaults (xl330_m288, 10 mm spool, offset 3 mm, nylon),
+    # tendon anchored at the last segment, no antagonist except the vertebra return strip below
+    # (the brick's joint stiffness law returns the others).
+    # vertebra joints are pins: their return spring is the return strip (decision
+    # 2026-10-14-brick-benches), at its defaults with no rest curl so the finger is straight at rest
+    antagonist:
+      vertebra: {type: return_strip, params: {rest_curl_deg: 0}}
+    ctrl_fraction: 0.6   # tendon force ramp (or servo position ramp for dxl_joint) to 60 % of the limit
+    ramp_steps: 500
+    hold_steps: 1000
+    average_steps: 1000  # contact force and conformity averaged over the whole hold (version 9; 200 before)
+    cone: elliptic       # friction cones of the bench model (version 9; build_mjcf's pyramidal before)
+    replicates: 8        # runs per evaluation, the score is their mean (version 9; 1 before)
+    qpos0_jitter: 1.0e-9 # sd of the hinge and slide reference positions per run, rad or m (version 9; 0 before)
+    replicate_seed: 20261106   # with the CRC32 of family and parameters: the per-evaluation jitter seed
+    cylinder_d_mm: 30.0  # rigid cylinder, axis along the hinge axis, fixed to the world
+    cylinder_gap_mm: 1.0 # gap to the ventral face of segment 0 and to the root top
+    contact_threshold_n: 0.01
+    force_ref: spool_60  # normalised enclosing force = min(1, F / (0.6 x max pull of the bench spool))
+    # range from the 200-evaluation survey with the stiffness laws (2026-10-14; all segment
+    # families: 2e-5 to 2.6 N/mm)
+    d1: {name: tip_stiffness_n_per_mm, range: [0.00003, 3.0], scale: log}   # 8 log bins, 0.625 decade each
+    d2: {name: curl_deg, range: [0.0, 360.0], scale: linear}              # 8 bins of 45 deg
+    fitness: {force: 0.5, conformity: 0.3, cost: 0.2}
+  tips:
+    families: [pad_plain, pad_scales, pad_pocket, pad_bristle, tip_bistable, tip_nail_scoop, pad_microspine,
+               pad_tread, pad_core, pad_miura, tip_corner_scraper]
+    # Two runs per pad: on a plane (patch area, fitness, plane force ratio as a secondary metric)
+    # and on a textured plane (the ridge grid below; the force ratio d2).
+    # Holder: a carriage dragged 50 mm distal-first by a position servo, a vertical slide pressed
+    # down with 5 N by a force actuator, and the pad on a pitch hinge at its dorsal face over its
+    # centre with the stiffness and damping of params.yaml vertebra tpu95a (the joint that
+    # carries a tip). The contact face is a set of rigid sphere cells on a 2 mm grid laid out from
+    # the template geometry (fillet, scale ramps, open taxel pocket, bristle tips, bistable crown
+    # and frame); friction from params.yaml pad_friction; elliptic cones. The bistable crown sits
+    # on a slide held out by a constant force snap_n (it gives way at the snap force until the
+    # frame ends touch). Pad section 16 x 10 mm (the tip templates' own default). Gravity off.
+    # The pad chatters while dragged: patch metrics are averaged over the steps in contact and
+    # the force ratio is the ratio of the lateral and normal impulses; contact_time_fraction is
+    # reported in the metrics.
+    press_n: 5.0
+    drag_mm: 50.0
+    cell_mm: 2.0
+    width_mm: 16.0
+    height_mm: 10.0
+    press_steps: 300
+    drag_steps: 1000
+    average_from: 0.4    # metrics averaged over the drag after 40 % of its travel
+    cell_threshold_n: 0.5          # secondary metric only (frac_cells_above_0_5n)
+    cell_mean_fraction: 0.5        # fitness: fraction of patch cells above 0.5 x the mean cell force
+    ridge_mm: 1.0                  # textured plane: square ridges, 1 mm wide and high
+    ridge_pitch_mm: 4.0            # in a grid, across and along the drag
+    contact_solref: "0.002 1"      # cells against the plane
+    press_mass_kg: 0.5             # holder mass: sets MuJoCo's contact stiffness (soft constraints scale with it)
+    press_damping_ns_m: 300
+    pitch_armature_kgm2: 1.0e-5    # keeps the 20 deg pitch stops stiff (2 x timestep limit time constant)
+    # ranges from the 200-evaluation surveys of 2026-10-14 (patch 8 to 199 mm^2; textured ratio 0.45 to 1.96)
+    d1: {name: patch_area_mm2, range: [0.0, 256.0], scale: linear}       # 32 mm^2 (eight cells) per bin
+    d2: {name: lateral_to_normal_textured, range: [0.4, 2.0], scale: linear}   # 0.2 per bin
+    fitness: {cells: 0.7, cost: 0.3}
+    # tip_nail_scoop (version 3, 2026-10-14): plane and textured runs as above, the cells from the
+    # template geometry (pad face, 45 deg nose ramp, the nail blade pad_mm under the pad face;
+    # the one-way hinge rigid there), plus the scoop run. Its fitness adds the scoop term: the
+    # edge under a cloth and lifting it is what the brick is for.
+    fitness_by_family:
+      tip_nail_scoop: {cells: 0.35, scoop: 0.35, cost: 0.3}
+      # tip_corner_scraper (version 7, 2026-10-26): the corner term shares the 0.7 with the cells as the scoop does
+      tip_corner_scraper: {cells: 0.35, corner: 0.35, cost: 0.3}
+      # pad_miura (2026-10-21): the group rule; the pick and wipe-hold runs are metrics until
+      # options.media_fitness is switched on (docs/decisions/2026-10-21-pad-miura-bench.md, section 4)
+    # Options for question 21 of 2026-10-20 (docs/research/2026-10-20-tips-bench-fitness.md). Version 6
+    # (2026-10-23, decided by silence, docs/decisions/2026-10-23-bench-v6-tips.md): stall on, pitch hold-off
+    # on, min_contact_fraction not adopted (null), pitch_lock_exempt on with the inversion leaf travel; all
+    # off reproduces version 5. The metrics (stalled, loaded_fraction, on_stop_fraction, fitness_f010 ...
+    # fitness_f050_hold) are recorded either way. A stalled elite is never a calibration coupon
+    # (brick_qd.pick_calibration_elites).
+    # - stall: a drag run whose carriage gets less than travel_fraction of drag_mm, or whose
+    #   lateral-to-normal ratio exceeds ratio_cap, is a stall (a rigid pad locked on the ridges);
+    #   `stalled: true` either way; enabled: d2 takes ratio_cap and the elite carries flags: [stalled].
+    # - min_contact_fraction f: the cells term counts only when the loaded fraction of the pad face
+    #   (area-weighted, averaged over the drag as d1) is at least f; null: no condition.
+    # - pitch_hold_off: steps with the pad within stop_margin_deg of its 20 deg pitch stop count zero
+    #   in the cells term (the term scales with the time off the stop).
+    # - pitch_lock_exempt (2026-10-20, docs/research/2026-10-20-bistable-bench.md): a brick whose YAML
+    #   declares bench: {pitch_holdoff: exempt} (tip_bistable) is dragged with the pitch hinge locked at
+    #   zero (pad welded to the press slide), its crown face flat on the plane.
+    # - bistable_leaf_travel: how far the bistable crown sinks once the press exceeds snap_n.
+    #   pad_plus_rise (version 5): until level with the frame ends (2.24 mm at 18 mm); inversion: the
+    #   printed arch inverting, 2 x rise (1.47 mm), the crown pad still pad - rise (0.76 mm) proud.
+    options:
+      stall: {enabled: true, travel_fraction: 0.5, ratio_cap: 2.0}
+      min_contact_fraction: null
+      pitch_hold_off: {enabled: true, stop_margin_deg: 2.0}
+      pitch_lock_exempt: {enabled: true}
+      bistable_leaf_travel: inversion
+      # - media_fitness (2026-10-21, docs/decisions/2026-10-21-pad-miura-bench.md): the pick (mean weight share over
+      #   pick.media) and the wipe hold (mean cloth travel over wipe_hold.surfaces) in the fitness, sharing the 0.7
+      #   as tip_nail_scoop's cells and scoop do. Off: at the media models of sim/tasks.py the pick does not separate
+      #   rigid tips (flat cloth 0, sponge 1, crumpled cloth set by the fold layout) and the bowl hold moves by
+      #   up to +-0.07 with the contact layout.
+      media_fitness:
+        enabled: false
+        weights:
+          pad_miura: {cells: 0.35, pick: 0.175, hold: 0.175, cost: 0.3}
+    # pad_microspine (version 4, 2026-10-20; docs/decisions/2026-10-19-pad_microspine-template.md):
+    # one contact cell per spine at its tip (sphere r 0.4 mm, protrusion_mm under the face,
+    # protrusion_mm tan(rake) proximal of the root), each on its own root hinge about y with the
+    # blade-bending stiffness E t b^3 / (4 hp) (E TPU 95A of params.yaml, t hinge_mm, b the root
+    # length, hp the printed height), plus the flat face as 2 mm cells that touch only when the
+    # spines are pressed flat. Plane and textured runs both ways: distal-first (as every tip) and
+    # proximal-first (surface features run into the throats under the raked spines, the slip of
+    # a cloth pulled distally out of the grip). d1 and the fitness from the distal-first plane
+    # run (the group rule); d2 the textured ratio proximal-first; the anisotropies (proximal-
+    # first over distal-first ratio) are metrics: on the plane, on the ridge grid with the pitch
+    # hinge (anisotropy_textured) and on the ridge grid with the pad welded to the slide
+    # (anisotropy_spines: the pad body is not symmetric about its pitch hinge, so only the locked
+    # pair isolates the spines; rake 0 gives 1.00 there, the defaults 0.54). MuJoCo has no hook contact: a lower bound.
+    both_ways:
+      families: [pad_microspine]
+    # pad_tread (version 5, 2026-10-20; docs/decisions/2026-10-20-pad_tread-template.md): the contact face
+    # on a cell_mm grid, each cell a land (on the face) or a groove (relief_mm above it, its floor) from
+    # samples x samples points of PadTreadCAD.on_land; friction pad_friction.pad_tread x
+    # pad_tread_friction_multiplier.<pattern> (params.yaml). d1, d2 and the fitness by the group rule
+    # (the patch area is the land area in contact). Metrics: the pad welded to the slide on the ridge
+    # grid, dragged along the finger (the wiping stroke) and turned 90 deg (across it), and their ratio
+    # (anisotropy_tread); direction_deg turns the lands against both. Friction is isotropic in MuJoCo:
+    # the anisotropy is the lands and grooves meeting the ridges.
+    tread:
+      families: [pad_tread]
+      cell_mm: 1.0
+      samples: 3
+    # pad_core (version 5, 2026-10-20; docs/decisions/2026-10-20-pad_plain-split.md): the 2 mm cells of the
+    # flat skin, each on a normal slide carrying its share of the core's stiffness (sim/bench.core_stiffness:
+    # members as clamped beams from the profile, E of TPU 95A, params.yaml pad_core_stiffness_law.factor;
+    # the end blocks over the end columns, the inner members spread over the core span; a Winkler bed,
+    # the skin not bending over the pad). Runs, d1, d2 and fitness by the group rule.
+    # pad_bristle `rake_deg` (2026-10-21, docs/decisions/2026-10-21-bristle-rake-bench.md): metrics only, d1, d2 and
+    # the fitness unchanged. Each bristle on its own root hinge (round TPU cantilever, 3 E I / h), leaning rake_deg
+    # toward proximal, the pad welded to the slide, dragged distal-first and proximal-first on the plane and on the
+    # ridge grid; anisotropy_bristle_<plane|textured> = proximal-first over distal-first ratio (absent rake: 0).
+    bristle_rake:
+      families: [pad_bristle]
+    # tip_bistable `frame` (2026-10-21, docs/decisions/2026-10-21-bistable-frame-bench.md): read from the design
+    # (absent: none, every earlier result unchanged); framed: the end-block cells take segment_friction of the frame
+    # material and the leaf's rest stop is hard; metrics bistable_* carry the batch-4 snap and cycle evidence.
+    # pad_miura (2026-10-21, docs/decisions/2026-10-21-pad-miura-bench.md): `box` (default) is the face as one flat
+    # pad (2 mm cells over length_mm x width_mm, friction pad_friction.pad_miura); `panels` (off) puts the cells
+    # on panel rows chained by crease hinges (compiler/mjcf/miura.py; stiffness params.yaml pad_miura_hinge_law).
+    # Until the template exists the cost comes from stand-in volumes (bench.STANDIN_FAMILIES), with no quick DfM.
+    miura: {model: box}
+    # Media runs (sim/bench_media.py), per family listed. Pick: two copies of the tip on a parallel jaw, each
+    # closed with grip_n (protocol F_TARGET_N), distal ends tip_gap_mm over the table (protocol TIP_GAP), lifted
+    # lift_mm; score the weight share carried over the last average_steps. The cloth is a local square of the
+    # M1 cloth (areal mass, vertex radius, friction, contact priority of sim/tasks.py) on a 6 mm grid (the task
+    # cloth's 20 mm grid is wider than a tip); crumpled: the same square in arc-length waves across the jaw;
+    # sponge: the M3 flex box with its 70 mm side between the jaws.
+    pick:
+      families: [pad_miura]
+      media: [flat_cloth, crumpled_cloth, sponge]
+      grip_n: 10.0
+      tip_gap_mm: {cloth: 1.0, sponge: 3.0}
+      cloth_side_mm: 60.0
+      cloth_spacing_mm: 6.0
+      cloth_open_mm: 33.0     # faces between two vertex columns
+      sponge_clearance_mm: 5.0
+      fold_wavelength_mm: 30.0
+      fold_angle_deg: 60.0
+      fold_phases: [0.0, 0.25, 0.5, 0.75]   # crumpled cloth at four fold layouts (fractions of the wavelength), share averaged
+      approach_mm: 20.0
+      close_damping_ns_m: 20.0
+      finger_kg: 0.05        # each jaw finger carrying a tip (gravity compensated; keeps the slide limits stiff)
+      lift_mm: 60.0
+      held_share: 0.5
+      settle_steps: 200
+      descend_steps: 300
+      close_steps: 400
+      lift_steps: 400
+      hold_steps: 300
+      average_steps: 150
+    # Wipe hold: the tip, face down, pressed with press_n (protocol WIPE_F) on the folded wiping cloth
+    # (tasks.pad_xml at PAD_FOLD and PAD_MODEL) on the 63 mm pipe (axis across the tip, drag along the axis) and in
+    # the 24 cm bowl (tangent tiles, drag along the tip), dragged drag_mm at speed_mm_s (RASTER_SPEED); score the
+    # cloth's travel over the tip's. The pad welded to the press slide (the host jaw is rigid).
+    wipe_hold:
+      families: [pad_miura]
+      surfaces: [pipe, bowl]
+      press_n: 5.0
+      drag_mm: 30.0
+      speed_mm_s: 50.0
+      start_gap_mm: 1.0
+      bowl_half_mm: 90.0
+      bowl_tile_mm: 7.5
+      settle_steps: 300
+      press_steps: 300
+    scoop:
+      # The tip as build_mjcf models it (pad box, wedge mesh, one-way hinge f0_nail_yield), held in
+      # the coupon's pinch pose: distal end down, contact face toward the closing direction (+x),
+      # leaning lean_deg from the vertical so the contact face tilts up; the lowest point of the
+      # tip on the table, approach_mm before the cloth. The edge leads (is the lowest point) while
+      # tan(lean) < protrusion_mm / (height - pad_mm - edge_mm) and lean < 90 - wedge_deg; else
+      # the pad's dorsal face lands first. The cloth is the M1 cloth of sim/tasks.py (20 x 20 cm,
+      # 2 mm, media mass and friction of params.yaml, no bending stiffness); its leading 20 mm
+      # (one task-cloth cell) is a flap hinged to the rest, with a round 1 mm edge.
+      # Push approach_mm + push_mm toward the cloth pressing press_n down, then lift lift_mm.
+      # Score: lift fraction = rise of the flap's front edge after the lift / lift_mm, in [0, 1].
+      families: [tip_nail_scoop]
+      lean_deg: 35.0        # tan 35 = 0.70 > 0.6, the cloth-on-nail friction (MuJoCo takes the larger of cloth 0.6 and PETG 0.4)
+      approach_mm: 2.0
+      push_mm: 12.0
+      lift_mm: 10.0
+      press_n: 1.0
+      press_ladder_n: [0.5, 1.0, 1.5, 2.0]   # 2026-10-20: the single 1 N press sits on SCOOPER's threshold; the lift fraction is averaged over the ladder (docs/research/2026-10-20-mass-model.md section 3)
+      settle_steps: 100
+      push_steps: 1400   # 2026-10-20: half push speed, stable over the ladder (was 700)
+      lift_steps: 400
+      flap_damping_nms_per_rad: 1.0e-5   # numerical only (the task cloth's edges carry 0.001)
+    corner:
+      # tip_corner_scraper (version 7, 2026-10-26, docs/decisions/2026-10-26-tip-corner-scraper-bench.md). Task S4's
+      # inside corner: two tiles at 90 degrees (box walls at +-45 deg about the vertical bisector, the corner line
+      # along the drag, friction media.surface_friction of the task set's tiles). The tip as build_mjcf builds it
+      # (lip and body meshes of TipCornerScraperCAD.profile over lip_width_mm) on the bench section, its axis on the
+      # bisector tilted by each tilt_ladder_deg about the corner line, welded to the holder (pitch locked: the
+      # finger's flexion axis is the corner line, so the drag friction along it exerts no moment on that hinge, and
+      # the finger is stiff across it); the holder slides freely across the corner (the corner seats the tip) and is
+      # pressed down the bisector with press_n (the tips press) and dragged drag_mm along the corner line.
+      # The folded cloth over the edge: strips every strip_mm of arc length across the width on both flanks, from
+      # the edge to strip_back_mm behind the full section, each on a normal slide (a Winkler layer cloth_layers x
+      # tasks.CLOTH_LAYER_TH_M thick, modulus media.pad_young_pa, the compliant pad of the task set), capsules of
+      # strip_radius_mm, friction media.cloth_friction. Score per step: the corner-row cover of each wall (arc length
+      # of the loaded strips whose contact is within row_mm of the corner line, projected on the wall, over row_mm;
+      # loaded above cell_load_n per cell_mm^2), averaged over the two walls; a step whose body gap (least distance
+      # of the body mesh to a wall minus the lip's, TipCornerScraperCAD.corner_gap's model) is under min_gap_mm
+      # counts zero (body touch). corner = the mean over the drag after average_from, then over the ladder.
+      families: [tip_corner_scraper]
+      tilt_ladder_deg: [0.0, 5.0, 10.0]   # 10 = tips.CORNER_TILT_DEG, the pose error the template's shoulder is drawn for
+      row_mm: 20.0           # coupons.yaml coupons.tip_corner_scraper: the corner row, cells within 20 mm of the line
+      min_gap_mm: 1.0        # tips.CORNER_MIN_GAP_MM, the decision entry's floor
+      cloth_layers: 2        # the cloth folded over the edge: two microfibre layers (1.4 mm); the coupon's inspection measures it
+      strip_mm: 0.5
+      strip_back_mm: 1.0
+      strip_radius_mm: 0.2
+      cell_load_n: 0.01      # per cell_mm^2 (the plane run's patch threshold per 2 mm cell)
+      wall_mm: 60.0
+  wrists:
+    families: [wrist, dxl_wrist, wrist_cross_flexure, wrist_waterbomb, wrist_buckle_ring]
+    # Passive wrists (version 3, 2026-10-14; no actuator, told apart by the absence of w_act_* and
+    # w_dxl): the same scene and load. d1 as for the others; d2 the bend under the load (the
+    # deflection after settle_steps, sum of the tilt hinges, capped by their stops) where the
+    # active wrists report the bend they reach against it. Margin = min(1, k x stop angle /
+    # holding torque) per tilt hinge: 1 when the load does not drive the wrist onto its stop.
+    # A wrist with the axial slide (mjcf.axial: plateau) also reports its force against
+    # compression, read from the model's springs at `points` strains up to max_strain; plateau
+    # force = mean over plateau_strain, band = largest deviation from it (the coupon's rule).
+    axial: {plateau_strain: [0.1, 0.6], max_strain: 0.7, points: 15}
+    # wrist_buckle_ring (version 4, 2026-10-20): each tilt hinge is the two-branch law of params.yaml
+    # joint_stiffness_law.wrist_buckle_ring (stiff k_s up to the buckling moment M_th, then
+    # post_buckle_ratio x k_s). Margin and d2 as for the passive wrists (the margin reads the
+    # spring moment at the stop from the model, so the knee counts). Metrics: M_th and its angle,
+    # whether the D5 load buckles the ring, and the measured moment-angle curve of w_j0 (gravity
+    # off, moment levels 0 to min(3 M_th, M_th + 0.8 k_c (stop - q_th)), each ramped then held
+    # over `steps`, a rig damper on the hinge) with its knee (crossing of the lines fitted to the
+    # first and last third of the points).
+    tilt_curve: {families: [wrist_buckle_ring], points: 15, steps: 600, max_threshold_ratio: 3.0, stop_fraction: 0.8}
+    # iso50 mount welded to the world with the tool axis horizontal (gravity in the bending
+    # plane), the wrist brick, palm disc and a minimal finger (one vertebra 3 x 6 x 6 mm, pad 8 mm)
+    # so build_mjcf has a hub; a 300 g payload and a 5 N load (downwards) at the TCP, 100 mm past
+    # the hub seat on the tool axis.
+    payload_kg: 0.3
+    tip_load_n: 5.0
+    tcp_mm: 100.0
+    settle_steps: 1500
+    # Load margin = min(1, available moment / needed moment). Needed: the largest joint torque
+    # that holds the loaded wrist straight (gravity with the payload, plus the TCP load).
+    # Available: dxl_wrist the servo's stall torque; wrist the tendon pull limit of its drive
+    # (stall torque / spool radius, hardware/servos.yaml) times the moment arm of the template's
+    # tendon holes (WristCAD.tendon_points). The drive is the wrist's own `servo` on its drum
+    # (WristCAD.drive: XL330 and XC330 on 7.0 mm, XM430 on 11.5 mm; until 2026-10-21 the key
+    # `tendon_drive` put an XL330 on a 10 mm spool, docs/decisions/2026-10-21-wrist-drive-sim.md);
+    # the MJCF tendon gear is scaled to the same available moment. The `wrist` servo is searched
+    # (not in search.frozen): the margin and d2 tell the servos apart (2026-10-23,
+    # docs/decisions/2026-10-23-wrist-archive-drive.md). The load (payload_kg, tip_load_n, tcp_mm)
+    # and the fitness weights are one D5 setting for every wrist family; each family's stiffness
+    # comes from its own params.yaml law.
+    d1: {name: lateral_compliance_mm_per_n, range: [0.1, 1000.0], scale: log}
+    d2: {name: max_bend_deg, range: [0.0, 180.0], scale: linear}
+    fitness: {margin: 0.7, cost: 0.3}
+
+restricted_out: assets/restricted/out/bricks   # restricted families only: archives and heat maps

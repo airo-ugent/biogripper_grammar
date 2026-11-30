@@ -1,0 +1,99 @@
+{
+  "id": "blk_cat_tongue_conical_papillae_band",
+  "name": "Cat tongue conical papillae band",
+  "organism": "Felis catus (domestic cat), cylindrical (conical) papillae of the lingual body",
+  "structure": "A band of ridges shaped as half-cylinders rather than cones, confined to the part of the lingual body close to the apex. Within the band they are small at the front, enlarge toward the middle and shrink again on the root side; rounded, slightly proud fungiform domes are scattered among them and grow toward the root.",
+  "function": "Mechanical papillae that build the roughness of the anterior dorsal surface where the tongue first meets food; the source attributes both the restricted position and the size sequence of this type to its mechanical function and to the animal's feeding pattern.",
+  "mechanism": "A half-cylinder engages along its whole crest instead of at a point, so a ridge of this kind is a higher-load, wiping-grade element than a conical bristle and behaves as a short wall-riding lamella laid across the direction of food transport. Grading the heights along the band makes engagement progressive and gives a graded stiffness through the stroke. Printed as an array of TPU half-round lamellae of graded height on a wiping tip.",
+  "bio_scale_mm": [
+    10.0,
+    30.0
+  ],
+  "print_scale_mm": [
+    15.0,
+    35.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "lamella_height_mm",
+      "min": 1.5,
+      "max": 6.0,
+      "unit": "mm",
+      "note": "proposed; source reports the size sequence along the band, not a height"
+    },
+    {
+      "name": "lamella_length_mm",
+      "min": 3,
+      "max": 12,
+      "unit": "mm",
+      "note": "crest line of a half-cylinder ridge"
+    },
+    {
+      "name": "lamella_gap_mm",
+      "min": 0.8,
+      "max": 2.5,
+      "unit": "mm",
+      "note": "spacing between adjacent ridges"
+    },
+    {
+      "name": "band_width_mm",
+      "min": 6,
+      "max": 18,
+      "unit": "mm",
+      "note": "restricted zone of the band, mapped onto a pad width"
+    },
+    {
+      "name": "height_gradation_ratio",
+      "min": 1.5,
+      "max": 3.0,
+      "unit": null,
+      "note": "mid-band height over edge-of-band height, from the source's small-large-small sequence"
+    },
+    {
+      "name": "crest_radius_mm",
+      "min": 0.4,
+      "max": 1.2,
+      "unit": "mm",
+      "note": "half-round profile; keep at or above 0.4 mm for a reliable TPU feature"
+    },
+    {
+      "name": "material",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "tpu95a|petg|pla; no source printed it"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.30526/37.1.3274",
+      "arxiv": null,
+      "title": "Morphological Features of Tongue in Domestic Cat Felis Catus",
+      "year": 2024,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "wipe",
+    "scrape",
+    "brush",
+    "clean"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: pad_bristle again (this is the lamella variant of its bristle_h/pitch parameters) and pad_tread for the ridge-line geometry ('layer-ridge directional friction face', 'print-ridge directional friction tread'). New datum over those bricks is the confined, size-graded band layout rather than a uniform field; nothing printed and no measurement in the source, so the batch gate 'FDM evidence decides' fails and this is a lead only. The source notes that many workers fold cylindrical/conical papillae into the filiform type (its Persian-leopard reference), so the two cards may be one mechanism family. bio_scale_mm [10,30] and all parameters are my assumptions - the paper gives no millimetre values; print_scale_mm [15,35] is a wiping-tip strip sized to sit inside the library pad footprint.",
+  "provenance": {
+    "query": "cat tongue papillae printed",
+    "seed": "w015",
+    "source": "s2",
+    "worker": "w015",
+    "batch": 4
+  }
+}

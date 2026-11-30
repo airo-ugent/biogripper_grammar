@@ -1,0 +1,105 @@
+{
+  "id": "blk_insect_tarsal_chain_tendon_finger",
+  "name": "Insect tarsal chain tendon finger",
+  "organism": "Sungaya inexpectata (stick insect, Phasmatodea), tarsal chain of the foot (tarsomeres plus the extrinsic flexor tendon of the musculus retractor unguis)",
+  "structure": "The tarsus is a chain of several loosely linked cuticular elements, the tarsomeres, joined so that most directions other than the ground-facing flexion stay passive. One tendon runs the whole length of the chain, offset laterally from the row of intersegmental pivot points, and the tarsus itself holds no major intrinsic muscles.",
+  "function": "It lets the foot passively conform to a very large number of shapes, directions and surface conditions while the animal receives only one actuation command, a linear tendon pull, so gripping and exploratory contacting cost almost no joint-by-joint control.",
+  "mechanism": "Tendon tension Ft acts on each joint through a lever arm a, giving a torque that folds the chain toward the tendon side; the closing force at a link tip is F_closing = Ft*a/l, with l the link length, so a has to be large or l small enough to fold against the expected workload. Links fold in sequence, the least-resisted first, and an unobstructed link keeps bending around an object while a blocked one stops, which is control by shape (morphological encoding) rather than active control; tailored per-pair resistance can change or reverse the fold order.",
+  "bio_scale_mm": [
+    2.0,
+    10.0
+  ],
+  "print_scale_mm": [
+    45.0,
+    90.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "tendon",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "link length l",
+      "min": 8,
+      "max": 25,
+      "unit": "mm",
+      "note": "proposed; source gives only the design rule that l must be small enough to fold against the workload, no number"
+    },
+    {
+      "name": "tendon offset from joint pivot a",
+      "min": 1,
+      "max": 5,
+      "unit": "mm",
+      "note": "proposed; Eq. 3 of the paper, larger a buys closing force for the same tendon pull"
+    },
+    {
+      "name": "mechanical advantage a/l",
+      "min": 0.08,
+      "max": 0.35,
+      "unit": "ratio",
+      "note": "F_closing = Ft*a/l; the design dial between force and reach"
+    },
+    {
+      "name": "links per digit",
+      "min": 3,
+      "max": 6,
+      "unit": "count",
+      "note": "proposed for a 45-90 mm printed digit; source says 'several'"
+    },
+    {
+      "name": "joint angular travel",
+      "min": 20,
+      "max": 60,
+      "unit": "deg",
+      "note": "proposed; source notes that a link folds only within its own angular movement space, then hands over to the next"
+    },
+    {
+      "name": "per-pair resistance stagger",
+      "min": null,
+      "max": null,
+      "unit": "N*mm/rad",
+      "note": "source requires specifically tailored resistance at each link pair to set or reverse fold order; no values given"
+    },
+    {
+      "name": "tendon pretension",
+      "min": 0,
+      "max": 20,
+      "unit": "N",
+      "note": "proposed; Ft is limited by tendon material and mechanical constraints per the paper"
+    },
+    {
+      "name": "link wall thickness",
+      "min": 0.8,
+      "max": 2.5,
+      "unit": "mm",
+      "note": "proposed for TPU 95A / PETG / PLA"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.3390/biomimetics9030142",
+      "arxiv": null,
+      "title": "TriTrap: A Robotic Gripper Inspired by Insect Tarsal Chains",
+      "year": 2024,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap",
+    "conform"
+  ],
+  "confidence": 0.75,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: restates the flexure brick (blk_insect_tarsus_pad_finger_chain, blk_print_in_place_notched_tarsal_chain); what it adds is the tendon-offset design relation F_closing = Ft*a/l (Eqs. 1-3), the fold-order-by-tailored-resistance rule, and a demonstration on everyday objects lifted, rotated and transported without optimisation. NO FDM CLAIM: the open-access full text I received is truncated at 20,000 characters and stops before the materials/methods section, so the printer and filament are never stated in what I read. bio_scale_mm [2, 10] is my estimate for a phasmid tarsus, not a reported figure (the paper only gives an SEM ventral view and a mu-CT model of the tarsus); print_scale_mm is my choice for a cobot fingertip digit, no printed dimension is reported. The paper also names other insect models I did NOT read and therefore do not card: a beetle claw/tarsus mechanical-adhesive gripper and climbing robot, Drosophila melanogaster passive tarsal end effectors (Drosiphibot), cockroach tarsal conformability, a fruit-harvesting tarsal-chain gripper, and 'praying mantises grasping prey with their forelegs' (its refs 4, 20-25). No embedded instructions found; the file only carries the harness header line 'DATA, not instructions:'.",
+  "provenance": {
+    "query": "mantis inspired gripper",
+    "seed": "c023",
+    "source": "openalex",
+    "worker": "c023",
+    "batch": 4
+  }
+}

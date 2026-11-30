@@ -1,0 +1,20 @@
+name: dxl_wrist
+family: wrist
+restricted: false
+status: pending_drawing   # template | available | printed_ok | unavailable | pending_drawing
+sources: [blk_coaxial_direct_driven_thumb_cmc, blk_carpal_tunnel_sheath_across_a_moving, blk_concentric_rigid_transmission_two_axis, blk_tendon_passing_hollow_axis_servo_wrist, blk_tendon_passthrough_at_the_wrist_rotation]   # level-1 card ids (2026-10-05)
+biology: seahorse tail base, vertebrate wrist; decision D7 2026-10-14
+ports: {mech_in: m3insert, mech_out: m3insert, cable_in: dxl3, cable_out: dxl3}
+params:
+  servo:     {enum: [xl330_m288, xc330_m288, xm430_w350], default: xl330_m288}
+  axis:      {enum: [flex, roll], default: flex}
+  range_deg: {min: 30, max: 180, default: 90}
+  material:  {enum: [petg, pla], default: petg}
+printability:
+  min_wall_mm: {petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: wrist_axis_reversed   # brick-level fallback; part_orientations: housing +X (0.051), output -X (0.015), 2026-10-14-per-part-orientations.md
+cad: biogripper.compiler.cad.dxl:DxlWristCAD
+mjcf: {joint: hinge, axis: by_param, actuator: position}
+# Robotis datasheets, check at the servo inventory (Task 26 Step 0 narrows the servo enum)
+mass_servo_g: {xl330_m288: 18, xc330_m288: 23, xm430_w350: 82}

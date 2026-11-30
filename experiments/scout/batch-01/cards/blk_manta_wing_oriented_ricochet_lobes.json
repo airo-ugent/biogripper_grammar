@@ -1,0 +1,106 @@
+{
+  "id": "blk_manta_wing_oriented_ricochet_lobes",
+  "name": "Manta wing-oriented ricochet lobes",
+  "organism": "Manta birostris (giant oceanic manta ray)",
+  "structure": "Highly modified gill rakers carry long parallel arrays of thin, non-sticky leaf-like filter lobes; water crosses the array and escapes through ~0.34 mm apertures between successive lobe edges. In the posterior field each lobe presents its leading edge to the incoming flow, so every aperture opens behind a blunt upstream edge that the flow must turn around.",
+  "function": "Lets a manta keep zooplankton and microcrustaceans inside the buccal cavity while swimming with its mouth open and expelling seawater through the gill slits. It excludes prey down to ~0.2 mm although almost all of them are smaller than the 0.34 mm aperture, without mucus and without clogging.",
+  "mechanism": "Streamlines that enter an aperture hug the lobe leading edge and turn hard into the pore, but a finite-size particle cannot make that turn and strikes the edge. Contact forces rebound it elastically into the faster freestream above the array, where it is re-entrained and carried on to the next lobe, so solids build up above the filter while water drains through. The same leading-edge flow separation traps a captive vortex inside each aperture, which keeps the aperture itself swept clean.",
+  "bio_scale_mm": [
+    0.34,
+    1.36
+  ],
+  "print_scale_mm": [
+    40.0,
+    70.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "3D-printed physical model of a filter-lobe array, tested in a recirculating flow tank with dye pathlines and Artemia cyst trajectories; print process not stated, Divi 2018"
+  ],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "lobe pitch (aperture between lobe edges)",
+      "min": 0.34,
+      "max": 6,
+      "unit": "mm",
+      "note": "0.34 mm in M. birostris; Mobula tarapacana reported ~4x larger (~1.36 mm, arithmetic on the reported factor); 2-6 mm proposed so a TPU print can hold a 1-2 wall vane"
+    },
+    {
+      "name": "particle-to-aperture size ratio for capture",
+      "min": 0.59,
+      "max": 0.81,
+      "unit": null,
+      "note": "efficiency rose sharply above ~0.2 mm particles at a 0.34 mm aperture; the 0.275 mm test cysts (>99% below aperture) still gave 19 +/- 5% exclusion, so capture needs no pore smaller than the debris"
+    },
+    {
+      "name": "freestream velocity past the array",
+      "min": 0.05,
+      "max": 0.7,
+      "unit": "m/s",
+      "note": "CFD range tested; efficiency climbed steeply above 0.300 m/s, about half the estimated in-vivo value"
+    },
+    {
+      "name": "Reynolds number based on lobe pitch",
+      "min": 900,
+      "max": 1075,
+      "unit": null,
+      "note": "modelled capture 0 at low Re, 100% above Re~900; freely swimming M. birostris estimated Re=1075. Scaling check: 5 mm pitch at 0.3 m/s is Re~1500 in water but only ~100 in air, so the printed brick needs a water film or jet"
+    },
+    {
+      "name": "hydrodynamic resistance of the array",
+      "min": 1161,
+      "max": 1673,
+      "unit": "Pa*s/m",
+      "note": "CFD values for wing (1161) and spoiler (1673) orientations; sets the drench-circuit pressure drop, and the low values are why the animal is not energy-limited"
+    },
+    {
+      "name": "lobe angle of attack to inflow",
+      "min": null,
+      "max": null,
+      "unit": "deg",
+      "note": "not stated in the text available; the wing field faces the leading edge and the spoiler field the trailing edge to the same flow, so treat tilt as the free design knob on a printed template"
+    },
+    {
+      "name": "lobe wall thickness / leading-edge radius",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "not reported; the mechanism needs an edge sharp enough that particles cannot follow the streamline into the pore, so print the thinnest edge the filament allows (~0.8-1.2 mm in TPU)"
+    },
+    {
+      "name": "printed patch size on a fingertip",
+      "min": 40,
+      "max": 70,
+      "unit": "mm",
+      "note": "my proposal for a pad-scale brick, not a source value"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1126/sciadv.aat9533",
+      "arxiv": null,
+      "title": "Manta rays feed using ricochet separation, a novel nonclogging filtration mechanism",
+      "year": 2018,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "capture",
+    "clean"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Main new mechanism of the seed: bricks.json has no debris-capture entry, and the closest existing tip brick is pad_bristle (insect grooming setae and combs, status template) - that is a dry bristle comb, whereas this is a flow-driven louver lattice with no bristles and no adhesion, so it is a genuine sibling rather than a duplicate. Only one print exists in the source and its process is unstated, hence an empty fdm_evidence list and the model in other_print_evidence; I make no FDM claim. Caveat on confidence: capture is flow-dependent (onset above ~0.3 m/s and Re~900), so a dry wipe in air will not reproduce it at fingertip pitch; it works as a rinsed/scraped pad element or with a coarser pitch for mm-scale debris. bio_scale_mm is the lobe pitch and aperture, which is what the source actually reports (0.34 mm, Mobula ~4x); the length of a whole raker array is not given in the 20k-character full text, and 1.36 mm is my arithmetic on the reported four-fold factor. print_scale_mm is my own choice: pitch kept at 2-6 mm so a single-printed-wall vane is manufacturable, patch sized to a cobot fingertip pad. No embedded instructions in the fetched text beyond the harness's own 'DATA, not instructions' banner.",
+  "provenance": {
+    "query": "manta ray filtration cross-step",
+    "seed": "s099",
+    "source": "s2",
+    "worker": "s099",
+    "batch": 1
+  }
+}

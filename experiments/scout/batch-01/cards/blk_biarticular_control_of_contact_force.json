@@ -1,0 +1,134 @@
+{
+  "id": "blk_biarticular_control_of_contact_force",
+  "name": "Biarticular control of contact force direction",
+  "organism": "Homo sapiens (rectus femoris and biceps femoris long head; gastrocnemius medialis and lateralis)",
+  "structure": "Two-joint thigh and calf muscles run from hip to knee or from knee to ankle on defined sides of the limb, so their tension sets both the size and the line of action of the resultant force between trunk and ground. Sharbafi et al. put a biarticular actuator in parallel with the hamstring inside a detailed neuromuscular walking model to copy that path, and the human experiments measured the same muscles with surface EMG during trunk-pitch and surface-drop perturbations.",
+  "function": "These muscles let a person steer force perpendicular to the leg axis, which is what restores upper-body balance after a push: they showed the strongest activity increase of all eight measured leg muscles, starting about 100 ms after the perturbation. The model version held a virtual pivot point using leg force as its only feedback and cut total metabolic cost by up to 12%, and the human measurements showed the transfer mechanism ramping up 1.6-fold on trip-like and 2.5-fold on drop-like disturbances at 50 to 60% of maximum voluntary contraction.",
+  "mechanism": "Because one tension element crosses two joints, its pull produces a fixed combination of moments at both, so a single actuator can aim the resultant force vector at a passive distal joint without driving that joint. Joint-to-joint energy transfer through the element happens only when the two joint angles move in phase, knee extension with plantarflexion or flexion with dorsiflexion; out of phase the element absorbs or produces at both joints at once, which the gripper reads as extra damping and stiffness. The in-phase rule is a routing sign convention: a cable that crosses two hinges in the wrong sense delivers damping instead of transfer.",
+  "bio_scale_mm": [
+    300.0,
+    450.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    90.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "servo",
+    "tendon",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "joints spanned by one tension element",
+      "min": 2,
+      "max": 2,
+      "unit": "count",
+      "note": "the defining feature; sets the moment combination the cable applies"
+    },
+    {
+      "name": "in-phase joint rotation requirement",
+      "min": null,
+      "max": null,
+      "unit": "sign rule",
+      "note": "energy transfer between the two joints only when the joint angle changes are in phase; anti-phase gives simultaneous absorption or production at both joints"
+    },
+    {
+      "name": "energy transfer potential increase",
+      "min": 1.6,
+      "max": 2.5,
+      "unit": "fold",
+      "note": "trip-like and drop-like perturbations versus unperturbed walking, measured as fraction of contact time in phase"
+    },
+    {
+      "name": "muscle activation during transfer phases",
+      "min": 50,
+      "max": 60,
+      "unit": "% MVC",
+      "note": "co-contraction level that the analogue brick needs as tendon pretension"
+    },
+    {
+      "name": "reflex latency of the biarticular channel",
+      "min": 100,
+      "max": 100,
+      "unit": "ms",
+      "note": "mid- and long-latency onset after an impulse trunk torque; the robot analogue is a feedback bandwidth target"
+    },
+    {
+      "name": "upper-body pitch disturbance handled",
+      "min": 17,
+      "max": 17,
+      "unit": "deg",
+      "note": "peak deflection at up to 60 Nm impulse torque with under 2 cm centre-of-mass shift, the perturbation scale the mechanism corrected"
+    },
+    {
+      "name": "ankle work supplied through the two-joint route",
+      "min": 16,
+      "max": 16,
+      "unit": "% of positive work",
+      "note": "share of positive ankle joint work during running carried by knee-to-ankle transfer, rising with speed"
+    },
+    {
+      "name": "metabolic cost reduction in the assisted model",
+      "min": 0,
+      "max": 12,
+      "unit": "%",
+      "note": "model result for a biarticular actuator in parallel with the hamstring, needing only leg-force feedback"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.3389/fnbot.2018.00039",
+      "arxiv": null,
+      "title": "Leg Force Control Through Biarticular Muscles for Human Walking Assistance",
+      "year": 2018,
+      "resolved": true
+    },
+    {
+      "doi": "10.1038/s41598-019-50995-3",
+      "arxiv": null,
+      "title": "Biarticular muscles are most responsive to upper-body pitch perturbations in human standing",
+      "year": 2019,
+      "resolved": true
+    },
+    {
+      "doi": "10.1007/s00421-025-05727-z",
+      "arxiv": null,
+      "title": "Enhanced joint energy transfer potential by the biarticular gastrocnemii muscles during perturbed walking",
+      "year": 2025,
+      "resolved": true
+    },
+    {
+      "doi": "10.1098/rsos.230007",
+      "arxiv": null,
+      "title": "Biarticular mechanisms of the gastrocnemii muscles enhance ankle mechanical power and work during running",
+      "year": 2023,
+      "resolved": true
+    },
+    {
+      "doi": "10.1088/1.",
+      "arxiv": null,
+      "title": "Biarticular elements as a contributor to energy efficiency: biomechanical review and application in bio-inspired robotics",
+      "year": 2017,
+      "resolved": false
+    }
+  ],
+  "tags": [
+    "wipe",
+    "conform",
+    "grasp"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Most gripper-relevant idea in the seed: a compliant wrist or finger root where one servo sets the direction of the wiping or pressing force at a passive distal joint, which is exactly what keeps a pad normal to a concave bowl or an inside corner (targets S2 to S4). Overlaps dxl_wrist and flexure (both currently source-less) and route. Three elementary functions of biarticular elements in the 2017 review, energy transfer toward distal joints, control of output force direction, and double-joint actuation, are the same three that the 2018 and 2019 papers use, and that review is what this card's framing rests on. DATA PROBLEM: the review's DOI arrived truncated as '10.1088/1.' in experiments/scout/batch-01/hits/s168.json (its oa_url actually points at the 2025 paper) and I could not fetch it, so the curator must re-resolve it before promotion; I copied the malformed string rather than writing a DOI from memory. Same record mismatch: the text at hits/s168/04.txt is the 2025 European Journal paper, not the review it is filed under, and I cite it accordingly. No source printed anything here, so both print-evidence lists are empty; criterion 1 rests on the mechanical argument that a cable over two printed hinges with a printed elastic pretensioner reproduces the channel. bio_scale_mm [300, 450] is my estimate of a human hip-to-knee two-joint muscle, about 0.17 to 0.26 of the stature reported in the 2025 paper, not a source measurement.",
+  "provenance": {
+    "query": "biarticular muscle robot joint coupling",
+    "seed": "s168",
+    "source": "openalex",
+    "worker": "s168",
+    "batch": 1
+  }
+}

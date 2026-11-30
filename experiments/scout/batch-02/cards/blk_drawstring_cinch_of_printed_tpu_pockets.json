@@ -1,0 +1,108 @@
+{
+  "id": "blk_drawstring_cinch_of_printed_tpu_pockets",
+  "name": "Drawstring cinch of printed TPU pockets",
+  "organism": "Not biological (drawstring-bag cinch in the source); the crops handled are tomato and strawberry surrogates (Solanum lycopersicum, Fragaria x ananassa)",
+  "structure": "A pair of curved TPU pocket leaves, each carrying hollow cushion tubes whose walls alternate perforated and solid sections so the leaf flexes. Steel wire is threaded through the tubes and all ends are crimped together, so a single line gathers the whole rim.",
+  "function": "The pair is spread open, dropped over the fruit, then cinched closed so the object is held inside a distributed shell instead of between rigid fingers. Withdrawing the fruit only rotates the upper cable segments into a steeper downward clamp, so pull-out resists itself.",
+  "mechanism": "Pulling a cable of fixed length inside the tubes shortens the rim, converting axial cable tension into radial constriction of the 0.4 mm compliant wall. The thin shell conforms to whatever is enclosed, spreading load over a large area to keep pressure below the bruising threshold, and a second antagonistic cable pair pulls the leaves apart to open.",
+  "bio_scale_mm": [
+    6.5,
+    61.0
+  ],
+  "print_scale_mm": [
+    45.0,
+    80.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "TPU 95A cinching pockets with integrated cushion tubes, plus PLA body, pocket mount and motor base, process not named in the text although both materials are filament-typed, Patel et al. 2025"
+  ],
+  "actuation": [
+    "servo",
+    "tendon"
+  ],
+  "parameters": [
+    {
+      "name": "pocket wall thickness",
+      "min": 0.3,
+      "max": 0.4,
+      "unit": "mm",
+      "note": "source reports 0.4 mm; the lower bound is my proposal for a softer, more conforming leaf"
+    },
+    {
+      "name": "cushion tube outer diameter",
+      "min": 4.0,
+      "max": 6.5,
+      "unit": "mm",
+      "note": "source value 6.5 mm; the paper says tube number and diameter are the softness knobs"
+    },
+    {
+      "name": "cushion tube arc length",
+      "min": 40.0,
+      "max": 61.0,
+      "unit": "mm",
+      "note": "source reports 6.1 cm developed arc per tube"
+    },
+    {
+      "name": "pocket curvature (included angle)",
+      "min": 35.0,
+      "max": 35.0,
+      "unit": "deg",
+      "note": "single design value chosen for contact area and even force distribution"
+    },
+    {
+      "name": "perforation coverage of tube wall",
+      "min": null,
+      "max": null,
+      "unit": "percent",
+      "note": "perforated vs solid sections are the reported stiffness knob but the text gives no fraction"
+    },
+    {
+      "name": "cushion tubes per pocket",
+      "min": 2,
+      "max": 4,
+      "unit": "count",
+      "note": "source uses two; adding tubes is stated as the way to soften the touch"
+    },
+    {
+      "name": "envelope fit-in diameter",
+      "min": null,
+      "max": null,
+      "unit": "mm",
+      "note": "min and max fit-in sizes appear only in a figure, numbers not in the extracted text"
+    },
+    {
+      "name": "cinch cable drive current",
+      "min": 60.0,
+      "max": 100.0,
+      "unit": "mA",
+      "note": "Dynamixel XL330 current control; 100 mA was the tuned optimum, above it risked fruit damage"
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "arxiv": "2510.18127",
+      "title": "ANGEL: A Novel Gripper for Versatile and Light-touch Fruit Harvesting",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap",
+    "conform",
+    "capture"
+  ],
+  "confidence": 0.8,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlaps blk_sponge_contractile_wringing_collar, blk_anemone_sphincter_volume_trap_lock and the parked blk_constrictor_loop_against_high_friction, and would sit on the existing pad_pocket brick family; what it adds is a fully specified printable cinch geometry (wall, tube diameter, arc, curvature) plus harvest evidence: 0% immediate damage and under 9% bruising after five days on tomatoes. Process strictness: the paper says '3D-printed TPU/PLA' but never names fused filament, so the print evidence is in other_print_evidence, not fdm_evidence. print_scale_mm keeps the source's 6.5 mm tube and 61 mm arc and is the envelope of a pocket pair that closes over roughly 25-70 mm objects; bio_scale_mm records the printed pocket's own reported extents (tube outer diameter to developed arc length) because the source names no organism.",
+  "provenance": {
+    "query": "TPU printed gripper",
+    "seed": "t001",
+    "source": "arxiv",
+    "worker": "t001",
+    "batch": 2
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "blk_v_profile_four_bar_parallel_fingertip",
+  "name": "V-profile four-bar parallel fingertip",
+  "organism": "none (engineered lightweight-waste gripper; no organism named)",
+  "structure": "Two FDM-printed PLA fingers whose jaws end in a 135 degree V-shaped profile, each driven by an off-the-shelf servomotor through a four-bar linkage that holds parallel jaw motion; the whole body was made on a desktop printer with printed structural parts.",
+  "function": "It collects light, awkward refuse - bottles, disposable cups, plastic bags - at up to 80 percent success, the V catching rims and handles while the linkage keeps stable surface contact.",
+  "mechanism": "The four-bar couples the servo crank to the jaw so the fingertip face stays parallel through the stroke instead of sweeping nose-down, which is what lets a rigid printed tip hold a semi-rigid object without pinching it out. The V notch concentrates contact on two edges that can hook under a bottle neck or a cup rim, and a 71.5 mm maximum opening sets the size range it accepts. Under a 0.6 kg FEA load the printed body peaked at 12.75 MPa von Mises stress, a safety factor of 3.5 below the PLA yield limit.",
+  "bio_scale_mm": [
+    20.0,
+    71.5
+  ],
+  "print_scale_mm": [
+    30.0,
+    80.0
+  ],
+  "fdm_evidence": [
+    "Two-finger gripper body and V-profile fingers printed in PLA on a desktop FDM printer with off-the-shelf servomotors, about 10 h print time and USD 20-40 material, PLA, Habibi et al. 2025"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "servo"
+  ],
+  "parameters": [
+    {
+      "name": "fingertip V angle",
+      "min": 135,
+      "max": 135,
+      "unit": "degrees",
+      "note": "included angle of the V-shaped fingertip profile"
+    },
+    {
+      "name": "maximum jaw opening",
+      "min": 71.5,
+      "max": 71.5,
+      "unit": "mm",
+      "note": "stated to suit common cylindrical objects"
+    },
+    {
+      "name": "FEA load case",
+      "min": 0.6,
+      "max": 0.6,
+      "unit": "kg",
+      "note": "load used to check structural integrity"
+    },
+    {
+      "name": "peak von Mises stress",
+      "min": 12.75,
+      "max": 12.75,
+      "unit": "MPa",
+      "note": "in the PLA body under the 0.6 kg case"
+    },
+    {
+      "name": "safety factor",
+      "min": 3.5,
+      "max": 3.5,
+      "unit": "-",
+      "note": "against the PLA yield limit"
+    },
+    {
+      "name": "grasp success rate",
+      "min": null,
+      "max": 80,
+      "unit": "%",
+      "note": "up to 80 percent over bottles, cups and bags; drops for thin films and soft bags"
+    },
+    {
+      "name": "servo model",
+      "min": null,
+      "max": null,
+      "unit": "-",
+      "note": "off-the-shelf servomotors; the abstract names no model"
+    },
+    {
+      "name": "print time",
+      "min": 10,
+      "max": 10,
+      "unit": "h",
+      "note": "whole gripper, desktop printer"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.3390/robotics14070087",
+      "arxiv": null,
+      "title": "Design and Experimental Validation of a 3D-Printed Two-Finger Gripper with a V-Shaped Profile for Lightweight Waste Collection",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "capture"
+  ],
+  "confidence": 0.85,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: a variant of blk_single_dof_four_bar_finger_linkage, blk_single_servo_linkage_coupled_finger_joints and blk_four_bar_knuckle_with_tendon_phalanges, so likely a merge rather than a new brick; the new content is the 135 degree V fingertip profile for catching rims and handles, and the PLA sizing evidence those cards lack. Evidence limit: I had only the abstract for this paper (no text file supplied), so link lengths, ratios, tip dimensions and the servo model are unknown and must be pulled from the full article before templating. bio_scale_mm lower bound is my read of the fingertip scale - only 71.5 mm is source-reported - and print_scale_mm 30-80 mm is proposed per finger for a cobot jaw.",
+  "provenance": {
+    "query": "interchangeable printed fingers servo gripper modular",
+    "seed": "v029",
+    "source": "s2",
+    "worker": "v029",
+    "batch": 2
+  }
+}

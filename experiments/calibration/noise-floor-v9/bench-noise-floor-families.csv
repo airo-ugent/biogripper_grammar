@@ -1,0 +1,8 @@
+family,group,coupons,noise_sd_max,noise_range_max,coupons_with_spread,entities_measured,entities_with_spread,noise_sd_max_all_entities,noise_range_max_all_entities
+dxl_joint,segments,3,0,0,0,22,3,6.277738446e-06,2.1e-05
+fin_ray,segments,3,0.005313465275,0.01993,2,31,23,0.009917050541,0.0373
+flexure,segments,3,2.130727575e-06,8e-06,3,35,13,0.0003313768097,0.001425
+jamming_string,segments,3,0,0,0,11,1,0.0005430084967,0.001932
+log_spiral,segments,3,2.468724367e-05,9e-05,1,15,5,8.547249558e-05,0.000289
+rolling_contact,segments,3,0.003497746366,0.012399,2,7,5,0.003497746366,0.012399
+vertebra,segments,3,0.001535199544,0.006362,3,25,19,0.007012410833,0.032051

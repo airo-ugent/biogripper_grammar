@@ -1,0 +1,15 @@
+variant: hinge-inversion
+tips_options:
+  stall:
+    enabled: false
+    travel_fraction: 0.5
+    ratio_cap: 2.0
+  min_contact_fraction: null
+  pitch_hold_off:
+    enabled: false
+    stop_margin_deg: 2.0
+  pitch_lock_exempt:
+    enabled: false
+  bistable_leaf_travel: inversion
+bench_version: 5
+frozen: []

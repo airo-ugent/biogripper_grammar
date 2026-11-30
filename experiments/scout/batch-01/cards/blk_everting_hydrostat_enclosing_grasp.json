@@ -1,0 +1,112 @@
+{
+  "id": "blk_everting_hydrostat_enclosing_grasp",
+  "name": "Everting hydrostat enclosing grasp",
+  "organism": "Not organism-derived - fluid-filled toroidal membrane (a muscular-hydrostat analogue of a tongue or proboscis)",
+  "structure": "A sealed, slightly stretchable tube filled with liquid, riding inside a flexible sleeve whose diagonal crossing pattern blocks radial expansion but not axial travel. A friction-held plug inside the tube gives a fixed reaction point for a tether, and the housing is a little longer than the hydrostat so the body has room to travel as it inverts and everts.",
+  "function": "Turning itself inside-out, the body grows around the object and encloses it, gripping by full-surface contact instead of a pinch; earlier work with this actuator lifted eggs, screwdrivers, cloth, hair and a sheet of paper lying flat, and here it held the most securely of three body-powered terminal devices. The closed fluid volume holds its internal pressure without a pump, so the grasp survives a drop in cable tension.",
+  "mechanism": "The plug fixes one end of the fluid column, so a light pull on the tether first inverts the mouth and then propagates an eversion front along the tube; the liquid is incompressible, so length growth comes from membrane material turning inside out and displacing radially against the mesh, which converts that radial push into axial advance and keeps the body from buckling. Retention is friction plus a contact band wrapped all the way round the object, which is why it resisted 15.8 N of axial pull-out while needing only 1.6 N of cable tension, against 6.9 N resisted at 30.0 N applied for the printed rigid-link pulley hand and 4.0 N for a hook. The grasp therefore locks itself geometrically: the more the object is pulled along the axis, the more enclosing contact area is loaded.",
+  "bio_scale_mm": [
+    51.0,
+    145.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    120.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "flexible diagonal-mesh housing in two bolted halves, Flexible 80A resin on a Formlabs vat-photopolymer printer, Park 2025",
+    "friction stopper (dumbbell, 14 mm diameter x 18 mm), 3D printed, material and process not stated, Park 2025",
+    "forearm splint and the Kwawu comparison finger links/palm, ABS-M30 on a Stratasys machine (process not labelled in the text), Park 2025"
+  ],
+  "actuation": [
+    "tendon",
+    "hydraulic",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "hydrostat_outer_dia_mm",
+      "min": 30,
+      "max": 51,
+      "unit": "mm",
+      "note": "source unit 51 mm (12.7 cm commercial water-filled toy); smaller bound proposed so the sleeve fits between host jaws"
+    },
+    {
+      "name": "hydrostat_length_mm",
+      "min": 60,
+      "max": 127,
+      "unit": "mm",
+      "note": "source 127 mm; lower bound proposed for a fingertip-length sleeve"
+    },
+    {
+      "name": "housing_inner_dia_mm",
+      "min": 32,
+      "max": 52,
+      "unit": "mm",
+      "note": "source 52 mm, i.e. about 1 mm clearance on the hydrostat"
+    },
+    {
+      "name": "housing_overshoot_mm",
+      "min": 10,
+      "max": 18,
+      "unit": "mm",
+      "note": "source: 145 mm housing for a 127 mm hydrostat, so about 18 mm of travel allowance; must scale with length"
+    },
+    {
+      "name": "initial_tip_protrusion_mm",
+      "min": 10,
+      "max": 25,
+      "unit": "mm",
+      "note": "source 2.5 cm of hydrostat outside the housing at zero cable tension, with the stopper near the tip"
+    },
+    {
+      "name": "stopper_dia_mm",
+      "min": 10,
+      "max": 14,
+      "unit": "mm",
+      "note": "source 1.4 cm"
+    },
+    {
+      "name": "stopper_height_mm",
+      "min": 12,
+      "max": 18,
+      "unit": "mm",
+      "note": "source 1.8 cm"
+    },
+    {
+      "name": "actuation_cable_tension_N",
+      "min": 1.6,
+      "max": 3.0,
+      "unit": "N",
+      "note": "source: 1.6 N peak horizontal, under 3.0 N even with the hydrostat's own weight on the cable; 30.0 N for the printed pulley hand it was compared with"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1109/robosoft63089.2025.11020905",
+      "arxiv": "2503.01585",
+      "title": "Soft Everting Prosthetic Hand and Comparison with Existing Body-Powered Terminal Devices",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap",
+    "conform",
+    "lock",
+    "capture"
+  ],
+  "confidence": 0.35,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "OVERLAP: same hydrostat family as blk_log_spiral (octopus arm / elephant trunk, SpiRobs) and it is the enclosing-grasp alternative to blk_beaded_string jamming; what it adds is printed-evidence numbers for the holding metric the library has none for - axial pull-out force versus sustained cable tension (15.8 N out at 1.6 N in on a 25 mm cube). Relevance to the task set is direct: the enclosing grip is what the brief asks for carrying a reagent bottle or brush handle under contact disturbance, and it grips cloth and loose fibre without pinching. Confidence capped because the source used a commercial fluid-filled toy, not a printed body: an FDM tube is not fluid-tight, so a TPU-printed sleeve would need a bagged bladder or a liner, which is a different build than the brick implies. Recorded truthfully as hydraulic even though it is cable-driven - there is no pump. Kept out of fdm_evidence: the 25 mm Blue Tough PLA test cube printed on an Ultimaker (Park 2025) is the grasped object, not a printed version of the mechanism. No embedded instructions in the full text.",
+  "provenance": {
+    "query": "prosthetic hand locking mechanism body-powered",
+    "seed": "s028",
+    "source": "s2",
+    "worker": "s028",
+    "batch": 1
+  }
+}

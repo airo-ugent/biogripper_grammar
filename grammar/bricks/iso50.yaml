@@ -1,0 +1,15 @@
+name: iso50
+family: mount
+restricted: false
+status: available
+sources: []   # level-1 card ids (2026-10-05)
+biology: none
+ports: {mech_in: iso50, mech_out: m3insert}
+params: {}
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: flange_up   # gripper side on the bed, centring boss up (flange_down: 0.24 overhang, rim on supports)
+cad: biogripper.compiler.cad.mounts:Iso50CAD
+mjcf: {body: fixed}
+notes: ISO 9409-1-50-4-M6 (UR5e, FANUC CRX)

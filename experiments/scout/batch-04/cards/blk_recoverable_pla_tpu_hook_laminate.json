@@ -1,0 +1,101 @@
+{
+  "id": "blk_recoverable_pla_tpu_hook_laminate",
+  "name": "Recoverable PLA/TPU hook laminate",
+  "organism": "none (4D-printed shape-memory PLA/TPU laminate carrying bio-inspired hook geometries; no species named in the source)",
+  "structure": "A controlled sandwich laminate of stiff shape-memory polylactic acid and compliant thermoplastic polyurethane, printed with the two polymers spatially organised, carrying hook geometries at its surface as single hooks or paired (double) hooks.",
+  "function": "A reusable, fatigue-resistant mechanical interlock: after cycling has opened or bent the hooks, heating recovers their original shape and their load-bearing capacity, so the fastening patch keeps working instead of being scrapped.",
+  "mechanism": "Shape memory lets the interface recover deformation that would otherwise be permanent, so interlocking force and energy dissipation are restored between uses; programming near PLA's glass transition gives architecture-dependent recovery, whereas activation near the cold-crystallisation regime gives uniformly high shape fixity and recoverability in every laminate. Load sharing matters geometrically: a single hook localises stress and fatigues, a double-hook geometry distributes it, suppresses interfacial delamination and preserves force and energy dissipation over repeated cycles.",
+  "bio_scale_mm": [
+    1.0,
+    20.0
+  ],
+  "print_scale_mm": [
+    20.0,
+    50.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Shape-memory PLA/TPU sandwich laminates with bio-inspired single- and double-hook geometries, multi-material additive manufacturing (the abstract says '4D-printed'/'multi-material additive manufacturing' but never fused filament, FFF or a filament printer), Homssi 2026"
+  ],
+  "actuation": [
+    "passive",
+    "other"
+  ],
+  "parameters": [
+    {
+      "name": "hooks_per_unit",
+      "min": 1,
+      "max": 2,
+      "unit": "count",
+      "note": "source compares single vs double-hook geometry; double hooks survived cycling, single hooks fatigued"
+    },
+    {
+      "name": "laminate_total_thickness_mm",
+      "min": 2,
+      "max": 5,
+      "unit": "mm",
+      "note": "proposed so PLA and TPU layers stay printable and the interface survives peel"
+    },
+    {
+      "name": "tpu_skin_layer_mm",
+      "min": 0.6,
+      "max": 2,
+      "unit": "mm",
+      "note": "proposed split of the compliant layer of the sandwich"
+    },
+    {
+      "name": "pla_stiff_layer_mm",
+      "min": 0.6,
+      "max": 2,
+      "unit": "mm",
+      "note": "proposed split of the shape-memory layer"
+    },
+    {
+      "name": "programming_temperature_C",
+      "min": null,
+      "max": null,
+      "unit": "C",
+      "note": "source names two activation temperatures (near glass transition, near cold crystallisation) but gives no values in the abstract"
+    },
+    {
+      "name": "recovery_cycles",
+      "min": null,
+      "max": null,
+      "unit": "count",
+      "note": "cyclic interlocking performance reported qualitatively only (improved vs monolithic PLA)"
+    },
+    {
+      "name": "hook_height_mm",
+      "min": 1.0,
+      "max": 4.0,
+      "unit": "mm",
+      "note": "proposed for FDM scale; no hook dimension in the abstract"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1088/1361-665x/ae65ea",
+      "arxiv": null,
+      "title": "Thermally recoverable PLA/TPU hooks for durable 4D-printed mechanical interlocks",
+      "year": 2026,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "lock",
+    "adhere",
+    "capture",
+    "stiffen"
+  ],
+  "confidence": 0.6,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Abstract only (Smart Materials and Structures, 2026); no full text was fetched for this hit, and it reports no numeric force, temperature, energy or dimension - the gaps above are marked null rather than filled with invented values. Findings used: PLA/TPU laminate architecture decouples stiffness (PLA) from ductility (TPU) so mechanical performance and recoverability can be tuned independently; polymer interlocks normally fail by irreversible deformation and progressive loss of load-bearing capacity under repeated use; activation near cold crystallisation gave uniformly high shape fixity and recoverability. Process honesty: PLA + TPU strongly implies material extrusion, but the abstract never says fused filament/FFF/filament printer, so per this batch's rule it sits in other_print_evidence and the drawer must confirm the printer before this becomes FDM evidence. bio_scale_mm [1, 20] and print_scale_mm [20, 50] are my proposals: a fingertip-to-phalanx patch, laminate thick enough to print both materials; the source gives no sizes. Overlap: pad_microspine (hook cassette in soft pad) for the geometry, and tip_bistable/pad_core for the idea of a printed composite that is restored rather than replaced; this card's genuinely new brick content is (a) a thermal doff-and-repair cycle for a worn hook face and (b) a template rule that paired hooks beat single hooks under cyclic load. Also relevant to library interest in printed multi-material compliance: monolithic PLA is the baseline the laminate beats.",
+  "provenance": {
+    "query": "burr-inspired hooks attachment fabric",
+    "seed": "h008",
+    "source": "openalex",
+    "worker": "h008",
+    "batch": 4
+  }
+}

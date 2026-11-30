@@ -1,0 +1,24 @@
+seed,kind,detail,action
+j023,schema,"ValidationError: 'restricted' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus
+g031,schema,"ValidationError: Additional properties are not allowed ('confidence_note' was unexpected)
+
+Failed validating 'additionalProperties' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                   ",escalate to Opus
+b018,schema,"ValidationError: 'restricted' is a required property
+
+Failed validating 'required' in schema['properties']['cards']['items']:
+    {'type': 'object',
+     'additionalProperties': False,
+     'properties': {'name': {'type': 'string',
+                             'minLength': 3,
+                       ",escalate to Opus

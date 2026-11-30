@@ -1,0 +1,26 @@
+# 2026-11-03 (cad-engineer): `chain` loops | one_piece and `bridge_mm` (TPU bridges at the joint axis, the chain printed as one part), not drawn by the search, docs/decisions/2026-11-03-vertebra-chain-integrity.md
+# 2026-10-16: pin_holes(p) query for the joint links; pins and link_loop per joint, docs/decisions/2026-10-16-chain-joint-links.md (no geometry change)
+name: vertebra
+family: segment
+restricted: false
+status: available          # template | available | printed_ok | unavailable | pending_drawing
+sources: [blk_brittle_star_ossicle, blk_interphalangeal_rolling_and_gliding, blk_transition_vertebra_process_pair_switch]   # level-1 card ids (2026-10-05)
+biology: brittle-star arm ossicle (Nijs 2026, pp. 30-31, 60-64)
+ports: {mech_in: pin2, mech_out: pin2, tendon: passthrough}
+params:
+  pitch_mm:   {min: 3.0,  max: 20.0, default: 10.0}   # max 16 -> 20 on 2026-10-14 (P5 hinge pitches 20.0-16.0 mm), docs/decisions/2026-10-14-vertebra-template.md
+  height_mm:  {min: 6.0,  max: 30.0, default: 20.0}
+  width_mm:   {min: 6.0,  max: 25.0, default: 18.0}
+  wedge_deg:  {min: 30,   max: 90,   default: 60}
+  joint:      {enum: [round, rectangular, full_width, half_round_lock], default: half_round_lock}
+  wall_mm:    {min: 0.8,  max: 3.0,  default: 1.2}
+  infill_pct: {min: 5,    max: 100,  default: 15}
+  material:   {enum: [tpu95a, petg, pla], default: tpu95a}
+  chain:      {enum: [loops, one_piece], default: loops, drawn: false}   # 2026-11-03: one_piece = a run of vertebrae (and a pad_plain tip) printed as one TPU part, neighbours joined by two side bridges at the joint axis; loops = separate segments (link loops, pins), as before
+  bridge_mm:  {min: 0.8, max: 1.6, default: 0.8, drawn: false}          # 2026-11-03: bridge thickness across the flexion plane (2 to 4 lines of the 0.4 mm nozzle, the part printed on its side); one_piece only
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: pin_axis_vertical
+cad: biogripper.compiler.cad.vertebra:VertebraCAD
+mjcf: {joint: hinge, axis: y}

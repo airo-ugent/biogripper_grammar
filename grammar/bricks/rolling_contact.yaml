@@ -1,0 +1,69 @@
+# Stub from the promotion of blk_rolling_contact_flexure_knee_hinge (plan Task 16).
+# 2026-10-19 (cad-engineer): template RollingContactCAD, status template -> available;
+# cam_offset_mm (0 to 6) replaced by range_deg (30 to 90, the flexion stop the cam flats set);
+# width_mm min 8 -> 12 (four bands, the tendon gap and the bare rolling margins); pitch_mm
+# 10-30 (16) -> 16-30 (18) and cam_d_mm max 30 -> 20 (cams and band pockets fit in 93 % of the
+# box instead of 59 %; a 30 mm module is out of the kit's finger scale); band_w_mm is
+# the four bands' total width; cams PETG, bands printed on edge (pin_axis_vertical).
+# docs/decisions/2026-10-19-rolling_contact-template.md
+name: rolling_contact
+family: segment
+restricted: false
+status: available
+sources:
+- blk_rolling_contact_flexure_knee_hinge
+- blk_cross_ligament_rolling_contact_finger
+biology: Rolling-contact flexure knee hinge (Homo sapiens (human femorotibial knee);
+  CORE/D-CORE compliant abstraction)
+ports:
+  mech_in: pin2
+  mech_out: pin2
+  tendon: passthrough
+params:
+  pitch_mm:
+    min: 16.0
+    max: 30.0
+    default: 18.0
+  cam_d_mm:
+    min: 8.0
+    max: 20.0
+    default: 16.0
+  cam_ratio:
+    min: 0.75
+    max: 1.0
+    default: 1.0
+  range_deg:
+    min: 30.0
+    max: 90.0
+    default: 60.0
+  band_t_mm:
+    min: 0.8
+    max: 2.0
+    default: 1.2
+  band_w_mm:
+    min: 6.0
+    max: 15.0
+    default: 10.0
+  width_mm:
+    min: 12.0
+    max: 25.0
+    default: 18.0
+  band_material:
+    enum:
+    - tpu95a
+    - petg
+    default: tpu95a
+printability:
+  material: cams petg, bands tpu95a or petg
+  orientation: pin_axis_vertical
+  min_feature_mm: 0.8
+  min_wall_mm:
+    tpu95a: 0.8
+    petg: 0.8
+    pla: 0.8
+  max_overhang_deg: 50
+  notes: bands printed on their edge so the toolpaths run along the band; the bare cam
+    surfaces roll on each other, the bands sit in half-depth grooves (no cam gap needed);
+    source bands were PA12+GF15, so redo the band sweep in tpu95a and petg with a cycle count
+cad: biogripper.compiler.cad.rolling:RollingContactCAD
+mjcf: null

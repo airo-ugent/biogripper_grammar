@@ -1,0 +1,84 @@
+# Stub from the promotion of blk_rough_face_miura_pinch_panels (plan Task 16, docs/decisions/2026-10-21-promotions-batch-04.md).
+# 2026-10-21 (cad-engineer): template PadMiuraCAD (biogripper/compiler/cad/tips.py), the curator's eight
+# parameters and ranges unchanged; a TPU 95A body (mount block, hinge sheet, one pedestal and one key per
+# panel) and 2 x rows PLA or PETG panels pressed on its keys, separate parts with no printed bond (kit rule);
+# rest fold flat, held by the sheet, with concave and convex stops; 2 to 4 rows (fewer invalid, more reduced
+# to fit); status stays `template` until the coupon (coupons.yaml coupons.pad_miura), `unavailable` if it
+# beats pad_plain on no pick and no hold. docs/decisions/2026-10-21-pad_miura-template.md
+# 2026-10-21 addendum (same entry): 1.2 mm panel walls round the key slot and 1.2 mm ridges, acute panel
+# corners blunted, so the bench's sampled DfM clears the 0.8 mm PLA/PETG floor; ranges unchanged.
+# 2026-11-14 (cad-engineer): retired, status unavailable, reason below (Raman Talwar,
+# docs/decisions/2026-11-14-bio-audit-actions.md; docs/decisions/2026-11-14-retire-waterbomb-miura.md).
+# Template, MJCF hook and tests stay so old design_ids still compile; the samplers, the workers'
+# library summary, `bricks qd --all`, the validator and the coupon expansion no longer offer it.
+name: pad_miura
+family: tip
+restricted: false
+status: unavailable
+reason: no biological source (2026-11-14, docs/decisions/2026-11-14-bio-audit-actions.md)
+sources:
+- blk_rough_face_miura_pinch_panels
+- blk_double_hook_soft_hard_printed_interface
+- blk_miura_origami_curve_adaptive_textile
+- blk_pla_tpu_printed_bimaterial_bond_line
+biology: Rough-face Miura pinch panels (none (tessellated PLA grip panel with TPU
+  living hinges, origami fabric gripper face))
+ports:
+  mech_in: pin2
+params:
+  length_mm:     # overall tip length; rows = floor((length_mm - 4 - hinge_mm / 2) / (panel_mm sin acute_deg)), 2 to 4
+    min: 20.0
+    max: 50.0
+    default: 36.0
+  panel_mm:      # the zigzag edge of a panel (Miura cell side along the zigzag crease)
+    min: 8.0
+    max: 18.0
+    default: 12.0
+  acute_deg:     # panel acute angle between the zigzag edge and the straight creases
+    min: 35
+    max: 55
+    default: 40
+  panel_t_mm:
+    min: 1.6
+    max: 3.0
+    default: 2.4
+  hinge_mm:      # crease gap between panels, bridged by the TPU sheet
+    min: 0.8
+    max: 1.6
+    default: 1.2
+  hinge_t_mm:    # TPU hinge sheet thickness
+    min: 0.4
+    max: 1.0
+    default: 0.6
+  relief_mm:     # ridges on the panel faces, 1.2 mm wide at 2 mm pitch across the finger; 0 is a plain face
+    min: 0.0
+    max: 1.2
+    default: 0.4
+  material:      # panels; the body is always tpu95a
+    enum:
+    - pla
+    - petg
+    default: pla
+printability:
+  material: panels pla or petg on the hard nozzle, body tpu95a on the TPU nozzle; separate parts
+    on one H2D plate (two nozzles), panels pressed onto the body's keys after printing
+  orientation: flat   # every part contact face up: relief ridges are top layers, keys and slots vertical
+  min_feature_mm: 0.8
+  min_wall_mm:
+    pla: 0.8
+    petg: 0.8
+    tpu95a: 0.4
+  max_overhang_deg: 45
+  joining: press_fit   # TPU key (1.2 x up to 3.2 mm, 1.2 mm panel wall round it) through each panel's slot, line to line (fit_mm 0 until Task 18)
+  notes: 'Template 2026-10-21: two columns of panels across the finger (one zigzag crease on the
+    mid-plane), 2 to 4 rows along it behind a 4 mm mount block; every crease a hinge_mm gap with the
+    hinge_t_mm TPU sheet across it and the TPU pedestals split under it, so the sheet bridges at most
+    1.6 mm; panel-sheet contact flat and stacked (rank 48), the panel held by its key, not a bond.
+    Combination limits reported by check(): fewer than 2 rows; the zigzag amplitude panel_mm cos
+    acute_deg leaving a panel end under 1.6 mm in the section width; relief + panel_t + hinge_t
+    leaving under 1.6 mm of pedestal in the section height; a panel without room for its key. Coupon:
+    hardware/calibration/coupons.yaml coupons.pad_miura (cloth and sponge picks against pad_plain
+    and pad_tread, folded-cloth slip on the pipe and in the bowl, fold cycles to the first hinge or
+    key failure); unavailable if it beats pad_plain on no pick and no hold'
+cad: biogripper.compiler.cad.tips:PadMiuraCAD
+mjcf: {geom: box}   # first bench pass: one box with pad_friction.pad_miura (sim-engineer); hinged panel boxes after coupon (c)

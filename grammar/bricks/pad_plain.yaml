@@ -1,0 +1,35 @@
+# 2026-10-16: pin_holes(p) query for the joint links, docs/decisions/2026-10-16-chain-joint-links.md (no geometry change)
+# 2026-10-20 (cad-engineer): split on the brick-curator's instruction (docs/decisions/2026-10-20-promotions-batch-03.md).
+# pad_plain keeps the plain body and gains the slicer-side variants: `infill_pct` (blk_infill_graded_tpu_friction_face,
+# blk_foamed_tpu_infill_independent_friction, the lattice-core cards of batches 1 and 3: the lattice is the slicer's
+# infill, not geometry) and `skin` none|tape (blk_printed_foam_tpu_pad_with_taped_friction; tape in the BOM). The
+# printed cores (lamella, auxetic_rib, buckling_post) moved to `pad_core` with their cards. Defaults unchanged, so
+# every existing design keeps its geometry and mass. docs/decisions/2026-10-20-pad_plain-split.md
+# 2026-11-11 (cad-engineer): the tendon channel runs through the tip to the distal face and ends in a counterbore
+# seat for the bead or stop knot (first finger v3 bench build, 2026-11-10: the blind channel had to be drilled through).
+# New parameters tendon_exit, seat_mm, seat_depth_mm, all drawn: false (sampler, archives and design_ids unchanged);
+# the default `blind` keeps every existing design's geometry (a design_id fixes its parts); a design sets `through`.
+# docs/decisions/2026-11-11-tip-through-channel.md
+name: pad_plain
+family: tip
+restricted: false
+status: available
+sources: [blk_heel_pad_compartmented_lattice, blk_mammalian_fingertip_digital_pulp, blk_body_mass_scaled_plantar_pad_depth, blk_fascia_bounded_plantar_fat_compartment, blk_heel_fat_pad_microchamber_macrochamber, blk_infill_graded_tpu_friction_face, blk_lateral_confinement_ring_for_soft_pad, blk_microchamber_macrochamber_layered_pad, blk_paw_pad_trilayer_hydrostatic_cushion, blk_printed_foam_tpu_pad_with_taped_friction, blk_tpu_fingertip_cap_over_rigid_link, blk_foamed_tpu_infill_independent_friction, blk_microfoamed_fdm_lattice_pad_body, blk_rebounding_graded_tpu_lattice_backing, blk_solid_skin_over_sparse_infill_grip_face, blk_infill_density_tuned_tpu_friction_face, blk_infill_tuned_compliance_tpu_friction]   # level-1 card ids (2026-10-05); core cards moved to pad_core 2026-10-20
+biology: "mammalian digital pulp and paw pad, compliance only (a soft block that spreads contact); no compartments, ridges or fat chambers; weak analogy: the brick is a uniform TPU block"   # 2026-11-14, bio-source audit, docs/decisions/2026-11-14-retire-waterbomb-miura.md
+ports: {mech_in: pin2}
+params:
+  length_mm:  {min: 8.0,  max: 30.0, default: 18.0}
+  material:   {enum: [tpu95a, petg, pla], default: tpu95a}
+  infill_pct: {min: 5,    max: 100,  default: 15}    # infill under the solid skin: mass, MJCF density and, when set explicitly, the slicer; 2026-10-20
+  skin:       {enum: [none, tape], default: none}    # tape: bought friction tape over the face, BOM only; 2026-10-20
+  tendon_exit:   {enum: [blind, through], default: blind, drawn: false}     # blind: the hole half the pad deep (every design before 2026-11-11); through: channel to the distal face with a bead seat
+  seat_mm:       {min: 2.0, max: 4.0, default: 3.0, drawn: false}           # bead seat diameter (at least the channel + 0.6 mm; reduced to fit the section)
+  seat_depth_mm: {min: 1.0, max: 4.0, default: 2.5, drawn: false}           # from the distal plane (reduced to stop 0.8 mm short of the pin hole)
+printability:
+  min_wall_mm: {tpu95a: 0.8, petg: 0.8, pla: 0.8}
+  max_overhang_deg: 50
+  orientation: flat   # dorsal face on the bed, contact face (+Z) up: scales, pocket and arch print without bridging
+  notes: at least four solid layers over the infill under the face (blk_solid_skin_over_sparse_infill_grip_face; the
+    print profiles give five top shells)
+cad: biogripper.compiler.cad.tips:PadPlainCAD
+mjcf: {geom: box}

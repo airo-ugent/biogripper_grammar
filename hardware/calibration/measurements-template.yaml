@@ -1,0 +1,74 @@
+# Coupon measurements for scripts/fit_coupons.py (plan Task 18). Copy to
+# hardware/calibration/measurements/<date>-coupons.yaml, fill one entry per measured coupon (ids
+# from hardware/calibration/coupon-plates/manifest.yaml, protocol per coupon in
+# hardware/calibration/coupon-plates/README.md), then
+#   uv run python scripts/fit_coupons.py hardware/calibration/measurements/<date>-coupons.yaml --dry-run
+# and without --dry-run once the table looks right (writes params.yaml, source: coupon-<date>).
+# Units are in the key names. A coupon is measured only after a human confirmed its print
+# (print log hardware/prints/<job>.yaml, named in print_job). Raw CSVs and photos stay under
+# hardware/calibration/measurements/; this file carries the numbers the fit reads.
+version: 0
+date: 2026-11-XX            # YYYY-MM-DD, the measurement day; becomes source: coupon-<date>
+measured_by: ""             # name
+instruments:                # model and resolution, one line each
+  calipers: ""
+  scale_0_1g: ""
+  hanging_scale: ""
+  ur5e_ft: "UR5e wrist F/T (built in)"
+
+coupons:
+  # press (segment cantilevers, six segments at a calibration elite): the tip displacement and
+  # the tip force, per repeat. method ur_press: UR moves 1 mm steps, F/T force; method
+  # thread_mass: coupon hanging tip down, horizontal thread at the tip pin over a smooth 4 mm
+  # rod to the mass hanger, force = (hanger + masses) x 9.81e-3 N per g, displacement from a
+  # photo against a mm grid. Fit: slope through the origin, N/mm.
+  flexure_e1:
+    print_job: 2026-10-2X-a
+    method: thread_mass
+    mass_g: null            # whole coupon on the 0.1 g scale
+    repeats:
+      - {displacement_mm: [0, 1, 2, 3], force_n: [0.0, 0.0, 0.0, 0.0]}
+
+  # moment_angle (passive wrists, rolling_contact modules, the tendon wrist): lever angle and
+  # moment = lever force x lever arm (100 mm wrist lever, 50 mm rolling lever). Fit: slope
+  # through the origin over |angle| <= fit_up_to_deg (the first two thirds of range_deg for the
+  # cross flexure; before the knee for the buckle ring), N mm/rad.
+  cf1_t08:
+    print_job: 2026-10-2X-b
+    fit_up_to_deg: 23
+    repeats:
+      - {angle_deg: [0, 2, 4, 6], moment_nmm: [0, 0, 0, 0]}
+    stop_deg: null
+    hysteresis_deg: null
+
+  # tip_drag (pads and tips in the tip holder): normal and tangential force per sample (UR
+  # F/T or the hanging scale on the medium), distal-first; extra runs as further repeats with
+  # their direction and medium in `run`. Fit: mean tangential / normal.
+  pad_plain_e1:
+    print_job: 2026-10-2X-a
+    repeats:
+      - {run: plane distal-first, normal_n: [5.0, 5.0, 5.0], tangential_n: [0.0, 0.0, 0.0]}
+
+  # force_compression: the wb_default example was removed on 2026-11-14 with wrist_waterbomb
+  # (status unavailable, docs/decisions/2026-11-14-retire-waterbomb-miura.md); the script's
+  # format stays {strain: [...], force_n: [...]} per repeat, mean force over strain 0.1 to 0.6.
+
+  # tensile (strip_tensile, three specimens as three repeats): measured gauge section and
+  # length, force and extension between the gauge notches. Fit: modulus E = k L0 / A, MPa.
+  strip_tensile:
+    print_job: 2026-10-2X-a
+    gauge_mm: 60.0
+    width_mm: 6.0           # measured, calipers, mean of three points
+    thickness_mm: 3.5       # measured
+    repeats:
+      - {extension_mm: [0, 0.5, 1.0], force_n: [0, 0, 0]}
+
+  # not fitted by the script (reported; the MJCF fits of biogripper/sim/calibrate.py or a
+  # pick): servo_torque (dxl_*), wipe, link_loop, clearance, ratchet, pick (tip_nail_scoop).
+  wipe_pinch:
+    print_job: 2026-10-2X-c
+    runs:
+      - {commanded_n: 5.0, measured_n: [], patch_mm2: null, pad_slip_mm: null}
+  clearance_pla:
+    print_job: 2026-10-2X-a
+    pick: {pin_fit_mm: null, insert_fit_mm: null}   # the class that slides by hand / seats straight

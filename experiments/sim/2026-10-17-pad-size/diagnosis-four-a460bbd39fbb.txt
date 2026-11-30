@@ -1,0 +1,53 @@
+$ python scripts/wipe_slip_diagnosis.py --pairs S1,S2,S3,S4 --poses 1 --jobs 16 --variants base,no_priority,mu_1.0,mass_8g,grid_9x9x5,g_0.25,g_1.0,tips_at_bottom,tips_top_20pc,press_in,transit_5cm_s,two_finger --fold four --out experiments/sim/2026-10-17-pad-size/diagnosis-four-a460bbd39fbb.json
+design a460bbd39fbb: g* 0.5469
+design 597b89eb35bb: g* 0.8125
+variant                  group    pair pose     g held steps held max disp mm lost at        axial pen mm F_fp N tip r mm           succ   cov v lost, flange m/s       reason
+base                     -        S1      0 0.547 no          240       378.5 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+base                     -        S2      0 0.547 no          240       396.6 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+base                     -        S3      0 0.547 no          240       347.7 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+base                     -        S4      0 0.547 no          240       374.4 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+no_priority              contact  S1      0 0.547 no          240       378.5 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+no_priority              contact  S2      0 0.547 no          240       396.6 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+no_priority              contact  S3      0 0.547 no          240       347.7 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+no_priority              contact  S4      0 0.547 no          240       374.4 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+mu_1.0                   contact  S1      0 0.547 no          240       378.5 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+mu_1.0                   contact  S2      0 0.547 no          240       396.6 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+mu_1.0                   contact  S3      0 0.547 no          240       347.7 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+mu_1.0                   contact  S4      0 0.547 no          240       374.4 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+mass_8g                  contact  S1      0 0.547 no          240       378.5 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+mass_8g                  contact  S2      0 0.547 no          240       396.6 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+mass_8g                  contact  S3      0 0.547 no          240       347.6 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+mass_8g                  contact  S4      0 0.547 no          240       374.4 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+grid_9x9x5               contact  S1      0 0.547 no            0         0.0 error            nan    nan    nan -                  no    0.00 -                        error: XML Error: Spacing must be larger
+grid_9x9x5               contact  S2      0 0.547 no            0         0.0 error            nan    nan    nan -                  no    0.00 -                        error: XML Error: Spacing must be larger
+grid_9x9x5               contact  S3      0 0.547 no            0         0.0 error            nan    nan    nan -                  no    0.00 -                        error: XML Error: Spacing must be larger
+grid_9x9x5               contact  S4      0 0.547 no            0         0.0 error            nan    nan    nan -                  no    0.00 -                        error: XML Error: Spacing must be larger
+g_0.25                   policy   S1      0 0.250 no          240       378.3 carry            nan   0.00   0.00 [7.0, 7.1, 4.1]    no    0.00 [-0.002, -0.002, 0.137]  
+g_0.25                   policy   S2      0 0.250 no          240       394.3 carry            nan   0.00   0.00 [7.0, 7.1, 4.1]    no    0.00 [-0.002, -0.002, 0.137]  
+g_0.25                   policy   S3      0 0.250 no          240       330.5 carry            nan   0.00   0.00 [7.0, 7.1, 4.1]    no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+g_0.25                   policy   S4      0 0.250 no          240       373.1 carry            nan   0.00   0.00 [7.0, 7.1, 4.1]    no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+g_1.0                    policy   S1      0 1.000 no          240       378.7 carry            nan   0.00   0.00 [25.1, 25.4, 25.2] no    0.00 [-0.002, -0.002, 0.137]  
+g_1.0                    policy   S2      0 1.000 no          240       397.9 carry            nan   0.00   0.00 [25.1, 25.4, 25.2] no    0.00 [-0.002, -0.002, 0.137]  
+g_1.0                    policy   S3      0 1.000 no          240       223.3 carry            nan   0.00   0.00 [25.1, 25.4, 25.2] no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+g_1.0                    policy   S4      0 1.000 no          240       376.0 carry            nan   0.00   0.00 [25.1, 25.4, 25.2] no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+tips_at_bottom           policy   S1      0 0.547 no          240       378.5 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+tips_at_bottom           policy   S2      0 0.547 no          240       396.6 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+tips_at_bottom           policy   S3      0 0.547 no          240       347.7 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+tips_at_bottom           policy   S4      0 0.547 no          240       374.4 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+tips_top_20pc            policy   S1      0 0.547 no          240       378.5 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+tips_top_20pc            policy   S2      0 0.547 no          240       396.6 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  
+tips_top_20pc            policy   S3      0 0.547 no          240       347.7 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+tips_top_20pc            policy   S4      0 0.547 no          240       374.4 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+press_in                 policy   S1      0 0.547 no          240       378.5 carry            nan   0.00   0.00 [37.8, 33.1, 36.6] no    0.00 [-0.002, -0.002, 0.137]  
+press_in                 policy   S2      0 0.547 no          240       395.8 carry            nan   0.00   0.00 [37.8, 33.1, 36.6] no    0.00 [-0.002, -0.002, 0.137]  
+press_in                 policy   S3      0 0.547 no          240       222.9 carry            nan   0.00   0.00 [37.8, 33.1, 36.6] no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+press_in                 policy   S4      0 0.547 no          240       375.5 carry            nan   0.00   0.00 [37.8, 33.1, 36.6] no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+transit_5cm_s            policy   S1      0 0.547 no          568       378.6 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.0, -0.0, 0.047]      
+transit_5cm_s            policy   S2      0 0.547 no          568       397.1 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.0, -0.0, 0.047]      
+transit_5cm_s            policy   S3      0 0.547 no          568       253.5 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.0, -0.0, 0.047]      protective stop: contact force over 60 N
+transit_5cm_s            policy   S4      0 0.547 no          568       375.9 carry            nan   0.00   0.00 [9.5, 14.1, 15.7]  no    0.00 [-0.0, -0.0, 0.047]      protective stop: contact force over 60 N
+two_finger               geometry S1      0 0.812 no          240       378.2 carry            nan   0.00   0.00 [29.1, 34.5]       no    0.00 [-0.002, -0.002, 0.137]  
+two_finger               geometry S2      0 0.812 no          240       392.0 carry            nan   0.00   0.00 [29.1, 34.5]       no    0.00 [-0.002, -0.002, 0.137]  
+two_finger               geometry S3      0 0.812 no          240       348.5 carry            nan   0.00   0.00 [29.1, 34.5]       no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+two_finger               geometry S4      0 0.812 no          240       374.6 carry            nan   0.00   0.00 [29.1, 34.5]       no    0.00 [-0.002, -0.002, 0.137]  protective stop: contact force over 60 N
+48 trials, 56 s wall

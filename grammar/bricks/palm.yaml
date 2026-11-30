@@ -1,0 +1,26 @@
+# 2026-10-21 (cad-engineer): batch-4 merge blk_anisodactyl_and_zygodactyl_claw_digits (Senthil 2024): `layout`
+# radial | anisodactyl | zygodactyl and finger_count 4 in the template; four-finger designs wait for the spec
+# (Root^k, k in {2, 3}), the validator and the MJCF placement; anisodactyl fits the 90 mm disc only with roots of at
+# most about 21 mm depth. docs/decisions/2026-10-21-palm-layout.md
+# 2026-11-04 (cad-engineer): each tendon hole under its own root's channel (root_depths_mm, root_channel_depths_mm from
+# hub_context for palms whose roots differ); no parameter or range change, docs/decisions/2026-11-04-palm-root-hole-alignment.md
+name: palm
+family: hub
+restricted: false
+status: available
+sources: [blk_brittle_star_disc, blk_modular_palm_with_adjustable_digit_bases, blk_staggered_finger_roots_on_palmar_arc, blk_anisodactyl_and_zygodactyl_claw_digits]   # level-1 card ids (2026-10-05)
+biology: brittle-star central disc
+ports: {mech_in: m3insert, mech_out: m3insert}   # mech_out pin2 -> m3insert on 2026-10-14 (roots bolt on with two M3), docs/decisions/2026-10-14-task-12-templates.md
+params:
+  finger_count: {enum: [2, 3, 4], default: 3}   # 4 added 2026-10-21 for the bird layouts; the spec (k in {2, 3}) and the validator still allow 2 or 3, derive draws 2 or 3
+  spacing_mm:   {min: 20, max: 62, default: 40}   # max 80 -> 62 on 2026-10-20 (two root pockets inside the 90 mm disc; diameter and spacing coupled to the roots in rules.derive), docs/decisions/2026-10-20-parameter-ranges.md
+  angle_deg:    {min: 0,  max: 30, default: 0}
+  diameter_mm:  {min: 50, max: 90, default: 74}
+  material:     {enum: [pla, petg], default: pla}
+  layout:       {enum: [radial, anisodactyl, zygodactyl], default: radial}   # 2026-10-21: bird layouts need finger_count 4 (PalmCAD.check), docs/decisions/2026-10-21-palm-layout.md
+printability:
+  min_wall_mm: {pla: 0.8, petg: 0.8}
+  max_overhang_deg: 50
+  orientation: flange_down   # without the bay; part_orientations: flange_up (finger side down) with the bay, 2026-10-14-per-part-orientations.md
+cad: biogripper.compiler.cad.hub:PalmCAD
+mjcf: {body: fixed}

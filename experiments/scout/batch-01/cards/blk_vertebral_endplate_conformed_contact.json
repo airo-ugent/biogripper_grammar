@@ -1,0 +1,107 @@
+{
+  "id": "blk_vertebral_endplate_conformed_contact",
+  "name": "Vertebral endplate-conformed contact shell",
+  "organism": "Homo sapiens (cervical vertebral endplate, C3-C6)",
+  "structure": "The endplate is a thin concave cortical shell closing a cancellous vertebral body, dished in depth and saddle-shaped in plan, with the two endplates of a motion segment mirroring each other across the disc. In the source a patient's own C3 and C6 endplate surfaces were lifted from CT into a 14 mm shell that caps a separately machined expandable core.",
+  "function": "In the spine it spreads axial load over the whole disc face so no rim digs into the bone. In the implant the matched face lowered interface stress and resisted subsidence relative to a flat contact surface, and raised overall construct stiffness in flexion/extension, shear and torsion.",
+  "mechanism": "Conformity rather than compliance does the work: the mating face is digitised from the target so contact covers the full area instead of a rim, which removes the stress concentration that starts yielding. The shell itself is thin and stiff and passes load into a standardised core fixed by four countersunk screws, so geometry can be personalised without rebuilding the mechanism behind it. For a printed pad carrier this becomes a two-part route - a scanned, curvature-matched backing shell plus a thin TPU layer that adds small-deflection wedge compliance where the target is not perfectly repeatable.",
+  "bio_scale_mm": [
+    14.0,
+    25.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    90.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [
+    "Ti6Al4V patient-specific endplate-conformed contact shells printed by metal laser powder-bed fusion (Renishaw AM400, 400 W, 0.6 m/s scan rate, 30 um powder), acid-etched and ultrasonically cleaned, Shen 2025"
+  ],
+  "actuation": [
+    "passive",
+    "host_jaw"
+  ],
+  "parameters": [
+    {
+      "name": "surface_capture_step_mm",
+      "min": 0.625,
+      "max": 0.625,
+      "unit": "mm",
+      "note": "CT slice interval used to digitise the endplate; our equivalent is the scan/mesh step over the concave target"
+    },
+    {
+      "name": "contact_footprint_mm",
+      "min": 14,
+      "max": 14,
+      "unit": "mm",
+      "note": "cube intersected with the extracted endplate contours to bound the shell"
+    },
+    {
+      "name": "matched_span_mm",
+      "min": 25,
+      "max": 25,
+      "unit": "mm",
+      "note": "device height spanning two vertebral bodies and three discs, with 13 mm of expansion"
+    },
+    {
+      "name": "shell_fixing_screw_dia_mm",
+      "min": 2.5,
+      "max": 2.5,
+      "unit": "mm",
+      "note": "four countersunk screws joining conformal shell to standard core"
+    },
+    {
+      "name": "axial_stiffness_N_per_mm",
+      "min": 1158,
+      "max": 2127,
+      "unit": "N/mm",
+      "note": "assembled shear and axial stiffness of the printed-shell construct; an upper bound for a TPU shell version"
+    },
+    {
+      "name": "yield_load_N",
+      "min": 2561,
+      "max": 8547,
+      "unit": "N",
+      "note": "static shear and axial yield; far above wiping forces, so a printed TPU shell will be compliance-limited, not strength-limited"
+    },
+    {
+      "name": "cyclic_axial_endurance_N",
+      "min": 160,
+      "max": 1600,
+      "unit": "N",
+      "note": "load range survived for 5 million cycles in axial compression; 35-350 N in compression-shear"
+    },
+    {
+      "name": "cyclic_torque_endurance_Nm",
+      "min": 1.0,
+      "max": 1.0,
+      "unit": "N*m",
+      "note": "5 million cycles of dynamic torsion, with 100 N preload"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1186/s41205-025-00299-2",
+      "arxiv": null,
+      "title": "Mechanical assessment of a titanium cervical spine corpectomy cage assembled with 3D-printed patient-specific endplate-conformed contact surfaces and a traditionally manufactured expandable mechanism",
+      "year": 2025,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "conform",
+    "wipe",
+    "clean"
+  ],
+  "confidence": 0.7,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Best fit is a NEW tip/mount brick (a curvature-matched pad backing for task S2, wiping a concave bowl) rather than a merge: overlap is with `pad_plain` and `pad_scales` (tip family) but those are friction textures, not captured surface geometry, and `iso50`/`rm49` mounts are interfaces, not conformal faces. bio_scale_mm is source-reported indirectly (14 mm boolean cube sized to the C3/C6 endplates; 25 mm two-body span), print_scale_mm is my proposal for a gripper pad footprint. Honest weakness: the only printed version is metal, so promotion criterion 1 rests on the mechanical argument that a scanned concave shell prints trivially in TPU/PETG, not on a filament print; the source also reports its benefit only comparatively (conformed vs flat face) with no percentage in the open-access text, and its own construct failed parts of the ISO 23089 acceptance criteria - a caution about copying the expandable core, which we do not need.",
+  "provenance": {
+    "query": "spherical compliant mechanism 3D printed",
+    "seed": "s158",
+    "source": "s2",
+    "worker": "s158",
+    "batch": 1
+  }
+}

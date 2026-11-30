@@ -1,0 +1,95 @@
+{
+  "id": "blk_chameleon_tongue_swallowing_jamming",
+  "name": "Chameleon tongue swallowing jamming shell",
+  "organism": "Chamaeleonidae (chameleon), tongue that swallows and completely encloses entrapped prey",
+  "structure": "Two nested flexible membranes, an inner intimal layer and an outer adventitial layer, with a granular medium suspended in water sealed between them; the shell folds open to receive an object.",
+  "function": "As the tongue retracts it folds the entrapped meat fully around the prey so the prey is completely enclosed and cannot fall off. The gripper uses that enclosure to hold irregular or fragile objects with low extrusion force yet high load-bearing.",
+  "mechanism": "In the soft state the two membranes fold around the object and only lightly squeeze it. Pumping the liquid water out of the internal medium brings the particles into contact, so the shell jams and the holding structure becomes rigid, which the authors measure as roughly a twofold increase in carrying capacity over the soft state. Stiffness is switched by pore pressure in the filler instead of by wall geometry, so the same shell is soft on approach and rigid on load.",
+  "bio_scale_mm": [
+    10.0,
+    30.0
+  ],
+  "print_scale_mm": [
+    40.0,
+    90.0
+  ],
+  "fdm_evidence": [],
+  "other_print_evidence": [],
+  "actuation": [
+    "hydraulic",
+    "vacuum",
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "filler_particle_d",
+      "min": 1,
+      "max": 6,
+      "unit": "mm",
+      "note": "source names particles plus liquid water as the internal medium but gives no size; span proposed"
+    },
+    {
+      "name": "membrane_thickness",
+      "min": 0.8,
+      "max": 2.5,
+      "unit": "mm",
+      "note": "wall of each of the two printed membranes; thin enough to fold, thick enough to hold water"
+    },
+    {
+      "name": "pocket_depth",
+      "min": 30,
+      "max": 70,
+      "unit": "mm",
+      "note": "how far the shell can fold over an object before the object is fully enclosed"
+    },
+    {
+      "name": "opening_diameter",
+      "min": 30,
+      "max": 80,
+      "unit": "mm",
+      "note": "mouth of the swallowing pocket"
+    },
+    {
+      "name": "fill_fraction",
+      "min": 40,
+      "max": 70,
+      "unit": "percent",
+      "note": "granular volume fraction of the internal medium; controls how soon jamming bites"
+    },
+    {
+      "name": "extraction_pressure",
+      "min": 10,
+      "max": 80,
+      "unit": "kPa",
+      "note": "suction applied to the interstitial water to reach the rigid state; source says only 'pumping out liquid water'"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1089/soro.2023.0241",
+      "arxiv": null,
+      "title": "A Variable Stiffness Bioinspired Swallowing Gripper Based on Particle Jamming",
+      "year": 2024,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "grasp",
+    "wrap",
+    "conform",
+    "stiffen",
+    "lock",
+    "capture"
+  ],
+  "confidence": 0.55,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: jamming_string already covers tension/bead jamming of a linked column; this card is a different lock - granular jamming of a sealed filler switched by extracting liquid, and it encloses the object rather than bending around it. pad_pocket covers the idea of a pocket machined into a fingertip pad. Only quantitative claim available: rigid-state carrying capacity about twofold the soft state, with no absolute force in newtons; the abstract also says the design, modelling and experiments compare fillers and that the variable-stiffness version has the largest load-bearing. Abstract only - no open-access full text was supplied for this DOI, so nothing about the membrane fabrication route is known to me and both evidence lists stay empty. bio_scale_mm unsourced estimate as in the wrap-pad card. print_scale_mm [40, 90] mm because a swallowing shell must enclose an object, so it sits above the fingertip-pad scale and closer to a finger-length brick. The liquid-extraction actuation is the least printable part; a first print would probably demonstrate the fold-and-jam geometry with dry granules.",
+  "provenance": {
+    "query": "chameleon inspired gripper",
+    "seed": "c009",
+    "source": "openalex",
+    "worker": "c009",
+    "batch": 4
+  }
+}

@@ -1,0 +1,4541 @@
+{
+  "bricks": [
+    {
+      "name": "dg2f_tip",
+      "family": "mount",
+      "status": "pending_drawing",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "dxl_joint",
+      "family": "segment",
+      "status": "pending_drawing",
+      "biology": "intersegmental muscle (abstracted); decision D7 2026-10-14",
+      "sources": [
+        "blk_human_metacarpophalangeal_knuckle_joint",
+        "blk_joint_level_direct_drive_servo_finger",
+        "blk_muscle_tendon_series_elastic_joint"
+      ]
+    },
+    {
+      "name": "dxl_wrist",
+      "family": "wrist",
+      "status": "pending_drawing",
+      "biology": "seahorse tail base, vertebrate wrist; decision D7 2026-10-14",
+      "sources": [
+        "blk_coaxial_direct_driven_thumb_cmc"
+      ]
+    },
+    {
+      "name": "fin_ray",
+      "family": "segment",
+      "status": "available",
+      "biology": "fish fin ray (lepidotrichia)",
+      "sources": [
+        "blk_fin_ray"
+      ]
+    },
+    {
+      "name": "finger_root",
+      "family": "root",
+      "status": "available",
+      "biology": "none",
+      "sources": [
+        "blk_thumb_saddle_cmc_opposition_joint"
+      ]
+    },
+    {
+      "name": "flexure",
+      "family": "segment",
+      "status": "available",
+      "biology": "none (compliant-mechanism hinge)",
+      "sources": [
+        "blk_mammalian_digit_condylar_hinge_joint"
+      ]
+    },
+    {
+      "name": "host_jaw",
+      "family": "actuator",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "intervertebral",
+      "family": "lock",
+      "status": "available",
+      "biology": "brittle-star half-round boss and recess (Nijs 2026, fig. 46C)",
+      "sources": [
+        "blk_brittle_star_lock"
+      ]
+    },
+    {
+      "name": "iso50",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "jamming_string",
+      "family": "segment",
+      "status": "available",
+      "biology": "beaded-string jamming joint (arXiv 2502.04190)",
+      "sources": [
+        "blk_beaded_string"
+      ]
+    },
+    {
+      "name": "log_spiral",
+      "family": "segment",
+      "status": "available",
+      "biology": "octopus arm and elephant trunk (SpiRobs, arXiv 2303.09861)",
+      "sources": [
+        "blk_log_spiral",
+        "blk_tapered_backbone_curling_to_log_spiral"
+      ]
+    },
+    {
+      "name": "pad_bristle",
+      "family": "tip",
+      "status": "template",
+      "biology": "insect grooming setae and combs",
+      "sources": [
+        "blk_cat_tongue_cavo_papillae_comb",
+        "blk_long_span_bridged_brush_tuft",
+        "blk_tapered_rooted_hair_bristle_array"
+      ]
+    },
+    {
+      "name": "pad_microspine",
+      "family": "tip",
+      "status": "template",
+      "biology": "Hinged microspine array in soft pad (caterpillar and cockroach leg spines (Lepidoptera larvae, Blattodea))",
+      "sources": [
+        "blk_hinged_microspine_array_in_soft_pad",
+        "blk_squirrel_claw_asperity_hook_lock"
+      ]
+    },
+    {
+      "name": "pad_plain",
+      "family": "tip",
+      "status": "available",
+      "biology": "none",
+      "sources": [
+        "blk_heel_pad_compartmented_lattice",
+        "blk_mammalian_fingertip_digital_pulp"
+      ]
+    },
+    {
+      "name": "pad_pocket",
+      "family": "tip",
+      "status": "available",
+      "biology": "none (Hall taxel pocket with Halberd header)",
+      "sources": [
+        "blk_human_palmar_pad_with_foam_core"
+      ]
+    },
+    {
+      "name": "pad_scales",
+      "family": "tip",
+      "status": "available",
+      "biology": "snake ventral scales (anisotropic friction)",
+      "sources": [
+        "blk_snake_scale"
+      ]
+    },
+    {
+      "name": "palm",
+      "family": "hub",
+      "status": "available",
+      "biology": "brittle-star central disc",
+      "sources": [
+        "blk_brittle_star_disc"
+      ]
+    },
+    {
+      "name": "ratchet",
+      "family": "lock",
+      "status": "available",
+      "biology": "avian digital tendon-locking mechanism",
+      "sources": [
+        "blk_bird_tendon_lock"
+      ]
+    },
+    {
+      "name": "return_strip",
+      "family": "antagonist",
+      "status": "available",
+      "biology": "extensor ligaments",
+      "sources": [
+        "blk_graded_restoring_stiffness_along_the"
+      ]
+    },
+    {
+      "name": "rm49",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "rolling_contact",
+      "family": "segment",
+      "status": "template",
+      "biology": "Rolling-contact flexure knee hinge (Homo sapiens (human femorotibial knee); CORE/D-CORE compliant abstraction)",
+      "sources": [
+        "blk_rolling_contact_flexure_knee_hinge"
+      ]
+    },
+    {
+      "name": "route",
+      "family": "tendon",
+      "status": "available",
+      "biology": "intersegmental muscle bands",
+      "sources": [
+        "blk_spider_monkey_prehensile_tail_chain",
+        "blk_split_tendon_chiasma_with_shared_sheath"
+      ]
+    },
+    {
+      "name": "rq85_finger",
+      "family": "mount",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "spool",
+      "family": "actuator",
+      "status": "available",
+      "biology": "none",
+      "sources": []
+    },
+    {
+      "name": "taper",
+      "family": "chain",
+      "status": "available",
+      "biology": "brittle-star and seahorse tapers, SpiRobs",
+      "sources": [
+        "blk_log_spiral"
+      ]
+    },
+    {
+      "name": "tip_bistable",
+      "family": "tip",
+      "status": "available",
+      "biology": "Venus flytrap bistable leaf",
+      "sources": [
+        "blk_venus_flytrap",
+        "blk_thumb_index_snap_pinch_for_limp_sheets"
+      ]
+    },
+    {
+      "name": "tip_nail_scoop",
+      "family": "tip",
+      "status": "template",
+      "biology": "Nail-backed slanted peeling lip (Primates (nail-backed fingertip pinch), including Homo sapiens)",
+      "sources": [
+        "blk_nail_backed_slanted_peeling_lip",
+        "blk_human_fingertip_scoop_under_wedge",
+        "blk_one_way_compliant_fingertip_edge",
+        "blk_primate_fingernail_leading_edge",
+        "blk_primate_fingernail_scooping_edge"
+      ]
+    },
+    {
+      "name": "vertebra",
+      "family": "segment",
+      "status": "available",
+      "biology": "brittle-star arm ossicle (Nijs 2026, pp. 30-31, 60-64)",
+      "sources": [
+        "blk_brittle_star_ossicle",
+        "blk_interphalangeal_rolling_and_gliding"
+      ]
+    },
+    {
+      "name": "wrist",
+      "family": "wrist",
+      "status": "available",
+      "biology": "seahorse tail base",
+      "sources": [
+        "blk_spring_return_single_tendon_wrist"
+      ]
+    },
+    {
+      "name": "wrist_cross_flexure",
+      "family": "wrist",
+      "status": "template",
+      "biology": "Cross-axis flexural pivot wrist joint (None (engineering flexure; two-axis analog of a vertebrate limb joint))",
+      "sources": [
+        "blk_cross_axis_flexural_pivot_wrist_joint"
+      ]
+    },
+    {
+      "name": "wrist_waterbomb",
+      "family": "wrist",
+      "status": "template",
+      "biology": "Constant-force tapered waterbomb panel (none (waterbomb crease pattern; thin-shell post-buckling))",
+      "sources": [
+        "blk_constant_force_tapered_waterbomb_panel"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "blk_brittle_star_ossicle",
+      "name": "Brittle-star arm ossicle",
+      "organism": "Ophiuroidea (brittle stars)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_brittle_star_lock",
+      "name": "Brittle-star intervertebral boss-and-recess lock",
+      "organism": "Ophiuroidea (brittle stars)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_brittle_star_disc",
+      "name": "Brittle-star central disc",
+      "organism": "Ophiuroidea (brittle stars)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_fin_ray",
+      "name": "Fish fin ray (lepidotrichia)",
+      "organism": "Actinopterygii (ray-finned fishes)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_log_spiral",
+      "name": "Logarithmic-spiral tapered appendage",
+      "organism": "Octopoda arms and Elephantidae trunks",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_beaded_string",
+      "name": "Beaded-string jamming joint",
+      "organism": "vertebrate spine (abstracted)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_bird_tendon_lock",
+      "name": "Avian digital tendon-locking mechanism",
+      "organism": "Aves (perching birds)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_snake_scale",
+      "name": "Snake ventral scales (anisotropic friction)",
+      "organism": "Serpentes (snakes)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_venus_flytrap",
+      "name": "Venus flytrap bistable leaf",
+      "organism": "Dionaea muscipula",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_actively_retractable_setae_friction_gate",
+      "name": "Actively retractable setae friction gate",
+      "organism": "Lumbricus terrestris (earthworm), replicated in printed robots",
+      "status": "verified"
+    },
+    {
+      "id": "blk_adductor_aponeurosis_band_keeper",
+      "name": "Adductor aponeurosis band keeper",
+      "organism": "Homo sapiens (thumb metacarpophalangeal joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_advancing_radular_tooth_row_ribbon",
+      "name": "Advancing radular tooth-row ribbon",
+      "organism": "Limpet radulae (Patella vulgata, Cellana toreuma, Megathura crenulata)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_african_elephant_two_finger_trunk_tip",
+      "name": "African elephant two-finger trunk-tip pinch",
+      "organism": "Loxodonta africana (African savanna elephant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_agitation_set_spine_ligament_catch",
+      "name": "Agitation-set spine ligament catch",
+      "organism": "Strongylocentrotus franciscanus (red sea urchin)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_air_entrapping_underwater_mushroom_array",
+      "name": "Air-entrapping underwater mushroom array",
+      "organism": "Chrysomelidae leaf-beetle-inspired mushroom array used submerged",
+      "status": "verified"
+    },
+    {
+      "id": "blk_allogrooming_pick_up_and_carry",
+      "name": "Allogrooming pick-up and carry",
+      "organism": "Apis mellifera (honey bee) and other eusocial insects (ants, termites)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_allometric_caudal_bending_strength",
+      "name": "Allometric caudal bending-strength gradient",
+      "organism": "Cebus albifrons and Cebus apella (white-fronted and brown capuchins), infant to adult series",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ammonite_hierarchical_fractal_suture",
+      "name": "Ammonite hierarchical fractal suture",
+      "organism": "Ammonite shell septal sutures (Cephalopoda, extinct; modelled fractally)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_anemone_sphincter_volume_trap_lock",
+      "name": "Anemone sphincter volume-trap lock",
+      "organism": "Actiniaria (sea anemones)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_angled_bristle_array_anisotropic",
+      "name": "Angled bristle array anisotropic friction",
+      "organism": "None reported (bristle-bot bristle array; the sources give a robot, not an organism)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_anisotropic_fingertip_shear_strain_field",
+      "name": "Anisotropic fingertip shear strain field",
+      "organism": "Homo sapiens (human fingertip pad and its cutaneous afferents)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_annular_pulley_tendon_trochlea",
+      "name": "Annular pulley tendon trochlea",
+      "organism": "Homo sapiens (finger flexor sheath, A1 and A3 bands)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ant_basitarsal_comb_antenna_strigil",
+      "name": "Ant basitarsal comb antenna strigil",
+      "organism": "Formica rufa (red wood ant); Sceliphron caementarium (mud dauber) as the comparative case",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonist_muscle_co_contraction",
+      "name": "Antagonist muscle co-contraction stiffening",
+      "organism": "Vertebrata (joint antagonistic muscle pairs, abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonistic_bowden_cable_stiffness_co",
+      "name": "Antagonistic Bowden-cable stiffness co-contraction",
+      "organism": "Vertebrata (abstracted agonist-antagonist muscle pairs across a limb joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonistic_co_contraction_finger",
+      "name": "Antagonistic co-contraction finger stiffening",
+      "organism": "Homo sapiens (human finger flexor/extensor pairs; same strategy in monkey precision grip and elderly piano playing)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonistic_dual_tendon_underactuated",
+      "name": "Antagonistic dual-tendon underactuated finger",
+      "organism": "Homo sapiens (human hand), via the Pisa/IIT SoftHand lineage",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonistic_flexor_extensor_co",
+      "name": "Antagonistic flexor-extensor co-contraction stiffening",
+      "organism": "Mammalia (vertebrate antagonistic muscle pairs at a limb joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonistic_flexor_extensor_tendon",
+      "name": "Antagonistic flexor-extensor tendon finger",
+      "organism": "Homo sapiens (human finger: volar flexor and dorsal extensor tendon pairs)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonistic_hyoid_muscles_steering",
+      "name": "Antagonistic hyoid muscles steering tongue apex",
+      "organism": "Columba livia (rock dove; the hit's title prints the binomial as Patagioenas livia), with comparative Picidae",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonistic_pre_curved_tube_probe",
+      "name": "Antagonistic pre-curved tube probe",
+      "organism": "Robotics analogue of a snake spine: antagonistic pre-shaped superelastic tube pair (no single organism)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antagonistic_tendon_co_contraction",
+      "name": "Antagonistic tendon co-contraction stiffening",
+      "organism": "Loxodonta africana (elephant trunk); muscular hydrostat",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antenna_cleaner_notch_spur_clamp",
+      "name": "Antenna cleaner notch-spur clamp",
+      "organism": "Camponotus rufifemur (carpenter ant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antennal_cleaner_pass_through_comb",
+      "name": "Antennal cleaner pass-through comb",
+      "organism": "Hymenoptera foreleg cleaner (ants, bees) and the cockroach glossa scraper (Periplaneta americana, Blattella germanica)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_antennal_scrobe_retention_channel",
+      "name": "Antennal scrobe retention channel",
+      "organism": "Procryptocerus (turtleback ants, Formicidae: Myrmicinae: Cephalotini)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_armadillo_banded_plate_chain",
+      "name": "Armadillo banded plate chain",
+      "organism": "Dasypus novemcinctus (nine-banded armadillo)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_armadillo_lizard_osteoderm_island_skin",
+      "name": "Armadillo lizard osteoderm island skin",
+      "organism": "Ouroborus cataphractus (armadillo lizard)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_armadillo_osteoderm_layer_jamming",
+      "name": "Armadillo osteoderm layer jamming",
+      "organism": "Dasypus novemcinctus (nine-banded armadillo) flank armour",
+      "status": "verified"
+    },
+    {
+      "id": "blk_armadillo_xenarthral_vertebral",
+      "name": "Armadillo xenarthral vertebral stiffening",
+      "organism": "Dasypus novemcinctus (nine-banded armadillo)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_arthropod_arthrodial_membrane_hinge",
+      "name": "Arthropod arthrodial membrane hinge",
+      "organism": "Arthropoda (insect and crustacean intersegmental cuticle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_articulated_primate_palm_carpus",
+      "name": "Articulated primate palm carpus",
+      "organism": "Primates, incl. Homo sapiens (carpus and metacarpal row)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_artificial_bristle_contact_whisker",
+      "name": "Artificial bristle contact whisker",
+      "organism": "Lepidoptera larva (caterpillar) sensory setae, abstracted as an artificial bristle",
+      "status": "verified"
+    },
+    {
+      "id": "blk_asian_elephant_ventral_bulb_wrap_clamp",
+      "name": "Asian elephant ventral-bulb wrap-clamp",
+      "organism": "Elephas maximus (Asian elephant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_asymmetric_insect_knee_compliance",
+      "name": "Asymmetric insect knee compliance",
+      "organism": "Insect walking legs (cockroach/cricket scale; source says 'insect limbs', tested on a cockroach-scale microrobot)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ateline_tail_tip_dermatoglyphic_friction",
+      "name": "Ateline tail-tip dermatoglyphic friction pad",
+      "organism": "Atelidae (howler, spider, woolly and muriqui monkeys)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_autotomy_plane_sacrificial_breakage",
+      "name": "Autotomy plane sacrificial breakage zones",
+      "organism": "Asterias rubens (common starfish) and Ophiocomina nigra (brittlestar)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_auxetic_lattice_orientation_tuned_caging",
+      "name": "Auxetic lattice orientation-tuned caging finger",
+      "organism": "No organism in source (handled object is Solanum lycopersicum, cultivated tomato)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_avian_cervical_two_axis_condylar_joint",
+      "name": "Avian cervical two-axis condylar joint",
+      "organism": "Aves (bird cervical vertebrae, e.g. Columba livia)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_backdrivable_low_ratio_joint_module",
+      "name": "Backdrivable low-ratio joint module",
+      "organism": "Vertebrata synovial hinge joint with antagonistic muscle (abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_backward_raked_setae_anchor_band",
+      "name": "Backward-raked setae anchor band",
+      "organism": "Oligochaeta (earthworm metameres); chaetae of Thoracophelia mucronata",
+      "status": "verified"
+    },
+    {
+      "id": "blk_baleen_horn_tube_lateral_bending",
+      "name": "Baleen horn-tube lateral bending gradient",
+      "organism": "Balaenidae and Balaenopteridae (bowhead and right whales, fin whale)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_baleen_plate_elastic_stowage",
+      "name": "Baleen plate elastic stowage",
+      "organism": "Balaenidae (bowhead and right whales); Balaenoptera physalus and Megaptera novaeangliae as comparison",
+      "status": "verified"
+    },
+    {
+      "id": "blk_baleen_rack_fringe_sieve",
+      "name": "Baleen rack fringe sieve",
+      "organism": "Balaenidae (bowhead and right whales)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_barnacle_cirral_capture_net",
+      "name": "Barnacle cirral capture net",
+      "organism": "Chthamalus fissus (wave-swept acorn barnacle), Thoracica generally",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bat_brush_tongue_lapping_papillae",
+      "name": "Bat brush-tongue lapping papillae",
+      "organism": "Phyllostomus discolor and Anoura geoffroyi (nectar-feeding phyllostomid bats)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bat_fur_divaricate_hair_scales",
+      "name": "Bat fur divaricate hair scales",
+      "organism": "pollinating bats, both Old World fruit bats and New World microbats (Megachiroptera and Microchiroptera flower-feeders)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bat_tongue_filiform_papillae_brush",
+      "name": "Bat tongue filiform papillae brush",
+      "organism": "Glossophaga soricina and other glossophagine nectar bats (Chiroptera: Phyllostomidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_beak_gape_gauge_for_media_sizing",
+      "name": "Beak gape gauge for media sizing",
+      "organism": "Taeniopygia guttata (zebra finch)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_beak_pinch_and_draw_fibre_stripping",
+      "name": "Beak pinch-and-draw fibre stripping tomia",
+      "organism": "Passer domesticus (house sparrow) and Carpodacus mexicanus (house finch)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bean_leaf_hooked_trichome_capture_field",
+      "name": "Bean leaf hooked trichome capture field",
+      "organism": "Phaseolus vulgaris (common bean), trapping Cimex lectularius (common bed bug)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bear_paw_pad_friction_papillae",
+      "name": "Bear paw pad friction papillae",
+      "organism": "Ursus maritimus (polar bear), compared with American black bear and brown bear",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bee_galeal_capillary_channel",
+      "name": "Bee galeal capillary channel",
+      "organism": "Apis mellifera (western honey bee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bee_labellum_bristled_scoop_tip",
+      "name": "Bee labellum bristled scoop tip",
+      "organism": "Apis mellifera (honeybee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bee_mandible_propolis_scraper",
+      "name": "Bee mandible propolis scraper",
+      "organism": "Apis mellifera (worker honeybee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_beetle_claw_spiny_interlocking_grip",
+      "name": "Beetle claw spiny interlocking grip",
+      "organism": "Coleoptera (beetles)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_beetle_hairy_tarsal_adhesive_pad",
+      "name": "Beetle hairy tarsal adhesive pad",
+      "organism": "Chrysolina fastuosa (leaf beetle, Chrysomelidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_beetle_hind_wing_radial_fan_pleats",
+      "name": "Beetle hind-wing radial fan pleats",
+      "organism": "Coccinellidae (ladybirds); Coleoptera folding hind wings",
+      "status": "verified"
+    },
+    {
+      "id": "blk_beetle_joint_hairy_brush_sweeper",
+      "name": "Beetle joint hairy-brush sweeper",
+      "organism": "Pachnoda marginata (Congo rose chafer)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_beetle_mushroom_shaped_fibrillar_pad",
+      "name": "Beetle mushroom-shaped fibrillar pad",
+      "organism": "Chrysomelidae (leaf beetles), male tarsal adhesive hairs",
+      "status": "verified"
+    },
+    {
+      "id": "blk_beetle_wing_over_centre_self_locking",
+      "name": "Beetle wing over-centre self-locking joint",
+      "organism": "Cyrtotrachelus buqueti (bamboo weevil beetle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_belt_driven_transverse_wrist_joint",
+      "name": "Belt-driven transverse wrist joint",
+      "organism": "Homo sapiens (radiocarpal wrist flexion/extension axis)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bend_and_shorten_cable_joint_column",
+      "name": "Bend-and-shorten cable joint column",
+      "organism": "Octopoda and Elephantidae hydrostatic arm (analogy proposed by this scout; Tang 2025 attributes its inspiration to origami, not to an animal)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bidirectional_antagonistic_tendon",
+      "name": "Bidirectional antagonistic tendon routing",
+      "organism": "Homo sapiens (palmar flexor and dorsal extensor tendons of the finger)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bifurcated_tendon_wrap_cascade",
+      "name": "Bifurcated tendon wrap cascade",
+      "organism": "Mammalian digit - human/primate finger (knuckle, proximal and distal phalanges)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bill_made_tuck_stitch_fastener",
+      "name": "Bill-made tuck stitch fastener",
+      "organism": "Ploceus cucullatus and other weavers (Ploceidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bimalleolar_ankle_mortise_hinge",
+      "name": "Bimalleolar ankle mortise hinge",
+      "organism": "Homo sapiens (human talocrural/ankle joint; mammalian ankle generally)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bistable_mid_wing_four_plate_node",
+      "name": "Bistable mid-wing four-plate node",
+      "organism": "Dermaptera (earwig hindwing marginal area)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bistable_snap_through_dome_foot",
+      "name": "Bistable snap-through dome foot",
+      "organism": "Asteroidea (sea star) podium, as implemented on the ASTER-bot",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bistable_snap_through_wrist_orientation",
+      "name": "Bistable snap-through wrist orientation latch",
+      "organism": "None (engineered compliant bistable, worn at the Homo sapiens wrist)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bivalve_laterofrontal_cirri_paddle",
+      "name": "Bivalve laterofrontal cirri paddle screen",
+      "organism": "Mytilus edulis and other mytilid bivalves (with comparison to pectinid scallops lacking cirri)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_boxfish_tessellated_scute_armor",
+      "name": "Boxfish tessellated scute armor",
+      "organism": "Ostracioidea (boxfishes, cowfishes, trunkfishes: Ostracion, Lactoria, Tetrosomus, Acanthostracion, Lactophrys, Aracana)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_branching_food_groove_debris_channels",
+      "name": "Branching food-groove debris channels",
+      "organism": "Scaphechinus mirabilis (burrowing sand dollar)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bristle_anchor_rings_in_a_bore",
+      "name": "Bristle anchor rings in a bore",
+      "organism": "Earthworm (Annelida) in a burrow; robotic pipe crawler",
+      "status": "parked"
+    },
+    {
+      "id": "blk_bristle_seal_with_sliding_membrane_wiper",
+      "name": "Bristle seal with sliding membrane wiper",
+      "organism": "Pachnoda marginata (Congo rose chafer)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bristled_magnetic_fibre_probe_tip",
+      "name": "Bristled magnetic fibre probe tip",
+      "organism": "Felis catus (cat tongue), abstracted to a fibre end effector",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bubble_train_film_intake_at_tip",
+      "name": "Bubble-train film intake at tip",
+      "organism": "Lepidoptera (butterflies and moths with a coilable proboscis)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_buckling_planta_adaptive_finger",
+      "name": "Buckling planta adaptive finger",
+      "organism": "Caterpillar proleg (Lepidoptera larvae), engineered version by Jung, Koh and Cho",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bug_druckknopf_snap_knob_fastener",
+      "name": "Bug druckknopf snap-knob fastener",
+      "organism": "Heteropterodea (true bugs and relatives, Hemiptera)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bug_frenum_ridge_in_groove_fastener",
+      "name": "Bug frenum ridge-in-groove fastener",
+      "organism": "Heteroptera and Auchenorrhyncha (true bugs, leafhoppers and cicadas)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_bump_and_uvula_printed_force_pocket",
+      "name": "Bump-and-uvula printed force pocket",
+      "organism": "Not biological - engineered compliant casing; 'uvula' in the source is a shape name, not an anatomical homolog",
+      "status": "verified"
+    },
+    {
+      "id": "blk_burdock_burr_hook_array",
+      "name": "Burdock burr hook array",
+      "organism": "Arctium lappa (greater burdock) fruit head",
+      "status": "verified"
+    },
+    {
+      "id": "blk_burdock_burr_hook_on_a_fibre_loop",
+      "name": "Burdock burr hook on a fibre loop",
+      "organism": "Arctium lappa (greater burdock); hooked involucre bract",
+      "status": "verified"
+    },
+    {
+      "id": "blk_burdock_burr_hooked_bract_array",
+      "name": "Burdock burr hooked bract array",
+      "organism": "Arctium minus (lesser burdock)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cable_spring_passive_finger_extension",
+      "name": "Cable-spring passive finger extension return",
+      "organism": "Homo sapiens (digital extensor apparatus and retinacular return path)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cable_tensioned_rolling_contact_joint",
+      "name": "Cable-tensioned rolling-contact joint",
+      "organism": "Homo sapiens (human knee, rolling contact with a migrating centre of rotation)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cable_underactuated_soft_bending_finger",
+      "name": "Cable-underactuated soft bending finger",
+      "organism": "none surveyed (engineered silicone bending finger; soft-body hydrostatic arm is the abstraction)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_caddisfly_granular_case_armour",
+      "name": "Caddisfly granular case armour",
+      "organism": "Limnephilus and other Integripalpia (case-building caddisfly larvae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_caddisfly_suspended_capture_net",
+      "name": "Caddisfly suspended capture net",
+      "organism": "Annulipalpia (net-spinning caddisfly larvae; Parapsyche, Arctopsyche grandis)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_calamistrum_antiadhesive_nanoripple_skin",
+      "name": "Calamistrum antiadhesive nanoripple skin",
+      "organism": "Cribellate spiders (Uloboridae, Filistatidae, Huttonidae, Amaurobiidae), especially Uloborus plumipes",
+      "status": "verified"
+    },
+    {
+      "id": "blk_camel_twin_lobe_pad_with_septum",
+      "name": "Camel twin-lobe pad with septum",
+      "organism": "Camelus dromedarius (dromedary camel), contrasted with Vicugna pacos (Suri alpaca)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_camouflage_brush_hairs_capturing_soil",
+      "name": "Camouflage brush hairs capturing soil particles",
+      "organism": "Basicerotini and Stegomyrmecini ants (tropical camouflage ants); Cataglyphis (desert ant) for the curved digging and carrying hairs",
+      "status": "verified"
+    },
+    {
+      "id": "blk_carpal_tunnel_retinacular_restraint",
+      "name": "Carpal tunnel retinacular restraint",
+      "organism": "Homo sapiens / Mammalia (primate carpus)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_carpal_tunnel_shared_flexor_tendon",
+      "name": "Carpal-tunnel shared flexor tendon routing",
+      "organism": "Homo sapiens (human hand: shared digital flexor tendons through the carpal tunnel, one muscle belly driving several digits)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_carpal_tunnel_tendon_guide",
+      "name": "Carpal tunnel tendon guide",
+      "organism": "Homo sapiens (flexor retinaculum and carpal tunnel)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cat_biarticular_gastrocnemius_spring",
+      "name": "Cat biarticular gastrocnemius spring segment",
+      "organism": "Felis catus (cat), mammalian quadruped hindlimb",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cat_paw_claw_and_pad_climbing_grip",
+      "name": "Cat paw claw-and-pad climbing grip",
+      "organism": "Felis catus (domestic cat), robot implementation",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cat_paw_pad_tendon_tethered_compartments",
+      "name": "Cat paw pad tendon-tethered compartments",
+      "organism": "Felis catus (domestic cat) and Neofelis nebulosa (clouded leopard)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cat_paw_pad_two_layer_lattice_cushion",
+      "name": "Cat paw pad two-layer lattice cushion",
+      "organism": "Felis catus (domestic cat), copied in a printed boot insole",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cat_paw_shake_whip_amplification",
+      "name": "Cat paw shake whip amplification",
+      "organism": "Felis catus (domestic cat)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cat_tongue_cavo_papillae_comb",
+      "name": "Cat tongue cavo papillae comb",
+      "organism": "Felis catus and other Felidae (domestic cat, bobcat, cougar, snow leopard, tiger, lion)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_cat_tongue_filiform_papillae_array",
+      "name": "Cat tongue filiform papillae array",
+      "organism": "Felis catus (domestic cat)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_caterpillar_asymmetric_friction_foot",
+      "name": "Caterpillar asymmetric-friction foot array",
+      "organism": "Lepidoptera larvae (caterpillars)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cattle_back_swept_papillae_drag_pad",
+      "name": "Cattle back-swept papillae drag pad",
+      "organism": "Bos taurus (cattle), with Capra hircus (goat) as the sized comparator",
+      "status": "verified"
+    },
+    {
+      "id": "blk_caudal_transverse_process_lever_tuning",
+      "name": "Caudal transverse-process lever tuning",
+      "organism": "Chamaeleo calyptratus (crested chameleon); comparative primates and laboratory mouse",
+      "status": "verified"
+    },
+    {
+      "id": "blk_center_of_rotation_tendon_routing_guide",
+      "name": "Center-of-rotation tendon routing guide",
+      "organism": "Homo sapiens (finger flexor tendon running over its joint centre; annular-pulley analog)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cephalopod_sucker_rim_seal",
+      "name": "Cephalopod sucker rim seal",
+      "organism": "Octopoda (octopus sucker)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_chip_sizing_cusp_on_a_hollow_shaft",
+      "name": "Chip-sizing cusp on a hollow shaft",
+      "organism": "Xylotrechus quadripes (coffee wood stem-borer beetle, larva)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_chitin_matrix_grit_anchoring_scaffold",
+      "name": "Chitin-matrix grit anchoring scaffold",
+      "organism": "Acanthopleura hirtosa (chiton tooth organic matrix)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_chiton_magnetite_capped_self_sharpening",
+      "name": "Chiton magnetite-capped self-sharpening tooth",
+      "organism": "Acanthopleura hirtosa (Australian chiton, Polyplacophora)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_chiton_radula_conveyor_belt_tooth_rows",
+      "name": "Chiton radula conveyor-belt tooth rows",
+      "organism": "Acanthopleura hirtosa (Australian chiton, Polyplacophora)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cilia_tuft_active_entanglement",
+      "name": "Cilia tuft active entanglement",
+      "organism": "Cilia-covered epithelia (metazoan ciliary tufts)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_circular_rib_base_fan_out_ring",
+      "name": "Circular rib-base fan-out ring",
+      "organism": "Dermaptera (earwig hindwing anal fan)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_circumnutation_by_one_sided_growth",
+      "name": "Circumnutation by one-sided growth",
+      "organism": "Twining stems and tendrils (Phaseolus, Ipomoea and similar climbers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_claw_rim_with_soft_pad_synergy",
+      "name": "Claw rim with soft pad synergy",
+      "organism": "Insecta tarsi (pretarsal claws combined with arolium / plantular adhesive pads)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_claw_seta_hybrid_tarsal_tip",
+      "name": "Claw-seta hybrid tarsal tip",
+      "organism": "Coleoptera (longhorn beetle Monochamus alternatus; ladybird Hippodamia convergens)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_click_beetle_latched_resilin_thoracic",
+      "name": "Click beetle latched resilin thoracic spring",
+      "organism": "Elateridae (click beetles)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_click_beetle_prosternal_spine_and_socket",
+      "name": "Click beetle prosternal spine-and-socket latch",
+      "organism": "Elateridae (click beetles)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_clingfish_disc_margin_friction_skirt",
+      "name": "Clingfish disc margin friction skirt",
+      "organism": "Gobiesox maeandricus (northern clingfish)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_clutch_spool_soft_synergy_drive",
+      "name": "Clutch-spool soft synergy drive",
+      "organism": "Homo sapiens (human grasp synergy, abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_coaxial_direct_driven_thumb_cmc",
+      "name": "Coaxial direct-driven thumb CMC abduction joint",
+      "organism": "Homo sapiens (thumb carpometacarpal saddle joint)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_collagen_fibril_aggregation_rigidifier",
+      "name": "Collagen-fibril aggregation rigidifier",
+      "organism": "Mammalia (human and rabbit degenerated nucleus pulposus)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_collectively_loaded_radular_tooth_rows",
+      "name": "Collectively loaded radular tooth rows",
+      "organism": "Gastropoda (snails), radula-bearing Mollusca",
+      "status": "verified"
+    },
+    {
+      "id": "blk_colliding_bends_pin_a_joint",
+      "name": "Colliding bends pin a joint",
+      "organism": "Octopus (O. vulgaris, O. rubescens) arms",
+      "status": "verified"
+    },
+    {
+      "id": "blk_comb_toothed_mandible_rake",
+      "name": "Comb-toothed mandible rake",
+      "organism": "Vulcanolepas verenae (vent stalked barnacle), Cirripedia trophi",
+      "status": "verified"
+    },
+    {
+      "id": "blk_compliant_bead_jamming_hinge",
+      "name": "Compliant-bead jamming hinge",
+      "organism": "Homo sapiens (human finger interphalangeal joint); source states its dimensions come from human anatomy and its range of motion matches human IP joints",
+      "status": "verified"
+    },
+    {
+      "id": "blk_compliant_insect_tarsal_wrist",
+      "name": "Compliant insect tarsal wrist",
+      "organism": "Carausius morosus (stick insect) and Drosophila melanogaster (fruit fly) tarsi",
+      "status": "verified"
+    },
+    {
+      "id": "blk_compliant_rolling_contact_finger_joint",
+      "name": "Compliant rolling-contact finger joint",
+      "organism": "Homo sapiens (condylar rolling articulation of the finger metacarpophalangeal joint, abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_compliant_tpu_jointless_latch_striker",
+      "name": "Compliant TPU jointless latch-striker",
+      "organism": "None - engineering compliant door latch, carded for its FDM parameters",
+      "status": "verified"
+    },
+    {
+      "id": "blk_concave_vertebral_centrum_socket_joint",
+      "name": "Concave vertebral centrum socket joint",
+      "organism": "Vertebrata (ray-finned fish, terrestrial and marine mammal spine)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_concentric_sliding_spring_tongue_sheaths",
+      "name": "Concentric sliding-spring tongue sheaths",
+      "organism": "Chamaeleo melleri and C. pardalis (giant and leopard chameleons)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cone_snail_harpoon_radular_tooth",
+      "name": "Cone snail harpoon radular tooth",
+      "organism": "Conus (cone snails)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cone_taper_release_latch",
+      "name": "Cone-taper release latch",
+      "organism": "Chamaeleo jacksonii (Jackson's chameleon)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_conformed_vertebral_endplate_contact_pad",
+      "name": "Conformed vertebral endplate contact pad",
+      "organism": "Homo sapiens (cervical vertebral endplate, patient-specific C3/C6 surfaces)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_constant_force_tapered_waterbomb_panel",
+      "name": "Constant-force tapered waterbomb panel",
+      "organism": "none (waterbomb crease pattern; thin-shell post-buckling)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_constant_rate_caudal_segment_taper",
+      "name": "Constant-rate caudal segment taper",
+      "organism": "New World monkeys spanning non-prehensile to fully prehensile tails, plus one large-bodied non-prehensile Old World monkey as a size control",
+      "status": "verified"
+    },
+    {
+      "id": "blk_constrictor_loop_against_high_friction",
+      "name": "Constrictor loop against high-friction pad",
+      "organism": "Boidae (constrictor snakes)",
+      "status": "parked"
+    },
+    {
+      "id": "blk_converging_palmar_flexor_tendon_routing",
+      "name": "Converging palmar flexor tendon routing",
+      "organism": "Homo sapiens (extrinsic digital flexor tendons with annular-pulley routing)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_corbicula_dish_with_bristle_fringe",
+      "name": "Corbicula dish with bristle fringe",
+      "organism": "Apis mellifera and Bombus spp. (honey bee, bumble bee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_corbicula_fringe_as_drain_and_size",
+      "name": "Corbicula fringe as drain and size screen",
+      "organism": "corbiculate bees (Apis, Bombus, Meliponini)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_corbicula_load_strip_off_release_ridge",
+      "name": "Corbicula load strip-off release ridge",
+      "organism": "Apis mellifera (honey bee); loads also stripped from stingless bees",
+      "status": "verified"
+    },
+    {
+      "id": "blk_corbicula_pollen_basket_rim",
+      "name": "Corbicula pollen basket rim",
+      "organism": "Apis mellifera and corbiculate bees (honeybees, bumble bees, stingless bees)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_corner_fillet_compliant_flexure_hinge",
+      "name": "Corner-fillet compliant flexure hinge",
+      "organism": "none (engineered monolithic flexure; Lobontiu compliant-mechanism hinge design)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cosine_moment_arm_insect_knee_joint",
+      "name": "Cosine moment-arm insect knee joint",
+      "organism": "Carausius morosus (Indian stick insect), middle walking leg",
+      "status": "verified"
+    },
+    {
+      "id": "blk_counter_handed_helical_torsion_layer",
+      "name": "Counter-handed helical torsion layer",
+      "organism": "Octopus rubescens arm (with O. vulgaris biomechanics)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_crevice_wedging_tapered_probe_tip",
+      "name": "Crevice-wedging tapered probe tip",
+      "organism": "Lumbricus terrestris (common earthworm); Thoracophelia mucronata",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cribellate_silk_combing_rake",
+      "name": "Cribellate silk combing rake",
+      "organism": "Cribellate spiders (Hickmania troglodytes, Jamberoo johnnoblei, Amaurobius similis, Uloborus plumipes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cross_axis_flexural_pivot_wrist",
+      "name": "Cross-axis flexural pivot wrist",
+      "organism": "Homo sapiens (radiocarpal condylar joint, hinge geometry abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cross_axis_flexural_pivot_wrist_joint",
+      "name": "Cross-axis flexural pivot wrist joint",
+      "organism": "None (engineering flexure; two-axis analog of a vertebrate limb joint)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_cross_layer_jamming_finger_body",
+      "name": "Cross-layer jamming finger body",
+      "organism": "No organism cited; the grasp modes used (power, adaptive pinch, expansion grasp, hook) are human-hand categories",
+      "status": "verified"
+    },
+    {
+      "id": "blk_crossed_helical_fibre_expansion_sleeve",
+      "name": "Crossed-helical fibre expansion sleeve",
+      "organism": "Annelida (earthworm body wall);helically wrapped pressurised cylinders generally",
+      "status": "verified"
+    },
+    {
+      "id": "blk_crossed_helical_fibre_wrap_magic_angle",
+      "name": "Crossed-helical fibre wrap, magic angle",
+      "organism": "Annelid hydrostats (Lumbricus terrestris, Nereis virens) and actiniarian column",
+      "status": "verified"
+    },
+    {
+      "id": "blk_crossed_oblique_bands_of_octopus_arm",
+      "name": "Crossed oblique bands of octopus arm",
+      "organism": "Octopoda (octopus arm; same crossed-band layout in an elephant trunk)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_crustacean_arthrodial_membrane_webbing",
+      "name": "Crustacean arthrodial membrane webbing",
+      "organism": "Crustacea (crayfish and crab intersegmental cuticle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ctenidia_one_way_canal_conveyor",
+      "name": "Ctenidia one-way canal conveyor",
+      "organism": "Venturia canescens and other ichneumonid wasps (Hymenoptera)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cup_moulding_breast_pressure_pad",
+      "name": "Cup-moulding breast pressure pad",
+      "organism": "Passeriformes (finches, long-tailed tits, weavers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_curvature_graded_armor_tile_thickness",
+      "name": "Curvature-graded armor tile thickness",
+      "organism": "Ostracioidea (boxfishes, cowfishes, trunkfishes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_curvature_matched_tendon_finger_chain",
+      "name": "Curvature-matched tendon finger chain",
+      "organism": "Aves (perching birds); UAV landing-gear realization",
+      "status": "verified"
+    },
+    {
+      "id": "blk_cuvierian_tubule_irreversible_stiffening",
+      "name": "Cuvierian tubule irreversible stiffening snare",
+      "organism": "Holothuria forskali (sea cucumber)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_damselfly_foretibial_flag_setae_comb",
+      "name": "Damselfly foretibial flag-setae comb",
+      "organism": "Ischnura elegans (blue-fronted damselfly)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_damselfly_seta_backed_squeegee_lamina",
+      "name": "Damselfly seta-backed squeegee lamina",
+      "organism": "Ischnura elegans (blue-tailed damselfly, Odonata: Coenagrionidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_decoupled_parallel_ball_pivot_wrist",
+      "name": "Decoupled parallel ball-pivot wrist",
+      "organism": "Homo sapiens (radiocarpal plus distal radioulnar joints, 2-DOF carpus)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_decoupled_parallel_radiocarpal_wrist",
+      "name": "Decoupled parallel radiocarpal wrist",
+      "organism": "Homo sapiens (human wrist, radiocarpal articulation)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_decoupled_parallel_two_axis_wrist",
+      "name": "Decoupled parallel two-axis wrist",
+      "organism": "Homo sapiens radiocarpal and midcarpal joint (flexion-extension plus deviation, abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_decoupled_sub_surface_ridge_elements",
+      "name": "Decoupled sub-surface ridge elements",
+      "organism": "Homo sapiens (human finger pulp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dense_bristle_field_transmitting",
+      "name": "Dense bristle field transmitting sustained shear",
+      "organism": "None reported (artificial brush bristles on a soft robotic scrubbing arm)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dense_nanopillar_carpet_on_frog_pad",
+      "name": "Dense nanopillar carpet on frog pad",
+      "organism": "Tree frogs (closely packed keratin nanopillars on the epithelial cell surface)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_densely_spaced_multi_notch_flexure_hinge",
+      "name": "Densely spaced multi-notch flexure hinge",
+      "organism": "none - engineered multi-notch flexure hinge (compliant-mechanism brick, no organism in the read source)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_density_graded_rabbit_filiform_bristle",
+      "name": "Density-graded rabbit filiform bristle field",
+      "organism": "Oryctolagus cuniculus (domestic rabbit)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dermal_collagen_ply_laminae",
+      "name": "Dermal collagen ply laminae",
+      "organism": "Mammalia dermis (glabrous skin of hands and feet)",
+      "status": "rejected"
+    },
+    {
+      "id": "blk_dermal_microfibril_tether_network",
+      "name": "Dermal microfibril tether network",
+      "organism": "Cucumaria frondosa (frondose sea cucumber)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dermal_papilla_interlocking_pad_skin",
+      "name": "Dermal papilla interlocking pad skin",
+      "organism": "Epixerus ebii paw pads; primate finger pad skin has the same papilla-to-ridge interface",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dermatoglyphic_tail_tip_grip_pad",
+      "name": "Dermatoglyphic tail-tip grip pad",
+      "organism": "Atelidae (Alouatta, Ateles, Brachyteles, Lagothrix; prehensile-tailed New World monkeys)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_diameter_graded_bristle_sets_steer_by",
+      "name": "Diameter-graded bristle sets steer by frequency",
+      "organism": "No organism: synthetic bristle-bot leg arrays (annelid setae and arthropod leg bristles as analogue)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_diamond_lattice_displacement_inverter",
+      "name": "Diamond lattice displacement inverter",
+      "organism": "none (architected soft metamaterial; engineered, not biological)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_differential_growth_leaf_bending_zone",
+      "name": "Differential-growth leaf bending zone",
+      "organism": "Seedling petioles, hypocotyls and grass leaves (e.g. Arabidopsis thaliana)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_differential_two_joint_finger_drive",
+      "name": "Differential two-joint finger drive",
+      "organism": "Homo sapiens finger (MCP + PIP pair with shared extrinsic muscles, abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_digital_cushion_hemispherical_preload",
+      "name": "Digital cushion hemispherical preload pad",
+      "organism": "Equus caballus (horse) digital cushion and foot-pad",
+      "status": "verified"
+    },
+    {
+      "id": "blk_directional_cut_pattern_electroadhesive",
+      "name": "Directional cut-pattern electroadhesive pad",
+      "organism": "none (engineered electroadhesion combined with a cut-and-pattern adhesion metamaterial)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_directional_microprotrusion_particle",
+      "name": "Directional microprotrusion particle pump",
+      "organism": "Pachnoda marginata (Congo rose chafer)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_distal_ribbed_sensilla_bristle_rows",
+      "name": "Distal ribbed sensilla bristle rows",
+      "organism": "Maniola jurtina (meadow brown, Nymphalidae: Satyrinae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dog_pad_flared_height_profile",
+      "name": "Dog pad flared height profile",
+      "organism": "Canis lupus familiaris (domestic dog)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dog_pad_honeycomb_with_papillae_cones",
+      "name": "Dog pad honeycomb with papillae cones",
+      "organism": "Canis lupus familiaris (German shepherd dog)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dorsal_and_ventral_oblique_tendon_bands",
+      "name": "Dorsal and ventral oblique tendon bands",
+      "organism": "Loxodonta africana (African elephant) trunk muscle groups",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dorsal_elastic_cord_finger_extensor",
+      "name": "Dorsal elastic cord finger extensor",
+      "organism": "Homo sapiens (finger extensor mechanism, abstracted as a dorsal elastic band)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dorsal_extensor_hood_reticular_web",
+      "name": "Dorsal extensor hood reticular web",
+      "organism": "Homo sapiens (human finger, digits 2-5)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dorsal_setulae_antimatting_spacers",
+      "name": "Dorsal setulae antimatting spacers",
+      "organism": "Coleoptera (longhorn beetle Monochamus alternatus; leaf beetle Chrysolina polita and seven other species)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_double_ratchet_pawl_one_way_lock",
+      "name": "Double-ratchet pawl one-way lock",
+      "organism": "none (pure mechanical ratchet; this seed returned no biological source)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dragonfly_arrester_pestle_loop_interlock",
+      "name": "Dragonfly arrester pestle-loop interlock",
+      "organism": "Odonata (dragonflies), arrester apparatus, via an engineering analogue",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dual_track_rotary_microspine_grasper",
+      "name": "Dual-track rotary microspine grasper",
+      "organism": "Climbing animals that wrap a branch; the source names no taxon for this element",
+      "status": "verified"
+    },
+    {
+      "id": "blk_duck_bill_lamellae_sieve_comb",
+      "name": "Duck bill lamellae sieve comb",
+      "organism": "Anatidae (ducks; mallard Anas platyrhynchos and specialised planktivorous waterfowl)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_duck_tongue_median_groove_debris_channel",
+      "name": "Duck tongue median-groove debris channel",
+      "organism": "Anas platyrhynchos f. domestica (domestic duck)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_duck_tongue_papillae_filter_brush",
+      "name": "Duck tongue papillae filter brush",
+      "organism": "Anas platyrhynchos f. domestica (domestic duck)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_duo_gland_switchable_adhesive_footprint",
+      "name": "Duo-gland switchable adhesive footprint",
+      "organism": "Asterias rubens and Leptasterias hexactis (sea stars)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_dwarf_chameleon_oversized_tongue",
+      "name": "Dwarf chameleon oversized tongue apparatus",
+      "organism": "20 chameleon species in 9 genera (Rhampholeon, Brookesia, Rieppeleon, Bradypodion, Trioceros, Furcifer, Calumma)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_eagle_closed_at_rest_distal_talon",
+      "name": "Eagle closed-at-rest distal talon",
+      "organism": "Aquila (eagle), raptor foot",
+      "status": "verified"
+    },
+    {
+      "id": "blk_earthworm_peristaltic_anchoring_setae",
+      "name": "Earthworm peristaltic anchoring setae",
+      "organism": "Oligochaeta (earthworms, e.g. Lumbricus terrestris)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_earthworm_retrorse_setae_band",
+      "name": "Earthworm retrorse setae band",
+      "organism": "Lumbricus terrestris and other earthworms (Annelida)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_earthworm_setae_bristle_field_skin",
+      "name": "Earthworm setae bristle-field skin",
+      "organism": "Oligochaeta (earthworms)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_earwig_anal_fan_ring_fold",
+      "name": "Earwig anal-fan ring fold",
+      "organism": "Dermaptera (earwigs: Forficula auricularia, Labia minor)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_echinoderm_joint_catch_ligament",
+      "name": "Echinoderm joint catch ligament",
+      "organism": "Echinoidea, Crinoidea and Ophiuroidea joint ligaments (sea urchin spine, featherstar stalk and cirrus, brittlestar arm)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_echinoderm_tube_foot_suction_disc",
+      "name": "Echinoderm tube-foot suction disc",
+      "organism": "Asterias rubens (sea star) and Paracentrotus lividus (sea urchin)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elastic_ligament_joint_regularization",
+      "name": "Elastic ligament joint regularization",
+      "organism": "Mammalia (elastic accessory ligaments of limb synovial joints, e.g. nuchal/supraspinous and joint collateral bands)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elastomer_belt_net_capture_basket",
+      "name": "Elastomer belt-net capture basket",
+      "organism": "None named in source — robotic thermoplastic-elastomer belt net (Zheng et al., IROS 2020); robot-derived card, offered as a capture-mesh brick",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elbow_olecranon_bony_end_stop",
+      "name": "Elbow olecranon bony end-stop",
+      "organism": "Mammalia (elbow ulnohumeral joint; vertebrate zygapophyseal facet stops)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elephant_trunk_active_envelope_stiffness",
+      "name": "Elephant trunk active envelope stiffness",
+      "organism": "Elephantidae (elephant trunk wrapping grasp); realised in cable and SMA-spring trunk robots",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elephant_trunk_cross_hatched_muscle",
+      "name": "Elephant trunk cross-hatched muscle layers",
+      "organism": "Loxodonta africana and Elephas maximus (elephants)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elephant_trunk_graded_skin_papillae",
+      "name": "Elephant trunk graded skin papillae",
+      "organism": "Elephas maximus (Asian elephant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elephant_trunk_graded_stiffness_sections",
+      "name": "Elephant trunk graded stiffness sections",
+      "organism": "Loxodonta africana (African elephant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elephant_trunk_log_spiral_curvature",
+      "name": "Elephant trunk log-spiral curvature propagation",
+      "organism": "Elephantidae (elephant trunk); modelled in a cable-driven soft manipulator",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elephant_trunk_muscular_hydrostat",
+      "name": "Elephant trunk muscular hydrostat",
+      "organism": "Loxodonta africana (African elephant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elephant_trunk_tapered_tpms_lattice_body",
+      "name": "Elephant-trunk tapered TPMS lattice body",
+      "organism": "Loxodonta africana (African elephant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elephant_trunk_tip_projections",
+      "name": "Elephant trunk tip projections",
+      "organism": "Loxodonta africana (African elephant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elongated_hexagonal_wet_drainage_pockets",
+      "name": "Elongated hexagonal wet drainage pockets",
+      "organism": "Tree frog toe pad epidermis; elongated and arch-shaped polygonal micropillar arrays built from it",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elongated_pad_cells_for_wet_friction",
+      "name": "Elongated pad cells for wet friction",
+      "organism": "Staurois guttatus (rock frog) toe-pad epithelium, transferred to elastomer microstructures",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elytra_hollow_column_sandwich_core",
+      "name": "Elytra hollow-column sandwich core",
+      "organism": "Cybister tripunctatus (predaceous diving beetle); Coccinella septempunctata (seven-spot ladybird)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elytral_microtrichia_directional",
+      "name": "Elytral microtrichia directional-friction interlock",
+      "organism": "Harmonia axyridis (Asian ladybeetle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elytral_seam_clasp_and_suture",
+      "name": "Elytral seam clasp and suture",
+      "organism": "Coleoptera (beetles; epipleural flanges, mesoscutellar shield, fused sutures in Carabus, Zopherinae, Tenebrionidae, Geotrupidae, Cetoniinae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_elytral_setae_spring_latch",
+      "name": "Elytral setae spring latch",
+      "organism": "Coccinella septempunctata (seven-spot ladybird)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_engage_disengage_bistable_arch_lock",
+      "name": "Engage-disengage bistable arch lock",
+      "organism": "none (engineered bistable arch pair combined with a mechanical locking element)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_entangling_origami_coiling_tentacles",
+      "name": "Entangling origami coiling tentacles",
+      "organism": "Cephalopoda (arms/tentacles); abstracted prehensile tail",
+      "status": "verified"
+    },
+    {
+      "id": "blk_equal_displacement_tendon_coupling",
+      "name": "Equal-displacement tendon coupling slider",
+      "organism": "Homo sapiens (two-phalanx digit with a single flexor tendon; abstracted - the source is a robotic finger model)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_extensor_retinacular_restraint_against",
+      "name": "Extensor retinacular restraint against bowstringing",
+      "organism": "Homo sapiens (human dorsal extensor retinacula)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fibrous_flexor_tendon_sheath",
+      "name": "Fibrous flexor tendon sheath",
+      "organism": "Homo sapiens (finger flexor tendon sheath)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_figure_eight_tendon_coupling_across",
+      "name": "Figure-eight tendon coupling across finger joints",
+      "organism": "Homo sapiens (human long finger, MCP-PIP-DIP chain)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_filament_felt_carrying_cirri",
+      "name": "Filament-felt carrying cirri",
+      "organism": "Vulcanolepas verenae (deep-sea vent stalked barnacle), with V. osheai and V. buckeridgei",
+      "status": "verified"
+    },
+    {
+      "id": "blk_filefish_reversed_hook_spine_skin",
+      "name": "Filefish reversed-hook spine skin",
+      "organism": "Monacanthidae (filefish), with plant burs (Xanthium, Galium) as the parallel case",
+      "status": "verified"
+    },
+    {
+      "id": "blk_filiform_papillae_tactile_end_organ",
+      "name": "Filiform papillae tactile end-organ array",
+      "organism": "Homo sapiens (human) tongue and hard palate (mouse comparator in the study's background)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_finger_flexor_sheath_annular_pulleys",
+      "name": "Finger flexor sheath annular pulleys",
+      "organism": "Homo sapiens (human finger flexor sheath)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fingernail_plate_behind_the_pad",
+      "name": "Fingernail plate behind the pad",
+      "organism": "Homo sapiens (primate fingernail with the fingertip pulp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fingerprint_ridge_moisture_softened_skin",
+      "name": "Fingerprint ridge moisture-softened skin",
+      "organism": "Homo sapiens (human finger-pad friction-ridge skin)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fingertip_friction_ridge_grip_skin_2",
+      "name": "Fingertip friction-ridge grip skin",
+      "organism": "Primates and Felis catus (fingertip and paw-pad skin)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fingertip_modal_resonance_texture_band",
+      "name": "Fingertip modal resonance texture band",
+      "organism": "Homo sapiens (human fingertip soft-tissue envelope)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fingertip_pulp_septal_compartment_pad",
+      "name": "Fingertip pulp septal compartment pad",
+      "organism": "Homo sapiens (digital pulp of the human terminal phalanx)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fingertip_rubbing_granular_stripping",
+      "name": "Fingertip rubbing granular stripping",
+      "organism": "Homo sapiens / primate digital pulp pads",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fingertip_rubbing_layer_count",
+      "name": "Fingertip rubbing layer-count exploratory procedure",
+      "organism": "Homo sapiens (manual exploration by dynamic rubbing)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fish_fin_ray_crossbeam_conforming_finger",
+      "name": "Fish fin ray crossbeam conforming finger",
+      "organism": "Actinopterygii (ray-finned fishes, lepidotrichia)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fish_mouth_scooping_chamber",
+      "name": "Fish mouth scooping chamber",
+      "organism": "Teleost fishes (fish mouth / gape feeding; source names no species)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fish_mouth_yoshimura_pull_to_grasp",
+      "name": "Fish-mouth Yoshimura pull-to-grasp funnel",
+      "organism": "Actinopterygii (ray-finned fish) mouth, abstracted into a folding funnel",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fish_mouth_yoshimura_scoop_chamber",
+      "name": "Fish-mouth Yoshimura scoop chamber",
+      "organism": "Actinopterygii (ray-finned fishes) - engulfing mouth",
+      "status": "verified"
+    },
+    {
+      "id": "blk_flared_vertebral_wings_for_axial_twist",
+      "name": "Flared vertebral wings for axial twist",
+      "organism": "Prehensile-tailed New World monkeys (Atelidae: Ateles, Alouatta, Lagothrix; and Cebus)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_flexor_tendon_sheath_and_insertion",
+      "name": "Flexor tendon sheath and insertion anchor",
+      "organism": "Homo sapiens (finger flexor tendon, sheath and distal insertion)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_flexor_tenodesis_joint_coupling",
+      "name": "Flexor tenodesis joint coupling",
+      "organism": "Homo sapiens (finger flexor tendons anchored to phalangeal bone)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_flow_restricted_biphasic_joint_damper",
+      "name": "Flow-restricted biphasic joint damper",
+      "organism": "Mammalia (human lumbar intervertebral disc)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fluid_filled_digital_pulp_cushion",
+      "name": "Fluid-filled digital pulp cushion",
+      "organism": "Mammalia (digital pulp of primate and carnivore fingertip pads)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fly_larva_hook_band_sawtooth_skin",
+      "name": "Fly larva hook-band sawtooth skin",
+      "organism": "Drosophila melanogaster (fruit-fly larva / maggot)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_follicle_mounted_vibrissa_edge_feeler",
+      "name": "Follicle-mounted vibrissa edge feeler",
+      "organism": "Rodentia (Rattus norvegicus mystacial vibrissae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_follicle_potted_sensing_bristle",
+      "name": "Follicle-potted sensing bristle",
+      "organism": "Mammalia (vibrissal follicle-sinus complex); rodent mystacial pad",
+      "status": "verified"
+    },
+    {
+      "id": "blk_follow_the_leader_telescoping_gap_entry",
+      "name": "Follow-the-leader telescoping gap entry",
+      "organism": "None named by the sources - insertion strategy of concentric tube robots through tortuous lumens (engineering mechanism).",
+      "status": "verified"
+    },
+    {
+      "id": "blk_forearm_mounted_actuators_with_belt",
+      "name": "Forearm-mounted actuators with belt routing",
+      "organism": "Primates extrinsic finger flexor and extensor muscle bellies (forearm)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_foreleg_antennal_cleaner_comb",
+      "name": "Foreleg antennal cleaner comb",
+      "organism": "Apis mellifera (honeybee) foreleg; cockroaches (Blattodea) as the parallel case",
+      "status": "verified"
+    },
+    {
+      "id": "blk_form_enclosing_finger_boundary_profile",
+      "name": "Form-enclosing finger boundary profile",
+      "organism": "none (design rule for a bending finger; the biological analogue is a wrapping cephalopod arm)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_four_bar_knuckle_with_tendon_phalanges",
+      "name": "Four-bar knuckle with tendon phalanges",
+      "organism": "Actinopterygii (ray-finned fish fin); Homo sapiens finger joints",
+      "status": "verified"
+    },
+    {
+      "id": "blk_four_bar_moment_arm_tendon_joint",
+      "name": "Four-bar moment-arm tendon joint",
+      "organism": "Mammalia hindlimb (e.g. Homo sapiens knee with patellar tendon)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_four_line_antagonist_wrist_gimbal",
+      "name": "Four-line antagonist wrist gimbal",
+      "organism": "Homo sapiens (forearm flexor and extensor muscle pairs crossing the wrist)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_four_phalanx_tendon_finger_with_spine",
+      "name": "Four-phalanx tendon finger with spine modules",
+      "organism": "No organism in the source: the microspine concept is insect-leg-derived and the target is rock asperities",
+      "status": "verified"
+    },
+    {
+      "id": "blk_fractal_sector_enveloping_jaw",
+      "name": "Fractal sector enveloping jaw",
+      "organism": "None - not biological. Inspired by the 1912/1913 Paulin Karl Kunze 'Fractal Vise' patent; flagged for the curator",
+      "status": "verified"
+    },
+    {
+      "id": "blk_friction_plug_anchor_in_a_tube",
+      "name": "Friction plug anchor in a tube",
+      "organism": "None - engineered; the host tube is the same muscular-hydrostat-style fluid bladder as the everting hand",
+      "status": "verified"
+    },
+    {
+      "id": "blk_friction_ridge_tactile_vibration_skin",
+      "name": "Friction ridge tactile vibration skin",
+      "organism": "Homo sapiens finger pad; ateline primate prehensile-tail friction pad",
+      "status": "verified"
+    },
+    {
+      "id": "blk_frog_tongue_coiling_strike_column",
+      "name": "Frog tongue coiling strike column",
+      "organism": "Rana (water frog) and Periophthalmus (mudskipper), as characterised by the source robot",
+      "status": "verified"
+    },
+    {
+      "id": "blk_functionally_graded_tarsal_setae",
+      "name": "Functionally graded tarsal setae",
+      "organism": "Coccinella septempunctata (seven-spotted ladybird beetle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_gastropod_rasping_ribbon_on_chitin",
+      "name": "Gastropod rasping ribbon on chitin membrane",
+      "organism": "Gastropoda (snails and slugs), radula-bearing Mollusca",
+      "status": "verified"
+    },
+    {
+      "id": "blk_gear_shifted_stepped_stiffness_spring",
+      "name": "Gear-shifted stepped stiffness spring seat",
+      "organism": "Homo sapiens (hip assist in a leg-swing test); no anatomical structure claimed - the source's own analogy is a bicycle gear cluster",
+      "status": "verified"
+    },
+    {
+      "id": "blk_gecko_directional_micro_wedge_traction",
+      "name": "Gecko directional micro-wedge traction tread",
+      "organism": "Gekkonidae (geckos); setal tread analogue",
+      "status": "verified"
+    },
+    {
+      "id": "blk_gecko_setal_dry_adhesion_cast_skin",
+      "name": "Gecko setal dry-adhesion cast skin",
+      "organism": "Gekkonidae (geckos); Tetrachelidae/Anolidae as digital-pad convergents",
+      "status": "verified"
+    },
+    {
+      "id": "blk_gecko_setal_fibrillar_array",
+      "name": "Gecko setal fibrillar array",
+      "organism": "Gekkonidae (wall geckos), e.g. Gekko gecko",
+      "status": "verified"
+    },
+    {
+      "id": "blk_gecko_toe_pad_self_peeling_release",
+      "name": "Gecko toe-pad self-peeling release",
+      "organism": "Gekkonidae (geckos)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_giant_anteater_protractile_vermiform",
+      "name": "Giant anteater protractile vermiform tongue",
+      "organism": "Myrmecophaga tridactyla (giant anteater)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_giraffe_prehensile_tongue_wrap_and_strip",
+      "name": "Giraffe prehensile tongue wrap-and-strip",
+      "organism": "Giraffa camelopardalis (giraffe)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_giraffe_tongue_licking_wipe_stroke",
+      "name": "Giraffe tongue licking wipe stroke",
+      "organism": "Giraffa camelopardalis (giraffe)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_golden_ratio_yoshimura_pop_out_facet",
+      "name": "Golden-ratio Yoshimura pop-out facet lock",
+      "organism": "None (no biological template: the Yoshimura pattern is the natural buckling mode of an axially compressed thin-walled cylindrical shell)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_golgi_tendon_organ_current_based_force",
+      "name": "Golgi tendon organ current-based force read",
+      "organism": "Vertebrata (skeletal muscle-tendon Golgi tendon organs)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_golgi_tendon_organ_series_elastic_force",
+      "name": "Golgi tendon organ series-elastic force joint",
+      "organism": "Mammalia (Golgi tendon organs in the muscle-tendon unit crossing a joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_graded_density_printed_joint_carrier",
+      "name": "Graded-density printed joint carrier",
+      "organism": "Mammalia long bone (trabecular bone of an epiphysis, e.g. Homo sapiens femur head)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_graded_goethite_tooth_leading_edge",
+      "name": "Graded goethite tooth leading edge",
+      "organism": "Cellana toreuma and Patella vulgata (limpets)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_graded_joint_wrap_stiffness_taper",
+      "name": "Graded joint wrap stiffness taper",
+      "organism": "Ateles (spider monkey prehensile tail)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_graded_multi_material_compliant_finger",
+      "name": "Graded multi-material compliant finger link",
+      "organism": "Homo sapiens (finger joint where soft tissue grades into a rigid phalanx)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_graded_prehensile_tail_vertebral_chain",
+      "name": "Graded prehensile-tail vertebral chain",
+      "organism": "Prehensile-tailed New World monkeys (Atelidae and Cebus/Sapajus)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_graded_resilin_tarsal_setae",
+      "name": "Graded resilin tarsal setae",
+      "organism": "Coccinella septempunctata (seven-spot ladybird)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_graded_restoring_stiffness_along_the",
+      "name": "Graded restoring stiffness along the digit",
+      "organism": "Homo sapiens / Primates (finger joint capsule and extensor mechanism)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_graded_spongy_bone_impact_layer",
+      "name": "Graded spongy bone impact layer",
+      "organism": "Woodpecker cranium and upper bill (Dendrocopos major, Melanerpes spp.)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_gradient_stiffness_frog_pad_micropillars",
+      "name": "Gradient-stiffness frog-pad micropillars",
+      "organism": "Rhacophoridae tree frog toe pad (mimicked by a PDMS/CaCO3 micropillar array)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_granular_jamming_growing_spine",
+      "name": "Granular-jamming growing spine",
+      "organism": "Muscular hydrostats (Octopoda arm, elephant trunk) and plant root tip growth",
+      "status": "verified"
+    },
+    {
+      "id": "blk_grooming_leg_brush_strokes",
+      "name": "Grooming leg brush strokes",
+      "organism": "Drosophila melanogaster and other Diptera (flies); locusts use the same leg-as-tool",
+      "status": "verified"
+    },
+    {
+      "id": "blk_groove_anchored_papillae_with_protective",
+      "name": "Groove-anchored papillae with protective walls",
+      "organism": "Bos taurus (Chinese Yellow cattle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ground_beetle_tarsal_spine_array",
+      "name": "Ground-beetle tarsal spine array",
+      "organism": "Carabidae (ground beetles), hind-leg tarsi",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hairy_comb_viscous_entrainment_density",
+      "name": "Hairy-comb viscous entrainment density",
+      "organism": "nectar-feeding bats (Phyllostomidae) and honeybee glossal hair rows",
+      "status": "verified"
+    },
+    {
+      "id": "blk_half_cycle_carpal_ligament_straps",
+      "name": "Half-cycle carpal ligament straps",
+      "organism": "Homo sapiens (fresh cadaver wrist joints, n = 5)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hand_scoop_under_and_palm_cage",
+      "name": "Hand scoop-under and palm cage",
+      "organism": "Homo sapiens (hand)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_handed_shearing_auxetic_twist_column",
+      "name": "Handed shearing auxetic twist column",
+      "organism": "Octopoda / hydrostatic limb with crossed helical muscle layers (analogy; the source is metamaterial engineering)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hawkmoth_epiphysis_antenna_pincer",
+      "name": "Hawkmoth epiphysis antenna pincer",
+      "organism": "Sphingidae (hawkmoths), tribes Dilophonotini and Philampelini",
+      "status": "verified"
+    },
+    {
+      "id": "blk_heel_pad_closed_cell_septal_mesh",
+      "name": "Heel pad closed-cell septal mesh",
+      "organism": "Homo sapiens (human heel), with Elephantidae and Bovidae digital cushions as large-animal versions",
+      "status": "verified"
+    },
+    {
+      "id": "blk_heel_pad_compartmented_lattice",
+      "name": "Heel-pad compartmented lattice",
+      "organism": "Mammalia plantar/digital fat pad (heel and footpad cushions)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_helical_electrostatic_layer_jamming",
+      "name": "Helical electrostatic layer-jamming sleeve",
+      "organism": "No organism cited; Euler belt-friction (capstan) principle, closest biological analogue an arboreal snake's body coil around a branch (Serpentes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_heterocoelous_saddle_neck_joint",
+      "name": "Heterocoelous saddle neck joint",
+      "organism": "Struthio camelus (ostrich) and other birds; articulated cervicals of Andalgalornis steulleti",
+      "status": "verified"
+    },
+    {
+      "id": "blk_high_edge_count_branching_comb",
+      "name": "High-edge-count branching comb",
+      "organism": "Anseriformes (ducks, geese) bill lamellae - straining comb along the bill margin",
+      "status": "parked"
+    },
+    {
+      "id": "blk_hinge_type_choice_in_a_compliant_finger",
+      "name": "Hinge-type choice in a compliant finger",
+      "organism": "none - engineered flexure hinge (the seed's hits contain no organism)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hinged_microspine_array_in_soft_pad",
+      "name": "Hinged microspine array in soft pad",
+      "organism": "caterpillar and cockroach leg spines (Lepidoptera larvae, Blattodea)",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_hinged_microspine_carrier_array",
+      "name": "Hinged microspine carrier array",
+      "organism": "Insecta: leg spines of climbing insects (cockroach and caterpillar are the source's own examples)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hollow_telescoping_shaft_for_tool",
+      "name": "Hollow telescoping shaft for tool delivery",
+      "organism": "None named by the sources - lumen of a concentric tube robot (engineering mechanism).",
+      "status": "verified"
+    },
+    {
+      "id": "blk_honey_bee_glossa_setal_brush",
+      "name": "Honey bee glossa setal brush",
+      "organism": "Apis mellifera (western honey bee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_honey_possum_nectar_pollen_brush_tongue",
+      "name": "Honey possum nectar-pollen brush tongue",
+      "organism": "Tarsipes rostratus (honey possum)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_honeybee_erectable_glossal_hairs_2",
+      "name": "Honeybee erectable glossal hairs",
+      "organism": "Apis mellifera ligustica (Italian honeybee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_honeybee_hindwing_hamuli_hook_row",
+      "name": "Honeybee hindwing hamuli hook row",
+      "organism": "Apis mellifera (western honeybee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_honeybee_pollen_brush_scopae",
+      "name": "Honeybee pollen brush scopae",
+      "organism": "Apis mellifera (western honeybee) and other pollen-collecting Apoidea",
+      "status": "verified"
+    },
+    {
+      "id": "blk_honeybee_switchable_wetting_hair_mat",
+      "name": "Honeybee switchable-wetting hair mat",
+      "organism": "Apis mellifera ligustica (Italian honeybee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hoof_dermal_lamellae_interdigit",
+      "name": "Hoof dermal lamellae interdigit",
+      "organism": "Horse (Equus caballus) and bovine hoof wall junction",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hooked_toes_for_dynamic_perch_capture",
+      "name": "Hooked toes for dynamic perch capture",
+      "organism": "Aves (perching birds); robotic leg and foot",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_finger_agonist_antagonist_tendons",
+      "name": "Human finger agonist-antagonist tendons",
+      "organism": "Homo sapiens (human hand)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_finger_anisotropic_tendon_joint",
+      "name": "Human finger anisotropic tendon joint",
+      "organism": "Homo sapiens (finger interphalangeal joints and their tendons)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_finger_inter_joint_coupling",
+      "name": "Human finger inter-joint coupling synergy",
+      "organism": "Homo sapiens (intertendinous and retinacular connections of the finger)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_finger_tri_layer_stiffness",
+      "name": "Human finger tri-layer stiffness gradient",
+      "organism": "Homo sapiens (human finger, excluding thumb)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_finger_underactuated_tendon",
+      "name": "Human finger underactuated tendon coupling",
+      "organism": "Homo sapiens (human finger)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_fingertip_dual_stiffness_pad",
+      "name": "Human fingertip dual-stiffness pad",
+      "organism": "Homo sapiens (human fingertip pulp over the distal phalanx)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_fingertip_lateral_press_joint",
+      "name": "Human fingertip lateral press joint",
+      "organism": "Homo sapiens fingertip (index finger and thumb)",
+      "status": "rejected"
+    },
+    {
+      "id": "blk_human_fingertip_pulp_pad_for_pinch",
+      "name": "Human fingertip pulp pad for pinch",
+      "organism": "Homo sapiens (human fingertip), as reproduced on an anthropomorphic tendon-driven robotic hand",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_fingertip_pulp_point_pinch_pad",
+      "name": "Human fingertip pulp point-pinch pad",
+      "organism": "Homo sapiens (human finger pulp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_fingertip_scoop_under_wedge",
+      "name": "Human fingertip scoop-under wedge",
+      "organism": "Homo sapiens (human fingertip pulp and distal phalanx)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_human_interphalangeal_beaded_string",
+      "name": "Human interphalangeal beaded-string joint",
+      "organism": "Homo sapiens - hand interphalangeal joint (range-of-motion benchmark only; the jamming mechanism itself is engineered, as our existing card already records)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_limb_antagonistic_biarticular",
+      "name": "Human limb antagonistic biarticular stiffness control",
+      "organism": "Homo sapiens (limb musculoskeletal arrangement, human-limb-inspired actuator)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_mcp_joint_lateral_compliant_finger",
+      "name": "Human MCP joint lateral-compliant finger base",
+      "organism": "Homo sapiens (metacarpophalangeal joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_metacarpophalangeal_knuckle_joint",
+      "name": "Human metacarpophalangeal knuckle joint",
+      "organism": "Homo sapiens (human hand)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_human_palm_shear_sensing_wipe_pad",
+      "name": "Human palm shear-sensing wipe pad",
+      "organism": "Homo sapiens (human palm and finger pulp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_human_palmar_pad_with_foam_core",
+      "name": "Human palmar pad with foam core",
+      "organism": "Homo sapiens (hairless palm and fingertip pad)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_hybrid_compliant_revolute_flexure_joint",
+      "name": "Hybrid compliant revolute flexure joint",
+      "organism": "none - engineered flexure joint (no organism appears in any hit of this seed)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hydraulic_podium_with_four_retractor",
+      "name": "Hydraulic podium with four retractor columns",
+      "organism": "Echinocyamus pusillus (clypeasteroid sea urchin); Asteroidea (sea stars)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hydrostat_tongue_stiffening_sweep",
+      "name": "Hydrostat tongue stiffening sweep",
+      "organism": "Felis catus (domestic cat)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hyoid_stiff_core_compliant_shell_rod",
+      "name": "Hyoid stiff-core compliant-shell rod",
+      "organism": "Melanerpes formicivorus (acorn woodpecker) hyoid bones",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hyper_yoshimura_self_packed_deployable",
+      "name": "Hyper-Yoshimura self-packed deployable segment",
+      "organism": "None (thin-shell buckling pattern; the paper's visual origin is cloth buckling into a Yoshimura pattern on a rolled sleeve)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_hyperextending_fingertip_on_contact",
+      "name": "Hyperextending fingertip on contact",
+      "organism": "Homo sapiens (human finger DIP joint and thumb pronation)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_impact_abducted_squirrel_perch_grasp",
+      "name": "Impact-abducted squirrel perch grasp",
+      "organism": "Sciurus carolinensis (eastern gray squirrel) landing and perching",
+      "status": "rejected"
+    },
+    {
+      "id": "blk_impact_latched_bistable_arch_gripper",
+      "name": "Impact-latched bistable arch gripper",
+      "organism": "none (engineered bistable compliant-arch gripper; zero-power perching analogue of the avian tendon lock)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_impedance_matched_soft_module_cascade",
+      "name": "Impedance-matched soft module cascade",
+      "organism": "none (architected soft metamaterial; engineered, not biological)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_insect_claw_frictional_self_lock_on",
+      "name": "Insect claw frictional self-lock on protrusions",
+      "organism": "Coleoptera pretarsal claws (beetles such as Pachnoda marginata and Serica orientalis); claw-shape rule also from Anolis equestris",
+      "status": "verified"
+    },
+    {
+      "id": "blk_insect_dicondylic_two_axis_hinge",
+      "name": "Insect dicondylic two-axis hinge",
+      "organism": "Insecta (dicondylic femur-tibia and trochanter leg joints)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_insect_filiform_sensilla_array",
+      "name": "Insect filiform sensilla array",
+      "organism": "Blatta orientalis (oriental cockroach) cercus; insect body-wall trichoid sensilla",
+      "status": "verified"
+    },
+    {
+      "id": "blk_interlacing_lattice_with_viscoelastic",
+      "name": "Interlacing lattice with viscoelastic infill",
+      "organism": "Felis catus paw pad tissue (interpenetrating dermis and adipose, abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_interphalangeal_rolling_and_gliding",
+      "name": "Interphalangeal rolling-and-gliding condyle",
+      "organism": "Homo sapiens (human digit, interphalangeal joint)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_interphalangeal_tendon_coupled_hinge",
+      "name": "Interphalangeal tendon-coupled hinge chain",
+      "organism": "Homo sapiens (Primates) - finger PIP and DIP joints",
+      "status": "verified"
+    },
+    {
+      "id": "blk_interpyramidal_ligament_and_rotula_joint",
+      "name": "Interpyramidal ligament and rotula joint",
+      "organism": "Echinoidea (sea urchin and sand dollar lantern)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_intertendinous_coupling_of_finger",
+      "name": "Intertendinous coupling of finger synergies",
+      "organism": "Homo sapiens (human hand)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_intra_articular_disc_joint_partition",
+      "name": "Intra-articular disc joint partition",
+      "organism": "Papio anubis and Cebidae (quadrupedal primate wrist)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_inverting_everting_hydrostat_enclosing",
+      "name": "Inverting-everting hydrostat enclosing grip",
+      "organism": "Octopoda (octopus arm muscular hydrostat; built in the source as a fluid-filled toroidal membrane)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ironclad_beetle_elliptical_blade_suture",
+      "name": "Ironclad beetle elliptical blade suture",
+      "organism": "Diabolical ironclad beetle (Coleoptera, elytral joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_isotropic_circular_periodic_rcc_ring",
+      "name": "Isotropic circular-periodic RCC ring",
+      "organism": "none — engineered compliant body (no organism in seed s146)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ivy_adhesive_disc_tendril_pad",
+      "name": "Ivy adhesive disc tendril pad",
+      "organism": "Parthenocissus tricuspidata (Japanese creeper, Boston ivy)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_janus_lce_coiling_filament",
+      "name": "Janus LCE coiling filament",
+      "organism": "synthetic filament inspired by plant tendrils, octopus tentacles and elephant trunks (no single organism)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_joint_capsule_ligament_yield_mount",
+      "name": "Joint-capsule ligament yield mount",
+      "organism": "Mammalia (limb joint capsule with collateral ligaments)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_joint_cartridge_with_band_and_encoder",
+      "name": "Joint cartridge with band and encoder",
+      "organism": "Homo sapiens (finger joint capsule and muscle-tendon unit)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_joint_level_direct_drive_servo_finger",
+      "name": "Joint-level direct-drive servo finger",
+      "organism": "Vertebrata (intersegmental muscles acting directly across a limb joint; abstracted)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_juncta_tendinum_inter_digit_extensor_web",
+      "name": "Juncta tendinum inter-digit extensor web",
+      "organism": "Homo sapiens (human hand, extensor digitorum slips to digits 2-5)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_keeled_snake_ventral_scale_anchor_pad",
+      "name": "Keeled snake ventral scale anchor pad",
+      "organism": "Serpentes (snake ventral scutes; keeled scales of Atheris hispida, bush viper)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_keratin_fibril_reinforced_pad_skin",
+      "name": "Keratin fibril reinforced pad skin",
+      "organism": "Tree frogs (keratinised epithelium of the adhesive toe pad)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_keyhole_limpet_hooked_tooth_broom",
+      "name": "Keyhole limpet hooked tooth broom",
+      "organism": "Megathura crenulata (giant keyhole limpet)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_kirigami_cut_pattern_finger_shell",
+      "name": "Kirigami cut-pattern finger shell",
+      "organism": "none (kirigami sheet pattern; the brief's class covers origami and kirigami grippers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_kirigami_stretch_relief_skin_wrap",
+      "name": "Kirigami stretch-relief skin wrap",
+      "organism": "none (laser-cut strain-relief pattern; the analogue is a conformal cutaneous layer)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_knitted_origami_stiff_panel_soft_crease",
+      "name": "Knitted origami stiff-panel soft-crease programming",
+      "organism": "None (machine-knit textile realisation of origami panel-hinge design: Miura-ori, Yoshimura and Kresling patterns)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_knotted_fibre_pop_rivet_leaf_anchor",
+      "name": "Knotted-fibre pop-rivet leaf anchor",
+      "organism": "Arachnothera longirostra (little spiderhunter)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_kresling_contract_twist_telescoping",
+      "name": "Kresling contract-twist telescoping column",
+      "organism": "None in source — Kresling crease pattern is engineered origami (non-biological, flagged in notes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ladybird_beetle_tarsal_setae_pad",
+      "name": "Ladybird beetle tarsal setae pad",
+      "organism": "Coccinella septempunctata (seven-spot ladybird)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ladybird_resilin_wing_fold_hinge",
+      "name": "Ladybird resilin wing-fold hinge",
+      "organism": "Harmonia axyridis (Asian ladybird, Coccinellidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ladybird_wing_toiletry_comb",
+      "name": "Ladybird wing toiletry comb",
+      "organism": "Rhyzobius litura and Coccinellidae (ladybirds)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_lamellated_graded_contact_stack",
+      "name": "Lamellated graded contact stack",
+      "organism": "Homo sapiens (lamellated capsule of fast-adapting digit mechanoreceptors)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_larval_siphon_pecten_spine_comb",
+      "name": "Larval siphon pecten spine comb",
+      "organism": "Culicidae (mosquito) 4th-instar larva, respiratory siphon",
+      "status": "verified"
+    },
+    {
+      "id": "blk_latch_slip_threshold_from_friction",
+      "name": "Latch slip threshold from friction pairing",
+      "organism": "Elateridae (click beetles), abstracted as a frictional latch",
+      "status": "verified"
+    },
+    {
+      "id": "blk_lateral_band_folding_at_pip",
+      "name": "Lateral band folding at PIP",
+      "organism": "Homo sapiens (human finger)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_leaf_spring_passive_finger_base_mount",
+      "name": "Leaf-spring passive finger-base mount",
+      "organism": "Homo sapiens (mobile fourth and fifth metacarpal of the palm)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_leaky_bristle_comb_for_wet_strokes",
+      "name": "Leaky bristle comb for wet strokes",
+      "organism": "Tiny flying insects under 2 mm body length with bristled wings (taxon not named in the source)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_leatherback_turtle_wedge_groove_scale",
+      "name": "Leatherback turtle wedge-groove scale seam",
+      "organism": "Leatherback sea turtle (Dermochelys coriacea), flexible carapace",
+      "status": "verified"
+    },
+    {
+      "id": "blk_lemur_sublingua_toothcomb_cleaner",
+      "name": "Lemur sublingua toothcomb cleaner",
+      "organism": "Varecia variegata, Eulemur macaco, Lemur catta (Malagasy strepsirrhine lemurs)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ligamentum_elasticum_spinal_span",
+      "name": "Ligamentum elasticum spinal span",
+      "organism": "Struthio camelus (ostrich) and Phorusrhacidae (Andalgalornis steulleti)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_limpet_buccal_mass_press_and_drag_stroke",
+      "name": "Limpet buccal-mass press-and-drag stroke",
+      "organism": "Patella vulgata (common limpet)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_limpet_radular_rasp_band",
+      "name": "Limpet radular rasp band",
+      "organism": "Patella vulgata and other docoglossan limpets (Patellogastropoda)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_load_blocked_concave_flexion_line",
+      "name": "Load-blocked concave flexion line",
+      "organism": "Forficula auricularia (European earwig) hindwing",
+      "status": "verified"
+    },
+    {
+      "id": "blk_load_switched_roller_and_pad_friction",
+      "name": "Load-switched roller-and-pad friction fingertip",
+      "organism": "none claimed by the source (robotic fingertip of Lee et al. 2024; no biological model named)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_load_tensioned_passive_perching_grasp",
+      "name": "Load-tensioned passive perching grasp",
+      "organism": "Aves (perching birds)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_lockable_differential_pose_hold",
+      "name": "Lockable differential pose hold",
+      "organism": "None reported - rope-and-pulley differential abstracted from human finger synergies in an anthropomorphic body-powered hand",
+      "status": "verified"
+    },
+    {
+      "id": "blk_locust_ovipositor_digging_valve_pair",
+      "name": "Locust ovipositor digging valve pair",
+      "organism": "Acrididae locust, female (genus/species not named in the abstract I read)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_locust_self_honing_scissor_mandible_pair",
+      "name": "Locust self-honing scissor mandible pair",
+      "organism": "Schistocerca gregaria (desert locust)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_locust_ventral_valve_wedge_anchor",
+      "name": "Locust ventral valve wedge anchor",
+      "organism": "Acrididae locust, female (species not named in the abstract I read)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_log_spiral_curvature_propagation_wrap",
+      "name": "Log-spiral curvature-propagation wrap",
+      "organism": "Loxodonta africana (African elephant) trunk; comparable in octopus arms and prehensile tails",
+      "status": "verified"
+    },
+    {
+      "id": "blk_long_span_bridged_brush_tuft",
+      "name": "Long-span bridged brush tuft",
+      "organism": "Apoidea (bees) scopa - tuft of long parallel hairs carrying loose dry particles",
+      "status": "merged"
+    },
+    {
+      "id": "blk_lotus_leaf_micro_hair_self_cleaning_skin",
+      "name": "Lotus-leaf micro-hair self-cleaning skin",
+      "organism": "Nelumbo nucifera (sacred lotus)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_low_friction_shearing_mushroom_array",
+      "name": "Low-friction shearing mushroom array",
+      "organism": "Chrysomelidae (leaf beetles), tarsal mushroom-shaped setae",
+      "status": "verified"
+    },
+    {
+      "id": "blk_low_mechanical_advantage_beak_pinch",
+      "name": "Low mechanical advantage beak pinch leverage",
+      "organism": "Aves (modern birds, broad sample of orders; passerine-nest builders in particular)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_lower_mandible_cradle_for_loose_lining",
+      "name": "Lower-mandible cradle for loose lining",
+      "organism": "Cyanistes caeruleus (Eurasian blue tit) and other cavity-nesting passerines",
+      "status": "verified"
+    },
+    {
+      "id": "blk_lyssa_stiffening_core_in_tongue_tip",
+      "name": "Lyssa stiffening core in tongue tip",
+      "organism": "Felidae (clouded leopard, Katanga lion, Eurasian lynx, Pallas's cat)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_major_ampullate_spinning_duct_brake",
+      "name": "Major ampullate spinning duct brake",
+      "organism": "Orbiculariae (Larinioides cornutus, Latrodectus hesperus, Achaearanea tepidariorum) and other entelegyne spiders",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mammalian_digit_condylar_hinge_joint",
+      "name": "Mammalian digit condylar hinge joint",
+      "organism": "Mammalia (manual digit, human/macaque finger)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_mammalian_fingertip_digital_pulp",
+      "name": "Mammalian fingertip digital pulp",
+      "organism": "Mammalia digital pulp (human/primate fingertip pad)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_mammalian_plantar_pad_cushion",
+      "name": "Mammalian plantar pad cushion",
+      "organism": "Felis catus / Canis lupus familiaris (cat and dog foot pads)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_manta_spoiler_oriented_lobe_field",
+      "name": "Manta spoiler-oriented lobe field",
+      "organism": "Mobulidae (manta and mobula rays)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_manta_two_stage_opposed_filter_array",
+      "name": "Manta two-stage opposed filter array",
+      "organism": "Mobulidae (Manta birostris, Mobula tarapacana)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mantis_femoral_eye_cleaning_brush",
+      "name": "Mantis femoral eye-cleaning brush",
+      "organism": "Sphodromantis lineola (African praying mantis)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_metacarpal_condyle_tensioning_cam",
+      "name": "Metacarpal condyle tensioning cam",
+      "organism": "Homo sapiens (finger metacarpophalangeal joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_metacarpal_friction_clutch_tendon",
+      "name": "Metacarpal friction clutch tendon",
+      "organism": "Homo sapiens (finger reach-and-grasp coordination)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_metal_doped_hard_edge_compliant_base",
+      "name": "Metal-doped hard edge, compliant base",
+      "organism": "Chewing insects: Hymenoptera, Acrididae locusts, Cerambycidae beetle larvae, Spodoptera frugiperda (fall armyworm) larvae",
+      "status": "verified"
+    },
+    {
+      "id": "blk_microtrichia_catch_for_stowed_coil",
+      "name": "Microtrichia catch for stowed coil",
+      "organism": "Lepidoptera (butterflies and moths)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_midcarpal_dominant_two_row_wrist",
+      "name": "Midcarpal-dominant two-row wrist",
+      "organism": "Quadrupedal monkeys (Cercopithecidae and Cebidae, seven species) plus Homo sapiens",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mineralized_radular_tooth_working_tips",
+      "name": "Mineralized radular tooth working tips",
+      "organism": "Radula-bearing Mollusca (gastropods grazing on rock or shell)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mixed_translational_revolute_flexure_rcc",
+      "name": "Mixed translational-revolute flexure RCC body",
+      "organism": "none — engineered monolithic flexure body (no organism in seed s146)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_modulus_graded_fingertip_skin_stack",
+      "name": "Modulus-graded fingertip skin stack",
+      "organism": "Homo sapiens (human fingertip tissue layers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mollusc_radular_tooth_ribbon",
+      "name": "Mollusc radular tooth ribbon",
+      "organism": "Mollusca radula (chitons and grazing gastropods), e.g. Chaetopleura spp.",
+      "status": "parked"
+    },
+    {
+      "id": "blk_monolithic_compliant_jointed_soft_finger",
+      "name": "Monolithic compliant-jointed soft finger",
+      "organism": "Homo sapiens (human hand: continuous soft envelope over a rigid endoskeleton)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_monolithic_lattice_envelope_with_sensing",
+      "name": "Monolithic lattice envelope with sensing",
+      "organism": "No organism in source (my loose analogue: receptors embedded in a compliant muscular-hydrostat arm)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_monolithic_lattice_gripper_with_embedded",
+      "name": "Monolithic lattice gripper with embedded waveguides",
+      "organism": "Loxodonta africana (African elephant) distal trunk morphology",
+      "status": "verified"
+    },
+    {
+      "id": "blk_monolithic_thickness_tiered_origami_fold",
+      "name": "Monolithic thickness-tiered origami fold",
+      "organism": "none (spatially programmed stiffness anisotropy)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mosquito_larval_palatal_brush_rakes",
+      "name": "Mosquito larval palatal brush rakes",
+      "organism": "Culicidae (mosquito) 4th-instar larva",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mosquito_larval_ventral_comb_scales",
+      "name": "Mosquito larval ventral comb scales",
+      "organism": "Culicidae (mosquito) 4th-instar larva, abdominal segment VIII",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mucus_channel_fluid_reservoir_pad",
+      "name": "Mucus-channel fluid reservoir pad",
+      "organism": "Tree frogs (Litoria caerulea; Zhangixalus arboreus for the artificial replica's biological model)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_multi_stable_kirigami_trigger_segment",
+      "name": "Multi-stable kirigami trigger segment",
+      "organism": "none (nested-origami multistability; the biological analogue is a bistable snap-through shell)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_multi_toe_flexible_climbing_claw",
+      "name": "Multi-toe flexible climbing claw",
+      "organism": "Insecta (insect foot, biomimetic)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_muscle_tendon_series_elastic_joint",
+      "name": "Muscle-tendon series elastic joint",
+      "organism": "Vertebrata limb muscle-tendon unit (e.g. Homo sapiens finger flexors)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_mushroom_cap_soft_probabilistic_snag",
+      "name": "Mushroom-cap soft probabilistic snag array",
+      "organism": "Basidiomycota fruiting body (cap on stem) used as a shape analogue",
+      "status": "verified"
+    },
+    {
+      "id": "blk_mutable_collagenous_tube_foot_stem",
+      "name": "Mutable collagenous tube-foot stem",
+      "organism": "Paracentrotus lividus (sea urchin) and Marthasterias glacialis (sea star)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_nail_backed_slanted_peeling_lip",
+      "name": "Nail-backed slanted peeling lip",
+      "organism": "Primates (nail-backed fingertip pinch), including Homo sapiens",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_neck_pose_stabilizes_impact_rotation",
+      "name": "Neck pose stabilizes impact rotation",
+      "organism": "Picidae (woodpeckers), with a human cervical-spine linkage model",
+      "status": "verified"
+    },
+    {
+      "id": "blk_necked_mushroom_contact_tilt_tolerance",
+      "name": "Necked mushroom contact tilt tolerance",
+      "organism": "Insect adhesive setae (Chrysomelidae leaf beetles)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_nested_precurved_tube_variable_curvature",
+      "name": "Nested precurved-tube variable-curvature segment",
+      "organism": "None named by the sources - concentric-tube robot tube set (engineering mechanism; the batch brief places continuum and concentric-tube robots in this class). The organism field is deliberately not a taxon.",
+      "status": "verified"
+    },
+    {
+      "id": "blk_non_stretch_branching_tendon_coupling",
+      "name": "Non-stretch branching tendon coupling",
+      "organism": "Homo sapiens (human finger extensor mechanism, with lumbrical lying between the branches)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_nylon_sma_fibre_array_muscle",
+      "name": "Nylon-SMA fibre array muscle",
+      "organism": "No organism cited; abstracts vertebrate skeletal-muscle fascicle arrays (nylon plies for strain, shape-memory-alloy fibres for load)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_obliquely_inclined_grooming_bristles",
+      "name": "Obliquely inclined grooming bristles",
+      "organism": "Hymenoptera grooming combs (ants and bees; morphology measured on Camponotus rufifemur)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_octopus_arm_muscular_hydrostat",
+      "name": "Octopus arm muscular hydrostat",
+      "organism": "Octopoda (octopuses)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_octopus_helical_muscle_tunic",
+      "name": "Octopus helical muscle tunic",
+      "organism": "Octopoda (octopus arm, muscular hydrostat)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_octopus_sucker_doming_adhesion_pad",
+      "name": "Octopus sucker doming adhesion pad",
+      "organism": "Octopoda (octopus sucker), biomimetic target",
+      "status": "verified"
+    },
+    {
+      "id": "blk_octopus_sucker_passive_suction_pad",
+      "name": "Octopus sucker passive-suction pad",
+      "organism": "Octopus vulgaris (common octopus) suckers",
+      "status": "verified"
+    },
+    {
+      "id": "blk_octopus_sucker_soft_wrinkle_wet_pad",
+      "name": "Octopus sucker soft-wrinkle wet pad",
+      "organism": "Octopoda (octopus arm suckers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_octopus_sucker_wet_adhesion_dome_array",
+      "name": "Octopus sucker wet-adhesion dome array",
+      "organism": "Octopoda (octopus arm suckers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_offset_dual_ratchet_pawl_joint_lock",
+      "name": "Offset dual ratchet-pawl joint lock",
+      "organism": "None in source: engineered ratchet-pawl lock, the mechanical counterpart of the library's avian digital tendon lock",
+      "status": "verified"
+    },
+    {
+      "id": "blk_offset_tendon_nodes_on_a_vertebra",
+      "name": "Offset tendon nodes on a vertebra",
+      "organism": "Mammalia (vertebral processes carrying spinal muscle bands)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_oil_retaining_mushroom_microstructure",
+      "name": "Oil-retaining mushroom microstructure adhesion",
+      "organism": "Chrysomelidae leaf-beetle setae (artificial mushroom array tested in oil)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_omega_turn_in_place_reorientation_gait",
+      "name": "Omega-turn in-place reorientation gait",
+      "organism": "Caenorhabditis elegans (nematode) turning behaviour, prescribed for limbless robots",
+      "status": "verified"
+    },
+    {
+      "id": "blk_omnidirectional_metamaterial_sensing",
+      "name": "Omnidirectional metamaterial sensing finger",
+      "organism": "none (metamaterial soft-robotic finger; engineered, not biological)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_one_way_compliant_fingertip_edge",
+      "name": "One-way compliant fingertip edge",
+      "organism": "Homo sapiens (fingertip joint with directional ligament restraint)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_one_way_tendon_clutch_isometric_hold",
+      "name": "One-way tendon clutch isometric hold",
+      "organism": "Homo sapiens (finger flexor tendons; biomimetic transradial prosthesis)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_opening_rim_scute_collar",
+      "name": "Opening-rim scute collar",
+      "organism": "Ostracioidea (boxfishes, cowfishes, trunkfishes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_opposed_corbicula_dishes_as_pellet_mould",
+      "name": "Opposed corbicula dishes as pellet mould",
+      "organism": "corbiculate bees (Apis, Bombus, Meliponini)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_opposed_flexible_claw_spine_foot_element",
+      "name": "Opposed flexible claw-spine foot element",
+      "organism": "Serica orientalis (Asian leaf beetle) foot, scaled to a robot foot element",
+      "status": "verified"
+    },
+    {
+      "id": "blk_opposed_leg_self_brushing",
+      "name": "Opposed leg self-brushing",
+      "organism": "Drosophila melanogaster (headless fly preparation)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_origami_endoskeleton_backed_conforming",
+      "name": "Origami endoskeleton-backed conforming pad",
+      "organism": "no organism (robotic pad; thermally conforming skin)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_origami_variable_friction_finger",
+      "name": "Origami variable-friction finger epidermis",
+      "organism": "Homo sapiens (glabrous fingertip pulp and fingerprint ridges)",
+      "status": "parked"
+    },
+    {
+      "id": "blk_osteoderm_suture_interlocking_hinge",
+      "name": "Osteoderm suture interlocking hinge",
+      "organism": "Dasypus novemcinctus (nine-banded armadillo)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ostrich_toe_pad_trilayer_stack",
+      "name": "Ostrich toe pad trilayer stack",
+      "organism": "Struthio camelus (African ostrich)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_overlapping_cervical_rib_stays",
+      "name": "Overlapping cervical rib stays",
+      "organism": "Tanystropheus (Triassic archosauromorph with an extremely elongate neck)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_overlapping_laminate_layer_jamming",
+      "name": "Overlapping laminate layer-jamming sheath",
+      "organism": "Octopoda (octopus arm); crossed muscle lamellae in an inextensible skin",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ovipositor_tongue_and_groove_valve",
+      "name": "Ovipositor tongue-and-groove valve interlock",
+      "organism": "Parasitic wasps (Hymenoptera)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_owl_zygapophyseal_protrusion_end_stops",
+      "name": "Owl zygapophyseal protrusion end-stops",
+      "organism": "Tyto furcata pratincola (American barn owl)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_padless_furred_tail_wrap",
+      "name": "Padless furred tail wrap",
+      "organism": "Cebus/Sapajus (capuchin monkeys; semi-prehensile tail)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_paired_elastically_connected_pretarsal",
+      "name": "Paired elastically connected pretarsal claws",
+      "organism": "Insecta and Araneae pretarsi (paired claws joined by a flexible membrane)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_paired_finger_pad_rubbing_palpation",
+      "name": "Paired finger-pad rubbing palpation",
+      "organism": "Homo sapiens (two opposed fingertip pads)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_palmar_plate_extension_end_stop_sheet",
+      "name": "Palmar plate extension end-stop sheet",
+      "organism": "Homo sapiens (finger metacarpophalangeal and interphalangeal joints)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_palmar_plate_extension_stop",
+      "name": "Palmar plate extension stop",
+      "organism": "Homo sapiens (finger MCP/PIP joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pangolin_imbricated_scale_shingle_skin",
+      "name": "Pangolin imbricated scale shingle skin",
+      "organism": "Pholidota / Manis (pangolins)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_parallel_carpal_shell_with_hollow_bore",
+      "name": "Parallel carpal shell with hollow bore",
+      "organism": "Homo sapiens (human carpus), rebuilt as the Carpal Wrist device",
+      "status": "verified"
+    },
+    {
+      "id": "blk_parallel_myoseptal_bands_as_tendon",
+      "name": "Parallel myoseptal bands as tendon guides",
+      "organism": "Hippocampus (seahorses), conical comparison in pipefishes and pipehorses",
+      "status": "verified"
+    },
+    {
+      "id": "blk_paratenon_tendon_gliding_sleeve",
+      "name": "Paratenon tendon gliding sleeve",
+      "organism": "Homo sapiens (dorsal extensor apparatus of the finger)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_particle_fibre_jamming_self_lock",
+      "name": "Particle-fibre jamming self-lock",
+      "organism": "Homo sapiens (human hand), cited by Zhao et al. 2019 as the inspiration for continuous finger-stiffness change",
+      "status": "verified"
+    },
+    {
+      "id": "blk_passion_flower_tendril_thigmotropic_coil",
+      "name": "Passion-flower tendril thigmotropic coil",
+      "organism": "Passiflora caerulea (blue passion flower)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_passive_tonic_extensor_return_band",
+      "name": "Passive tonic extensor return band",
+      "organism": "Carausius morosus (Indian stick insect), middle leg extensor tibiae",
+      "status": "verified"
+    },
+    {
+      "id": "blk_peaucellier_straight_line_pinch_joint",
+      "name": "Peaucellier straight-line pinch joint",
+      "organism": "none surveyed (engineered straight-line linkage)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_peg_studded_dimpled_pad_face",
+      "name": "Peg-studded dimpled pad face",
+      "organism": "Tree frog (Litoria caerulea) pad epidermis; keratin nanopillar coat of rock frog Sphaerodactylus parvus",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pentagon_tile_defects_close_curved_skins",
+      "name": "Pentagon tile defects close curved skins",
+      "organism": "Ostracioidea (boxfishes, cowfishes, trunkfishes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_perching_claw_hook_form_closure",
+      "name": "Perching claw hook form closure",
+      "organism": "Aves (perching birds, Passeriformes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_peristaltic_dual_anchor_segment_chain",
+      "name": "Peristaltic dual-anchor segment chain",
+      "organism": "Annelida (earthworms and polychaetes; Lumbricus terrestris, Thoracophelia mucronata)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_phalangeal_collateral_ligament_joint",
+      "name": "Phalangeal collateral ligament joint stiffness",
+      "organism": "Homo sapiens (human finger MCP and interphalangeal joints)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pivoting_sheet_clamp_grid_for_draping",
+      "name": "Pivoting sheet-clamp grid for draping",
+      "organism": "none stated (woven-fabric ply draping; no organism in the source)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_planetary_rolling_gear_polycentric_joint",
+      "name": "Planetary rolling-gear polycentric joint",
+      "organism": "Homo sapiens (tibiofemoral condyle rolling-sliding, J-shaped instantaneous-centre path)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_planetary_torque_split_to_two_joints",
+      "name": "Planetary torque split to two joints",
+      "organism": "Homo sapiens (upper limb, reduced to a three-pair six-muscle statics model)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_plankton_net_size_selective_retention",
+      "name": "Plankton net size-selective retention",
+      "organism": "Engrauris japonicus (Japanese anchovy) larvae in bongo and ring plankton nets",
+      "status": "verified"
+    },
+    {
+      "id": "blk_plantar_crochet_ring_of_hooked_setae",
+      "name": "Plantar crochet ring of hooked setae",
+      "organism": "Lepidoptera larvae (caterpillar abdominal proleg tip; measured in a Notodontidae larva)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_point_line_plane_cloth_oppositional",
+      "name": "Point-line-plane cloth oppositional grasp",
+      "organism": "Homo sapiens (human hand prehension, via Iberall's virtual fingers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_poppable_arc_groove_pin_joint",
+      "name": "Poppable arc-groove pin joint",
+      "organism": "Homo sapiens (human finger MCP/PIP hinge; ORCA anthropomorphic form factor)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_porcupine_quill_retrose_barb_array",
+      "name": "Porcupine quill retrose barb array",
+      "organism": "Erethizon dorsatum and Hystricidae (porcupines); barbed spine of a penetrating appendage",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pre_stretched_bilayer_self_coiling",
+      "name": "Pre-stretched bilayer self-coiling tendril",
+      "organism": "climbing-plant tendrils (Lagenaria siceraria bottle gourd, cucumber), mimicked as a device",
+      "status": "verified"
+    },
+    {
+      "id": "blk_predaceous_larval_grasping_maxilla_comb",
+      "name": "Predaceous larval grasping maxilla comb",
+      "organism": "Topomyia (Suaymyia) puehensis, 4th-instar larva (predaceous culicid)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_prehensile_tail_ventral_friction_pad",
+      "name": "Prehensile tail ventral friction pad",
+      "organism": "Ateles (spider monkey)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_preloaded_scissor_grip_pads",
+      "name": "Preloaded scissor grip pads",
+      "organism": "none (pure mechanical scissor frame; this seed returned no biological source)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pressure_balanced_compliant_hinge",
+      "name": "Pressure-balanced compliant hinge",
+      "organism": "none (engineered fluid-loaded flexure hinge, Nijssen et al.)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pressure_stiffened_self_supporting_stem",
+      "name": "Pressure-stiffened self-supporting stem",
+      "organism": "Herbaceous stems, petioles and coleoptiles (turgor-stiffened axes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pressurized_thin_shell_incompressible",
+      "name": "Pressurized thin shell, incompressible core",
+      "organism": "Manduca sexta (tobacco hornworm) larva",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pretensioned_tension_only_spine_chain",
+      "name": "Pretensioned tension-only spine chain",
+      "organism": "Mammalia (quadruped vertebral column; ULTRA Spine / Laika models)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_primate_fingernail_leading_edge",
+      "name": "Primate fingernail leading edge",
+      "organism": "Primates (Haplorhini) - human/great-ape fingertip",
+      "status": "merged"
+    },
+    {
+      "id": "blk_primate_fingernail_scooping_edge",
+      "name": "Primate fingernail scooping edge",
+      "organism": "Hominidae (nail-bearing primate fingertips, including humans)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_primate_fingertip_rubber_contact_pad",
+      "name": "Primate fingertip rubber contact pad",
+      "organism": "Homo sapiens (fingertip digital pulp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_primate_friction_ridge_moisture_pad",
+      "name": "Primate friction-ridge moisture pad",
+      "organism": "Primates (Homo sapiens finger pads; same ridge skin in koalas)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_primate_mcp_two_axis_differential_joint",
+      "name": "Primate MCP two-axis differential joint",
+      "organism": "Homo sapiens (Primates) - finger metacarpophalangeal joint",
+      "status": "verified"
+    },
+    {
+      "id": "blk_printed_pre_coiled_bilayer_strip",
+      "name": "Printed pre-coiled bilayer strip",
+      "organism": "Serpentes (snake coiling, mimicked by Chen et al. 2025 ICSBot)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_proboscis_crescent_section_hydraulic",
+      "name": "Proboscis crescent-section hydraulic spring",
+      "organism": "Manduca sexta (tobacco hornworm) and other coilable-proboscis Lepidoptera",
+      "status": "verified"
+    },
+    {
+      "id": "blk_proleg_suction_cup_grip_array",
+      "name": "Proleg suction-cup grip array",
+      "organism": "Pieris brassicae and other lepidopteran larvae (caterpillars)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_propagating_bend_wave_to_the_tip",
+      "name": "Propagating bend wave to the tip",
+      "organism": "Octopus vulgaris / Octopus rubescens (coleoid cephalopod arms)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_protrusible_pentameric_lantern_jaw",
+      "name": "Protrusible pentameric lantern jaw",
+      "organism": "Echinoidea (regular sea urchins; Lytechinus variegatus, Echinometra mathaei)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_protrusible_radula_over_its_support",
+      "name": "Protrusible radula over its support",
+      "organism": "Gastropoda (snails and slugs) rasping feeding apparatus",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pulvinus_differential_thickness_leaf",
+      "name": "Pulvinus differential-thickness leaf hinge",
+      "organism": "Leaf pulvini of Fabaceae and Brassicaceae (e.g. Arabidopsis thaliana petiole, Mimosa leaflet base)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_pumping_lateral_grooved_bat_tongue",
+      "name": "Pumping lateral grooved bat tongue",
+      "organism": "Lonchophylla robusta and groove-tongued relatives (Lonchophyllinae: Lonchophylla, Lionycteris, Platalina, Xeronycteris)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_push_pull_multi_backbone_bending_segment",
+      "name": "Push-pull multi-backbone bending segment",
+      "organism": "Serpentes / vertebrate epaxial muscle bands (multi-backbone continuum robot analogue)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_quadruped_pantograph_four_bar_muscle",
+      "name": "Quadruped pantograph four-bar muscle pathway",
+      "organism": "Mammalian quadruped hindlimb (cat, as redrawn in Ruppert and Badri-Sproewitz 2019 fig. 2A)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_radial_expansion_burrow_anchor_2",
+      "name": "Radial-expansion burrow anchor",
+      "organism": "Lumbricus terrestris (common earthworm)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_radular_one_way_cloth_feed_slot",
+      "name": "Radular one-way cloth feed slot",
+      "organism": "Gastropoda (snail, slug and limpet radula ribbon on the odontophore)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ratchet_pawl_prosthetic_finger_lock",
+      "name": "Ratchet pawl prosthetic finger lock",
+      "organism": "None reported - engineered ratcheting lock in a body-powered underactuated prosthetic hand (the human hand is only the anthropomorphic template)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ratcheting_tendon_tensioning_spool",
+      "name": "Ratcheting tendon tensioning spool",
+      "organism": "none (robotic tendon winch; functional analog of an avian flexor tendon lock)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ratcheting_tether_cleat_for_pretension",
+      "name": "Ratcheting tether cleat for pretension",
+      "organism": "none in these sources (cable cleat; the nearest biological analogue is the avian digital tendon lock, blk_bird_tendon_lock)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_rate_selective_collateral_ligament",
+      "name": "Rate-selective collateral ligament rupture",
+      "organism": "Homo sapiens (finger proximal interphalangeal joint collateral ligament)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_re_entrant_auxetic_bending_shell",
+      "name": "Re-entrant auxetic bending shell",
+      "organism": "None in source — engineered negative-Poisson-ratio (auxetic) re-entrant honeycomb",
+      "status": "verified"
+    },
+    {
+      "id": "blk_reciprocal_finger_collateral_ligament",
+      "name": "Reciprocal finger collateral ligament pair",
+      "organism": "Homo sapiens (human finger metacarpophalangeal joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_reciprocal_sliding_ovipositor_valves",
+      "name": "Reciprocal sliding ovipositor valves",
+      "organism": "Diachasmimorpha longicaudata and other parasitoid wasps (Hymenoptera: Braconidae, Ichneumonidae, Chalcidoidea)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_reciprocating_segmented_insertion_probe",
+      "name": "Reciprocating segmented insertion probe",
+      "organism": "Parasitic wasps (Hymenoptera), mimicked by a multi-part robotic probe",
+      "status": "verified"
+    },
+    {
+      "id": "blk_recluse_looped_ribbon_silk_pile",
+      "name": "Recluse looped ribbon silk pile",
+      "organism": "Loxosceles spp. (recluse spiders), with a cribellate filistatid relative ('southern house spider') for comparison",
+      "status": "verified"
+    },
+    {
+      "id": "blk_rectilinear_wave_snake_body_chain",
+      "name": "Rectilinear wave snake body chain",
+      "organism": "Serpentes (snake body wall, rectilinear gait); discrete-link robot analogue",
+      "status": "verified"
+    },
+    {
+      "id": "blk_red_eared_slider_carapace_suture",
+      "name": "Red-eared slider carapace suture",
+      "organism": "Red-eared slider turtle (Trachemys scripta elegans), carapace sutures",
+      "status": "verified"
+    },
+    {
+      "id": "blk_reef_scraper_repeated_bite_edge",
+      "name": "Reef scraper repeated bite edge",
+      "organism": "Parrotfishes (Scarinae) and surgeonfishes (Acanthuridae) reef scrapers",
+      "status": "verified"
+    },
+    {
+      "id": "blk_regional_neck_flexibility_gradient",
+      "name": "Regional neck flexibility gradient",
+      "organism": "Aves (birds): Struthio camelus and Andalgalornis steulleti",
+      "status": "verified"
+    },
+    {
+      "id": "blk_regional_stiffening_patches_select",
+      "name": "Regional stiffening patches select joints",
+      "organism": "Lumbricus terrestris (earthworm) peristaltic body wall",
+      "status": "verified"
+    },
+    {
+      "id": "blk_regionalized_s_curve_cervical_pitch",
+      "name": "Regionalized S-curve cervical pitch chain",
+      "organism": "Aves (birds; owls, geese and ducks; sloths as the mammalian contrast)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_reinforced_hinge_phalange_hybrid_joint",
+      "name": "Reinforced hinge phalange hybrid joint",
+      "organism": "Homo sapiens (finger, rigid-phalanx and anisotropic soft-tissue coupling)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_remora_adaptive_suction_disc",
+      "name": "Remora adaptive suction disc",
+      "organism": "Echeneidae (remoras), e.g. Echeneis remora",
+      "status": "verified"
+    },
+    {
+      "id": "blk_remora_disc_lamella_slats",
+      "name": "Remora disc lamella slats",
+      "organism": "Remora fishes (Echeneidae, sharksuckers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_repeatable_stacked_continuum_module",
+      "name": "Repeatable stacked continuum module chain",
+      "organism": "Octopoda (octopus arm), per the octopus-inspired soft-arm lineage reviewed by Lin 2026",
+      "status": "verified"
+    },
+    {
+      "id": "blk_resilin_biased_one_way_vein_hinge",
+      "name": "Resilin-biased one-way vein hinge",
+      "organism": "Dermaptera (earwig hindwing veins)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_resilin_graded_bristle_socket",
+      "name": "Resilin-graded bristle socket",
+      "organism": "Ischnura elegans (blue-fronted damselfly)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_retractable_anti_buckling_sheath",
+      "name": "Retractable anti-buckling sheath",
+      "organism": "Braconid and ichneumonid parasitoid wasps (Hymenoptera)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_reversed_incline_papillae_band",
+      "name": "Reversed-incline papillae band",
+      "organism": "Rattus norvegicus (Wistar rat)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_revolute_zygapophyseal_shear_interlock",
+      "name": "Revolute zygapophyseal shear interlock",
+      "organism": "Patriofelis and Limnocyon (early placental mammals, Creodonta)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_rhombic_hollow_unit_cell_stack",
+      "name": "Rhombic hollow unit-cell stack",
+      "organism": "Hippocampus (seahorse tail); boxed hollow plate-stack analogue",
+      "status": "verified"
+    },
+    {
+      "id": "blk_robust_midshaft_with_slim_joint_ends",
+      "name": "Robust midshaft with slim joint ends",
+      "organism": "New World monkeys contrasting prehensile-tailed atelines and Cebus with small non-prehensile platyrrhines",
+      "status": "verified"
+    },
+    {
+      "id": "blk_roll_and_glide_carpal_wrist_axis",
+      "name": "Roll-and-glide carpal wrist axis",
+      "organism": "Homo sapiens (human radiocarpal and midcarpal joints)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_roller_drive_ball_socket_tube_base",
+      "name": "Roller-drive ball-socket tube base",
+      "organism": "None named by the sources - actuation head of handheld and modular concentric tube robots (engineering mechanism).",
+      "status": "verified"
+    },
+    {
+      "id": "blk_rolling_contact_flexure_knee_hinge",
+      "name": "Rolling-contact flexure knee hinge",
+      "organism": "Homo sapiens (human femorotibial knee); CORE/D-CORE compliant abstraction",
+      "status": "promoted"
+    },
+    {
+      "id": "blk_rolling_contact_joint_with_posture",
+      "name": "Rolling-contact joint with posture-dependent stiffness",
+      "organism": "Primates (human metacarpophalangeal condylar joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_root_tip_penetration_of_gaps",
+      "name": "Root tip penetration of gaps",
+      "organism": "Seed-plant root and shoot apices (root cap, coleoptile)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_rotational_layer_jamming_printed_finger",
+      "name": "Rotational layer jamming printed finger",
+      "organism": "No organism cited; the sandwich-jamming relative is sized to human IP and MCP finger joints",
+      "status": "verified"
+    },
+    {
+      "id": "blk_rubbing_palpation_rake_pad",
+      "name": "Rubbing palpation rake pad",
+      "organism": "Homo sapiens (human hand, active digital exploration)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ruminant_caudally_tilted_tongue_papillae",
+      "name": "Ruminant caudally tilted tongue papillae",
+      "organism": "Capra hircus (goat) and Ovis aries (sheep)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_ruminant_incisor_slit_ply_prehesion",
+      "name": "Ruminant incisor slit ply prehesion",
+      "organism": "Bos taurus and Ovis aries (cattle, sheep) prehesion apparatus",
+      "status": "verified"
+    },
+    {
+      "id": "blk_saddle_thumb_with_cable_crossed",
+      "name": "Saddle thumb with cable-crossed abduction",
+      "organism": "Homo sapiens / Primates (thumb carpometacarpal saddle joint)",
+      "status": "parked"
+    },
+    {
+      "id": "blk_sawtooth_tip_and_clasping_notch",
+      "name": "Sawtooth tip and clasping notch",
+      "organism": "Venturia canescens and Diachasmimorpha longicaudata (Hymenoptera: Ichneumonidae, Braconidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_scorpion_telotarsal_spinule_and_setae",
+      "name": "Scorpion telotarsal spinule and setae comb",
+      "organism": "Vaejovidae (vaejovid scorpions), third leg",
+      "status": "verified"
+    },
+    {
+      "id": "blk_scotch_yoke_spring_centred_wrist_mount",
+      "name": "Scotch-yoke spring-centred wrist mount",
+      "organism": "Vertebrate limb joint (human wrist); ligament elastic centring, abstracted",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sea_cucumber_dermal_cross_bridge_network",
+      "name": "Sea cucumber dermal cross-bridge network",
+      "organism": "Holothuria leucospilota and Stichopus chloronotus (sea cucumbers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sea_cucumber_dermal_fibril_sliding",
+      "name": "Sea cucumber dermal fibril sliding",
+      "organism": "Cucumaria frondosa and other Holothuroidea (sea cucumbers)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sea_cucumber_dermis_stress_relaxation",
+      "name": "Sea cucumber dermis stress relaxation",
+      "organism": "Holothuroidea (sea cucumbers, finite element model of the dermal microstructure)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sea_urchin_spine_field",
+      "name": "Sea urchin spine field",
+      "organism": "Echinoidea (sea urchins), e.g. Strongylocentrotus spp.",
+      "status": "verified"
+    },
+    {
+      "id": "blk_seahorse_square_ring_spiral_tail_chain",
+      "name": "Seahorse square-ring spiral tail chain",
+      "organism": "Hippocampus reidi (Reid's seahorse)",
+      "status": "parked"
+    },
+    {
+      "id": "blk_sector_angle_tuned_buckling_cascade",
+      "name": "Sector-angle tuned buckling cascade",
+      "organism": "None (programmable thin-shell buckling; the pattern is used in deployable booms and soft robotic spines)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_segment_latch_for_body_wrap_manipulation",
+      "name": "Segment latch for body wrap manipulation",
+      "organism": "Caterpillar (Lepidoptera larvae), abstracted in the O'Connor and Plecnik modular robot",
+      "status": "verified"
+    },
+    {
+      "id": "blk_segmental_pressure_latch_behind_the_tip",
+      "name": "Segmental pressure latch behind the tip",
+      "organism": "Maturing plant axes and sclerotizing arthropod cuticle (shape fixation just behind a growing front)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_self_cleaning_beetle_hairy_pad",
+      "name": "Self-cleaning beetle hairy pad",
+      "organism": "Gastrophysa viridula (green dock leaf beetle); compared with Carausius morosus (stick insect) smooth pad",
+      "status": "verified"
+    },
+    {
+      "id": "blk_self_cleaning_insect_tibial_comb_notch",
+      "name": "Self-cleaning insect tibial comb notch",
+      "organism": "Insecta forelegs (odonatan, dipteran, hymenopteran and hemipteran grooming combs)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_self_locking_leadscrew_finger_joint",
+      "name": "Self-locking leadscrew finger joint",
+      "organism": "None (engineered joint lock; functional analog of the avian digital tendon lock)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_self_locking_tendon_clutch_power_off",
+      "name": "Self-locking tendon-clutch power-off hold",
+      "organism": "None in source (engineering clutch; functional analogue of avian digital tendon lock)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_self_sensing_monolithic_flexure_finger",
+      "name": "Self-sensing monolithic flexure finger joint",
+      "organism": "none surveyed (engineered compliant hinge, no organism)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_self_sharpening_differential_wear",
+      "name": "Self-sharpening differential-wear mandible tip",
+      "organism": "Glossosoma boltoni (caddisfly larva, Trichoptera)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sensorised_soft_fingertip_dome",
+      "name": "Sensorised soft fingertip dome",
+      "organism": "Mammalia glabrous fingertip pad (mechanoreceptors, abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_septate_per_segment_hydrostatic_chambers",
+      "name": "Septate per-segment hydrostatic chambers",
+      "organism": "Lumbricus terrestris and other segmented annelids",
+      "status": "verified"
+    },
+    {
+      "id": "blk_series_bistable_arches_with_negative",
+      "name": "Series bistable arches with negative stiffness",
+      "organism": "none (engineered bistable wrist orthosis; abstracted from human wrist flexion/extension)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_series_elastic_tendon_tension_block",
+      "name": "Series-elastic tendon tension block",
+      "organism": "Homo sapiens (mammalian muscle-tendon unit: series elasticity in tendon and aponeurosis, with Golgi-tendon-organ style force feedback)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_serrate_cirral_setae_zipper",
+      "name": "Serrate cirral setae zipper",
+      "organism": "Amphibalanus improvisus (bay barnacle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_seven_axis_anthropomorphic_arm",
+      "name": "Seven-axis anthropomorphic arm sequencing",
+      "organism": "Homo sapiens / Primates (shoulder-elbow-wrist joint axis arrangement)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sharpness_limited_thin_sheet_cutting",
+      "name": "Sharpness-limited thin-sheet cutting edge",
+      "organism": "Atta cephalotes and Atta vollenweideri (leaf-cutter ants)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_shear_loaded_elastomer_pad_rcc_mount",
+      "name": "Shear-loaded elastomer pad RCC mount",
+      "organism": "none — engineered passive mount (seed s146 returned no biological hits)",
+      "status": "parked"
+    },
+    {
+      "id": "blk_shear_reading_elastomeric_skin_pad",
+      "name": "Shear-reading elastomeric skin pad",
+      "organism": "Homo sapiens (glabrous fingertip skin over the finger pulp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_shearing_skin_of_the_finger_pad",
+      "name": "Shearing skin of the finger pad",
+      "organism": "Homo sapiens (glabrous fingertip skin stretched over the pad pulp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_short_biased_tendon_working_window",
+      "name": "Short-biased tendon working window",
+      "organism": "Carausius morosus (Indian stick insect), middle leg femur-tibia joint",
+      "status": "verified"
+    },
+    {
+      "id": "blk_short_crossing_caudal_tendon_belts",
+      "name": "Short-crossing caudal tendon belts",
+      "organism": "Cebus apella, Alouatta, Lagothrix, Ateles (incl. Ateles geoffroyi stimulation study)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_silver_carp_fused_filtering_plate",
+      "name": "Silver carp fused filtering plate",
+      "organism": "Hypophthalmichthys molitrix (silver carp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_single_dof_four_bar_finger_linkage",
+      "name": "Single-DOF four-bar finger linkage",
+      "organism": "Homo sapiens (metacarpophalangeal-interphalangeal chain of the finger, replaced by rigid bars)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_single_occipital_condyle_aim_socket",
+      "name": "Single occipital condyle aim socket",
+      "organism": "Aves (birds; atlas-axis complex described in Gyps, Aegypius and Necrosyrtes vultures)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_single_servo_linkage_coupled_finger",
+      "name": "Single-servo linkage-coupled finger joints",
+      "organism": "none surveyed (engineered underactuated linkage; two-joint muscle action is the nearest abstraction)",
+      "status": "parked"
+    },
+    {
+      "id": "blk_slider_group_radial_anchor_by_mechanical",
+      "name": "Slider-group radial anchor by mechanical inflation",
+      "organism": "Parasitic wasps (Hymenoptera) reaching organ in a narrow bore; the inflator is a robotic analogue",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sliding_anchor_belt_torsion_spring",
+      "name": "Sliding-anchor belt torsion spring",
+      "organism": "Mammalia - limb muscle-tendon with task-changed compliance (abstracted; the source's stated biology is behavioural, that animals need variable stiffness for running, jumping, throwing and manipulation)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sliding_lantern_tooth_blade",
+      "name": "Sliding lantern tooth blade",
+      "organism": "Scaphechinus mirabilis (sand dollar); lantern teeth of Echinoidea",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sliding_spine_carrier_on_printed_spring",
+      "name": "Sliding spine carrier on printed spring",
+      "organism": "Insecta: tarsal spine fields on climbing leg tips (the source's model; no taxon named)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_slip_on_soft_fingertip_sleeve",
+      "name": "Slip-on soft fingertip sleeve",
+      "organism": "Homo sapiens (fingertip pulp pad beneath a stiff skin layer)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sloth_fluted_guard_hair_grooves",
+      "name": "Sloth fluted guard-hair grooves",
+      "organism": "Choloepus hoffmanni (two-toed sloth), contrasted with Bradypus (three-toed sloth)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sloth_forelimb_footpad_wipe",
+      "name": "Sloth forelimb footpad wipe",
+      "organism": "captive sloths (Bradypus and Choloepus; Meritt observations as reviewed by Gilmore et al.)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sloth_grooming_claw_rake",
+      "name": "Sloth grooming claw rake",
+      "organism": "Bradypus variegatus and Choloepus hoffmanni (three- and two-toed sloths)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sloth_hook_claw_passive_anchor",
+      "name": "Sloth hook-claw passive anchor",
+      "organism": "Bradypus variegatus (brown-throated three-toed sloth)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_snail_foot_transitional_adhesion_pad",
+      "name": "Snail foot transitional adhesion pad",
+      "organism": "Gastropoda (snail crawling foot), as abstracted into a robot",
+      "status": "verified"
+    },
+    {
+      "id": "blk_snail_jaw_and_radula_rasp_pair",
+      "name": "Snail jaw and radula rasp pair",
+      "organism": "Bulinus truncatus (freshwater bulinid snail, Heterobranchia)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_snake_bite_and_hold_dual_grip",
+      "name": "Snake bite-and-hold dual grip",
+      "organism": "Lampropeltis getula (eastern kingsnake)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_snake_constriction_coil_loops",
+      "name": "Snake constriction coil loops",
+      "organism": "Serpentes (gopher snake Pituophis melanoleucus, kingsnake Lampropeltis getula, pythons)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_snake_hollow_canal_vertebral_chain",
+      "name": "Snake hollow-canal vertebral chain",
+      "organism": "Serpentes (snakes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_snake_overlapping_flake_low_friction",
+      "name": "Snake overlapping flake low-friction texture",
+      "organism": "Serpentes (snakes), imbricate cutaneous flake layers",
+      "status": "verified"
+    },
+    {
+      "id": "blk_soft_fingertip_pulp_thin_sheet_pinch",
+      "name": "Soft fingertip pulp thin-sheet pinch",
+      "organism": "Homo sapiens (human fingertip pulp and distal finger joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_soft_mouth_part_swept_area_reach",
+      "name": "Soft mouth-part swept-area reach extension",
+      "organism": "Giraffa camelopardalis (giraffe) and Loxodonta africana (African elephant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_soft_particle_bed_wraps_then_jams",
+      "name": "Soft-particle bed wraps then jams",
+      "organism": "None claimed by the source - granular jamming media (a mixture of soft and rigid beads). Any analogy to a sediment-filled invertebrate hydrostat is mine and is flagged",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spatulate_setal_sole_for_rod_grip",
+      "name": "Spatulate setal sole for rod grip",
+      "organism": "Monochamus alternatus (Japanese pine sawyer beetle, Cerambycidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spider_monkey_prehensile_tail_chain",
+      "name": "Spider monkey prehensile tail chain",
+      "organism": "Ateles (spider monkey; A. hybridus, A. belzebuth, A. geoffroyi vellerasus)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_spine_covered_gill_raker_one_way_rake",
+      "name": "Spine-covered gill raker one-way rake",
+      "organism": "Teleosts: Hoplias malabaricus, Serrasalmus maculatus (piscivores), Parapimelodus spp., Hypostomus commersonii, Clarias gariepinus",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spine_impact_click_release_indicator",
+      "name": "Spine-impact click release indicator",
+      "organism": "Elateridae (click beetles)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spinule_friction_on_shark_skin",
+      "name": "Spinule friction on shark skin",
+      "organism": "Remora fishes (Echeneidae), gripping rough host skin",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spiral_constricting_collar",
+      "name": "Spiral constricting collar",
+      "organism": "Serpentes trunk, elephant trunk and grapevine tendrils (spiral muscle systems, built as a coiled FREE by Singh et al. 2018)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spiral_fibre_accelerator_muscle_sleeve",
+      "name": "Spiral-fibre accelerator muscle sleeve",
+      "organism": "Chamaeleo (chameleonids)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spiral_spring_monolithic_compliant",
+      "name": "Spiral-spring monolithic compliant gripper",
+      "organism": "none named in source (bioinspired spiral spring; same logarithmic-spiral appendage archetype as octopus arm and elephant trunk)",
+      "status": "parked"
+    },
+    {
+      "id": "blk_spiral_variable_moment_arm_tendon_pulley",
+      "name": "Spiral variable moment-arm tendon pulley",
+      "organism": "Vertebrata - muscle-tendon wrapping a joint (abstracted; the source claims only that antagonistic nonlinear springs act 'similar to our muscles')",
+      "status": "verified"
+    },
+    {
+      "id": "blk_split_dorsal_valve_for_terebra_steering",
+      "name": "Split dorsal valve for terebra steering",
+      "organism": "Lariophagus distinguendus and other chalcidoid wasps; Venturia canescens (Hymenoptera: Pteromalidae, Ichneumonidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_split_tendon_chiasma_with_shared_sheath",
+      "name": "Split-tendon chiasma with shared sheath",
+      "organism": "Homo sapiens / Primates (finger flexor sheath)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_sponge_contractile_wringing_collar",
+      "name": "Sponge contractile wringing collar",
+      "organism": "Porifera (demosponges, e.g. Aplysina and verongiid sponges)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sponge_tool_sheath_on_tapered_probe",
+      "name": "Sponge tool sheath on tapered probe",
+      "organism": "Tursiops aduncus (Shark Bay bottlenose dolphin)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spring_centred_wrist_with_unidirectional",
+      "name": "Spring-centred wrist with unidirectional step lock",
+      "organism": "Vertebrate forelimb (human wrist); grasp-phase impedance switching, abstracted",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spring_damped_tail_follow_roller_mount",
+      "name": "Spring-damped tail follow-roller mount",
+      "organism": "Arboreal quadrupeds: long mobile stabilising tails (the source's stated inspiration, no taxon named)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spring_pawl_with_cable_release",
+      "name": "Spring pawl with cable release",
+      "organism": "None in source: engineered pawl release; its biological counterpart is the bird flexor-tendon lock let go by an antagonist muscle",
+      "status": "verified"
+    },
+    {
+      "id": "blk_spring_return_single_tendon_wrist",
+      "name": "Spring-return single-tendon wrist",
+      "organism": "Homo sapiens (wrist abductor-adductor muscle pair with passive ligamentous return)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_spring_spaced_tendon_disc_stack",
+      "name": "Spring-spaced tendon disc stack",
+      "organism": "Homo sapiens (carpal stack / intervertebral disc-stack analogue)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_squirrel_claw_asperity_hook_lock",
+      "name": "Squirrel claw asperity hook lock",
+      "organism": "Sciurus carolinensis (eastern gray squirrel), on tree bark",
+      "status": "merged"
+    },
+    {
+      "id": "blk_squirrel_paw_pad_conforming_array",
+      "name": "Squirrel paw-pad conforming array",
+      "organism": "Epixerus ebii (African palm squirrel)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_stag_beetle_localized_snap_through",
+      "name": "Stag beetle localized snap-through",
+      "organism": "Lucanus cervus (European stag beetle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_stemapod_rear_tripod_prop",
+      "name": "Stemapod rear tripod prop",
+      "organism": "Notodontidae larvae (prominent moths; fossil Electronotodonta jimmilleri and its Neotropical relative Phaeochlaena)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_stiffness_graded_ovipositor_shaft",
+      "name": "Stiffness-graded ovipositor shaft",
+      "organism": "Agaonidae fig wasps and braconid Diachasmimorpha longicaudata (Hymenoptera)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_stiffness_switchable_hooked_skin",
+      "name": "Stiffness-switchable hooked skin friction pad",
+      "organism": "Monacanthidae (filefish) skin hook-spines; burr analogues Galium aparine and Xanthium sp.",
+      "status": "verified"
+    },
+    {
+      "id": "blk_stiffness_tunable_palpating_fingertip",
+      "name": "Stiffness-tunable palpating fingertip pad",
+      "organism": "Homo sapiens (fingertip pulp and dermis over the distal phalanx)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_strain_stiffening_series_elastic_tendon",
+      "name": "Strain-stiffening series elastic tendon",
+      "organism": "Carausius morosus (Indian stick insect), middle leg extensor tibiae",
+      "status": "verified"
+    },
+    {
+      "id": "blk_substrate_anvil_wedge_grasp_of_limp",
+      "name": "Substrate-anvil wedge grasp of limp sheets",
+      "organism": "Homo sapiens (bracing a sheet against the environment while pinching)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_sucker_face_rolled_into_contact",
+      "name": "Sucker face rolled into contact",
+      "organism": "Octopus vulgaris / Octopus bimaculoides arms",
+      "status": "verified"
+    },
+    {
+      "id": "blk_supertendon_tendon_interconnection",
+      "name": "Supertendon tendon-interconnection coupling",
+      "organism": "Homo sapiens (extrinsic finger flexors/extensors; Benjamin's 'supertendon' collection of connected tendons)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_suspended_tubercle_tensegrity_wrist",
+      "name": "Suspended-tubercle tensegrity wrist joint",
+      "organism": "Homo sapiens (human radiocarpal joint); generalized vertebrate limb joint",
+      "status": "verified"
+    },
+    {
+      "id": "blk_swelling_pressurized_nucleus_core_joint",
+      "name": "Swelling-pressurized nucleus core joint",
+      "organism": "Mammalia (vertebrate intervertebral disc: human, rabbit, pig, mouse)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_syngnathid_caudal_spine_sliding_joint",
+      "name": "Syngnathid caudal-spine sliding joint",
+      "organism": "Syngnathidae (seahorses, pipehorses, pipefishes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_t_slot_extender_with_keyed_lock",
+      "name": "T-slot extender with keyed lock",
+      "organism": "None - printed adjustability hardware bridging the split palm of an e-NABLE body-powered hand",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tapered_backbone_curling_to_log_spiral",
+      "name": "Tapered backbone curling to log spiral",
+      "organism": "Octopoda (octopus arm), via the log-spiral curled-arm design cited as ref. [9] by Hansen 2026",
+      "status": "merged"
+    },
+    {
+      "id": "blk_tapered_rooted_hair_bristle_array",
+      "name": "Tapered rooted hair-bristle array",
+      "organism": "Mammalia (hair coat shafts); arthropod setae as the closer gripper analogue",
+      "status": "merged"
+    },
+    {
+      "id": "blk_tarsal_chain_with_torsion_spring_return",
+      "name": "Tarsal chain with torsion-spring return",
+      "organism": "Coleoptera (beetle tarsal chain)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_teleost_filiform_gill_raker_filter_comb",
+      "name": "Teleost filiform gill-raker filter comb",
+      "organism": "Parapimelodus valenciennis, P. nigribarbis (planktivorous catfish), Hypostomus commersonii (detritivorous loricariid), Iheringichthys labrosus (benthophagous catfish)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_teleost_jaw_four_bar_linkage",
+      "name": "Teleost jaw four-bar linkage",
+      "organism": "Teleostei (ray-finned fishes, perciform feeding apparatus)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_teleost_jaws_scoop_pinch_from_substrate",
+      "name": "Teleost jaws scoop-pinch from substrate",
+      "organism": "Actinopterygii (teleost fish mouth; benthic generalist feeder)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tendon_bending_segment_with_liftable",
+      "name": "Tendon bending segment with liftable prolegs",
+      "organism": "Caterpillar (Lepidoptera larvae), abstracted in the Shi and Scott crawling robot",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tendon_compressed_tongue_hydrostat",
+      "name": "Tendon-compressed tongue hydrostat column",
+      "organism": "Mammalian tongue (lingual muscular hydrostat)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tendon_routed_through_joint_centres",
+      "name": "Tendon routed through joint centres",
+      "organism": "Homo sapiens (finger flexor and extensor tendons crossing three joints)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tendon_slack_take_up_strain_stiffening",
+      "name": "Tendon slack take-up strain stiffening",
+      "organism": "Mammalian digital flexor tendon (human finger extrinsic tendons; positional versus energy-storing tendon types)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tendril_apical_touch_sensitivity",
+      "name": "Tendril apical touch-sensitivity gradient",
+      "organism": "Passiflora caerulea (blue passion flower) tendril",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tendril_chirality_transfer_twisted",
+      "name": "Tendril chirality-transfer twisted filament",
+      "organism": "Luffa cylindrica (towel gourd) tendrils; cucumber tendrils",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tendril_coil_spring_with_perversion",
+      "name": "Tendril coil spring with perversion",
+      "organism": "Passiflora discophora (climbing passion flower)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tendril_spring_buffered_tether",
+      "name": "Tendril spring buffered tether",
+      "organism": "climbing-plant tendrils (biomimicked as fused conductive yarn)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tensegrity_leg_knee_with_singular_lock",
+      "name": "Tensegrity leg knee with singular lock",
+      "organism": "Homo sapiens (human leg skeletal-muscular morphology)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tension_coiled_beam_with_knee_bend",
+      "name": "Tension-coiled beam with knee bend",
+      "organism": "Pieris canidia and other Lepidoptera (quasi-1D elastica model)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tensioned_hyoid_wrap_around_band",
+      "name": "Tensioned hyoid wrap-around band",
+      "organism": "Picidae (woodpeckers), elongated epibranchial horns of the hyoid apparatus",
+      "status": "verified"
+    },
+    {
+      "id": "blk_thickness_tapered_single_tendon_limb",
+      "name": "Thickness-tapered single-tendon limb",
+      "organism": "Tetrapoda (quadruped limb; SLOT names no species)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_thin_lipid_film_intermolecular_adhesion",
+      "name": "Thin lipid film intermolecular adhesion",
+      "organism": "Coccinella septempunctata (seven-spotted ladybird beetle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_three_row_carpal_tensegrity_wrist",
+      "name": "Three-row carpal tensegrity wrist",
+      "organism": "Homo sapiens (human carpus); mammalian intercalated carpal rows",
+      "status": "verified"
+    },
+    {
+      "id": "blk_three_zone_graded_particle_sieve",
+      "name": "Three-zone graded particle sieve",
+      "organism": "Camponotus rufifemur (carpenter ant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_thumb_abduction_palm_plane_scoop",
+      "name": "Thumb-abduction palm plane scoop",
+      "organism": "Homo sapiens (human thumb and palm)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_thumb_index_snap_pinch_fabric_cusp_grasp",
+      "name": "Thumb-index snap-pinch fabric cusp grasp",
+      "organism": "Homo sapiens (thumb-index finger pinch)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_thumb_index_snap_pinch_for_limp_sheets",
+      "name": "Thumb-index snap pinch for limp sheets",
+      "organism": "Homo sapiens (thumb-index finger pinch)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_thumb_saddle_cmc_opposition_joint",
+      "name": "Thumb saddle CMC opposition joint",
+      "organism": "Homo sapiens (primate thumb ray base)",
+      "status": "merged"
+    },
+    {
+      "id": "blk_tile_boundary_crack_arrest",
+      "name": "Tile-boundary crack arrest",
+      "organism": "Ostracioidea (boxfishes, cowfishes, trunkfishes)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tilted_vertebral_borders_precurve_the",
+      "name": "Tilted vertebral borders precurve the chain",
+      "organism": "Hippocampus and pipehorses (Syngnathidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tip_eversion_growth_of_vine_shoots",
+      "name": "Tip eversion growth of vine shoots",
+      "organism": "Climbing seed-plant shoot tips (vine stems, coleoptiles)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tongue_hydrostat_imprint_pad",
+      "name": "Tongue hydrostat imprint pad",
+      "organism": "Mammalia tongue (muscular hydrostat, e.g. human/pig)",
+      "status": "rejected"
+    },
+    {
+      "id": "blk_tongue_micropapillae_friction_carpet",
+      "name": "Tongue micropapillae friction carpet",
+      "organism": "Homo sapiens (human) tongue dorsum, with a biomimetic silicone replica",
+      "status": "verified"
+    },
+    {
+      "id": "blk_torrent_frog_toe_pad_drainage_channels",
+      "name": "Torrent frog toe-pad drainage channels",
+      "organism": "Staurois guttatus (Black-spotted rock frog, torrent frog)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_torrent_frog_ventral_skin_contact_pad",
+      "name": "Torrent frog ventral skin contact pad",
+      "organism": "Staurois guttatus (torrent frog), compared with Rhacophorus pardalis (harlequin tree frog)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_torsion_spring_passive_joint_return",
+      "name": "Torsion-spring passive joint return",
+      "organism": "Homo sapiens (finger extensor apparatus and joint-capsule elasticity, abstracted as per-joint torsion springs)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_transverse_ring_stack_with_trabeculae",
+      "name": "Transverse ring stack with trabeculae",
+      "organism": "Octopus arm musculature (O. rubescens histology, O. vulgaris force-length data)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_trap_jaw_ant_latched_spring_strike",
+      "name": "Trap-jaw ant latched spring strike",
+      "organism": "Odontomachus spp. (trap-jaw ant)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tree_frog_hexagonal_drainage_pad",
+      "name": "Tree frog hexagonal drainage pad",
+      "organism": "Tree frogs and rock frogs (Hylidae; SEM example rock frog Sphaerodactylus parvus / Staurois parvus)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tree_frog_hexagonal_toe_pad_cells",
+      "name": "Tree frog hexagonal toe pad cells",
+      "organism": "Litoria caerulea (White's tree frog); convergent pads in Hylidae, Rhacophoridae, Microhylidae and Dendrobatidae",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tree_frog_wet_capillary_toe_pad",
+      "name": "Tree-frog wet capillary toe pad",
+      "organism": "Rhacophoridae/Hylidae (tree frogs) and Dytiscidae (predaceous diving beetles), as grouped with octopus, leech, snail and gecko pads in the source",
+      "status": "verified"
+    },
+    {
+      "id": "blk_triangulated_torsion_resistant_strain",
+      "name": "Triangulated torsion-resistant strain-limiting skeleton",
+      "organism": "None named in source — geometry taken from compliant-mechanism triangulated beams (Good et al. 2023); robot-derived card",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tube_foot_attach_pull_switch_stepping",
+      "name": "Tube-foot attach-pull-switch stepping gait",
+      "organism": "Asteroidea (starfish) locomotion gait; biomimetic stick-slip actuator",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tube_foot_crossed_helical_fibre_sleeve",
+      "name": "Tube-foot crossed-helical fibre sleeve",
+      "organism": "Paracentrotus lividus (sea urchin) and Marthasterias glacialis (starfish) tube feet",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tunable_gill_slit_crossflow_chamber",
+      "name": "Tunable gill-slit crossflow chamber",
+      "organism": "Mobulidae (devil rays, Manta and Mobula); whale, basking and megamouth sharks; Oreochromis aureus (tilapia)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_tuned_series_elastic_leg_compliance",
+      "name": "Tuned series-elastic leg compliance",
+      "organism": "Phyllium (false stick insect) jumping legs; flea catapult as the second inspiration",
+      "status": "verified"
+    },
+    {
+      "id": "blk_turtle_neck_folding_kink_joint",
+      "name": "Turtle neck-folding kink joint",
+      "organism": "Pleurodira and Cryptodira (side-necked and hidden-necked turtles)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_twin_galeae_zip_seam_interlock",
+      "name": "Twin galeae zip seam interlock",
+      "organism": "Lepidoptera (butterflies and moths)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_twining_around_an_external_support",
+      "name": "Twining around an external support",
+      "organism": "Twining vines and climbing stems around a host axis",
+      "status": "verified"
+    },
+    {
+      "id": "blk_twining_stem_differential_growth_helix",
+      "name": "Twining-stem differential growth helix",
+      "organism": "twining plant stems; Orchidaceae petals (Dendrobium helix, Pancratium maritimum)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_twining_vine_helical_stem_wrap",
+      "name": "Twining vine helical stem wrap",
+      "organism": "Twining angiosperm vines (Convolvulaceae / morning-glory and hop type); organism not named by the available source",
+      "status": "verified"
+    },
+    {
+      "id": "blk_twist_stored_into_a_helical_wrap",
+      "name": "Twist stored into a helical wrap",
+      "organism": "Octopus arms (modelled from O. rubescens imaging and behaviour)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_twist_to_wrap_inextensible_fabric_sleeve",
+      "name": "Twist-to-wrap inextensible fabric sleeve",
+      "organism": "none stated (motor-driven fabric tube; twist coiling of plant tendrils is my analogy, not the source's claim)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_twist_wrap_around_the_finger",
+      "name": "Twist-wrap around the finger",
+      "organism": "Homo sapiens (human finger pair plus a freely rotating wrist; the source states twist grasping is similar to the working of a human hand)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_twisted_string_tendon_muscle",
+      "name": "Twisted string tendon muscle",
+      "organism": "Vertebrata skeletal muscle-tendon unit (abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_two_layer_dermis_stiffness_segregation",
+      "name": "Two-layer dermis stiffness segregation",
+      "organism": "Cucumaria frondosa (frondose sea cucumber)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_uniform_caudal_extensor_and_flexor_mass",
+      "name": "Uniform caudal extensor and flexor mass",
+      "organism": "Cebus apella and Atelidae (Ateles paniscus and A. geoffroyi, Alouatta palliata and A. seniculus, Lagothrix lagotricha), contrasted with non-prehensile-tailed primates",
+      "status": "verified"
+    },
+    {
+      "id": "blk_urchin_spine_catch_apparatus_ligament",
+      "name": "Urchin spine catch apparatus ligament",
+      "organism": "Anthocidaris crassispina, Strongylocentrotus franciscanus, Diadema setosum (sea urchins)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_urchin_spine_joint_postural_lock",
+      "name": "Urchin spine joint postural lock",
+      "organism": "Diadema setosum (long-spined sea urchin)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_v_cleft_circumvertical_grasp_wrap",
+      "name": "V-cleft circumvertical grasp wrap",
+      "organism": "Arboreal primates (cleft between opposing digits, e.g. Cebidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_vacuole_chain_hydrostatic_notochord_rod",
+      "name": "Vacuole-chain hydrostatic notochord rod",
+      "organism": "Chordata (vertebrate notochord; embryonic notochordal cells studied in zebrafish)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_vacuum_jammed_interlocked_printed_fabric",
+      "name": "Vacuum-jammed interlocked printed fabric palm",
+      "organism": "none stated (interlocked non-convex elements; I compare it to overlapping scale armour, the source does not)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_venus_flytrap_bistable_snapping_lobe",
+      "name": "Venus flytrap bistable snapping lobe",
+      "organism": "Dionaea muscipula (Venus flytrap)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_vertebral_axial_twist_rotator",
+      "name": "Vertebral axial twist rotator",
+      "organism": "Mammalia (quadruped trunk rotation; Laika spine)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_vertebrate_joint_cartilage_layering",
+      "name": "Vertebrate joint cartilage layering",
+      "organism": "Vertebrata (synovial limb joints, abstracted)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_visceral_arch_slit_sieve",
+      "name": "Visceral-arch slit sieve",
+      "organism": "Gadus morhua (Atlantic cod) larvae, 7-24 days post-hatch",
+      "status": "verified"
+    },
+    {
+      "id": "blk_volar_plate_tethered_glide_stop",
+      "name": "Volar plate tethered glide stop",
+      "organism": "Homo sapiens (human finger, proximal interphalangeal joint)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_vortex_channeling_silver_carp_plate_face",
+      "name": "Vortex-channeling silver carp plate face",
+      "organism": "Hypophthalmichthys molitrix (silver carp); compared with Aristichthys nobilis (bighead carp)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_wasp_ovipositor_reciprocating_three",
+      "name": "Wasp ovipositor reciprocating three-valve gait",
+      "organism": "Parasitic wasps (Hymenoptera; species not named by these sources)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_wear_graded_keratin_tongue_skin",
+      "name": "Wear-graded keratin tongue skin",
+      "organism": "Capra hircus (goat) and Ovis aries (sheep)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_wear_tolerant_bee_setal_brush",
+      "name": "Wear-tolerant bee setal brush",
+      "organism": "Apis mellifera (western honey bee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_weaver_beak_knot_loop_strand_anchor",
+      "name": "Weaver beak knot-loop strand anchor",
+      "organism": "Ploceus spp. (African weavers, incl. Ploceus velatus, village weaver)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_weaver_starter_knot_hitch_ring",
+      "name": "Weaver starter-knot hitch ring",
+      "organism": "Ploceus spp. (weaverbirds, Ploceidae)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_wet_softened_wear_resistant_cuticle_skin",
+      "name": "Wet-softened wear-resistant cuticle skin",
+      "organism": "Atta cephalotes (leaf-cutter ant), Megachile ligniseca (leaf-cutter bee), Gromphadorhina portantosa (Madagascan hissing cockroach)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_wet_tamped_pollen_load_cohesion",
+      "name": "Wet-tamped pollen load cohesion",
+      "organism": "Apis mellifera (western honey bee)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_whiffletree_tendon_differential",
+      "name": "Whiffletree tendon differential",
+      "organism": "Homo sapiens (human four-finger flexor synergy, engineering abstraction)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_woodpecker_elongated_hyoid_tongue_probe",
+      "name": "Woodpecker elongated hyoid tongue probe",
+      "organism": "Melanerpes formicivorus (acorn woodpecker), family Picidae",
+      "status": "verified"
+    },
+    {
+      "id": "blk_woven_wall_clay_plastering_charge",
+      "name": "Woven-wall clay plastering charge",
+      "organism": "Ploceus philippinus (Baya Weaver)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_wrist_to_finger_tenodesis_coupling",
+      "name": "Wrist-to-finger tenodesis coupling",
+      "organism": "Homo sapiens / Primates (human hand)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_yak_dished_sole_rim_and_ball",
+      "name": "Yak dished sole rim and ball",
+      "organism": "Bos grunniens (domestic yak)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_yield_set_kirigami_metal_finger",
+      "name": "Yield-set kirigami metal finger",
+      "organism": "none (engineering: plastically yielded aluminium kirigami constraint layer)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_yoshimura_hexagonal_facet_bellows_sleeve",
+      "name": "Yoshimura hexagonal-facet bellows sleeve",
+      "organism": "none - rigid-origami pattern (Yoshimura variant); no biological structure is claimed by the source",
+      "status": "verified"
+    },
+    {
+      "id": "blk_yucca_marginal_spiral_filaments",
+      "name": "Yucca marginal spiral filaments",
+      "organism": "Yucca filamentosa (Adam's needle)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_zero_gap_overlapping_mortise_fingertips",
+      "name": "Zero-gap overlapping mortise fingertips",
+      "organism": "none (mortise-and-tenon joint geometry used by the source for two flat wedge fingertips; no biological mechanism)",
+      "status": "verified"
+    },
+    {
+      "id": "blk_zoned_directional_tarsal_pads",
+      "name": "Zoned directional tarsal pads",
+      "organism": "Coleoptera (beetles with three fibrillar tarsal adhesive pads per leg; ladybird and leaf beetle corroboration)",
+      "status": "verified"
+    }
+  ]
+}

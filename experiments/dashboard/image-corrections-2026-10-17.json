@@ -1,0 +1,2142 @@
+{
+ "block:blk_abducting_finger_root_hinge": {
+  "query": "Metacarpophalangeal joint",
+  "reason": "Search landed on 'Outline of human anatomy'; the card is about the MCP joint"
+ },
+ "block:blk_advancing_radular_tooth_row_ribbon": {
+  "query": "Patella vulgata",
+  "reason": "Image shown: no, so verdict is missing despite correct article topic."
+ },
+ "block:blk_air_entrapping_underwater_mushroom_array": {
+  "query": "Chrysomelidae",
+  "reason": "No article found for the long search term; image not shown."
+ },
+ "block:blk_ammonite_hierarchical_fractal_suture": {
+  "query": "Ammonite",
+  "reason": "The card specifies Ammonites, but the article is for the entire class Cephalopoda, which is too broad."
+ },
+ "block:blk_angled_fin_ray_strut_friction_lock": {
+  "query": "Fish fin",
+  "reason": "Chimaera is a cartilaginous fish without fin rays; the card is about ray-finned fish fin rays"
+ },
+ "block:blk_annular_ligament_tendon_guides": {
+  "query": "Prehensile tail",
+  "reason": "New World monkey is broad; the card is about tendon guides in the prehensile tail ('Annular ligament' would hit the forearm ligament)"
+ },
+ "block:blk_annular_pulley_tendon_trochlea": {
+  "query": "Tendon sheath",
+  "reason": "Cephalopod has nothing to do with the finger flexor sheath"
+ },
+ "block:blk_antagonist_muscle_co_contraction": {
+  "query": "Biceps",
+  "reason": "Spinal column is unrelated; an antagonistic muscle pair (biceps/triceps) shows the abstracted mechanism"
+ },
+ "block:blk_antagonistic_air_muscle_pairs_valve": {
+  "query": "Hand",
+  "reason": "Upper limb is broad; the source builds a humanoid hand"
+ },
+ "block:blk_antagonistic_bowden_cable_stiffness_co": {
+  "query": "Biceps",
+  "reason": "Spinal column for abstracted antagonistic muscle pairs; biceps/triceps is the textbook pair"
+ },
+ "block:blk_antagonistic_co_contraction_finger": {
+  "query": "Finger",
+  "reason": "The card focuses on finger flexor/extensor pairs and joint stiffening, but the 'Hand' article is too broad to specifically illustrate the antagonistic muscle pairs or finger joint mechanics."
+ },
+ "block:blk_antagonistic_flexor_extensor_co": {
+  "query": "Biceps",
+  "reason": "Upper limb for abstracted antagonistic muscle pairs; biceps/triceps is the textbook pair"
+ },
+ "block:blk_antagonistic_pre_curved_tube_probe": {
+  "query": "Snake skeleton",
+  "reason": "'Outline of robotics' without image; the analogue named is the snake spine"
+ },
+ "block:blk_antennal_cleaner_pass_through_comb": {
+  "query": "Ant",
+  "reason": "Hymenoptera is an order; the card names the antenna cleaner of ants and bees"
+ },
+ "block:blk_antennal_scrobe_retention_channel": {
+  "query": "Procryptocerus",
+  "reason": "The article 'Velvet ant' refers to Mutillidae (wingless wasps), not the ant genus Procryptocerus (Formicidae)."
+ },
+ "block:blk_apical_ratchet_of_inclined_needle_hairs": {
+  "query": "Trichome",
+  "reason": "Parenthetical 'Roridula, Rumex as traction pair' found nothing; the card is about apically directed needle hairs"
+ },
+ "block:blk_apodeme_integrated_joint_bearing_shell": {
+  "query": "Apodeme",
+  "reason": "The card is about the specific anatomical structure 'apodeme' within Arthropoda, but the article 'Insect' is too broad and does not focus on the internal cuticular structures."
+ },
+ "block:blk_arthropod_arthrodial_membrane_hinge": {
+  "query": "Arthropod exoskeleton",
+  "reason": "Arthropod is a phylum page; the card is about intersegmental membranes of the cuticle"
+ },
+ "block:blk_assembly_free_printed_tpu_finger_joints": {
+  "query": "Hand",
+  "reason": "The search term failed to find a relevant article, returning 'Shipworm' (a mollusk) instead of human hand anatomy."
+ },
+ "block:blk_avian_cervical_two_axis_condylar_joint": {
+  "query": "Bird anatomy",
+  "reason": "Owl is one bird; the card is about bird cervical vertebrae (Columba livia)"
+ },
+ "block:blk_avian_four_bar_gape_transmission": {
+  "query": "Cranial kinesis",
+  "reason": "Neognathae is a superorder page; the card is about the kinetic bird skull linkage"
+ },
+ "block:blk_backdrivable_low_ratio_joint_module": {
+  "query": "Synovial joint",
+  "reason": "No article found for the complex search term; image not shown."
+ },
+ "block:blk_balanced_two_tendon_stiffness_control": {
+  "query": "Finger flexor tendon",
+  "reason": "No article found for the complex search term; card is about a robotic mechanism abstracted from human anatomy."
+ },
+ "block:blk_baleen_horn_tube_lateral_bending": {
+  "query": "Baleen",
+  "reason": "The card covers baleen plates from multiple families (Balaenidae and Balaenopteridae), but the article is specific to the Bowhead whale, missing the broader context or other species like the fin whale."
+ },
+ "block:blk_barnacle_cirral_capture_net": {
+  "query": "Chthamalus fissus",
+  "reason": "The article is for Pollicipes polymerus (goose barnacle), not Chthamalus fissus (acorn barnacle) as specified in the card."
+ },
+ "block:blk_basally_anchored_multicuspid_scraping": {
+  "query": "Eurynotoidiidae",
+  "reason": "No image was found for the article 'Kichkassia'."
+ },
+ "block:blk_bat_fur_divaricate_hair_scales": {
+  "query": "Megabat",
+  "reason": "Pollination article; the card is about bat fur of flower-feeding bats"
+ },
+ "block:blk_bat_tongue_filiform_papillae_brush": {
+  "query": "Glossophaga soricina",
+  "reason": "The card specifies Glossophaga soricina (a species), but the search term 'Chiroptera' led to the general 'Bat' article, which is too broad to show the specific tongue papillae structure."
+ },
+ "block:blk_beach_shell_fingertip_rubbing_grain": {
+  "query": "Finger",
+  "reason": "The card is about the digital pulp pads (fingertips), but the article 'Thumb' is too broad and specific to one digit, not the general fingertip pad mechanism described."
+ },
+ "block:blk_bee_galeal_capillary_channel": {
+  "query": "Insect mouthparts",
+  "reason": "Honey bee photo is right animal but the card is about the galeal capillary channel of the mouthparts"
+ },
+ "block:blk_bee_labellum_bristled_scoop_tip": {
+  "query": "Insect mouthparts",
+  "reason": "Honey bee photo; the card is about the bristled glossa tip ('Labellum' would hit the orchid or fly page)"
+ },
+ "block:blk_bee_louse_comb_toothed_claw": {
+  "query": "Braula coeca",
+  "reason": "Hippoboscidae is a different fly family (louse flies), not Braulidae (bee lice)."
+ },
+ "block:blk_beetle_joint_hairy_brush_sweeper": {
+  "query": "Pachnoda marginata",
+  "reason": "The article 'Pedinorrhina cinctuta' is a different beetle species than the card's organism 'Pachnoda marginata'."
+ },
+ "block:blk_bend_and_shorten_cable_joint_column": {
+  "query": "Octopus",
+  "reason": "The search term 'analogy proposed by this scout' led to 'Newcomb's problem', a game theory paradox, which is unrelated to the biological organisms (Octopoda/Elephantidae) or the mechanism."
+ },
+ "block:blk_bill_tip_mechanosensory_probe_window": {
+  "query": "Bill-tip organ",
+  "reason": "The card is about a specific sensory organ (bill-tip mechanosensory probe window) in birds, but the article 'Bird' is too broad and likely shows a generic bird, not the specific organ or its microscopic structure."
+ },
+ "block:blk_biofilm_lodges_in_print_corrugation": {
+  "query": "Streptococcus mutans",
+  "reason": "The article 'Anilingus' is a sexual act, not the bacterium Streptococcus mutans or an oral bacterium in the microbiological sense."
+ },
+ "block:blk_bistable_mid_wing_four_plate_node": {
+  "query": "Earwig",
+  "reason": "The card specifies Dermaptera (earwigs), but the article 'Insect wing' is a general overview of insect wings, not specific to earwigs or their unique folding mechanism."
+ },
+ "block:blk_bistable_snap_through_dome_foot": {
+  "query": "Tube feet",
+  "reason": "Starfish photo; the card is about the sea-star podium (tube foot)"
+ },
+ "block:blk_bivalve_laterofrontal_cirri_paddle": {
+  "query": "Mytilus edulis",
+  "reason": "The search term was malformed, leading to an unrelated article about fossils in the Posidonia Shale instead of the mussel Mytilus edulis."
+ },
+ "block:blk_body_mass_scaled_plantar_pad_depth": {
+  "query": "Heel",
+  "reason": "Achilles tendon is not the heel fat pad the card is about"
+ },
+ "block:blk_branch_angle_hook_kept_in_tension": {
+  "query": "Vine",
+  "reason": "Glossary of botanical terms without image; the card is about hook-climbing plants"
+ },
+ "block:blk_branched_setae_double_peel_release": {
+  "query": "Lily leaf beetle",
+  "reason": "Leaf beetle family page; Lilioceris lilii has its own illustrated page"
+ },
+ "block:blk_bristle_anchor_rings_in_a_bore": {
+  "query": "Earthworm",
+  "reason": "The card names Earthworm, but the search term 'Annelida' led to the broad phylum article 'Annelid', which is too general to show the specific organism."
+ },
+ "block:blk_bristle_seal_with_sliding_membrane_wiper": {
+  "query": "Pachnoda marginata",
+  "reason": "The article 'Pedinorrhina cinctuta' is a different beetle species, not the Pachnoda marginata named in the card."
+ },
+ "block:blk_buckling_planta_adaptive_finger": {
+  "query": "Proleg",
+  "reason": "Lepidoptera order page; the card is about the caterpillar proleg"
+ },
+ "block:blk_cable_tensioned_rolling_contact_joint": {
+  "query": "Knee",
+  "reason": "Dry suit is unrelated; the card is about the human knee"
+ },
+ "block:blk_cable_wraps_over_phalangeal_pulley": {
+  "query": "Tendon sheath",
+  "reason": "Interphalangeal joints page; the card is about the annular pulleys of the flexor sheath ('Flexor retinaculum' is the wrist)"
+ },
+ "block:blk_caddisfly_granular_case_armour": {
+  "query": "Caddisfly",
+  "reason": "The article 'Filter feeder' is a general ecological concept, not the specific organism (caddisfly larvae) or its case-building mechanism."
+ },
+ "block:blk_camouflage_brush_hairs_capturing_soil": {
+  "query": "Basicerotini",
+  "reason": "The card specifies tribes (Basicerotini, Stegomyrmecini) and genus (Cataglyphis) with unique camouflage/digging hairs, but 'Ant' is too broad to show these specific structures."
+ },
+ "block:blk_carpal_tunnel_retinacular_restraint": {
+  "query": "Carpal tunnel",
+  "reason": "The card is about the carpal tunnel retinaculum (a specific ligament/structure in the wrist), but the article 'Thumb' is a digit, not the retinaculum or the carpal tunnel itself."
+ },
+ "block:blk_carpal_tunnel_shared_flexor_tendon": {
+  "query": "Carpal tunnel",
+  "reason": "The card is about the carpal tunnel and flexor tendons, but the 'Hand' article is too broad and likely shows the whole hand rather than the specific internal anatomy."
+ },
+ "block:blk_carpal_tunnel_sheath_across_a_moving": {
+  "query": "Flexor retinaculum",
+  "reason": "The card is about the flexor retinaculum (carpal tunnel sheath), but the article 'Carpal bones' describes the skeletal bones, not the soft tissue structure."
+ },
+ "block:blk_carpal_tunnel_tendon_guide": {
+  "query": "Carpal tunnel",
+  "reason": "The article is about a medical condition (syndrome), not the anatomical structure itself."
+ },
+ "block:blk_cast_silicone_pad_in_printed_mould": {
+  "query": "Finger",
+  "reason": "The card is about the soft tissue pads (pulp/palmar), but the article 'Phalanx bone' is about the underlying bone, not the compliant pad itself."
+ },
+ "block:blk_cat_paw_pad_tendon_tethered_compartments": {
+  "query": "Paw",
+  "reason": "The card is about a specific anatomical feature (paw pad tendons), but the article 'Cat' is about the whole organism. A page on 'Paw' or 'Cat anatomy' would be more relevant."
+ },
+ "block:blk_center_of_rotation_tendon_routing_guide": {
+  "query": "Flexor digitorum profundus tendon",
+  "reason": "The card is about finger flexor tendons, but the article 'Foot' is about the lower limb, not the hand or finger anatomy."
+ },
+ "block:blk_chevron_ventral_flexor_anchor_rail": {
+  "query": "Primate tail",
+  "reason": "The card contrasts multiple genera (Ateles, Alouatta, Cebus) regarding tail anatomy; 'Howler monkey' only covers Alouatta, missing the broader comparison and specific anatomical focus."
+ },
+ "block:blk_chip_sizing_cusp_on_a_hollow_shaft": {
+  "query": "Xylotrechus quadripes",
+  "reason": "The article is about Bethylidae (a family of wasps), which is taxonomically unrelated to the Xylotrechus quadripes beetle named in the card."
+ },
+ "block:blk_chitin_fibre_tooth_socket_in_radular": {
+  "query": "Paludomidae",
+  "reason": "The article is about a lake (place), not the organism (Paludomidae) or the anatomical structure (radula/tooth socket)."
+ },
+ "block:blk_chitin_matrix_grit_anchoring_scaffold": {
+  "query": "Acanthopleura hirtosa",
+  "reason": "The article 'Biomineralization' is a general process topic, not the specific organism (Acanthopleura hirtosa) or its tooth structure."
+ },
+ "block:blk_chiton_magnetite_capped_self_sharpening": {
+  "query": "Acanthopleura hirtosa",
+  "reason": "The card specifies the species Acanthopleura hirtosa, but the article is for the general class Chiton, which is too broad."
+ },
+ "block:blk_chiton_radula_conveyor_belt_tooth_rows": {
+  "query": "Acanthopleura hirtosa",
+  "reason": "The card specifies the species Acanthopleura hirtosa, but the article 'Chiton' covers the entire class Polyplacophora, which is too broad."
+ },
+ "block:blk_cilia_tuft_active_entanglement": {
+  "query": "Cilia",
+  "reason": "Chaetognatha (arrow worms) are a specific phylum, not a general article on metazoan ciliary tufts or epithelia. The image likely shows an arrow worm, which is not representative of the general biological mechanism described."
+ },
+ "block:blk_circular_rib_base_fan_out_ring": {
+  "query": "Earwing hindwing",
+  "reason": "The card specifies the 'anal fan' of the hindwing, but the article 'Earwig' is about the whole insect, not the specific anatomical structure."
+ },
+ "block:blk_circumnutation_by_one_sided_growth": {
+  "query": "Phaseolus",
+  "reason": "The card specifies Phaseolus and Ipomoea, but the article 'Tendril' is a general anatomical term, not the specific organisms named."
+ },
+ "block:blk_claw_rim_with_soft_pad_synergy": {
+  "query": "Insect tarsus",
+  "reason": "Tricholepidion is a specific genus of silverfish, not a general article on insect tarsi, claws, or arolia. The image likely shows the animal, not the specific anatomical mechanism described."
+ },
+ "block:blk_climbing_stem_microspine_ratchet": {
+  "query": "Climbing plant",
+  "reason": "The card describes a specific plant mechanism (climbing stem microspines) but the organism is not named. The search term was invalid, leading to a generic 'Tropical rainforest' article which does not show the specific organism or organ."
+ },
+ "block:blk_clutch_spool_soft_synergy_drive": {
+  "query": "Grasp synergy",
+  "reason": "The card is about grasp synergies (multi-digit coordination), but 'Hand' is too broad and does not specifically illustrate the synergy mechanism or the abstracted concept."
+ },
+ "block:blk_coilable_twin_galea_proboscis_with_wall": {
+  "query": "Manduca sexta",
+  "reason": "The card focuses on the proboscis of specific moths (Manduca sexta, Riodinidae), but the article is for the entire order Lepidoptera, which is too broad."
+ },
+ "block:blk_collagen_fibril_aggregation_rigidifier": {
+  "query": "Nucleus pulposus",
+  "reason": "The article 'Ontogeny' is about developmental biology, not the specific tissue (nucleus pulposus) or organism mechanism described."
+ },
+ "block:blk_collectively_loaded_radular_tooth_rows": {
+  "query": "Radula",
+  "reason": "The card is about the radula (a specific organ), but the article 'Snail' is about the whole organism. A page on 'Radula' would show the specific structure."
+ },
+ "block:blk_colliding_bends_pin_a_joint": {
+  "query": "Octopus vulgaris",
+  "reason": "The search term 'O. vulgaris' was ambiguous and matched a mollusk (Antalis vulgaris) instead of the octopus (Octopus vulgaris)."
+ },
+ "block:blk_comb_toothed_mandible_rake": {
+  "query": "Vulcanolepas",
+  "reason": "No article found for 'vent stalked barnacle'."
+ },
+ "block:blk_compact_pivot_stephenson_ii_finger": {
+  "query": "Human hand",
+  "reason": "The card is about a specific linkage mechanism inspired by human grasping, but the article 'Hand' is too broad and does not show the specific mechanism or the 'four natural human grasping postures' concept directly."
+ },
+ "block:blk_compliant_insect_tarsal_wrist": {
+  "query": "Carausius morosus",
+  "reason": "Phasmatodea is the order, too broad for the specific species Carausius morosus named in the card."
+ },
+ "block:blk_compression_strain_bounded_grip_stop": {
+  "query": "Golgi tendon organ",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_concave_vertebral_centrum_socket_joint": {
+  "query": "Vertebral column",
+  "reason": "The card is about vertebral joints in the spine, but the article 'Fish fin' describes fins, not vertebrae or spinal anatomy."
+ },
+ "block:blk_concentric_sliding_spring_tongue_sheaths": {
+  "query": "Chamaeleo melleri",
+  "reason": "The card specifies Chamaeleo melleri and C. pardalis, but the search returned the general 'Chameleon' article, which is too broad for specific species."
+ },
+ "block:blk_conformed_vertebral_endplate_contact_pad": {
+  "query": "Vertebral endplate",
+  "reason": "The card is about a specific anatomical part (vertebral endplate), but the article 'Spinal column' is too broad (organ system level)."
+ },
+ "block:blk_constant_absolute_width_distal_chain": {
+  "query": "Ateles geoffroyi",
+  "reason": "The card focuses on specific prehensile-tailed platyrrhines (Ateles, Alouatta, Cebus), but the article 'New World monkey' is a broad family-level page, not specific to the named species or the tail mechanism."
+ },
+ "block:blk_constant_loop_rolling_contact_wire": {
+  "query": "Interphalangeal joints",
+  "reason": "The card is about finger joints (MCP, PIP, DIP) in the context of a robotic finger inspired by human anatomy. 'Joint dislocation' is a medical condition, not an anatomical structure or organism, and its lead image is unlikely to show the ph"
+ },
+ "block:blk_constant_rate_caudal_segment_taper": {
+  "query": "Prehensile tail",
+  "reason": "The card focuses on tail morphology in New World monkeys, but 'Primate' is a broad order-level article that does not specifically illustrate the caudal segment taper or prehensile tails."
+ },
+ "block:blk_contact_area_reading_adhesive_fingertip": {
+  "query": "Gecko",
+  "reason": "The card is about the biological gecko setal pad (Gekkonidae), but the article 'Synthetic setae' is about engineered biomimetic materials, not the organism."
+ },
+ "block:blk_corbicula_fringe_as_drain_and_size": {
+  "query": "Corbicula (bee)",
+  "reason": "The card describes the corbicula (pollen basket) fringe, a specific anatomical structure. The article 'Bumblebee' is about the organism (genus Bombus), not the specific organ, so the lead image likely shows the whole bee rather than the cor"
+ },
+ "block:blk_corbicula_pollen_basket_rim": {
+  "query": "Corbicula",
+  "reason": "The card is about the corbicula (pollen basket) structure common to corbiculate bees, but the article 'Stingless bee' is a specific taxon, not the general structure or the primary model organism (honeybee) usually associated with this term."
+ },
+ "block:blk_cotton_lint_fibre_seed_attachment": {
+  "query": "Gossypium",
+  "reason": "The article 'Agriculture in California' is about a region's farming, not the specific organism (Cotton/Gossypium) or its anatomical feature (lint fibre-seed attachment)."
+ },
+ "block:blk_coupled_90_degree_finger_reorientation": {
+  "query": "Thumb",
+  "reason": "The card focuses on human thumb-to-finger opposition; Chimpanzee is a related primate but not the specific organism (Homo sapiens) or the anatomical part (Thumb) named."
+ },
+ "block:blk_crab_cheliped_single_finger_grasp": {
+  "query": "Chela (anatomy)",
+  "reason": "The card focuses on the cheliped (claw) mechanism, but the article 'Crab' is a broad taxonomic group (infraorder) rather than the specific organ."
+ },
+ "block:blk_cribellate_silk_combing_rake": {
+  "query": "Cribellate spider",
+  "reason": "The card is about a specific spider organ (comb/rake) and lists species, but the article 'Cribellum' is about a different silk organ (the spinning plate), not the combing rake."
+ },
+ "block:blk_cross_layer_jamming_finger_body": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_crossed_helical_fibre_wrap_magic_angle": {
+  "query": "Lumbricus terrestris",
+  "reason": "No image shown; article is a concept, not the organism."
+ },
+ "block:blk_crossed_oblique_bands_of_octopus_arm": {
+  "query": "Octopoda",
+  "reason": "The article is about a specific species (Seven-arm octopus), not the general Octopoda order or the specific arm anatomy described."
+ },
+ "block:blk_crustacean_arthrodial_membrane_webbing": {
+  "query": "Arthrodial membrane",
+  "reason": "The card is about a specific anatomical feature (arthrodial membrane) in Crustacea, but the article 'Crustacean' is a broad taxonomic class, not the specific organ or tissue."
+ },
+ "block:blk_ctenidia_one_way_canal_conveyor": {
+  "query": "Venturia canescens",
+  "reason": "The card names a specific species (Venturia canescens) and family (Ichneumonidae), but the article is for the entire order Hymenoptera, which is too broad."
+ },
+ "block:blk_cup_moulding_breast_pressure_pad": {
+  "query": "Long-tailed tit",
+  "reason": "The card names specific families (finches, long-tailed tits, weavers) and describes a specific nest-building mechanism, but the article 'Passerine' is the order level, which is too broad."
+ },
+ "block:blk_current_limited_servo_grip_load_gate": {
+  "query": "Golgi tendon organ",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_curved_beam_instrumented_compliant": {
+  "query": "Finger",
+  "reason": "'Mitsubishi Magna' (a car) from 'fingertip pulp in series...'"
+ },
+ "block:blk_curved_rib_fin_ray_tpu_finger": {
+  "query": "Fin Ray effect",
+  "reason": "The card is about the Fin Ray effect in ray-finned fish, but the article 'Actinopterygii' is a broad taxonomic class (phylum-level equivalent in common parlance) rather than a specific organism or the specific fin structure. A more specific"
+ },
+ "block:blk_cuvierian_tubule_irreversible_stiffening": {
+  "query": "Holothuria forskali",
+  "reason": "The card specifies Holothuria forskali, but the search term 'sea cucumber' led to the general class article, which is too broad for a specific species mechanism."
+ },
+ "block:blk_damselfly_foretibial_flag_setae_comb": {
+  "query": "Ischnura elegans",
+  "reason": "The card specifies Ischnura elegans (blue-fronted damselfly), but the article found is for the blue-tailed damselfly (Ischnura elegans is often confused with or distinct from other Ischnura species, but 'Blue-tailed' usually refers to Ischn"
+ },
+ "block:blk_decoupled_parallel_two_axis_wrist": {
+  "query": "Wrist",
+  "reason": "No article found for the abstract search term; card is about human wrist joints."
+ },
+ "block:blk_decoupled_two_axis_cable_wrist": {
+  "query": "Wrist",
+  "reason": "The search term was nonsensical, leading to an unrelated article about a game theory problem instead of the human wrist anatomy."
+ },
+ "block:blk_dense_barbule_array_loses_water": {
+  "query": "Seaside sparrow",
+  "reason": "The article 'Protist' is about single-celled eukaryotes, completely unrelated to sparrows or feathers."
+ },
+ "block:blk_density_graded_rabbit_filiform_bristle": {
+  "query": "Tongue",
+  "reason": "The card is about a specific organ (filiform bristles/tongue papillae), but the article is about the whole animal."
+ },
+ "block:blk_dentate_claw_slot_for_soft_fibres": {
+  "query": "Chnootriba elaterii",
+  "reason": "The card focuses on specific beetle claws (Chnootriba, Chrysolina) and their interaction with trichomes. Coccinellidae is a family (ladybirds) and the lead image likely shows a whole ladybird, not the specific claw morphology or the non-dig"
+ },
+ "block:blk_dentate_claw_trap_for_plant_hairs": {
+  "query": "Harmonia axyridis",
+  "reason": "The card focuses on specific species (Harmonia axyridis, Chnootriba elaterii) and their claw morphology, but the article is the broad family Coccinellidae."
+ },
+ "block:blk_dermal_collagen_ply_laminae": {
+  "query": "Glabrous skin",
+  "reason": "The card is about dermal collagen structure in glabrous skin, but the article 'Finger' is about the digit as a whole, not the specific tissue layer or skin type."
+ },
+ "block:blk_dermal_papilla_interlocking_pad_skin": {
+  "query": "Epixerus ebii",
+  "reason": "No article found for the specific species and body part combination."
+ },
+ "block:blk_dermal_papilla_pad_to_frame_interlock": {
+  "query": "Dermal papilla",
+  "reason": "The card is about the dermal papilla junction in human fingertips, but 'Epidermis' is a broad tissue layer article, not the specific anatomical structure or pad."
+ },
+ "block:blk_dermatoglyphic_tail_tip_grip_pad": {
+  "query": "Prehensile tail",
+  "reason": "The card is about the dermatoglyphic tail-tip grip pad, a specific anatomical feature. The article 'Howler monkey' is about the organism (Alouatta), not the specific organ/body part (tail pad). While the organism is correct, the image will "
+ },
+ "block:blk_dermis_to_bone_tethered_piston_columns": {
+  "query": "Heel fat pad",
+  "reason": "The card is about the calcaneal heel fat pad, but the article found is the Achilles tendon, which is a different anatomical structure."
+ },
+ "block:blk_diameter_graded_bristle_sets_steer_by": {
+  "query": "Chaeta",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_differential_gear_force_switched_twist": {
+  "query": "Octopus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_digital_cushion_hemispherical_preload": {
+  "query": "Digital cushion",
+  "reason": "The card is about the digital cushion (an organ), but the article 'Horse' is about the whole organism. A specific anatomical page is needed."
+ },
+ "block:blk_direct_drive_servo_at_every_printed": {
+  "query": "Skeletal muscle",
+  "reason": "Human leg for an abstracted muscle across a joint"
+ },
+ "block:blk_directional_microprotrusion_particle": {
+  "query": "Pachnoda marginata",
+  "reason": "The article 'Pedinorrhina cinctuta' is a different beetle species, not the Pachnoda marginata named in the card."
+ },
+ "block:blk_distal_anchor_tendon_and_signal_corridor": {
+  "query": "Flexor digitorum profundus tendon",
+  "reason": "The card describes a specific anatomical relationship (flexor tendon, artery, nerve in digital sheath) applicable to fingers generally, not just the thumb. 'Thumb' is too specific and potentially misleading if the mechanism applies to other"
+ },
+ "block:blk_distal_first_curvature_saturation_in": {
+  "query": "Octopoda",
+  "reason": "Triskelion is a geometric symbol, not a biological organism or organ."
+ },
+ "block:blk_dog_pad_flared_height_profile": {
+  "query": "Dog paw",
+  "reason": "The card is about the dog paw pad (organ), but the article 'Dog' shows the whole animal, not the specific pad structure."
+ },
+ "block:blk_dorsal_and_ventral_oblique_tendon_bands": {
+  "query": "Elephant trunk",
+  "reason": "The card is about specific trunk muscle groups (tendons), but the article 'African elephant' is about the whole animal, not the specific organ or tissue."
+ },
+ "block:blk_dorsal_elastic_cord_finger_extensor": {
+  "query": "Extensor expansion",
+  "reason": "The card is about the specific extensor mechanism (dorsal band), but 'Finger' is too broad and likely shows a whole finger rather than the specific anatomical structure."
+ },
+ "block:blk_dorsal_fingertip_tendon_u_turn": {
+  "query": "Flexor digitorum profundus tendon",
+  "reason": "The card is about the flexor tendon and its insertion on the distal phalanx, but 'Phalanx bone' is a broad anatomical category page, not specific to the tendon mechanism."
+ },
+ "block:blk_double_rocker_finger_phalanx_chain": {
+  "query": "Finger",
+  "reason": "The article 'Palmar grasp reflex' describes a neonatal reflex, not the adult finger anatomy (phalanges/joints) specified in the card."
+ },
+ "block:blk_downward_oriented_prickle_hook_array": {
+  "query": "Rosa arvensis",
+  "reason": "No image shown; search term 'field rose' led to a list page."
+ },
+ "block:blk_dual_mode_graded_stiffness_pinch_tip": {
+  "query": "Pinch grip",
+  "reason": "The card focuses on the specific pinch mechanism involving the thumb and finger, but the article 'Hand' is too broad for this specific functional primitive."
+ },
+ "block:blk_dual_stiffness_fingertip_contact_shell": {
+  "query": "Finger",
+  "reason": "The card is about the fingertip pulp (soft tissue), but the article 'Phalanx bone' is about the underlying bone, which is too broad and misses the specific soft-tissue mechanism."
+ },
+ "block:blk_duck_tongue_median_groove_debris_channel": {
+  "query": "Duck tongue",
+  "reason": "The article 'Domestic duck' is about the whole animal, not the specific organ (tongue) or the median groove structure described in the card."
+ },
+ "block:blk_duck_tongue_papillae_filter_brush": {
+  "query": "Duck tongue",
+  "reason": "The card is about duck tongue papillae, but the article 'Domestic duck' is about the whole animal, not the specific organ."
+ },
+ "block:blk_duo_gland_switchable_adhesive_footprint": {
+  "query": "Asterias rubens",
+  "reason": "The article 'Sea the Stars' is about a racehorse, not the sea star organisms named in the card."
+ },
+ "block:blk_dwarf_chameleon_oversized_tongue": {
+  "query": "Chameleon tongue",
+  "reason": "The card focuses on the specific tongue apparatus of dwarf chameleons (e.g., Rhampholeon), but the article 'Chameleon' is too broad for the specific mechanism."
+ },
+ "block:blk_earthworm_retrorse_setae_band": {
+  "query": "Lumbricus terrestris",
+  "reason": "The card names the species Lumbricus terrestris, but the search term 'Annelida' led to the broad phylum article, which is too general to show the specific organism or its setae."
+ },
+ "block:blk_echinoderm_joint_catch_ligament": {
+  "query": "Echinoderm",
+  "reason": "The card covers joint catch ligaments in three distinct echinoderm classes (Echinoidea, Crinoidea, Ophiuroidea). The article 'Sea urchin' only covers one of these groups, making it too broad/partial for the specific multi-organism mechanism"
+ },
+ "block:blk_elastic_ligament_joint_regularization": {
+  "query": "Nuchal ligament",
+  "reason": "The card describes specific elastic ligaments (nuchal/supraspinous) in mammals, but 'Arm' is a broad body region and does not show these specific structures."
+ },
+ "block:blk_elastomeric_phalanx_friction_pad": {
+  "query": "Finger",
+  "reason": "The card is about the soft tissue friction pad (digital pulp), but the article 'Phalanx bone' describes the skeletal structure, not the organ/tissue."
+ },
+ "block:blk_electrically_gated_active_hook_seam": {
+  "query": null,
+  "reason": "Denisovan (hominin) for unnamed micro hooks; no organism named, show no image"
+ },
+ "block:blk_elephant_predigit_cartilaginous_pad": {
+  "query": "Elephantidae",
+  "reason": "The card names the family Elephantidae and specific species, but the article 'Elephas' is a genus, which is too broad."
+ },
+ "block:blk_elongated_hexagonal_wet_drainage_pockets": {
+  "query": "Tree frog toe pad",
+  "reason": "The card is about tree frog toe pads, but the article 'Frog' is too broad (order Anura) and likely shows a generic frog, not the specific toe pad microstructure."
+ },
+ "block:blk_elongated_pad_cells_for_wet_friction": {
+  "query": "Staurois guttatus",
+  "reason": "The article is for the genus Staurois, but the card specifies the species Staurois guttatus (rock frog)."
+ },
+ "block:blk_elytra_hollow_column_sandwich_core": {
+  "query": "Cybister tripunctatus",
+  "reason": "The card names specific species (Cybister, Coccinella), but the article is for the family Dytiscidae, which is too broad to show the specific organism or the elytra structure clearly."
+ },
+ "block:blk_enclosed_daisy_chain_cable_conduit_link": {
+  "query": "Flexor sheath",
+  "reason": "The card is about the flexor sheath and pulleys, but the article 'Finger' is too broad and shows the whole digit, not the specific tendon sheath mechanism."
+ },
+ "block:blk_epizoochorous_seed_hook_array_on_fur": {
+  "query": "Epizoochory",
+  "reason": "The search term 'seven unnamed forb/grass species' is too vague and led to an unrelated article about Monarch butterflies, not the specific plants or yak."
+ },
+ "block:blk_equal_displacement_tendon_coupling": {
+  "query": "Flexor digitorum profundus",
+  "reason": "The card is about a specific tendon coupling mechanism in a two-phalanx digit, but 'Hand' is too broad and does not show the specific anatomical part or mechanism."
+ },
+ "block:blk_extensor_retinacular_restraint_against": {
+  "query": "Extensor retinaculum of foot",
+  "reason": "The card is about the extensor retinacula of the hand/wrist, but the article found is 'Human leg', which is a different body region."
+ },
+ "block:blk_fascia_bounded_plantar_fat_compartment": {
+  "query": "Plantar fat pad",
+  "reason": "The card describes the plantar fat pad anatomy, but the article is about a disease (fasciitis)."
+ },
+ "block:blk_fdm_grown_pla_twining_anchor": {
+  "query": "Stem twining",
+  "reason": "The search term was a citation, leading to a general book about climbing plants, not the specific organism or mechanism category."
+ },
+ "block:blk_fiber_ribbon_carrying_a_bonded": {
+  "query": "Dental bridge",
+  "reason": "The card is about a specific prosthodontic technique (fiber ribbon bonded tooth), while 'Dentition' is a broad anatomical term for teeth arrangement, not the specific mechanism or organ."
+ },
+ "block:blk_fibrous_flexor_tendon_sheath": {
+  "query": "Fibrous flexor tendon sheath",
+  "reason": "The card is about the fibrous flexor tendon sheath (an anatomical structure), but the article is about the flexor digitorum superficialis muscle, a different entity."
+ },
+ "block:blk_field_aligned_mineral_rods_in_cusp": {
+  "query": "Acanthopleura hirtosa",
+  "reason": "The card specifies the species Acanthopleura hirtosa, but the search term 'chiton' led to the general order article, which is too broad."
+ },
+ "block:blk_figure_eight_tendon_coupling_across": {
+  "query": "Flexor digitorum profundus",
+  "reason": "The article 'Protein–protein interaction' is a molecular biology topic, not an anatomical structure or organism relevant to the card's focus on finger tendon mechanics."
+ },
+ "block:blk_figure_eight_tendon_three_joint_finger": {
+  "query": "Human finger",
+  "reason": "The article 'Protein–protein interaction' is a molecular biology topic, not an anatomical structure or organism relevant to the human finger card."
+ },
+ "block:blk_filament_felt_carrying_cirri": {
+  "query": "Vulcanolepas",
+  "reason": "The article 'Hydrothermal vent' describes the ecosystem, not the specific organism 'Vulcanolepas verenae' or its cirri."
+ },
+ "block:blk_fin_ray": {
+  "query": "Lepidotrichia",
+  "reason": "The card is about a specific structure (fin ray/lepidotrichia), but the article is for the entire class Actinopterygii, which is too broad."
+ },
+ "block:blk_fin_ray_compliant_jaw_tip_and_its_limits": {
+  "query": "Lepidotrichia",
+  "reason": "The card names a specific structure (lepidotrichia/fin rays) within the class Actinopterygii. The article 'Actinopterygii' is a broad taxonomic class, not the specific organ or body part described."
+ },
+ "block:blk_fin_ray_finger_with_form_closure_notch": {
+  "query": "Lepidotrichia",
+  "reason": "The card names a specific class (Actinopterygii) but focuses on the fin ray/lepidotrichia structure; the class page is too broad to show the specific mechanism."
+ },
+ "block:blk_fin_ray_lobe_paired_with_rigid_link": {
+  "query": "Actinopterygii",
+  "reason": "The card specifies Actinopterygii (ray-finned fish), but the article 'Fish fin' covers all fish types, making it too broad to show the specific ray-finned structure."
+ },
+ "block:blk_finger_flexor_sheath_annular_pulleys": {
+  "query": "Annular pulley",
+  "reason": "The article is about the muscle, not the specific annular pulleys of the flexor sheath. The image likely shows the muscle, not the pulley system."
+ },
+ "block:blk_fingertip_friction_ridge_grip_skin_2": {
+  "query": "Friction ridge skin",
+  "reason": "The card specifies fingertip and paw-pad skin (friction ridges), but 'Hand' is too broad and does not show the specific skin texture or paw pads."
+ },
+ "block:blk_fingertip_modal_resonance_texture_band": {
+  "query": "Finger",
+  "reason": "The card is about the human fingertip's soft tissue and resonance, but the article 'Keratin' is about a protein, not the anatomical structure or organ."
+ },
+ "block:blk_fingertip_pulp_septal_compartment_pad": {
+  "query": "Finger",
+  "reason": "The card is about the soft tissue 'fingertip pulp', but the article 'Phalanx bone' is about the skeletal structure, which is too broad and misses the specific organ."
+ },
+ "block:blk_fingertip_restricted_finray_crossbeam": {
+  "query": "Lepidotrichia",
+  "reason": "The card focuses on lepidotrichia (fin rays), but the article is for the entire class Actinopterygii, which is too broad."
+ },
+ "block:blk_fingertip_rubbing_layer_count": {
+  "query": "Finger",
+  "reason": "The card is about human fingertip exploration, but the article found is about Bonobos, a different species."
+ },
+ "block:blk_fish_fin_ray_crossbeam_conforming_finger": {
+  "query": "Lepidotrichia",
+  "reason": "The card names a specific structure (lepidotrichia/fin rays), but the article is for the entire class Actinopterygii, which is too broad."
+ },
+ "block:blk_fish_mouth_scooping_chamber": {
+  "query": "Fish",
+  "reason": "The card describes general teleost fish mouth mechanics, but the article is about a specific anglerfish species (Lophius americanus), which is a misleadingly narrow match."
+ },
+ "block:blk_fish_mouth_yoshimura_pull_to_grasp": {
+  "query": "Fish mouth",
+  "reason": "The card names the class Actinopterygii, but the article is a broad taxonomic page, not a specific organism or organ image."
+ },
+ "block:blk_fish_mouth_yoshimura_scoop_chamber": {
+  "query": "Fish mouth",
+  "reason": "The card names the class Actinopterygii, but the article is a broad taxonomic class page, not a specific species or organ image."
+ },
+ "block:blk_fixed_metacarpal_ray_fan": {
+  "query": "Metacarpal",
+  "reason": "The card is about metacarpals and the palmar arch, but the article 'Wrist' is too broad and anatomically distinct from the metacarpal region."
+ },
+ "block:blk_flat_printed_tpu_strap_tendon": {
+  "query": "Tendon",
+  "reason": "The search term 'Vertebrata muscle-tendon unit' is not a valid Wikipedia article title, leading to a random match (Allosaurus) unrelated to the specific anatomical concept or organism."
+ },
+ "block:blk_flattened_tenent_setae_anisotropic_array": {
+  "query": "Forcipomyia paludis",
+  "reason": "Ceratopogonidae is the family, but the card names the specific species Forcipomyia paludis; a species-level page is preferred."
+ },
+ "block:blk_flexor_tendon_sheath_and_insertion": {
+  "query": "Flexor tendon sheath",
+  "reason": "The card is about the tendon sheath and insertion anchor, but the article is about the muscle belly (FDP). The lead image shows the muscle, not the specific anatomical structures (sheath/insertion) described."
+ },
+ "block:blk_flexor_tenodesis_joint_coupling": {
+  "query": "Tenodesis",
+  "reason": "The card describes the physiological mechanism of tenodesis (passive coupling), while 'Jersey finger' is a specific traumatic avulsion injury, not the normal anatomical mechanism."
+ },
+ "block:blk_flow_restricted_biphasic_joint_damper": {
+  "query": "Intervertebral disc",
+  "reason": "The article 'Disc herniation' describes a pathological condition, not the healthy intervertebral disc structure itself."
+ },
+ "block:blk_fluid_filled_digital_pulp_cushion": {
+  "query": "Digital pulp",
+  "reason": "The card is about the specific tissue 'digital pulp' (fingertip pad), but the article 'Finger' is too broad and likely shows the whole digit rather than the internal pulp structure."
+ },
+ "block:blk_fly_larva_hook_band_sawtooth_skin": {
+  "query": "Drosophila melanogaster",
+  "reason": "The card is about Drosophila melanogaster (fruit fly), but the article found is for the Apple maggot (Rhagoletis pomonella), a different species."
+ },
+ "block:blk_follicle_mounted_vibrissa_edge_feeler": {
+  "query": "Vibrissa",
+  "reason": "The card specifies Rattus norvegicus and its vibrissae, but the article 'Rodent' is a broad order-level page, not the specific species or organ."
+ },
+ "block:blk_form_enclosing_finger_boundary_profile": {
+  "query": "Cephalopod",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_four_bar_knuckle_with_tendon_phalanges": {
+  "query": "Actinopterygii",
+  "reason": "The card specifies Actinopterygii (ray-finned fish), but the article 'Fish fin' is too broad, covering all fish types rather than the specific ray-finned structure."
+ },
+ "block:blk_four_bar_moment_arm_tendon_joint": {
+  "query": "Patellar tendon",
+  "reason": "The search term was malformed, leading to an article about an extinct hominin species rather than the human knee or patellar tendon."
+ },
+ "block:blk_four_line_antagonist_wrist_gimbal": {
+  "query": "Wrist",
+  "reason": "The article is a list of all skeletal muscles, which is too broad to show the specific wrist flexor/extensor antagonistic pairs relevant to the card."
+ },
+ "block:blk_four_phalanx_tendon_finger_with_spine": {
+  "query": "Insect leg",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_four_tendon_spacer_retainer_disc": {
+  "query": "Retinaculum",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_friction_ridge_tactile_vibration_skin": {
+  "query": "Finger",
+  "reason": "Homo naledi is an extinct hominin species, not the specific anatomical structure (finger pad/friction ridge) or the general human anatomy implied by the card."
+ },
+ "block:blk_frog_tongue_coiling_strike_column": {
+  "query": "Rana",
+  "reason": "The card specifies Rana (water frog), but the article is about Telmatobius culeus (Lake Titicaca frog), a different genus."
+ },
+ "block:blk_fully_printed_tactile_fingertip_sensor": {
+  "query": "Finger",
+  "reason": "Arboreal locomotion is a behavioral topic, not the human fingertip organ named on the card."
+ },
+ "block:blk_functionally_graded_hard_soft_printed": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_functionally_graded_radular_tooth_cusp": {
+  "query": "Radula",
+  "reason": "The article 'Fauna of Africa' is a broad list of animals, not the specific snail or its radular tooth structure."
+ },
+ "block:blk_gastropod_rasping_ribbon_on_chitin": {
+  "query": "Radula",
+  "reason": "The card is about the radula (rasping ribbon), but the article 'Gastropod' is about the whole class, not the specific organ."
+ },
+ "block:blk_gear_shifted_stepped_stiffness_spring": {
+  "query": "Hip",
+  "reason": "Gluteus maximus for a hip-assist test; no structure claimed"
+ },
+ "block:blk_gecko_skin_friction_lining_for": {
+  "query": "Gecko",
+  "reason": "The card is about the biological mechanism of gecko setae (Gekkonidae), but the article 'Synthetic setae' is about an engineered material, not the organism."
+ },
+ "block:blk_giraffe_tongue_licking_wipe_stroke": {
+  "query": "Giraffe tongue",
+  "reason": "The card is about the giraffe's tongue, but the article 'Giraffe' is about the whole animal, making the lead image too broad for the specific organ."
+ },
+ "block:blk_golgi_tendon_organ_current_based_force": {
+  "query": "Golgi tendon organ",
+  "reason": "The card is about the Golgi tendon organ, but the article 'Tendon' is too broad and does not specifically cover the sensory organ itself."
+ },
+ "block:blk_golgi_tendon_organ_series_elastic_force": {
+  "query": "Golgi tendon organ",
+  "reason": "The card is about the Golgi tendon organ, but the article 'Tendon' is too broad and does not specifically cover the sensory organ."
+ },
+ "block:blk_gouging_lower_bill_probing_upper_bill": {
+  "query": "Akiapolaau",
+  "reason": "The card is about the specific species Akiapola'au (Hemignathus munroi), but the article 'Hawaiian honeycreeper' refers to the entire tribe/subfamily, which is too broad."
+ },
+ "block:blk_graded_density_printed_joint_carrier": {
+  "query": "Femur head",
+  "reason": "The card specifies trabecular bone of an epiphysis (e.g., femur head), but the article 'Bone' is too broad, covering general bone tissue rather than the specific anatomical structure or joint surface."
+ },
+ "block:blk_graded_goethite_tooth_leading_edge": {
+  "query": "Patella vulgata",
+  "reason": "The card specifies Cellana toreuma and Patella vulgata, but the search term 'limpets' is too broad (common name for the superfamily/order), likely showing a generic limpet image rather than the specific species or their specialized teeth."
+ },
+ "block:blk_graded_mineral_shell_on_tooth_cusp": {
+  "query": "Acanthopleura hirtosa",
+  "reason": "The card specifies the species Acanthopleura hirtosa, but the article 'Chiton' covers the entire class Polyplacophora, which is too broad to show the specific organism or its unique tooth structure."
+ },
+ "block:blk_graded_prehensile_tail_vertebral_chain": {
+  "query": "Atelidae",
+  "reason": "The card covers the family Atelidae and genus Cebus/Sapajus, but the article is for one specific species (Gracile capuchin), which is too narrow to represent the whole group."
+ },
+ "block:blk_graded_spongy_bone_impact_layer": {
+  "query": "Great spotted woodpecker",
+  "reason": "The article 'List of fossil bird genera' is a list page and does not show the specific woodpecker species or anatomy described."
+ },
+ "block:blk_graded_tooth_row_scraper_to_broom": {
+  "query": "Radula",
+  "reason": "The article is a list of fossil genera, not a specific organism or organ page with a relevant lead image for the radula mechanism."
+ },
+ "block:blk_gradient_stiffness_frog_pad_micropillars": {
+  "query": "Rhacophoridae",
+  "reason": "The search term was based on the synthetic mimicry (PDMS/CaCO3), leading to a specific species (Romer's tree frog) that is not the family (Rhacophoridae) named in the card, nor a general image of the toe pad structure."
+ },
+ "block:blk_granular_jamming_growing_spine": {
+  "query": "Octopus",
+  "reason": "The card specifies Octopoda (octopus) arms, but the search returned a Squid article. While related, they are distinct organisms, and the lead image shows a squid, not an octopus."
+ },
+ "block:blk_grooming_leg_brush_strokes": {
+  "query": "Drosophila melanogaster",
+  "reason": "The card specifies Drosophila melanogaster, but the article 'Fly' is a broad order-level page, not showing the specific organism or its grooming behavior."
+ },
+ "block:blk_groove_anchored_papillae_with_protective": {
+  "query": "Bos taurus",
+  "reason": "Card names Bos taurus; 'Cattle' is too broad (subfamily/tribe level) and likely shows generic cattle, not the specific breed or papillae structure."
+ },
+ "block:blk_guide_hole_monofilament_finger_tendon": {
+  "query": "Flexor sheath",
+  "reason": "The card is about the flexor sheath and pulleys, but the article is about the joints themselves, which is a different anatomical structure."
+ },
+ "block:blk_half_cycle_carpal_ligament_straps": {
+  "query": "Wrist",
+  "reason": "The search term was too specific and failed, leading to a completely unrelated article about a historical event."
+ },
+ "block:blk_handed_shearing_auxetic_twist_column": {
+  "query": "Octopoda",
+  "reason": "The card is about Octopoda/hydrostatic limbs, but the search term 'analogy' led to the general concept of Analogy, not the organism."
+ },
+ "block:blk_heel_fat_pad_microchamber_macrochamber": {
+  "query": "Heel fat pad",
+  "reason": "The card is about the heel fat pad (plantar fat pad), but the article found is the Achilles tendon, which is a different anatomical structure."
+ },
+ "block:blk_heel_pad_compartmented_lattice": {
+  "query": "Plantar fat pad",
+  "reason": "The article is about a specific species (Yellow-throated marten), not the general mammalian heel/footpad anatomy described in the card."
+ },
+ "block:blk_helical_electrostatic_layer_jamming": {
+  "query": "Snake",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_helically_coiled_sma_muscle_pair": {
+  "query": "Skeletal muscle",
+  "reason": "The search term was too abstract and matched 'Spinal column' (likely due to 'vertebrata' or 'column' associations), which is not the specific biological mechanism (antagonistic muscle pair) nor the organism intended."
+ },
+ "block:blk_high_edge_count_branching_comb": {
+  "query": "Duck bill",
+  "reason": "The card specifies Anseriformes (order) and duck bill lamellae, but the article is Anatidae (family). While related, the search term 'ducks, geese' is broad, and the specific anatomical feature (lamellae) is better served by a more specific"
+ },
+ "block:blk_hinged_microspine_array_in_soft_pad": {
+  "query": "Caterpillar",
+  "reason": "The card specifies caterpillars (Lepidoptera larvae) and cockroaches (Blattodea), but the article 'Lepidoptera' covers the entire order (butterflies and moths), which is too broad and does not specifically show the relevant larval spines or"
+ },
+ "block:blk_hinged_microspine_carrier_array": {
+  "query": "Cockroach",
+  "reason": "The search term was malformed, leading to a Termite article instead of the specific cockroach or caterpillar mentioned in the organism text."
+ },
+ "block:blk_homogeneous_soft_gathering_tooth": {
+  "query": "Paludomidae",
+  "reason": "The card specifies Paludomid snails, but the article 'Freshwater snail' is a broad category covering many families, not the specific organism or its unique feeding mechanism."
+ },
+ "block:blk_honey_bee_glossa_setal_brush": {
+  "query": "Glossa (insect)",
+  "reason": "The article is about the whole organism, but the card is about a specific body part (glossa setal brush). The lead image likely shows the bee, not the microscopic brush structure."
+ },
+ "block:blk_honeybee_erectable_glossal_hairs_2": {
+  "query": "Apis mellifera ligustica",
+  "reason": "The card specifies the subspecies Apis mellifera ligustica, but the article 'Honey bee' covers the entire genus, which is too broad for a specific subspecies card."
+ },
+ "block:blk_honeybee_hindwing_hamuli_hook_row": {
+  "query": "Hamulus (insect)",
+  "reason": "The card is about a specific anatomical structure (hamuli), but the article is about the whole organism. A page on 'Hamulus (insect)' or 'Honeybee wing' would be more precise."
+ },
+ "block:blk_honeybee_switchable_wetting_hair_mat": {
+  "query": "Italian honey bee",
+  "reason": "The card specifies the subspecies 'Apis mellifera ligustica' (Italian honeybee), but the article found is for the general 'Honey bee' species, which is too broad."
+ },
+ "block:blk_honeycomb_core_with_jamming_fabric_plies": {
+  "query": "Honeycomb structure",
+  "reason": "The card is about the biological structure of a honeybee comb, but the article 'Honeycomb' describes the geometric shape or the food product, not the organism's anatomy."
+ },
+ "block:blk_hoof_dermal_lamellae_interdigit": {
+  "query": "Dermal laminae",
+  "reason": "The card is about a specific anatomical structure (hoof dermal lamellae), but the article 'Horse' is about the whole organism. The lead image likely shows a whole horse, not the microscopic tissue structure."
+ },
+ "block:blk_hook_and_loop_cinch_strap_joint": {
+  "query": "Cervical vertebrae",
+  "reason": "Klippel-Feil syndrome (a disease) for the cervical motion segment"
+ },
+ "block:blk_hook_curved_two_joint_soft_finger": {
+  "query": "Hand",
+  "reason": "The card focuses on the hand's hooking mechanism, but 'Upper limb' is too broad, covering the entire arm rather than the specific hand anatomy."
+ },
+ "block:blk_hook_patch_carrier_for_loop_faced_pads": {
+  "query": "Burdock",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_hornet_tarsal_chain_with_sawtooth_pads": {
+  "query": "Hornet",
+  "reason": "Vespidae is a family (too broad); the card specifies 'hornet tarsus', so a species-level or specific anatomy page is needed for the correct lead image."
+ },
+ "block:blk_human_finger_agonist_antagonist_tendons": {
+  "query": "Finger flexor tendons",
+  "reason": "The card is about finger tendons, but the article 'Hand' is too broad and likely shows the whole hand rather than the specific tendon mechanism."
+ },
+ "block:blk_human_fingertip_dual_stiffness_pad": {
+  "query": "Finger",
+  "reason": "The card is about the fingertip pulp (soft tissue), but the article 'Phalanx bone' covers the skeletal structure, not the specific soft pad mechanism."
+ },
+ "block:blk_human_fingertip_lateral_press_joint": {
+  "query": "Index finger",
+  "reason": "The article 'Finger heart' is about a medical condition, not the anatomical structure of the human finger or thumb."
+ },
+ "block:blk_human_interphalangeal_beaded_string": {
+  "query": "Interphalangeal joint",
+  "reason": "The search term was a parenthetical note, leading to an unrelated engineering article. The card is about the human interphalangeal joint."
+ },
+ "block:blk_human_limb_antagonistic_biarticular": {
+  "query": "Muscle",
+  "reason": "The card is about limb stiffness control via antagonistic muscles; 'Arm' is too broad and does not specifically address the musculoskeletal mechanism or stiffness control."
+ },
+ "block:blk_human_metacarpophalangeal_knuckle_joint": {
+  "query": "Metacarpophalangeal joint",
+  "reason": "The card is about the metacarpophalangeal joint, but the article 'Hand' is too broad and shows the whole hand, not the specific joint."
+ },
+ "block:blk_human_palm_shear_sensing_wipe_pad": {
+  "query": "Palm",
+  "reason": "The card is about the palm, but the article 'Finger' is a different body part, making it a generic/misleading match for the specific organ."
+ },
+ "block:blk_human_palmar_pad_with_foam_core": {
+  "query": "Finger",
+  "reason": "The card is about the specific palmar pad/fingertip pad, but 'Hand' is too broad and shows the whole hand rather than the specific organ."
+ },
+ "block:blk_hydraulic_podium_with_four_retractor": {
+  "query": "Echinocyamus",
+  "reason": "Card names Echinocyamus pusillus (a sea urchin), but search term 'clypeasteroid sea urchin' led to 'Sand dollar' (Clypeasteroida order), which is too broad and taxonomically distinct from the specific urchin genus."
+ },
+ "block:blk_hydrostat_tongue_stiffening_sweep": {
+  "query": "Cat tongue",
+  "reason": "The card is about the cat's tongue, but the 'Cat' article shows the whole animal, not the specific organ."
+ },
+ "block:blk_hydrostatic_elongation_for_repeated": {
+  "query": "Squamata",
+  "reason": "Card specifies Squamata (lizards and snakes), but article is only 'Lizard', excluding snakes which are key to the mechanism."
+ },
+ "block:blk_hyobranchial_carriage_of_a_soft_tongue": {
+  "query": "Iguanidae",
+  "reason": "Iguania is an order-level taxon, too broad for a card about specific hyobranchial mechanics in Iguanidae/Agamidae."
+ },
+ "block:blk_hyoid_stiff_core_compliant_shell_rod": {
+  "query": "Hyoid",
+  "reason": "The card is about the hyoid bones, but the article is about the whole bird. The lead image shows the bird, not the specific organ."
+ },
+ "block:blk_in_situ_printed_strain_sensing_line": {
+  "query": "Proprioception",
+  "reason": "No article found for 'my analogue'; card names no specific organism, only general vertebrate proprioception."
+ },
+ "block:blk_insect_claw_frictional_self_lock_on": {
+  "query": "Pachnoda marginata",
+  "reason": "Coccinelloidea is a superfamily (ladybird-like beetles), not the specific species or pretarsal claws mentioned. The lead image likely shows a ladybird, not the claw mechanism."
+ },
+ "block:blk_insect_dicondylic_two_axis_hinge": {
+  "query": "Insect leg",
+  "reason": "The card specifies 'Insecta' and particular joint types (dicondylic), but the article 'Insect' is a broad taxonomic class, not the specific anatomical structure or a representative species with clear joint imagery."
+ },
+ "block:blk_interlacing_lattice_with_viscoelastic": {
+  "query": "Paw pad",
+  "reason": "The card is about paw pad tissue (dermis/adipose), but the article 'Cat' is too broad and shows the whole animal, not the specific organ."
+ },
+ "block:blk_interlocking_ovipositor_stylet_with_tool": {
+  "query": "Ichneumon wasp",
+  "reason": "Hymenoptera is an order, too broad for a card about specific parasitoid wasp ovipositor stylets."
+ },
+ "block:blk_internal_pin_array_optical_tactile": {
+  "query": "Dermal papillae",
+  "reason": "The card specifies primate glabrous fingertip skin with dermal papillae, but 'Human skin' is too broad and lacks the specific tactile organ focus."
+ },
+ "block:blk_interpyramidal_ligament_and_rotula_joint": {
+  "query": "Aristotle's lantern",
+  "reason": "The card is about the Aristotle's lantern (internal jaw apparatus) of Echinoidea, but the article 'Sand dollar' is a broad taxonomic group and its lead image shows the external test, not the internal lantern mechanism."
+ },
+ "block:blk_intertransversarii_oblique_flexion_roll": {
+  "query": "Ateles geoffroyi",
+  "reason": "The search term 'live stimulation' matched a human sexuality article, not the spider monkey tail anatomy described."
+ },
+ "block:blk_intra_articular_disc_joint_partition": {
+  "query": "Papio anubis",
+  "reason": "The card is about Papio anubis (baboon) and Cebidae (New World monkeys), but the article found is Lemur, which is a different primate group (Strepsirrhini)."
+ },
+ "block:blk_inverting_everting_hydrostat_enclosing": {
+  "query": "Octopus",
+  "reason": "The card is about the octopus arm, but the article 'Muscular hydrostat' is a general concept page, not specific to the organism or its arm."
+ },
+ "block:blk_ironclad_beetle_elliptical_blade_suture": {
+  "query": "Diabolical ironclad beetle",
+  "reason": "The card specifies the Diabolical ironclad beetle and its elytral joint, but the article 'Beetle' is too broad (order level) and likely shows a generic beetle, not the specific joint mechanism."
+ },
+ "block:blk_janus_lce_coiling_filament": {
+  "query": "plant tendril",
+  "reason": "No image shown; search term was too long and descriptive, leading to an irrelevant article."
+ },
+ "block:blk_joint_capsule_ligament_yield_mount": {
+  "query": "Joint capsule",
+  "reason": "The card describes a general mammalian limb joint capsule mechanism, but the article is specific to human finger joints, which is too narrow and not the general biological model implied."
+ },
+ "block:blk_joint_cartridge_with_band_and_encoder": {
+  "query": "Interphalangeal joints",
+  "reason": "The card focuses on the joint capsule and muscle-tendon unit, but 'Finger' is too broad and shows the whole digit rather than the specific joint anatomy."
+ },
+ "block:blk_joint_side_magnetic_angle_sensing": {
+  "query": "Proprioception",
+  "reason": "The card is about human joint proprioception, but the article found is 'Spider', which is a completely different organism."
+ },
+ "block:blk_juncta_tendinum_inter_digit_extensor_web": {
+  "query": "Extensor digitorum muscle",
+  "reason": "The card is about the human hand and extensor digitorum, but the article found is 'Human leg', which is a different body part."
+ },
+ "block:blk_keeled_snake_ventral_scale_anchor_pad": {
+  "query": "Atheris hispida",
+  "reason": "The card specifies Serpentes and Atheris hispida, but 'Reptile scale' is a broad class-level article, not specific to snakes or the named species."
+ },
+ "block:blk_ladybird_resilin_wing_fold_hinge": {
+  "query": "Harmonia axyridis",
+  "reason": "The card names the species Harmonia axyridis, but the article is for the family Coccinellidae, which is too broad."
+ },
+ "block:blk_lamellated_corpuscle_inside_pad_papilla": {
+  "query": "Meissner corpuscle",
+  "reason": "The card is about a specific anatomical structure (lamellated corpuscle/Meissner corpuscle) in the toe pad, but the article is about the whole organism."
+ },
+ "block:blk_lamellated_graded_contact_stack": {
+  "query": "Pacinian corpuscle",
+  "reason": "The card is about a specific mechanoreceptor capsule (Pacinian corpuscle), but the article 'Finger' is too broad and shows the whole digit, not the microscopic receptor structure."
+ },
+ "block:blk_larval_siphon_pecten_spine_comb": {
+  "query": "Mosquito larva",
+  "reason": "The card specifies a 4th-instar larva and its siphon pecten, but the article 'Mosquito' typically shows an adult, failing to depict the specific larval anatomy."
+ },
+ "block:blk_lateral_confinement_ring_for_soft_pad": {
+  "query": "Heel fat pad",
+  "reason": "The card focuses on the heel fat pad and its containment, but the 'Heel' article is too broad and likely shows the whole heel structure rather than the specific fat pad mechanism."
+ },
+ "block:blk_leaky_bristle_comb_for_wet_strokes": {
+  "query": "Thrips",
+  "reason": "The search term 'taxon not named in' led to the article 'Lazarus taxon', which is a concept in paleontology/biology, not an organism. The card describes tiny flying insects (likely thrips or similar), but the source text explicitly states '"
+ },
+ "block:blk_lemur_sublingua_toothcomb_cleaner": {
+  "query": "Lemur",
+  "reason": "Strepsirrhini is an infraorder, too broad for a card about specific lemur species and their sublingua."
+ },
+ "block:blk_ligament_mimetic_crossed_flexure_wrist": {
+  "query": "Elbow",
+  "reason": "The article 'Human' is too broad; the card focuses on the elbow ligament set, so a specific anatomical article is needed."
+ },
+ "block:blk_limpet_buccal_mass_press_and_drag_stroke": {
+  "query": "Patella vulgata",
+  "reason": "The card is about the specific feeding mechanism (buccal mass/radula) of Patella vulgata, but the article 'Limpet' is a broad family-level overview, not showing the specific organ or species detail."
+ },
+ "block:blk_limpet_radular_rasp_band": {
+  "query": "Patella vulgata",
+  "reason": "Patellogastropoda is an order, too broad for a card about the specific radula of Patella vulgata."
+ },
+ "block:blk_load_only_tightening_anchor_cuff": {
+  "query": "Wrist",
+  "reason": "The card is about a mechanical anchor using a human wrist/forearm, but the article is about a medical condition (hypermobility), not the anatomy or the device."
+ },
+ "block:blk_load_shunting_ulnar_finger_coupling": {
+  "query": "Human hand",
+  "reason": "The article 'Fingerprint' is about dermatoglyphics, not the radial-ulnar finger asymmetry or the specific biomechanical coupling described in the card."
+ },
+ "block:blk_lockable_differential_pose_hold": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_locust_ovipositor_digging_valve_pair": {
+  "query": "Acrididae",
+  "reason": "The search term was invalid text, leading to a philosophy article unrelated to locusts or ovipositors."
+ },
+ "block:blk_locust_ventral_valve_wedge_anchor": {
+  "query": "Acrididae",
+  "reason": "The search term was malformed, leading to Darwin's book instead of the locust family Acrididae."
+ },
+ "block:blk_log_spiral": {
+  "query": "Octopus",
+  "reason": "No article found for the combined search term; image not shown."
+ },
+ "block:blk_long_span_bridged_brush_tuft": {
+  "query": "Scopa",
+  "reason": "The card specifies the scopa (pollen basket) of Apoidea, but the article 'Bee' is too broad and its lead image likely shows a whole bee, not the specific scopa structure."
+ },
+ "block:blk_low_mechanical_advantage_beak_pinch": {
+  "query": "Bird beak",
+  "reason": "The card names a broad class (Aves) but the excerpt focuses on specific beak mechanics; 'Bird' is too broad and likely shows a generic bird, not illustrating the specific leverage mechanism."
+ },
+ "block:blk_lyssa_stiffening_core_in_tongue_tip": {
+  "query": "Lyssa (anatomy)",
+  "reason": "Felidae is the family, too broad for a card about the specific tongue stiffening core (Lyssa) in these species."
+ },
+ "block:blk_major_ampullate_spinning_duct_brake": {
+  "query": "Larinioides cornutus",
+  "reason": "Orbiculariae is a clade (order-level equivalent) too broad to show the specific spider species or the silk duct organ; card names specific species."
+ },
+ "block:blk_mammalian_fingertip_digital_pulp": {
+  "query": "Digital pulp",
+  "reason": "The card is about the digital pulp (fingertip pad), but the article 'Finger' is too broad and its lead image shows the whole finger, not the specific tissue."
+ },
+ "block:blk_mammalian_plantar_pad_cushion": {
+  "query": "Foot pad",
+  "reason": "The card specifies plantar pads (foot pads), but the article 'Paw' is too broad, covering the entire foot including claws and toes, rather than focusing on the specific cushioning pads."
+ },
+ "block:blk_marker_embedded_disposable_flexure": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_mechanically_coupled_finger_spread_drive": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_membrane_enclosed_flexure_hinge_finger": {
+  "query": "Interphalangeal joint",
+  "reason": "The card is about a human finger joint mechanism, but the article found is about Amphibians, which is a completely different organism."
+ },
+ "block:blk_membrane_enclosed_flexure_monolithic": {
+  "query": "Arthrodial membrane",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_mesh_textured_elastomer_enveloping": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_micro_tongue_tip_spines_for_biofilm": {
+  "query": "Calidris",
+  "reason": "The card names specific genera (Calidris, Tringa, etc.) and a specific mechanism (tongue spines), but 'Wader' is a broad common name for the order Charadriiformes, not the specific organisms or the tongue organ."
+ },
+ "block:blk_microchamber_macrochamber_layered_pad": {
+  "query": "Heel fat pad",
+  "reason": "The article 'List of skin conditions' is a disease list, not an anatomical description of the heel fat pad layers."
+ },
+ "block:blk_microtrichia_catch_for_stowed_coil": {
+  "query": "Microtrichia",
+  "reason": "The card names the order Lepidoptera, but the specific mechanism (microtrichia) is a microscopic structure. The article 'Lepidoptera' shows adult butterflies/moths, not the microtrichia or the proboscis coil mechanism."
+ },
+ "block:blk_midcarpal_dominant_two_row_wrist": {
+  "query": "Cercopithecidae",
+  "reason": "The search term was too long and specific, leading to a broad list page instead of a specific anatomical or organism article. The card focuses on wrist mechanics in specific families."
+ },
+ "block:blk_mineral_coated_tooth_over_a_tough_core": {
+  "query": "Dendronotus lacteus",
+  "reason": "Cnidaria is the phylum of hydrozoans (prey), not the nudibranchs (predators) whose teeth are described."
+ },
+ "block:blk_mixed_stiffness_scratch_and_gather_tooth": {
+  "query": "Paludomidae",
+  "reason": "The card specifies a Paludomid species flock, but the article 'Freshwater snail' is a broad category covering many families, not the specific Paludomidae family or genus."
+ },
+ "block:blk_modular_palm_with_adjustable_digit_bases": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_modulus_graded_fingertip_skin_stack": {
+  "query": "Fingertip",
+  "reason": "The card is about the specific structure of the fingertip (skin stack, nail, pad), but 'Human skin' is a broad article about the organ system, not the specific anatomical part."
+ },
+ "block:blk_mollusc_radular_tooth_ribbon": {
+  "query": "Radula",
+  "reason": "The card is about the radula (specific organ), but the article 'Mollusca' is the phylum, which is too broad to show the specific organ structure."
+ },
+ "block:blk_monofilament_tendon_in_printed_canals": {
+  "query": "Flexor digitorum profundus tendon",
+  "reason": "The article 'Frog' is a different organism entirely, unrelated to human finger flexor tendons."
+ },
+ "block:blk_monolithic_printed_pneumatic_fin_ray": {
+  "query": "Fin ray",
+  "reason": "The card is about the specific anatomical structure 'fin ray', but the article 'Actinopterygii' is a broad taxonomic class (ray-finned fishes), not the specific organ."
+ },
+ "block:blk_monolithic_tpu_tendon_finger": {
+  "query": "Mammalia",
+  "reason": "The search term was too descriptive and led to a comparative morphology article, not a specific organism or organ page with a relevant lead image."
+ },
+ "block:blk_monolithic_tpu_tendon_finger_one_servo": {
+  "query": "Human finger",
+  "reason": "The card describes a bio-inspired robotic finger based on mammalian digits, but the search term was nonsensical and returned an article about a tree (Birch)."
+ },
+ "block:blk_mosquito_larval_palatal_brush_rakes": {
+  "query": "Mosquito larva",
+  "reason": "The card is about a specific larval organ (palatal brush/rakes), but the article 'Mosquito' is about the whole insect, not the specific anatomical structure."
+ },
+ "block:blk_mosquito_larval_ventral_comb_scales": {
+  "query": "Mosquito larva",
+  "reason": "The card is about a specific larval anatomical structure (ventral comb scales), but the article 'Mosquito' is too broad and likely shows an adult, not the larval anatomy."
+ },
+ "block:blk_moving_frame_knuckle_abduction_axis": {
+  "query": "Metacarpophalangeal joint",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_mucilage_wet_tack_on_fur": {
+  "query": "Mucilage",
+  "reason": "The search term was nonsensical, leading to a list of reptiles. The card is about plant seeds and yak fur, not reptiles."
+ },
+ "block:blk_multi_toe_flexible_climbing_claw": {
+  "query": "Insect foot",
+  "reason": "The card is about an insect foot, but the article 'Biomimetics' is a general engineering topic, not the organism or organ."
+ },
+ "block:blk_muscle_tendon_series_elastic_joint": {
+  "query": "Finger flexor",
+  "reason": "The search term 'e.g. Homo sapiens finger flexors' led to 'Allosaurus', which is a dinosaur, not the human finger flexors or the specific muscle-tendon unit described."
+ },
+ "block:blk_mushroom_cap_soft_probabilistic_snag": {
+  "query": "Mushroom",
+  "reason": "The card refers to the general shape of a Basidiomycota fruiting body (mushroom cap), but the article is about a specific species (Porphyrellus porphyrosporus), which is a misleadingly specific match for a general shape analogue."
+ },
+ "block:blk_nail_backed_slanted_peeling_lip": {
+  "query": "Nail (anatomy)",
+  "reason": "The article 'Grip strength' is about a physiological metric, not the anatomical structure (nail/fingertip) or organism described."
+ },
+ "block:blk_needle_anchor_with_suction_sealed": {
+  "query": "Octopus sucker",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_noded_hollow_stem_spring_joint": {
+  "query": "Bamboo",
+  "reason": "No image shown; search term was a citation, not an organism name."
+ },
+ "block:blk_non_backdrivable_worm_gear_finger_joint": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_non_stretch_branching_tendon_coupling": {
+  "query": "Extensor digitorum muscle",
+  "reason": "The card is about the specific extensor mechanism and lumbricals, but 'Finger' is too broad and likely shows a whole finger rather than the internal tendon anatomy."
+ },
+ "block:blk_obliquely_inclined_grooming_bristles": {
+  "query": "Camponotus rufifemur",
+  "reason": "Aculeata is a clade (order-level grouping) too broad for specific grooming comb morphology; card names Camponotus rufifemur."
+ },
+ "block:blk_octopus_helical_muscle_tunic": {
+  "query": "Octopus",
+  "reason": "The article 'Muscular hydrostat' is a general concept page, not specific to Octopoda or the octopus arm anatomy required by the card."
+ },
+ "block:blk_octopus_sucker_soft_wrinkle_wet_pad": {
+  "query": "Octopus sucker",
+  "reason": "The card focuses on octopus suckers, but 'Cephalopod limb' is a broad anatomical category covering arms and tentacles, not specifically the sucker mechanism."
+ },
+ "block:blk_octopus_sucker_wet_adhesion_dome_array": {
+  "query": "Octopus sucker",
+  "reason": "Cephalopod limb is a broad anatomical category, not the specific sucker structure or organism; a page on Octopus or Sucker would be more precise."
+ },
+ "block:blk_offset_tendon_nodes_on_a_vertebra": {
+  "query": "Vertebral column",
+  "reason": "The article is about a disease, not the anatomical structure (vertebral processes) described in the card."
+ },
+ "block:blk_oil_retaining_mushroom_microstructure": {
+  "query": "Chrysomelidae",
+  "reason": "The search term led to a person (Terence McKenna) instead of the organism (Chrysomelidae) or the specific biological structure."
+ },
+ "block:blk_omega_turn_in_place_reorientation_gait": {
+  "query": "Caenorhabditis elegans",
+  "reason": "The card specifies Caenorhabditis elegans, but the search term 'nematode' led to the broad phylum/class article, which is too general to show the specific organism's turning behavior."
+ },
+ "block:blk_one_servo_spool_drives_three_tendons": {
+  "query": "Flexor digitorum profundus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_opposed_bearing_triangle_tendon_finger": {
+  "query": "Human finger",
+  "reason": "The article 'Digit ratio' is about the 2D:4D length ratio, not the anatomical structure of the finger tendons or digits themselves."
+ },
+ "block:blk_opposed_corbicula_dishes_as_pellet_mould": {
+  "query": "Corbicula (bee)",
+  "reason": "The card focuses on the corbicula (pollen basket) structure across multiple bee groups, but 'Bumblebee' is a specific genus, not the general mechanism or the other named taxa (Apis, Meliponini)."
+ },
+ "block:blk_opposed_flexible_claw_spine_foot_element": {
+  "query": "Serica orientalis",
+  "reason": "The card specifies Serica orientalis (Asian leaf beetle), but the article found is for the Elm leaf beetle (Xanthogaleruca luteola), which is a different species."
+ },
+ "block:blk_opposed_leg_self_brushing": {
+  "query": "Drosophila melanogaster",
+  "reason": "Atropa bella-donna is a plant (deadly nightshade), completely unrelated to Drosophila melanogaster."
+ },
+ "block:blk_optical_tactile_fingertip_on_servo": {
+  "query": "Finger",
+  "reason": "The card is about the fingertip, but the article 'Hand' is too broad for the specific organ."
+ },
+ "block:blk_overlapping_laminate_layer_jamming": {
+  "query": "Octopus",
+  "reason": "The card is about the general mechanism of octopus arms (Octopoda), but the article is about a specific rare species (Seven-arm octopus), which is a misleading match for the general biological mechanism."
+ },
+ "block:blk_ovipositor_tongue_and_groove_valve": {
+  "query": "Ovipositor",
+  "reason": "The card names a specific organ (ovipositor) in parasitic wasps, but the article is for the entire order Hymenoptera, which is too broad."
+ },
+ "block:blk_paired_elastically_connected_pretarsal": {
+  "query": "Pretarsus",
+  "reason": "The article 'Insect morphology' is a broad overview of insect anatomy, not specific to the pretarsal claws or Araneae mentioned in the card."
+ },
+ "block:blk_paratenon_tendon_gliding_sleeve": {
+  "query": "Paratenon",
+  "reason": "The card is about the paratenon of finger extensor tendons, but the article is about thumb muscles, which is a different anatomical region and structure."
+ },
+ "block:blk_passive_compliant_tpu_five_bar_knee": {
+  "query": "Knee",
+  "reason": "The card is about the human knee joint, but the article 'Mobility aid' is about assistive devices, not the biological organ."
+ },
+ "block:blk_passive_finger_convergence_from_splayed": {
+  "query": "Metacarpus",
+  "reason": "The card focuses on the metacarpal arch and knuckle row mechanics, but the 'Hand' article is too broad to specifically illustrate this anatomical feature."
+ },
+ "block:blk_paw_pad_trilayer_hydrostatic_cushion": {
+  "query": "Paw pad",
+  "reason": "The card is about the paw pad (anatomical part), but the article is about the breed (organism). A specific article on paw pads or dog anatomy is needed."
+ },
+ "block:blk_perching_claw_hook_form_closure": {
+  "query": "Perching foot",
+  "reason": "The card is about the specific anatomical mechanism of perching claws, but the article 'Passerine' is a broad taxonomic group (order) rather than the specific body part or species."
+ },
+ "block:blk_petg_miura_thin_fold_panel_chain": {
+  "query": "Earwig",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_phalanx_inserts_in_a_compliant_sleeve": {
+  "query": "Phalanx bone",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_planetary_torque_split_to_two_joints": {
+  "query": "Human arm",
+  "reason": "The card is about a specific biomechanical model of the upper limb, but 'Arm' is too broad and does not show the specific muscle/joint configuration or the human organism context required."
+ },
+ "block:blk_plant_fruit_hook_elastic_cantilever": {
+  "query": "Bur (fruit)",
+  "reason": "The search term was nonsensical, leading to a list of reptiles, which is unrelated to angiosperm fruits."
+ },
+ "block:blk_plantar_crochet_ring_of_hooked_setae": {
+  "query": "Proleg",
+  "reason": "The card is about a specific anatomical structure (proleg tip/crochet ring) in Lepidoptera larvae, but the article 'Caterpillar' is too broad and likely shows a general image, not the specific microscopic hook structure."
+ },
+ "block:blk_pleated_skin_rigid_liner_jamming_palm": {
+  "query": "Palm",
+  "reason": "The card is about the palm, but the article 'Hand' is too broad; 'Palm' is the specific anatomical part named."
+ },
+ "block:blk_pneumatic_finger_abduction_for_gaps": {
+  "query": "Metacarpophalangeal joint",
+  "reason": "The article is an 'Outline of' page, which is explicitly categorized as generic/too broad for a specific joint mechanism."
+ },
+ "block:blk_pre_coiled_sma_tendril_anchor": {
+  "query": "Pisum sativum",
+  "reason": "The card specifies Pisum sativum (pea) leaflet tendrils, but the article 'Tendril' is a general overview of the structure across many plant families, not specific to the named organism."
+ },
+ "block:blk_predaceous_larval_grasping_maxilla_comb": {
+  "query": "Topomyia puehensis",
+  "reason": "No image shown; search term was a subgenus, not the species."
+ },
+ "block:blk_preferred_bending_direction_fin_ray": {
+  "query": "Actinopterygii",
+  "reason": "The card specifies Actinopterygii (ray-finned fishes), but 'Fish fin' is a broad anatomical topic covering all fish, not the specific lineage or mechanism implied."
+ },
+ "block:blk_preload_stinger_for_hook_pads": {
+  "query": "Cockroach",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_press_arch_wipe_single_layer_fabric_lift": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_pressure_stiffened_self_supporting_stem": {
+  "query": "Coleoptile",
+  "reason": "The card focuses on specific turgor-stiffened axes (stems, petioles, coleoptiles), but 'Herbaceous plant' is a broad category. A more specific anatomical term like 'Coleoptile' or 'Petiole' would better illustrate the mechanism."
+ },
+ "block:blk_pretensioned_tension_only_spine_chain": {
+  "query": "Vertebral column",
+  "reason": "The card refers to the whole quadruped vertebral column (spine), but 'Lumbar vertebrae' is only a specific section, not the whole organ."
+ },
+ "block:blk_primate_dermal_papillae_pin_array": {
+  "query": "Dermal papillae",
+  "reason": "The card is about primate dermal papillae (fingertip skin structure), but the article 'Homo' is a broad genus page, not specific to the organ or species."
+ },
+ "block:blk_primate_fingernail_leading_edge": {
+  "query": "Fingernail",
+  "reason": "Haplorhini is a suborder (too broad); the card focuses on the specific anatomy of the fingernail/fingertip."
+ },
+ "block:blk_primate_friction_ridge_moisture_pad": {
+  "query": "Finger",
+  "reason": "The article 'Homo naledi' is about an extinct hominin species, not the specific anatomical feature (finger pads/friction ridges) or the general organism (Homo sapiens) intended by the card."
+ },
+ "block:blk_print_in_place_non_assembly_polymer": {
+  "query": "Interphalangeal joints of the hand",
+  "reason": "Prosthesis page; the card is about digit joints"
+ },
+ "block:blk_printed_backplate_under_soft_fingertip": {
+  "query": "Distal phalanx",
+  "reason": "The card focuses on the specific anatomy of the fingertip pulp and distal phalanx, but 'Finger' is too broad to show the specific soft tissue structure described."
+ },
+ "block:blk_printed_pre_coiled_bilayer_strip": {
+  "query": "Serpentes",
+  "reason": "The card names the family Serpentes, but the article 'Snake' is a broad common name for the suborder, not the specific family or organism context."
+ },
+ "block:blk_printed_ratchet_pawl_cyclic_grip": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_printed_servo_horn_closed_loop_tendon": {
+  "query": "Tendon",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_printed_three_servo_finger_with_spring": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_printed_tpu_flat_band_tendon": {
+  "query": "Digital flexor tendon",
+  "reason": "The search term 'my loose analogue only' is nonsensical and led to the article 'Showtek' (a music duo), which is unrelated to the card's topic of mammalian tendons or engineered analogues."
+ },
+ "block:blk_proleg_suction_cup_grip_array": {
+  "query": "Pieris brassicae",
+  "reason": "The card specifies Pieris brassicae, but the search term 'caterpillars' led to the general 'Caterpillar' article, which is too broad for a specific species mechanism."
+ },
+ "block:blk_propagating_bend_wave_to_the_tip": {
+  "query": "Octopus vulgaris",
+  "reason": "The card specifies Octopus vulgaris/rubescens, but 'Cephalopod limb' is a broad category covering squid, cuttlefish, and octopus, likely showing a generic diagram or non-octopus specimen."
+ },
+ "block:blk_protrusible_pentameric_lantern_jaw": {
+  "query": "Lytechinus variegatus",
+  "reason": "The card specifies the class Echinoidea and species Lytechinus variegatus/Echinometra mathaei, but the article 'Sea urchin' is too broad (covering all echinoids) and likely shows a generic urchin rather than the specific species or the 'lan"
+ },
+ "block:blk_pulvinus_differential_thickness_leaf": {
+  "query": "Pulvinus",
+  "reason": "The article 'Botany' is a broad field of study, not the specific organism or organ (pulvinus) described in the card."
+ },
+ "block:blk_pumping_lateral_grooved_bat_tongue": {
+  "query": "Lonchophylla",
+  "reason": "The article is about the subfamily Lonchophyllinae, which is broader than the specific genus Lonchophylla named in the card title and organism text."
+ },
+ "block:blk_push_pull_multi_backbone_bending_segment": {
+  "query": "Serpentes",
+  "reason": "The search term was an engineering analogy, leading to a military organization article instead of the biological organism (Serpentes/snakes)."
+ },
+ "block:blk_quadruped_pantograph_four_bar_muscle": {
+  "query": "Cat",
+  "reason": "The card specifies a cat hindlimb, but the article 'Mammal' is too broad (class level) and does not show the specific organism or organ."
+ },
+ "block:blk_radial_squeeze_stiffens_hydrostat": {
+  "query": "Octopus",
+  "reason": "The article 'Seven-arm octopus' is a specific species (Haliphron atlanticus) with a unique morphology, not the general Octopoda or typical octopus arm structure referenced by the card."
+ },
+ "block:blk_radular_band_renewed_by_trailing_end": {
+  "query": "Radula",
+  "reason": "The article is about a specific tree-dwelling snail species, not the general group Pulmonata or the radula organ itself, making it a misleading match for the card's focus on the mechanism."
+ },
+ "block:blk_radular_one_way_cloth_feed_slot": {
+  "query": "Radula",
+  "reason": "The card is about the radula (a specific organ), but the article 'Gastropod' is about the class, which is too broad to show the specific feeding mechanism."
+ },
+ "block:blk_ratcheting_tendon_tensioning_spool": {
+  "query": "Flexor tendon",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_ratcheting_tether_cleat_for_pretension": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_rate_selective_collateral_ligament": {
+  "query": "Collateral ligament of the finger",
+  "reason": "The article covers the general joint anatomy, not the specific collateral ligament rupture mechanism described in the card."
+ },
+ "block:blk_reciprocal_sliding_ovipositor_valves": {
+  "query": "Braconidae",
+  "reason": "The card names specific families (Braconidae, Ichneumonidae) and a species, but the search term 'Hymenoptera' is the order, which is too broad."
+ },
+ "block:blk_reciprocating_segmented_insertion_probe": {
+  "query": "Parasitic wasp",
+  "reason": "The card names 'Parasitic wasps' but the search term used was the order 'Hymenoptera', which is too broad and likely shows a generic insect or diagram rather than the specific wasp anatomy relevant to the probe."
+ },
+ "block:blk_rectilinear_wave_snake_body_chain": {
+  "query": "Serpentes",
+  "reason": "The card specifies the family Serpentes and a specific gait/body wall mechanism, but the article 'Snake' is too broad (order level) and likely shows a generic snake rather than the specific rectilinear gait anatomy."
+ },
+ "block:blk_regional_neck_flexibility_gradient": {
+  "query": "Struthio camelus",
+  "reason": "The card names specific species (Struthio camelus, Andalgalornis steulleti), but the search term 'birds' led to the general class Aves/Bird article, which is too broad."
+ },
+ "block:blk_regionalized_s_curve_cervical_pitch": {
+  "query": "Owl neck",
+  "reason": "The card names specific birds (owls, geese, ducks) and sloths for cervical pitch mechanisms; 'Bird' is a class-level article, too broad to show the specific anatomy."
+ },
+ "block:blk_repeatable_stacked_continuum_module": {
+  "query": "Octopus",
+  "reason": "The card refers to the general order Octopoda and octopus arms, but the article is about a specific species (Seven-arm octopus), which is too narrow/specific for the general mechanism description."
+ },
+ "block:blk_retractable_anti_buckling_sheath": {
+  "query": "Braconidae",
+  "reason": "The card names specific families (Braconid, Ichneumonid) but the search term used the order Hymenoptera, which is too broad."
+ },
+ "block:blk_reversed_incline_papillae_band": {
+  "query": "Rat tongue",
+  "reason": "The card is about a specific tongue structure (papillae), but the article is about the whole animal. A page on rat tongue anatomy or filiform papillae would be more precise."
+ },
+ "block:blk_revolute_zygapophyseal_shear_interlock": {
+  "query": "Patriofelis",
+  "reason": "The card names specific genera (Patriofelis, Limnocyon), but the article is for the order Creodonta, which is too broad to show the specific organism or anatomy."
+ },
+ "block:blk_rigid_nail_cap_tendon_load_path": {
+  "query": "Distal phalanx",
+  "reason": "The card focuses on specific anatomical structures (distal phalanx, nail bed, pulp) and their mechanical load path, but the 'Finger' article is too broad to show these specific details or the relevant tissue mechanics."
+ },
+ "block:blk_robust_midshaft_with_slim_joint_ends": {
+  "query": "Atelidae",
+  "reason": "The card focuses on specific New World monkeys (Atelines, Cebus) and their tail/bone mechanics, but 'Primate' is a broad order-level article."
+ },
+ "block:blk_rolling_contact_finger_with_stretch": {
+  "query": "Interphalangeal joints",
+  "reason": "The article 'Medical terminology' is a general glossary, not about finger joints or Homo sapiens anatomy specifically."
+ },
+ "block:blk_rolling_contact_flexure_knee_hinge": {
+  "query": "Knee",
+  "reason": "The card is about the specific femorotibial knee joint, but the article 'Human leg' is too broad (anatomical region) rather than the specific organ."
+ },
+ "block:blk_rolling_contact_joint_with_posture": {
+  "query": "Metacarpophalangeal joint",
+  "reason": "The card specifies the metacarpophalangeal (MCP) joint, but the article found is about interphalangeal (IP) joints, which are different anatomical structures."
+ },
+ "block:blk_root_tip_penetration_of_gaps": {
+  "query": "Coleoptile",
+  "reason": "The article 'Auxin' is about a plant hormone, not the root cap or coleoptile structures themselves."
+ },
+ "block:blk_rubbing_palpation_rake_pad": {
+  "query": "Human hand",
+  "reason": "The article 'Human spaceflight' is unrelated to the human hand or biological mechanisms."
+ },
+ "block:blk_ruminant_caudally_tilted_tongue_papillae": {
+  "query": "Tongue",
+  "reason": "The card is about tongue papillae, but the 'Goat' article shows the whole animal, not the specific organ."
+ },
+ "block:blk_ruminant_incisor_slit_ply_prehesion": {
+  "query": "Bos taurus",
+  "reason": "The article 'Ranch' is about a place/farm, not the organism or its anatomy."
+ },
+ "block:blk_sawtooth_tip_and_clasping_notch": {
+  "query": "Venturia canescens",
+  "reason": "The card names specific species (Venturia canescens, Diachasmimorpha longicaudata) and families, but the search term 'Hymenoptera' is the order, which is too broad."
+ },
+ "block:blk_scale_matched_distributed_compliance": {
+  "query": "Human hand",
+  "reason": "The article 'People Powered Vehicle' is unrelated to human anatomy or the organism text."
+ },
+ "block:blk_scoop_pair_closing_into_a_plate": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_seal_louse_snap_hook_claw": {
+  "query": "Echinophthirius horridus",
+  "reason": "The article is about a nematode (heartworm), not the seal louse (an insect)."
+ },
+ "block:blk_segment_latch_for_body_wrap_manipulation": {
+  "query": "Caterpillar",
+  "reason": "The card specifies 'Lepidoptera larvae' (caterpillars), but the article 'Lepidoptera' covers the entire order (butterflies and moths), which is too broad to show the specific larval form relevant to the mechanism."
+ },
+ "block:blk_segmental_pressure_latch_behind_the_tip": {
+  "query": "Arthropod cuticle",
+  "reason": "The search term matched a political party ('National Front') instead of a biological mechanism or organism."
+ },
+ "block:blk_segmented_knit_pocket_bending_finger": {
+  "query": "Interphalangeal joints",
+  "reason": "The search term was too long and specific, leading to an unrelated article about a saw. The card is about human finger joints."
+ },
+ "block:blk_self_centering_retractor_arm_support": {
+  "query": "Shoulder",
+  "reason": "The article 'Virtual reality' is a technology topic, not the organism or anatomical part (shoulder) named in the card."
+ },
+ "block:blk_self_cleaning_insect_tibial_comb_notch": {
+  "query": "Damselfly",
+  "reason": "The card describes grooming combs in Odonata, Diptera, Hymenoptera, and Hemiptera, but the article found is about Mantises (Mantodea), which are not in these groups."
+ },
+ "block:blk_self_locking_impact_drive_articulated": {
+  "query": "Middle finger",
+  "reason": "The card is about the middle finger, but 'Phalanx bone' is a general anatomical term for finger bones, not the specific digit."
+ },
+ "block:blk_self_locking_tendon_clutch_power_off": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_self_mating_cap_snag_tape": {
+  "query": "Lestes barbarus",
+  "reason": "The card names the species Lestes barbarus, but the article is for the order Odonata, which is too broad to show the specific organism or its microtrichia."
+ },
+ "block:blk_self_sensing_origami_tpu_bending_chamber": {
+  "query": "Golgi tendon organ",
+  "reason": "Rat for a Golgi-tendon-organ analogy"
+ },
+ "block:blk_self_sharpening_differential_wear": {
+  "query": "Glossosoma boltoni",
+  "reason": "The card specifies Glossosoma boltoni, but the article is for the entire order Trichoptera (Caddisfly), which is too broad."
+ },
+ "block:blk_sensor_carrying_cast_fingertip_skin_pad": {
+  "query": "Finger",
+  "reason": "The card specifies the glabrous fingertip pulp, but 'Skin' is too broad and does not show the specific anatomical structure."
+ },
+ "block:blk_sensorised_soft_fingertip_dome": {
+  "query": "Finger",
+  "reason": "The search term 'mechanoreceptors, abstracted' led to the article for Cimex (bed bugs), which is unrelated to mammalian fingertip pads."
+ },
+ "block:blk_septal_strain_stiffening_heel_fat_pad": {
+  "query": "Heel fat pad",
+  "reason": "The card is about the specific 'heel fat pad' and its septal structure, but the article 'Heel' is too broad and likely shows the external heel rather than the internal fat pad anatomy."
+ },
+ "block:blk_sequentially_engaging_fin_ray_inner": {
+  "query": "Fin ray",
+  "reason": "The card is about a specific fin structure (Fin Ray) mechanism, but the article is for the entire class Actinopterygii, which is too broad to show the specific organ or mechanism."
+ },
+ "block:blk_series_double_rocker_four_bar_finger": {
+  "query": "Interphalangeal joints",
+  "reason": "The search term 'adult finger chain' matched the band 'Alice in Chains' instead of the biological finger joints."
+ },
+ "block:blk_series_elastic_tendon_tension_block": {
+  "query": "Golgi tendon organ",
+  "reason": "The card focuses on the tendon and Golgi tendon organ mechanics, but 'Skeletal muscle' is too broad and misses the specific elastic element."
+ },
+ "block:blk_servo_driven_articulated_metacarpal_palm": {
+  "query": "Metacarpus",
+  "reason": "The article is a list of muscles, not an image of the metacarpal bones or palm structure described."
+ },
+ "block:blk_servo_horn_pulley_tendon_finger_drive": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_seven_axis_anthropomorphic_arm": {
+  "query": "Human arm",
+  "reason": "Card is about the arm's joint axis arrangement (shoulder-elbow-wrist), but the article 'Wrist' only covers one part, missing the broader anthropomorphic arm context."
+ },
+ "block:blk_shape_memory_hook_thermal_release": {
+  "query": "Diaspore",
+  "reason": "The card is about plant diaspores (seeds/fruits), but the search term 'stated inspiration' led to 'Tumbleweed', which is a specific plant dispersal mechanism, not the general biological source of diaspores. The image is likely of a tumblewe"
+ },
+ "block:blk_shear_reading_elastomeric_skin_pad": {
+  "query": "Fingertip",
+  "reason": "The card is about specific glabrous fingertip skin, but 'Finger' is too broad and shows the whole digit, not the skin texture or pulp detail."
+ },
+ "block:blk_shear_switched_stress_concentration": {
+  "query": "Gecko adhesion",
+  "reason": "The card focuses on shear-switched attachment in climbing animals like geckos and beetles, but 'Arthropod adhesion' is too broad and likely misses the specific gecko mechanism or the comparative aspect."
+ },
+ "block:blk_sheet_insert_edge_with_flattening": {
+  "query": "Fingertip",
+  "reason": "The card is about a specific body part (fingertip/nail) used for an abstraction, but 'Homo' is a genus-level article, which is too broad to show the specific anatomical feature."
+ },
+ "block:blk_short_crossing_caudal_tendon_belts": {
+  "query": "Ateles",
+  "reason": "The search term was malformed and matched 'Tufted capuchin' (Cebus apella), but the card's specific mechanism and study refer to Ateles (spider monkey) caudal tendons."
+ },
+ "block:blk_single_motor_whole_hand_synergy_cable": {
+  "query": "Hand synergy",
+  "reason": "The card is about specific hand synergies and finger joint angles, but the 'Hand' article is too broad and likely shows a general hand image rather than the specific biomechanical synergy mechanism."
+ },
+ "block:blk_single_occipital_condyle_aim_socket": {
+  "query": "Gyps",
+  "reason": "The card names specific vultures (Gyps, Aegypius, Necrosyrtes) and a specific anatomical feature, but the search term 'birds' led to the broad class Aves/Bird article."
+ },
+ "block:blk_single_servo_interossei_stiffness_band": {
+  "query": "Interossei muscles",
+  "reason": "The card is about the interossei muscles, but the article 'Finger' is too broad and does not specifically show or describe these muscles."
+ },
+ "block:blk_single_tendon_two_joint_underactuated": {
+  "query": "Flexor digitorum profundus",
+  "reason": "The card is about a specific finger mechanism (single tendon across two joints), but 'Tendon' is a general tissue article, not the specific anatomical part or mechanism."
+ },
+ "block:blk_singular_grasp_pinch_mode_shift_linkage": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_slender_high_aspect_probing_bill": {
+  "query": "Passerellidae",
+  "reason": "Passerine is an order (Passeriformes), too broad for a card about specific Passerellidae sparrows and their bill morphology."
+ },
+ "block:blk_slender_probing_digit_with_recurved_claw": {
+  "query": "Elektorornis",
+  "reason": "The card focuses on the specific slender digit of Elektorornis, but the article is about the entire order Enantiornithes, which is too broad to show the specific anatomical feature."
+ },
+ "block:blk_slider_group_radial_anchor_by_mechanical": {
+  "query": "Parasitic wasp",
+  "reason": "The card names 'Parasitic wasps' but the search term used was the order 'Hymenoptera', which is too broad and likely shows a generic insect rather than the specific wasp anatomy."
+ },
+ "block:blk_sliding_anchor_belt_torsion_spring": {
+  "query": "Muscle-tendon unit",
+  "reason": "The card abstracts a mammalian limb muscle-tendon mechanism. 'Tendon' is a general tissue type, not the specific organism or the complex muscle-tendon unit described, making it too broad for the specific biological inspiration."
+ },
+ "block:blk_sliding_lantern_tooth_blade": {
+  "query": "Scaphechinus mirabilis",
+  "reason": "The card is about the specific organism Scaphechinus mirabilis and its lantern teeth, but the article 'Sand dollar' is a broad common name for the order Clypeasteroida, not the specific species or the anatomical part."
+ },
+ "block:blk_sliding_spine_carrier_on_printed_spring": {
+  "query": "Tarsus (arthropod leg)",
+  "reason": "The search term 'model' matched the generic Wikipedia article for 'Model', which is not related to the insect tarsal spine mechanism described."
+ },
+ "block:blk_slip_on_soft_fingertip_sleeve": {
+  "query": "Fingertip",
+  "reason": "The search term was too descriptive and matched 'Miniskirt' (likely due to 'skirt' or other token overlap), which is unrelated to the biological fingertip pulp pad."
+ },
+ "block:blk_snail_foot_transitional_adhesion_pad": {
+  "query": "Gastropod foot",
+  "reason": "The card is about the snail's foot/adhesion mechanism, but the article 'Snail slime' focuses on the secretion, not the anatomical foot or its adhesion properties."
+ },
+ "block:blk_snake_constriction_coil_loops": {
+  "query": "Pituophis melanoleucus",
+  "reason": "The article is a list of reptiles, not a specific organism or organ page, and likely lacks a relevant lead image of constriction."
+ },
+ "block:blk_snap_back_hook_with_basal_failure_plane": {
+  "query": "Phaseolus vulgaris",
+  "reason": "The card is about Phaseolus vulgaris trichomes, but the article is about the general plant epidermis, which is too broad."
+ },
+ "block:blk_snap_hook_claw_with_setal_anvil": {
+  "query": "Echinophthirius",
+  "reason": "The article 'Acanthocheilonema spirocauda' is about a nematode (heartworm), not the seal louse (Echinophthirius horridus) named in the card."
+ },
+ "block:blk_soft_printed_skin_over_rigid_backbone": {
+  "query": "Finger",
+  "reason": "The card describes human fingertip anatomy (phalanges and pulp), but the search term led to a dinosaur article (Changzhousaurus)."
+ },
+ "block:blk_softening_secretion_ahead_of_the_rasp": {
+  "query": "Muricidae",
+  "reason": "Neogastropoda is an order, too broad for specific muricid drill snails."
+ },
+ "block:blk_solid_arc_cable_guide_tendon_trochlea": {
+  "query": "Flexor sheath",
+  "reason": "Homo luzonensis is an extinct hominin species, not the human finger flexor sheath or annular pulley described in the card."
+ },
+ "block:blk_spherical_four_bar_two_axis_knuckle_2": {
+  "query": "Metacarpophalangeal joint",
+  "reason": "The card is about the metacarpophalangeal joint (knuckle), but the article 'Hand' is too broad and shows the whole hand, not the specific joint mechanism."
+ },
+ "block:blk_spiked_u_shaped_grain_entanglement_lock": {
+  "query": "Bird feather",
+  "reason": "The card describes a physical mechanism (grain entanglement) inspired by bird nests, but the image shows a nest structure, not the organism or the specific biological feature (like barbs or hooks) that enables the mechanism."
+ },
+ "block:blk_spine_covered_gill_raker_one_way_rake": {
+  "query": "Hoplias malabaricus",
+  "reason": "The card names specific teleost species, but the search term 'piscivores' led to the general concept 'Piscivore', which is too broad and likely lacks a specific lead image of the named organisms."
+ },
+ "block:blk_spine_inspired_tunable_snap_through": {
+  "query": "Vertebral column",
+  "reason": "The card names no specific species, only the general biological anchor 'spine'. 'Spinal column' is the correct anatomical structure, but as a general term without a specific organism, it is considered generic in this context unless the card"
+ },
+ "block:blk_spiral_constricting_collar": {
+  "query": "Elephant trunk",
+  "reason": "The article is about a specific snake species (Elephant trunk snake), not the general biological mechanism of spiral muscle systems or the specific organisms (Serpentes, elephant, grapevine) cited."
+ },
+ "block:blk_spiral_spring_monolithic_compliant": {
+  "query": "Octopus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_spiral_variable_moment_arm_tendon_pulley": {
+  "query": "Vertebrate",
+  "reason": "The card abstracts a vertebrate muscle-tendon mechanism, but 'Spinal column' is a specific organ, not the general lineage or the relevant limb anatomy."
+ },
+ "block:blk_split_dorsal_valve_for_terebra_steering": {
+  "query": "Lariophagus distinguendus",
+  "reason": "The card names specific wasp species (Lariophagus, Venturia), but the search term 'Hymenoptera' is the order, which is too broad."
+ },
+ "block:blk_sponge_contractile_wringing_collar": {
+  "query": "Demospongiae",
+  "reason": "The card specifies demosponges (Aplysina/verongiid), but the article 'Sponge' covers the entire phylum Porifera, which is too broad."
+ },
+ "block:blk_spooled_cable_cinch_drive_mount": {
+  "query": "Tendon sheath",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_spring_array_tpu_fingertip_pad": {
+  "query": "Digital pulp",
+  "reason": "The search term 'my loose analogue only' is not a biological term, leading to an unrelated article about a music duo."
+ },
+ "block:blk_spring_damped_tail_follow_roller_mount": {
+  "query": "Arboreal quadruped",
+  "reason": "Card mentions 'Arboreal quadrupeds' generally; 'Primate' is an order, too broad and not the specific inspiration."
+ },
+ "block:blk_spring_pawl_with_cable_release": {
+  "query": "Bird feet and legs",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_spring_tuned_rope_driven_finger_motion": {
+  "query": "Index finger",
+  "reason": "The search term was too long and noisy, leading to an unrelated article about the Philippines instead of the human index finger."
+ },
+ "block:blk_squirrel_paw_pad_conforming_array": {
+  "query": "Epixerus ebii",
+  "reason": "The card specifies Epixerus ebii (African palm squirrel), but the article 'Squirrel' is too broad (family/order level) and likely shows a common tree squirrel, not the specific species."
+ },
+ "block:blk_stacked_interchangeable_fin_ray_modules": {
+  "query": "Fin ray",
+  "reason": "The card names a specific class (Actinopterygii) but the mechanism is based on fin rays; the class article is too broad and likely shows a whole fish, not the specific fin ray structure."
+ },
+ "block:blk_staggered_finger_roots_on_palmar_arc": {
+  "query": "Metacarpus",
+  "reason": "The article 'Human evolution' is about the species' history, not the specific anatomical structure (metacarpal arcade) described in the card."
+ },
+ "block:blk_staggered_hook_attack_angle_set": {
+  "query": "Cockroach",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_stepped_metacarpal_head_cable_wrap": {
+  "query": "Metacarpal bone",
+  "reason": "The card is about the metacarpal head, a specific bone part in the hand, but the article 'Wrist' is too broad and anatomically distinct from the metacarpals."
+ },
+ "block:blk_stiffness_graded_ovipositor_shaft": {
+  "query": "Agaonidae",
+  "reason": "The card names specific families (Agaonidae, Braconidae) and a species, but the search term 'Hymenoptera' is the order, which is too broad."
+ },
+ "block:blk_stiffness_tunable_palpating_fingertip": {
+  "query": "Fingertip",
+  "reason": "The card is about the fingertip pulp and dermis, but the article found is about the nail, which is a different anatomical structure."
+ },
+ "block:blk_subradular_membrane_peel_off_of_the_used": {
+  "query": "Pulmonata",
+  "reason": "The article 'Love dart' is about a reproductive structure, not the subradular membrane or the general organism Pulmonata."
+ },
+ "block:blk_substrate_anvil_wedge_grasp_of_limp": {
+  "query": "Human hand",
+  "reason": "The search term was too descriptive and matched a building article instead of the organism or anatomical mechanism."
+ },
+ "block:blk_substrate_matched_radular_tooth_rows": {
+  "query": "Chondrinidae",
+  "reason": "The search term 'rock/lichen scrapers' led to the article 'Sahara', which is a geographical region, not the organism or its radular teeth."
+ },
+ "block:blk_supertendon_tendon_interconnection": {
+  "query": "Extrinsic muscles of the hand",
+  "reason": "The card is about the 'supertendon' (interconnected tendons), but the article 'Finger' is too broad and shows the digit, not the specific tendon mechanism."
+ },
+ "block:blk_swelling_pressurized_nucleus_core_joint": {
+  "query": "Intervertebral disc",
+  "reason": "The article 'Disc protrusion' is about a medical condition/pathology, not the biological mechanism or anatomy of the intervertebral disc itself."
+ },
+ "block:blk_switchable_slip_versus_fixed_two_joint": {
+  "query": "Interphalangeal joints",
+  "reason": "The card is about specific joints and a tendon, but 'Hand' is too broad to show the interphalangeal joint mechanism or the flexor digitorum profundus tendon specifically."
+ },
+ "block:blk_symmetric_load_servo_joint_link": {
+  "query": "Synovial joint",
+  "reason": "No article found for the complex search term; image not shown."
+ },
+ "block:blk_table_contact_turn_over_finger_mode": {
+  "query": "Human finger",
+  "reason": "The card describes a finger-and-thumb lifting mechanism, but the article 'Fingerprint' is about dermatoglyphics, not the anatomical parts or the lifting action."
+ },
+ "block:blk_tactile_skin_fingertip_with_trigger_hold": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_tanning_graded_tooth_stiffness": {
+  "query": "Gastropteron rubrum",
+  "reason": "The card specifies Gastropteron rubrum, but the article 'Sea slug' is a broad class-level page, not the specific species or family."
+ },
+ "block:blk_tapered_backbone_curling_to_log_spiral": {
+  "query": "Octopus",
+  "reason": "The card refers to the order Octopoda or a generic octopus arm, but the article is about the specific 'Seven-arm octopus' (Haliphron atlanticus), which is a distinct species and not the general organism implied."
+ },
+ "block:blk_tapered_rooted_hair_bristle_array": {
+  "query": "Hair",
+  "reason": "The card refers to Mammalia hair shafts generally, but 'Dog coat' is a specific species example, not the general biological mechanism or class."
+ },
+ "block:blk_tarsal_chain_with_torsion_spring_return": {
+  "query": "Insect tarsus",
+  "reason": "The article 'Beetle' covers the order Coleoptera broadly, but the card focuses on the specific anatomical structure 'tarsal chain' or 'tarsus'. A more specific article on the insect leg or tarsus is needed."
+ },
+ "block:blk_teleost_filiform_gill_raker_filter_comb": {
+  "query": "Parapimelodus valenciennis",
+  "reason": "The article is for Hypophthalmus marginatus, a different genus/species than the card's organisms (Parapimelodus, Hypostomus, Iheringichthys)."
+ },
+ "block:blk_teleost_jaw_four_bar_linkage": {
+  "query": "Teleostei",
+  "reason": "The card is about the specific jaw mechanism of Teleosts (ray-finned fishes), but 'Coastal fish' is a broad ecological category, not the taxonomic group or the specific anatomy."
+ },
+ "block:blk_teleost_jaws_scoop_pinch_from_substrate": {
+  "query": "Fish jaw",
+  "reason": "The card focuses on the specific mechanism of the teleost jaw/mouth, but the article 'Teleost' is a broad taxonomic class (Actinopterygii) rather than the specific organ or a representative species image."
+ },
+ "block:blk_tendon_bending_segment_with_liftable": {
+  "query": "Caterpillar",
+  "reason": "The card specifies caterpillars (Lepidoptera larvae), but the article 'Lepidoptera' covers the entire order (butterflies and moths), which is too broad to show the specific larval morphology."
+ },
+ "block:blk_tendon_passthrough_at_the_wrist_rotation": {
+  "query": "Flexor retinaculum",
+  "reason": "The card is about flexor tendons crossing the carpus, but the article 'Wrist' is too broad and likely shows the whole joint rather than the specific tendon mechanism."
+ },
+ "block:blk_tendon_routed_through_joint_centres": {
+  "query": "Flexor digitorum profundus",
+  "reason": "The card is about finger flexor/extensor tendons crossing joints, but the article is about the carpometacarpal joint (thumb base), which is not the finger joint mechanism described."
+ },
+ "block:blk_tendon_slack_take_up_strain_stiffening": {
+  "query": "Tendon",
+  "reason": "The card is about the specific mechanism of tendon slack take-up, but the 'Finger' article is too broad and shows the whole digit rather than the tendon structure."
+ },
+ "block:blk_tendon_stretch_error_growing_distally": {
+  "query": "Tendon",
+  "reason": "Crocodylia is an order of reptiles, not mammals or humans, and does not match the card's focus on mammalian/human tendon elasticity."
+ },
+ "block:blk_tensegrity_leg_knee_with_singular_lock": {
+  "query": "Knee",
+  "reason": "The card is about the knee joint's morphology, but 'Skeletal muscle' is a broad tissue type, not the specific anatomical part (knee) or organism (human leg)."
+ },
+ "block:blk_thermally_re_settable_printed_hook": {
+  "query": "Burdock",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_thickness_tapered_single_tendon_limb": {
+  "query": "Tetrapod",
+  "reason": "Quadrupedalism is a locomotion mode, not the specific anatomical limb structure or a representative image of the tetrapod limb mechanism described."
+ },
+ "block:blk_thin_sheet_spring_array_fingertip_pad": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_thin_wall_pla_bristle_beats_soft_resin": {
+  "query": "Seta",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_three_opposing_fingers_on_one_rod_input": {
+  "query": "Hand",
+  "reason": "'Grip (occupation)' (film crew job) for the tripod chuck grip"
+ },
+ "block:blk_three_zone_graded_particle_sieve": {
+  "query": "Camponotus rufifemur",
+  "reason": "The card specifies Camponotus rufifemur, but the article is for the broad common name 'Carpenter ant' (genus Camponotus), which is too general."
+ },
+ "block:blk_thumb_index_snap_pinch_fabric_cusp_grasp": {
+  "query": "Human hand",
+  "reason": "The article is about a conspiracy theory, not the biological mechanism of thumb-index pinching."
+ },
+ "block:blk_thumb_index_snap_pinch_for_limp_sheets": {
+  "query": "Precision grip",
+  "reason": "The article found is about a conspiracy theory, not the biological mechanism of thumb-index pinching."
+ },
+ "block:blk_thumb_saddle_cmc_opposition_joint": {
+  "query": "Carpal metacarpal joint",
+  "reason": "The card is about the specific saddle CMC joint, but the article 'Phalanx bone' is a general bone type, not the specific joint or thumb anatomy."
+ },
+ "block:blk_tip_eversion_growth_of_vine_shoots": {
+  "query": "Coleoptile",
+  "reason": "Cotyledon is a seed leaf, not a vine shoot tip or coleoptile; the image does not show the relevant growth mechanism."
+ },
+ "block:blk_tongue_piston_behind_the_lamellar_screen": {
+  "query": "Duck tongue",
+  "reason": "The card is about the tongue (an organ), but the article Anatinae is a subfamily of ducks, not the specific organ."
+ },
+ "block:blk_torrent_frog_toe_pad_drainage_channels": {
+  "query": "Staurois guttatus",
+  "reason": "The article is for the genus Staurois, but the card specifies the species Staurois guttatus. A species-level page is needed for the correct organism."
+ },
+ "block:blk_transition_vertebra_process_pair_switch": {
+  "query": "Cebus albifrons",
+  "reason": "The card focuses on specific tail vertebrae anatomy in named species, but the article is a broad overview of the infraorder Platyrrhini."
+ },
+ "block:blk_transverse_ring_stack_with_trabeculae": {
+  "query": "Octopus",
+  "reason": "Search term was too specific/technical, leading to a fictional character article with no image."
+ },
+ "block:blk_tree_frog_hexagonal_drainage_pad": {
+  "query": "Sphaerodactylus parvus",
+  "reason": "Hylidae is a family, but the card specifies Sphaerodactylus/Staurois (not Hylidae) and focuses on the toe pad structure."
+ },
+ "block:blk_twin_galeae_zip_seam_interlock": {
+  "query": "Galea (insect)",
+  "reason": "The card is about the galeae (mouthparts), but the article is about the order Lepidoptera, which is too broad to show the specific organ."
+ },
+ "block:blk_twining_stem_differential_growth_helix": {
+  "query": "Dendrobium",
+  "reason": "The card focuses on specific twining stems and orchid petals (Dendrobium, Pancratium), but 'Vine' is a broad category that may not show the specific helical growth or petal morphology described."
+ },
+ "block:blk_twining_vine_helical_stem_wrap": {
+  "query": "Convolvulaceae",
+  "reason": "The card specifies Convolvulaceae (twining vines), but the article 'Vine' is a broad category covering all climbing plants, not the specific family or twining mechanism."
+ },
+ "block:blk_twist_lever_flare_profile_along_the": {
+  "query": "Ateles geoffroyi",
+  "reason": "Simian is a broad infraorder/clade term, not the specific genera (Ateles, Alouatta, etc.) or the tail anatomy described."
+ },
+ "block:blk_twist_stiff_bend_soft_torque_conduit": {
+  "query": "Octopus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_twist_stored_into_a_helical_wrap": {
+  "query": "Octopus rubescens",
+  "reason": "The card specifies Octopus rubescens, but the search term failed to find the specific species or genus, landing on the broad phylum Mollusca instead."
+ },
+ "block:blk_twist_wrap_around_the_finger": {
+  "query": "Human finger",
+  "reason": "The search term led to 'Computer mouse', which is an inanimate object, not the human finger or wrist anatomy described in the card."
+ },
+ "block:blk_twisted_beam_compliant_revolute_joint": {
+  "query": "Finger joint",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_twisted_string_tendon_muscle": {
+  "query": "Tendon",
+  "reason": "Allosaurus (a dinosaur) for an abstracted muscle-tendon unit"
+ },
+ "block:blk_twisted_tower_bending_and_twisting": {
+  "query": "Octopus",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_two_dof_articulated_palm_joints": {
+  "query": "Metacarpus",
+  "reason": "The card focuses on specific hand anatomy (metacarpals/carpals), but the article 'Homo' is a broad taxonomic genus, not the specific body part."
+ },
+ "block:blk_two_motor_pretensioned_tpu_finger": {
+  "query": "Human hand",
+  "reason": "The search term was malformed, leading to the article 'Perception' which is unrelated to the human hand anatomy."
+ },
+ "block:blk_two_sided_gripper_finger_friction_facing": {
+  "query": "Finger",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_unguitractor_plate_claw_pull_lock": {
+  "query": "Pretarsus",
+  "reason": "Image shown: no. The article 'Arthropod leg' is relevant but lacks a lead image. A more specific term like 'Pretarsus' or 'Insect claw' might yield a better visual."
+ },
+ "block:blk_unguitractor_tendon_claw_pad_coupling": {
+  "query": "Coreus marginatus",
+  "reason": "Pentatomoidea is a superfamily, too broad for the specific species Coreus marginatus."
+ },
+ "block:blk_uniform_caudal_extensor_and_flexor_mass": {
+  "query": "Caudal extensor",
+  "reason": "The card is about the caudal extensor/flexor mass (tail muscles) in prehensile-tailed primates, but the article is about a specific species (Colombian red howler) and its lead image likely shows the whole animal, not the specific anatomical"
+ },
+ "block:blk_urchin_spine_catch_apparatus_ligament": {
+  "query": "Anthocidaris crassispina",
+  "reason": "The card is about a specific ligament mechanism in sea urchins, but the article 'Sea urchin' is a broad overview of the class, not the specific anatomical structure or species."
+ },
+ "block:blk_v_cleft_circumvertical_grasp_wrap": {
+  "query": "Cebidae",
+  "reason": "The card names Cebidae (New World monkeys), but the search term was too descriptive, leading to a general article on arboreal locomotion rather than the specific organism."
+ },
+ "block:blk_variable_curvature_rolling_contact_joint": {
+  "query": "Vertebral column",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_vertebra_crossing_span_of_caudal_tendons": {
+  "query": "Ateles",
+  "reason": "The card focuses on specific platyrrhine species (Ateles, Lagothrix, etc.) and their tail tendon anatomy, but 'New World monkey' is a broad infraorder-level article, not specific to the named organisms or the caudal tendon mechanism."
+ },
+ "block:blk_vertebral_axial_twist_rotator": {
+  "query": "Vertebral column",
+  "reason": "The article is about a specific human muscle, not the vertebral column or trunk rotation mechanism described in the card."
+ },
+ "block:blk_vertebrate_joint_cartilage_layering": {
+  "query": "Articular cartilage",
+  "reason": "The card is about joint cartilage layering, but the article 'Arm' is a broad body region, not the specific tissue or joint structure."
+ },
+ "block:blk_wasp_ovipositor_reciprocating_three": {
+  "query": "Ovipositor",
+  "reason": "The card names a specific organ (ovipositor) in wasps, but the article is for the entire order Hymenoptera, which is too broad."
+ },
+ "block:blk_water_swollen_angled_fibre_helical_coil": {
+  "query": "Awn",
+  "reason": "Image shown is no, so verdict is missing. The article 'Hygroscopy' is a general concept, not the specific organism or organ."
+ },
+ "block:blk_wear_facet_contact_area_readout": {
+  "query": "Radula",
+  "reason": "The article 'Snail slime' is about mucus, not the radula teeth or wear facets described in the card."
+ },
+ "block:blk_weaver_beak_knot_loop_strand_anchor": {
+  "query": "Ploceus",
+  "reason": "The article is about a coucal, a different bird species, not the weaver (Ploceus) named in the card."
+ },
+ "block:blk_wedge_textured_converging_gap_inlet": {
+  "query": "Fish scale",
+  "reason": "The card is about a bio-inspired texture from fish skin, but the article 'Reynolds number' is a fluid dynamics concept, not an organism or organ."
+ },
+ "block:blk_whole_surface_coated_soft_rake_teeth": {
+  "query": "Limnotrochus thomsoni",
+  "reason": "The search found the genus Limnotrochus, which is correct, but no image was displayed."
+ },
+ "block:blk_worm_gear_locking_dual_tendon_winch": {
+  "query": "Skeletal muscle",
+  "reason": "The card is about the skeletal muscle-tendon unit (Hill model), but the article 'Tendon' is too broad and misses the muscle component central to the analogy."
+ },
+ "block:blk_xm430_jaw_servo_with_tpu_95a_fin_ray": {
+  "query": "Hand",
+  "reason": "Analogue named in the card text only; the source names no organism (optional image)"
+ },
+ "block:blk_zone_firing_inside_a_single_muscle": {
+  "query": "Tongue",
+  "reason": "The card focuses on the tongue's zone firing mechanism, but the 'Pig' article is too broad and likely shows the whole animal rather than the specific organ."
+ },
+ "block:blk_zoned_directional_tarsal_pads": {
+  "query": "Tarsus (insect)",
+  "reason": "The card specifies Coleoptera (beetles) but focuses on specific tarsal pad mechanics. 'Beetle' is the order, which is too broad for a specific anatomical mechanism card, though technically the right lineage. However, usually, if the card is"
+ },
+ "block:blk_zoned_tongue_press_against_curved_teeth": {
+  "query": "Tongue",
+  "reason": "The card is about the tongue's interaction with teeth (anatomical mechanism), but the article 'Malocclusion' is a medical condition/disease, not the organism or organ itself."
+ },
+ "brick:dxl_joint": {
+  "query": "Skeletal muscle",
+  "reason": "'Standing' (posture) for an abstracted intersegmental muscle"
+ },
+ "brick:intervertebral": {
+  "query": "Brittle star",
+  "reason": "Search term was a citation, not an organism name; no image found."
+ },
+ "brick:jamming_string": {
+  "query": null,
+  "reason": "Search term was an arXiv id and hit 'Multi-service tactical brevity code'; no organism, show no image"
+ },
+ "brick:link_loop": {
+  "query": "Brittle star",
+  "reason": "No article found for the specific search term; brittle stars are echinoderms with internal ligaments."
+ },
+ "brick:log_spiral": {
+  "query": "Octopus",
+  "reason": "Logarithmic spiral is the geometry, not the octopus arm or elephant trunk named"
+ },
+ "brick:pad_microspine": {
+  "query": "Caterpillar",
+  "reason": "Lepidoptera is an order, too broad for specific microspine structures in larvae or cockroaches."
+ },
+ "brick:pad_scales": {
+  "query": "Snake scale",
+  "reason": "Physical vapor deposition hit from 'anisotropic friction'; the brick is about snake ventral scales"
+ },
+ "brick:ratchet": {
+  "query": "Bird feet and legs",
+  "reason": "Hand for the avian digital tendon-locking mechanism"
+ },
+ "brick:return_strip": {
+  "query": "Extensor expansion",
+  "reason": "Superior extensor retinaculum of the foot; the brick is the finger extensor return"
+ },
+ "brick:rolling_contact": {
+  "query": "Knee",
+  "reason": "The card is about the femorotibial knee joint, but the article 'Human leg' is too broad (covers the whole limb)."
+ },
+ "brick:route": {
+  "query": "Tendon",
+  "reason": "Vespula infernalis (a wasp) for intersegmental muscle bands"
+ },
+ "brick:taper": {
+  "query": "Brittle star",
+  "reason": "The article is a list of etymological terms, not about the biological organisms (brittle-star, seahorse) or their specific tapering mechanisms."
+ },
+ "brick:tip_nail_scoop": {
+  "query": "Fingernail",
+  "reason": "The article 'Grip strength' is an engineering/physiology concept, not the biological organism or organ (fingernail/fingertip) described."
+ },
+ "brick:vertebra": {
+  "query": "Brittle star",
+  "reason": "Search term was a citation, leading to a sports article unrelated to brittle stars."
+ },
+ "brick:wrist_cross_flexure": {
+  "query": "Wrist",
+  "reason": "Flexure (engineering) page; the brick is the two-axis wrist analogue"
+ },
+ "brick:wrist_waterbomb": {
+  "query": null,
+  "reason": "Origami notation page; no organism, show no image"
+ }
+}

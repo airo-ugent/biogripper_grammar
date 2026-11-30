@@ -1,0 +1,70 @@
+{
+  "id": "blk_percolating_c_tpu_self_sensing_compliant",
+  "name": "Percolating C/TPU self-sensing compliant element",
+  "organism": "None (FDM materials study of carbon-infused TPU; the source names no organism)",
+  "structure": "A compliant printed element - pad wall, finger skin or bristle backing - made from TPU loaded above 8-10 weight percent carbon nanotubes or carbon black, so a connected carbon network runs through the elastomer and its resistance can be probed through embedded or printed electrodes.",
+  "function": "The element reports its own deflection electrically: resistance changes as the structure strains, so the same printed compliance that conforms to a curved surface also senses contact without a discrete chip, useful for detecting disturbance while holding cloth or a tool.",
+  "mechanism": "Once filler loading exceeds the percolation threshold, touching carbon particles form conductive pathways through the flexible TPU; stretching or indenting the part rearranges that network and shifts resistance. The source states C/TPU composites possess strain-sensing ability and were proposed for sensing applications.",
+  "bio_scale_mm": [
+    5.0,
+    80.0
+  ],
+  "print_scale_mm": [
+    5.0,
+    80.0
+  ],
+  "fdm_evidence": [
+    "Conductive flexible C/TPU structures (TPU + CNT or carbon black above percolation), FDM, Kim 2020"
+  ],
+  "other_print_evidence": [],
+  "actuation": [
+    "passive"
+  ],
+  "parameters": [
+    {
+      "name": "CNT or carbon black loading",
+      "min": 8,
+      "max": 10,
+      "unit": "wt%",
+      "note": "percolation threshold from the abstract; conductivity rises rapidly just above it - the useful sensing window sits slightly over threshold"
+    },
+    {
+      "name": "element thickness or wall",
+      "min": 1,
+      "max": 5,
+      "unit": "mm",
+      "note": "proposed for printable compliant skins; not from the source"
+    },
+    {
+      "name": "gauge factor",
+      "min": null,
+      "max": null,
+      "unit": null,
+      "note": "not quantified in the abstract; must come from the full text before calibration"
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.3390/polym12061224",
+      "arxiv": null,
+      "title": "3D Printed Conductive Carbon-Infused Thermoplastic Polyurethane",
+      "year": 2020,
+      "resolved": true
+    }
+  ],
+  "tags": [
+    "conform",
+    "grasp"
+  ],
+  "confidence": 0.5,
+  "status": "scouted",
+  "restricted": false,
+  "notes": "Overlap: alternative sensing route for the pad_pocket tip brick, which senses through a Hall taxel pocket; this one is chip-free bulk sensing, but with far weaker robot evidence (one abstract, no gauge factor, no gripper demo). Sits on the same reference as the companion filler-tuning card from this seed - the curator may merge them. The IEEE NEWCAS 2023 printed TPU EMG electrode and the diamond/CNT/TPU electrode hits also point at printed conductive-elastomer sensing but had empty abstracts and no full text, so they are not cited. No embedded instructions found.",
+  "provenance": {
+    "query": "3D printed flexible bristles thermoplastic polyurethane",
+    "seed": "t010",
+    "source": "crossref",
+    "worker": "t010",
+    "batch": 2
+  }
+}

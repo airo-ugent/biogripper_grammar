@@ -1,0 +1,22 @@
+id,name,seed,worker,reference,reason
+blk_fdm_tpu_monolithic_tendon_finger,FDM TPU monolithic tendon finger actuator,k007,k007,10.1109/robosoft67810.2026.2026.11522943,unresolved or title mismatch
+blk_galium_inspired_shear_dominant_microhook,Galium-inspired shear-dominant microhook tape,o005,o005,10.2495/dn020151,unresolved or title mismatch
+blk_goethite_cutting_face_silica_body,"Goethite cutting face, silica body",z012,z012,10.1071/mr03012,unresolved or title mismatch
+blk_hooked_cone_on_a_jointed_base,Hooked cone on a jointed base,o005,o005,10.2495/dn020151,unresolved or title mismatch
+blk_mineral_reinforced_hook_wall,Mineral-reinforced hook wall,o005,o005,10.2495/dn020151,unresolved or title mismatch
+blk_nail_backed_elastomeric_printed,Nail-backed elastomeric printed fingertip,v002,v002,,duplicate of blk_fingernail_backed_soft_fingertip_pad
+blk_drawstring_cinch_of_wire_threaded,Drawstring cinch of wire-threaded pockets,v016,v016,,duplicate of blk_drawstring_cinch_envelope_pocket
+blk_printed_flat_tpu_belt_tendon,Printed flat TPU belt tendon,v029,v029,,duplicate of blk_printed_tpu_flat_belt_finger_tendon
+blk_v_profile_four_bar_parallel_fingertip,V-profile four-bar parallel fingertip,v029,v029,,duplicate of blk_v_profile_wedge_scoop_fingertip
+blk_articulated_two_segment_cupping_palm,Articulated two-segment cupping palm,v013,v013,,duplicate of blk_servo_articulated_two_segment_palm
+blk_drawstring_cinch_of_printed_tpu_pockets,Drawstring cinch of printed TPU pockets,t001,t001,,duplicate of blk_drawstring_cinch_envelope_pocket
+blk_spring_array_thin_sheet_tpu_fingertip,Spring-array thin-sheet TPU fingertip pad,t002,t002,,duplicate of blk_spring_array_tpu_fingertip_pad
+blk_cable_constricted_enveloping_pocket,Cable-constricted enveloping pocket,v028,v028,,duplicate of blk_drawstring_cinch_envelope_pocket
+blk_servo_current_stiffness_probing_with,Servo-current stiffness probing with printed fingers,v021,v021,,duplicate of blk_servo_current_stiffness_probe_finger
+blk_monolithic_bistable_trigger_and_jaw,Monolithic bistable trigger-and-jaw grasper,t004,t004,,duplicate of blk_fdm_printed_bistable_compliant_trigger
+blk_servo_current_object_stiffness,Servo-current object stiffness estimation,v022,v022,,duplicate of blk_servo_current_stiffness_probe_finger
+blk_thin_leaf_spring_array_fingertip_pad,Thin-leaf spring array fingertip pad,v029,v029,,duplicate of blk_spring_lamella_tpu_fingertip_pad
+blk_percolating_c_tpu_self_sensing_compliant,Percolating C/TPU self-sensing compliant element,t010,t010,,duplicate of blk_carbon_filled_tpu_tunable_compliant
+blk_primate_dermal_papillae_pin_array_pad,Primate dermal papillae pin-array pad,k005,k005,,duplicate of blk_primate_dermal_papillae_pin_array
+blk_spherical_four_bar_two_axis_knuckle,Spherical four-bar two-axis knuckle,k001,k001,,duplicate of blk_spherical_four_bar_two_axis_knuckle_2
+blk_spherical_four_bar_two_axis_knuckle_3,Spherical four-bar two-axis knuckle,k007,k007,,duplicate of blk_spherical_four_bar_two_axis_knuckle_2

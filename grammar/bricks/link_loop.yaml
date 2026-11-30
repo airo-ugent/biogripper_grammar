@@ -1,0 +1,24 @@
+# Kit part added 2026-10-16 by the cad-engineer: docs/decisions/2026-10-16-chain-joint-links.md.
+# Family `interface`: it belongs to the pin2 kit interface (like the 2 mm pins and the M3
+# inserts), not to a tendon route; no sampler or mutation draws an `interface` brick, so the
+# search never places one. The compiler emits two per pin-linked joint (one per side), sized
+# from the pin spacing, all loops of a finger on one sheet `f<i>_loops`.
+name: link_loop
+family: interface
+restricted: false
+status: template   # available -> template 2026-10-19: no curator promotion entry and no coupon yet (reviewer, docs/research/2026-10-19-g0-prereview.md); printed loops wait for the link-loop coupon
+sources: [blk_brittle_star_ossicle, blk_printed_tpu_flat_belt_finger_tendon]   # P5 "pins through loops and holes" (thesis p. 62); flat printed TPU belt
+biology: intervertebral ligaments of the brittle-star arm
+ports: {mech_in: pin2, mech_out: pin2}
+params:
+  centre_mm:        {min: 3.0, max: 30.0, default: 4.1}   # slot centre distance: pin spacing minus eye_clearance_mm (set by the compiler per joint)
+  thickness_mm:     {min: 0.8, max: 2.0,  default: 1.2}   # along the pin; enters the pin length rule
+  band_mm:          {min: 0.8, max: 2.0,  default: 1.0}   # ring wall around the slot
+  eye_clearance_mm: {min: 0.0, max: 0.6,  default: 0.3}   # slot width over the 2 mm pin (kit fit clearance until Task 18)
+  material:         {enum: [tpu95a], default: tpu95a}
+printability:
+  min_wall_mm: {tpu95a: 0.8}
+  max_overhang_deg: 50
+  orientation: pin_axis_vertical    # the loop flat on the bed (part-frame Y up)
+cad: biogripper.compiler.cad.links:LinkLoopCAD
+mjcf: null

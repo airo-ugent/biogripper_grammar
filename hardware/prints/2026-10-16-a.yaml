@@ -1,0 +1,24 @@
+job: 2026-10-16-a
+design_id: cfd08e0de7ef        # grammar-compiled vertebral finger, TPU chain (build/first-finger-v2/)
+parts: [f0_seg00, f0_seg01, f0_seg02, f0_seg03, f0_seg04, f0_seg05, f0_seg06, f0_seg07, f0_seg08, f0_seg09, f0_seg10, f0_tip, f0_return]
+print_class: first_print
+printer: h2d
+file: build/first-finger-v2/cfd08e0de7ef/plate-tpu95a.gcode.3mf
+material: TPU 95A
+nozzle: right                  # through the bypass, no AMS; bambu print --no-ams --ams-map 255
+approved_by: Raman
+approved_at: "2026-10-15T13:00"   # one approval for both plates (request 14)
+snapshots:
+  - state/prints/2026-10-16-a/plate-clear.jpg   # 11:23, plate 1 removed by Raman
+  - state/prints/2026-10-16-a/layer-3.jpg       # 11:39, layer 3 of 133
+  - state/prints/2026-10-16-a/layer-20.jpg      # 12:08, layer 20, back row standing
+  - state/prints/2026-10-16-a/final.jpg         # 13:53
+status: confirmed_ok           # Raman, #request 2026-10-16 14:43 ("first finger is now printed", reply to the finish notice); started 11:23, FINISH 13:52, 133 layers, 2 h 29 min, no error; 240 °C, 0.15 mm layers, outer wall 20 mm/s (Nijs P5)
+confirmed_by: Raman
+removed: true                  # plate cleared by Raman, 2026-10-16 afternoon
+inspection: []                 # no calliper numbers given; vertebra pin hole nominal 2.0 mm, to be measured at assembly
+defects:
+  - "assembly 2026-10-30 (Raman, #general ts 1793377534.452129): no segment-to-segment connection in the design; the segments between the glued strip ends fell apart and twisted off; held with nails and rubber bands; not a print defect"
+notes: >
+  Superseded by design ac1f4f7a1a4c (one-piece TPU chain, AX-12A spool; docs/decisions/2026-11-03-vertebra-chain-integrity.md); this chain will not be used for the bench curl.
+  Camera recording /data/biobricks-printer/2026-10-16-1123-plate-tpu95a.gcode/ (bambu-record).

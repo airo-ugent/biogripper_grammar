@@ -1,0 +1,267 @@
+{
+  "$defs": {
+    "Brick": {
+      "additionalProperties": false,
+      "properties": {
+        "params": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "boolean"
+              }
+            ]
+          },
+          "title": "Params",
+          "type": "object"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "title": "Brick",
+      "type": "object"
+    },
+    "Finger": {
+      "additionalProperties": false,
+      "properties": {
+        "antagonist": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Brick"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "locks": {
+          "items": {
+            "$ref": "#/$defs/Lock"
+          },
+          "title": "Locks",
+          "type": "array"
+        },
+        "root": {
+          "$ref": "#/$defs/Brick"
+        },
+        "segments": {
+          "description": "segment bricks; a dxl_joint segment carries its servo and needs no tendon",
+          "items": {
+            "$ref": "#/$defs/Brick"
+          },
+          "minItems": 1,
+          "title": "Segments",
+          "type": "array"
+        },
+        "taper": {
+          "$ref": "#/$defs/Brick",
+          "description": "type \"taper\": kind sequence|log_spiral, ratio"
+        },
+        "tendons": {
+          "items": {
+            "$ref": "#/$defs/Tendon"
+          },
+          "title": "Tendons",
+          "type": "array"
+        },
+        "tip": {
+          "$ref": "#/$defs/Brick"
+        }
+      },
+      "required": [
+        "root",
+        "taper",
+        "segments",
+        "tip"
+      ],
+      "title": "Finger",
+      "type": "object"
+    },
+    "Lock": {
+      "additionalProperties": false,
+      "properties": {
+        "after": {
+          "description": "index of the segment this lock follows",
+          "minimum": 0,
+          "title": "After",
+          "type": "integer"
+        },
+        "params": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "boolean"
+              }
+            ]
+          },
+          "title": "Params",
+          "type": "object"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "after"
+      ],
+      "title": "Lock",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "agent": {
+          "enum": [
+            "team",
+            "blind",
+            "map_elites",
+            "workers",
+            "library",
+            "human"
+          ],
+          "title": "Agent",
+          "type": "string"
+        },
+        "parent": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "design_id of the parent",
+          "title": "Parent"
+        },
+        "round": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Round",
+          "type": "integer"
+        },
+        "worker": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "worker id for team and workers",
+          "title": "Worker"
+        }
+      },
+      "required": [
+        "agent"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Tendon": {
+      "additionalProperties": false,
+      "properties": {
+        "actuator": {
+          "$ref": "#/$defs/Brick",
+          "description": "type \"spool\" or \"host_jaw\""
+        },
+        "anchor_segment": {
+          "minimum": 0,
+          "title": "Anchor Segment",
+          "type": "integer"
+        },
+        "route": {
+          "$ref": "#/$defs/Brick",
+          "description": "type \"route\""
+        }
+      },
+      "required": [
+        "actuator",
+        "anchor_segment",
+        "route"
+      ],
+      "title": "Tendon",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "fingers": {
+      "items": {
+        "$ref": "#/$defs/Finger"
+      },
+      "minItems": 1,
+      "title": "Fingers",
+      "type": "array"
+    },
+    "grammar_version": {
+      "default": "0.1",
+      "title": "Grammar Version",
+      "type": "string"
+    },
+    "hub": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Brick"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "mount": {
+      "$ref": "#/$defs/Brick"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "wrist": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Brick"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "a brick of family wrist"
+    }
+  },
+  "required": [
+    "mount",
+    "fingers",
+    "provenance"
+  ],
+  "title": "Design",
+  "type": "object"
+}
